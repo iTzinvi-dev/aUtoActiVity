@@ -1,5 +1,166 @@
 [
   {
+    "generated_at": "2026-11-29T06:11:35.217730+00:00",
+    "output_language": "English",
+    "model_used": "llama-3.3-70b-versatile",
+    "editorial_headline": "Curated 6-hour pulse of 10 high-signal engineering stories across Hacker News and DEV.to.",
+    "items": [
+      {
+        "uid": "hn_50681616",
+        "source": "Hacker News",
+        "title": "Show HN: I made a tiny live replica of SFO",
+        "category_tag": "[System Design]",
+        "takeaway": "Hey all!<p>For the past few weeks, I&#x27;ve been working on a tiny replica of SFO that runs in the browser. It has live planes, real ATC, custom liveries, AirTrain, BART, and a TON of easter eggs! I grew up in the bay area and have spent a lot of time at this airport, so it felt like a good way to. Currently trending on Hacker News with 399 developer upvotes and 120 technical comments.",
+        "url": "https://tinysfo.com/",
+        "discussion_url": "https://news.ycombinator.com/item?id=50681616",
+        "author": "eiiot",
+        "score": 399,
+        "comments_count": 120,
+        "published_at": "2026-11-28T20:19:37+00:00"
+      },
+      {
+        "uid": "hn_50681509",
+        "source": "Hacker News",
+        "title": "Gmail \"Send as\" ends January 2027",
+        "category_tag": "[System Design]",
+        "takeaway": "Hacker News discussion (362 points, 208 comments). Currently trending on Hacker News with 362 developer upvotes and 208 technical comments.",
+        "url": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
+        "discussion_url": "https://news.ycombinator.com/item?id=50681509",
+        "author": "tombakerbuilds",
+        "score": 362,
+        "comments_count": 208,
+        "published_at": "2026-11-28T20:07:37+00:00"
+      },
+      {
+        "uid": "hn_50682659",
+        "source": "Hacker News",
+        "title": "PocketBase has moved off GitHub",
+        "category_tag": "[Open Source]",
+        "takeaway": "Hacker News discussion (272 points, 114 comments). Currently trending on Hacker News with 272 developer upvotes and 114 technical comments.",
+        "url": "https://github.com/pocketbase/pocketbase/issues/7872",
+        "discussion_url": "https://news.ycombinator.com/item?id=50682659",
+        "author": "p2detar",
+        "score": 272,
+        "comments_count": 114,
+        "published_at": "2026-11-28T22:12:15+00:00"
+      },
+      {
+        "uid": "hn_50682381",
+        "source": "Hacker News",
+        "title": "The importance of understanding what the fuck is going on",
+        "category_tag": "[System Design]",
+        "takeaway": "Hacker News discussion (265 points, 162 comments). Currently trending on Hacker News with 265 developer upvotes and 162 technical comments.",
+        "url": "https://blog.jsbarretto.com/post/understanding",
+        "discussion_url": "https://news.ycombinator.com/item?id=50682381",
+        "author": "notfried",
+        "score": 265,
+        "comments_count": 162,
+        "published_at": "2026-11-28T21:41:36+00:00"
+      },
+      {
+        "uid": "hn_50679708",
+        "source": "Hacker News",
+        "title": "Computer Disease (2020)",
+        "category_tag": "[System Design]",
+        "takeaway": "Hacker News discussion (230 points, 88 comments). Currently trending on Hacker News with 230 developer upvotes and 88 technical comments.",
+        "url": "https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/",
+        "discussion_url": "https://news.ycombinator.com/item?id=50679708",
+        "author": "jvanderbot",
+        "score": 230,
+        "comments_count": 88,
+        "published_at": "2026-11-28T17:12:25+00:00"
+      },
+      {
+        "uid": "devto_5140828",
+        "source": "DEV.to",
+        "title": "Formal Verification, Pac-Man, and Me: 1 + 1 = 2. Until It's 255.",
+        "category_tag": "[AI/ML]",
+        "takeaway": "Math says always. Code says until it doesn't. TL;DR: I read a WIRED story about using math to prove. Currently trending on DEV.to with 22 developer upvotes and 4 technical comments.",
+        "url": "https://dev.to/necoz/formal-verification-pac-man-and-me-1-1-2-until-its-255-55e5",
+        "discussion_url": "https://dev.to/necoz/formal-verification-pac-man-and-me-1-1-2-until-its-255-55e5",
+        "author": "earlgreyhot1701d",
+        "score": 22,
+        "comments_count": 4,
+        "published_at": "2026-11-28T19:08:58Z"
+      },
+      {
+        "uid": "devto_5139555",
+        "source": "DEV.to",
+        "title": "I put a ghost on Kiro's Approve button",
+        "category_tag": "[AI/ML]",
+        "takeaway": "Practicing the moment you approve an AI agent's command, on the real Kiro approval screen. Built for Kiroween 2026. Currently trending on DEV.to with 8 developer upvotes and 2 technical comments.",
+        "url": "https://dev.to/aws-builders/i-put-a-ghost-on-kiros-approve-button-50l0",
+        "discussion_url": "https://dev.to/aws-builders/i-put-a-ghost-on-kiros-approve-button-50l0",
+        "author": "_yukiogawa",
+        "score": 8,
+        "comments_count": 2,
+        "published_at": "2026-11-28T14:41:02Z"
+      },
+      {
+        "uid": "devto_5134132",
+        "source": "DEV.to",
+        "title": "Can AI agents maintain our software architecture documentation?",
+        "category_tag": "[AI/ML]",
+        "takeaway": "Introduction With the advent of AI, documentation has taken a more important place than. Currently trending on DEV.to with 3 developer upvotes and 3 technical comments.",
+        "url": "https://dev.to/damcosset/can-ai-agents-maintain-our-software-architecture-documentation-2jli",
+        "discussion_url": "https://dev.to/damcosset/can-ai-agents-maintain-our-software-architecture-documentation-2jli",
+        "author": "damcosset",
+        "score": 3,
+        "comments_count": 3,
+        "published_at": "2026-11-28T19:36:20Z"
+      },
+      {
+        "uid": "devto_5141503",
+        "source": "DEV.to",
+        "title": "I'm an AI engineer in Egypt. Here's what I've actually built.",
+        "category_tag": "[AI/ML]",
+        "takeaway": "No clients yet, no company. The projects I've actually shipped, the parts that broke first, and how to reach me. Currently trending on DEV.to with 2 developer upvotes and 2 technical comments.",
+        "url": "https://dev.to/ahmed_talaat/im-an-ai-engineer-in-egypt-heres-what-ive-actually-built-5cf",
+        "discussion_url": "https://dev.to/ahmed_talaat/im-an-ai-engineer-in-egypt-heres-what-ive-actually-built-5cf",
+        "author": "ahmed_talaat",
+        "score": 2,
+        "comments_count": 2,
+        "published_at": "2026-11-28T22:39:04Z"
+      },
+      {
+        "uid": "devto_5140206",
+        "source": "DEV.to",
+        "title": "Your MCP tool is an API for an unreliable caller",
+        "category_tag": "[AI/ML]",
+        "takeaway": "Five named tools with typed inputs and stable error codes beat one ledger_admin tool hiding twelve actions. Currently trending on DEV.to with 5 developer upvotes and 11 technical comments.",
+        "url": "https://dev.to/shubham399/your-mcp-tool-is-an-api-for-an-unreliable-caller-i54",
+        "discussion_url": "https://dev.to/shubham399/your-mcp-tool-is-an-api-for-an-unreliable-caller-i54",
+        "author": "shubham399",
+        "score": 5,
+        "comments_count": 11,
+        "published_at": "2026-11-28T16:47:07Z"
+      }
+    ],
+    "telegram_delivery": {
+      "delivered": true,
+      "chunks_sent": 6,
+      "message_ids": [
+        345,
+        346,
+        347,
+        348,
+        349,
+        350
+      ],
+      "reason": null,
+      "recipients_count": 3,
+      "delivered_chat_ids": [
+        "7175508208",
+        "6921365227",
+        "7047992911"
+      ]
+    },
+    "formatted_messages": [
+      "🌐 <b>Global Developer Pulse &amp; Tech Digest</b>\n<i>Language: English · 6h Automated Pulse</i>\n\n💡 Curated 6-hour pulse of 10 high-signal engineering stories across Hacker News and DEV.to.\n────────────────────────\n\n<b>1. [System Design] Show HN: I made a tiny live replica of SFO</b>\nHey all!&lt;p&gt;For the past few weeks, I&amp;#x27;ve been working on a tiny replica of SFO that runs in the browser. It has live planes, real ATC, custom liveries, AirTrain, BART, and a TON of easter eggs! I grew up in the bay area and have spent a lot of time at this airport, so it felt like a good way to. Currently trending on Hacker News with 399 developer upvotes and 120 technical comments.\n<i>Hacker News · ▲ 399 · @eiiot</i>\n🔗 <a href=\"https://tinysfo.com/\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50681616\">HN Discussion (120)</a>\n\n<b>2. [System Design] Gmail &quot;Send as&quot; ends January 2027</b>\nHacker News discussion (362 points, 208 comments). Currently trending on Hacker News with 362 developer upvotes and 208 technical comments.\n<i>Hacker News · ▲ 362 · @tombakerbuilds</i>\n🔗 <a href=\"https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50681509\">HN Discussion (208)</a>\n\n<b>3. [Open Source] PocketBase has moved off GitHub</b>\nHacker News discussion (272 points, 114 comments). Currently trending on Hacker News with 272 developer upvotes and 114 technical comments.\n<i>Hacker News · ▲ 272 · @p2detar</i>\n🔗 <a href=\"https://github.com/pocketbase/pocketbase/issues/7872\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50682659\">HN Discussion (114)</a>\n\n<b>4. [System Design] The importance of understanding what the fuck is going on</b>\nHacker News discussion (265 points, 162 comments). Currently trending on Hacker News with 265 developer upvotes and 162 technical comments.\n<i>Hacker News · ▲ 265 · @notfried</i>\n🔗 <a href=\"https://blog.jsbarretto.com/post/understanding\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50682381\">HN Discussion (162)</a>\n\n<b>5. [System Design] Computer Disease (2020)</b>\nHacker News discussion (230 points, 88 comments). Currently trending on Hacker News with 230 developer upvotes and 88 technical comments.\n<i>Hacker News · ▲ 230 · @jvanderbot</i>\n🔗 <a href=\"https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50679708\">HN Discussion (88)</a>\n\n<b>6. [AI/ML] Formal Verification, Pac-Man, and Me: 1 + 1 = 2. Until It&#x27;s 255.</b>\nMath says always. Code says until it doesn&#x27;t. TL;DR: I read a WIRED story about using math to prove. Currently trending on DEV.to with 22 developer upvotes and 4 technical comments.\n<i>DEV.to · ▲ 22 · @earlgreyhot1701d</i>\n🔗 <a href=\"https://dev.to/necoz/formal-verification-pac-man-and-me-1-1-2-until-its-255-55e5\">Read Source</a>\n\n<b>7. [AI/ML] I put a ghost on Kiro&#x27;s Approve button</b>\nPracticing the moment you approve an AI agent&#x27;s command, on the real Kiro approval screen. Built for Kiroween 2026. Currently trending on DEV.to with 8 developer upvotes and 2 technical comments.\n<i>DEV.to · ▲ 8 · @_yukiogawa</i>\n🔗 <a href=\"https://dev.to/aws-builders/i-put-a-ghost-on-kiros-approve-button-50l0\">Read Source</a>\n\n<b>8. [AI/ML] Can AI agents maintain our software architecture documentation?</b>\nIntroduction With the advent of AI, documentation has taken a more important place than. Currently trending on DEV.to with 3 developer upvotes and 3 technical comments.\n<i>DEV.to · ▲ 3 · @damcosset</i>\n🔗 <a href=\"https://dev.to/damcosset/can-ai-agents-maintain-our-software-architecture-documentation-2jli\">Read Source</a>",
+      "🌐 <b>Global Developer Pulse (Part 2)</b>\n────────────────────────\n\n<b>9. [AI/ML] I&#x27;m an AI engineer in Egypt. Here&#x27;s what I&#x27;ve actually built.</b>\nNo clients yet, no company. The projects I&#x27;ve actually shipped, the parts that broke first, and how to reach me. Currently trending on DEV.to with 2 developer upvotes and 2 technical comments.\n<i>DEV.to · ▲ 2 · @ahmed_talaat</i>\n🔗 <a href=\"https://dev.to/ahmed_talaat/im-an-ai-engineer-in-egypt-heres-what-ive-actually-built-5cf\">Read Source</a>\n\n<b>10. [AI/ML] Your MCP tool is an API for an unreliable caller</b>\nFive named tools with typed inputs and stable error codes beat one ledger_admin tool hiding twelve actions. Currently trending on DEV.to with 5 developer upvotes and 11 technical comments.\n<i>DEV.to · ▲ 5 · @shubham399</i>\n🔗 <a href=\"https://dev.to/shubham399/your-mcp-tool-is-an-api-for-an-unreliable-caller-i54\">Read Source</a>"
+    ]
+  },
+  {
     "generated_at": "2026-11-28T19:40:26.420050+00:00",
     "output_language": "English",
     "model_used": "llama-3.3-70b-versatile",
