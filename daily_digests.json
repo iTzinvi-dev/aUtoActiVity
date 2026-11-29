@@ -1,5 +1,166 @@
 [
   {
+    "generated_at": "2026-11-29T20:04:19.717423+00:00",
+    "output_language": "English",
+    "model_used": "llama-3.3-70b-versatile",
+    "editorial_headline": "Curated 6-hour pulse of 10 high-signal engineering stories across Hacker News and DEV.to.",
+    "items": [
+      {
+        "uid": "hn_50686688",
+        "source": "Hacker News",
+        "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
+        "category_tag": "[AI/ML]",
+        "takeaway": "Hacker News discussion (518 points, 265 comments). Currently trending on Hacker News with 518 developer upvotes and 265 technical comments.",
+        "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
+        "discussion_url": "https://news.ycombinator.com/item?id=50686688",
+        "author": "bloopernova",
+        "score": 518,
+        "comments_count": 265,
+        "published_at": "2026-11-29T10:46:31+00:00"
+      },
+      {
+        "uid": "hn_50690685",
+        "source": "Hacker News",
+        "title": "Why I can't sell you a €1 email inbox",
+        "category_tag": "[System Design]",
+        "takeaway": "Hacker News discussion (216 points, 75 comments). Currently trending on Hacker News with 216 developer upvotes and 75 technical comments.",
+        "url": "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/",
+        "discussion_url": "https://news.ycombinator.com/item?id=50690685",
+        "author": "amaccuish",
+        "score": 216,
+        "comments_count": 75,
+        "published_at": "2026-11-29T18:35:02+00:00"
+      },
+      {
+        "uid": "hn_50689389",
+        "source": "Hacker News",
+        "title": "Nvidia Seeded Pirated Books and Shared Them with Adobe, Authors Allege",
+        "category_tag": "[System Design]",
+        "takeaway": "Hacker News discussion (176 points, 46 comments). Currently trending on Hacker News with 176 developer upvotes and 46 technical comments.",
+        "url": "https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege/",
+        "discussion_url": "https://news.ycombinator.com/item?id=50689389",
+        "author": "DeepLogin",
+        "score": 176,
+        "comments_count": 46,
+        "published_at": "2026-11-29T16:24:27+00:00"
+      },
+      {
+        "uid": "hn_50687448",
+        "source": "Hacker News",
+        "title": "Borland's DOS compilers, rebuilt from their own binaries",
+        "category_tag": "[System Design]",
+        "takeaway": "Hacker News discussion (163 points, 66 comments). Currently trending on Hacker News with 163 developer upvotes and 66 technical comments.",
+        "url": "https://github.com/abedegno/borland-reborn",
+        "discussion_url": "https://news.ycombinator.com/item?id=50687448",
+        "author": "frostbyte7",
+        "score": 163,
+        "comments_count": 66,
+        "published_at": "2026-11-29T12:51:39+00:00"
+      },
+      {
+        "uid": "hn_50689903",
+        "source": "Hacker News",
+        "title": "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming",
+        "category_tag": "[System Design]",
+        "takeaway": "Hacker News discussion (143 points, 54 comments). Currently trending on Hacker News with 143 developer upvotes and 54 technical comments.",
+        "url": "https://arxiv.org/abs/2611.27425",
+        "discussion_url": "https://news.ycombinator.com/item?id=50689903",
+        "author": "hvp1621",
+        "score": 143,
+        "comments_count": 54,
+        "published_at": "2026-11-29T17:12:02+00:00"
+      },
+      {
+        "uid": "devto_5139530",
+        "source": "DEV.to",
+        "title": "🍲 Welcome to the OSS Potluck Party! 🎉",
+        "category_tag": "[System Design]",
+        "takeaway": "Hoi hoi! 👋 It's event week at Necoz, so we're taking a little break from our usual weekly news. Currently trending on DEV.to with 58 developer upvotes and 36 technical comments.",
+        "url": "https://dev.to/necoz/welcome-to-the-oss-potluck-party-hcl",
+        "discussion_url": "https://dev.to/necoz/welcome-to-the-oss-potluck-party-hcl",
+        "author": "nyaomaru",
+        "score": 58,
+        "comments_count": 36,
+        "published_at": "2026-11-29T13:42:07Z"
+      },
+      {
+        "uid": "devto_5144985",
+        "source": "DEV.to",
+        "title": "🐾 DEV Pet Corner #8: Show Us Your Pets!",
+        "category_tag": "[Open Source]",
+        "takeaway": "TL;DR DEV Pet Corner is back for another Sunday! It's a weekly series where we take a little break. Currently trending on DEV.to with 61 developer upvotes and 23 technical comments.",
+        "url": "https://dev.to/hemapriya_kanagala/dev-pet-corner-8-show-us-your-pets-2gf0",
+        "discussion_url": "https://dev.to/hemapriya_kanagala/dev-pet-corner-8-show-us-your-pets-2gf0",
+        "author": "hemapriya_kanagala",
+        "score": 61,
+        "comments_count": 23,
+        "published_at": "2026-11-29T14:14:24Z"
+      },
+      {
+        "uid": "devto_5144615",
+        "source": "DEV.to",
+        "title": "C# 15 Unpacked: Collection Expressions Finally Take Arguments",
+        "category_tag": "[Open Source]",
+        "takeaway": "All the code in this series is available on GitHub. Clone it, run it, and try breaking it yourself. Currently trending on DEV.to with 16 developer upvotes and 3 technical comments.",
+        "url": "https://dev.to/georgekobaidze/c-15-unpacked-collection-expressions-finally-take-arguments-47mm",
+        "discussion_url": "https://dev.to/georgekobaidze/c-15-unpacked-collection-expressions-finally-take-arguments-47mm",
+        "author": "georgekobaidze",
+        "score": 16,
+        "comments_count": 3,
+        "published_at": "2026-11-29T13:26:38Z"
+      },
+      {
+        "uid": "devto_5142836",
+        "source": "DEV.to",
+        "title": "Node can finally mask WebSocket frames without a native addon",
+        "category_tag": "[Systems]",
+        "takeaway": "Node 26.12 added http.websocketMask() and websocketUnmask(), and ws quietly adopted them weeks later. I measured the builtin against ws's old JS fallback: up to 50x faster at realistic frame sizes, slower below about 32 bytes, with its own documented refusals. Currently trending on DEV.to with 6 developer upvotes and 2 technical comments.",
+        "url": "https://dev.to/alexgeorgiev17/node-can-finally-mask-websocket-frames-without-a-native-addon-1aef",
+        "discussion_url": "https://dev.to/alexgeorgiev17/node-can-finally-mask-websocket-frames-without-a-native-addon-1aef",
+        "author": "alexgeorgiev17",
+        "score": 6,
+        "comments_count": 2,
+        "published_at": "2026-11-29T11:00:00Z"
+      },
+      {
+        "uid": "devto_4991468",
+        "source": "DEV.to",
+        "title": "Rules My Agent Actually Follows (and How a Violation Log Taught Me to Write Them)",
+        "category_tag": "[AI/ML]",
+        "takeaway": "Rules My Agent Actually Follows (and How a Violation Log Taught Me to Write Them) I keep a. Currently trending on DEV.to with 23 developer upvotes and 13 technical comments.",
+        "url": "https://dev.to/debashish_ghosal/rules-my-agent-actually-follows-and-how-a-violation-log-taught-me-to-write-them-21p7",
+        "discussion_url": "https://dev.to/debashish_ghosal/rules-my-agent-actually-follows-and-how-a-violation-log-taught-me-to-write-them-21p7",
+        "author": "debashish_ghosal",
+        "score": 23,
+        "comments_count": 13,
+        "published_at": "2026-11-29T08:10:37Z"
+      }
+    ],
+    "telegram_delivery": {
+      "delivered": true,
+      "chunks_sent": 6,
+      "message_ids": [
+        351,
+        352,
+        353,
+        354,
+        355,
+        356
+      ],
+      "reason": null,
+      "recipients_count": 3,
+      "delivered_chat_ids": [
+        "7175508208",
+        "6921365227",
+        "7047992911"
+      ]
+    },
+    "formatted_messages": [
+      "🌐 <b>Global Developer Pulse &amp; Tech Digest</b>\n<i>Language: English · 6h Automated Pulse</i>\n\n💡 Curated 6-hour pulse of 10 high-signal engineering stories across Hacker News and DEV.to.\n────────────────────────\n\n<b>1. [AI/ML] Google Antigravity ACP using &quot;custom-agent&quot; consumes 4x quota per token</b>\nHacker News discussion (518 points, 265 comments). Currently trending on Hacker News with 518 developer upvotes and 265 technical comments.\n<i>Hacker News · ▲ 518 · @bloopernova</i>\n🔗 <a href=\"https://github.com/google-antigravity/antigravity-cli/issues/1890\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50686688\">HN Discussion (265)</a>\n\n<b>2. [System Design] Why I can&#x27;t sell you a €1 email inbox</b>\nHacker News discussion (216 points, 75 comments). Currently trending on Hacker News with 216 developer upvotes and 75 technical comments.\n<i>Hacker News · ▲ 216 · @amaccuish</i>\n🔗 <a href=\"https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50690685\">HN Discussion (75)</a>\n\n<b>3. [System Design] Nvidia Seeded Pirated Books and Shared Them with Adobe, Authors Allege</b>\nHacker News discussion (176 points, 46 comments). Currently trending on Hacker News with 176 developer upvotes and 46 technical comments.\n<i>Hacker News · ▲ 176 · @DeepLogin</i>\n🔗 <a href=\"https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege/\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50689389\">HN Discussion (46)</a>\n\n<b>4. [System Design] Borland&#x27;s DOS compilers, rebuilt from their own binaries</b>\nHacker News discussion (163 points, 66 comments). Currently trending on Hacker News with 163 developer upvotes and 66 technical comments.\n<i>Hacker News · ▲ 163 · @frostbyte7</i>\n🔗 <a href=\"https://github.com/abedegno/borland-reborn\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50687448\">HN Discussion (66)</a>\n\n<b>5. [System Design] TrojanMaxxing: One-shotting VLM backdoors with weight-space programming</b>\nHacker News discussion (143 points, 54 comments). Currently trending on Hacker News with 143 developer upvotes and 54 technical comments.\n<i>Hacker News · ▲ 143 · @hvp1621</i>\n🔗 <a href=\"https://arxiv.org/abs/2611.27425\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50689903\">HN Discussion (54)</a>\n\n<b>6. [System Design] 🍲 Welcome to the OSS Potluck Party! 🎉</b>\nHoi hoi! 👋 It&#x27;s event week at Necoz, so we&#x27;re taking a little break from our usual weekly news. Currently trending on DEV.to with 58 developer upvotes and 36 technical comments.\n<i>DEV.to · ▲ 58 · @nyaomaru</i>\n🔗 <a href=\"https://dev.to/necoz/welcome-to-the-oss-potluck-party-hcl\">Read Source</a>\n\n<b>7. [Open Source] 🐾 DEV Pet Corner #8: Show Us Your Pets!</b>\nTL;DR DEV Pet Corner is back for another Sunday! It&#x27;s a weekly series where we take a little break. Currently trending on DEV.to with 61 developer upvotes and 23 technical comments.\n<i>DEV.to · ▲ 61 · @hemapriya_kanagala</i>\n🔗 <a href=\"https://dev.to/hemapriya_kanagala/dev-pet-corner-8-show-us-your-pets-2gf0\">Read Source</a>\n\n<b>8. [Open Source] C# 15 Unpacked: Collection Expressions Finally Take Arguments</b>\nAll the code in this series is available on GitHub. Clone it, run it, and try breaking it yourself. Currently trending on DEV.to with 16 developer upvotes and 3 technical comments.\n<i>DEV.to · ▲ 16 · @georgekobaidze</i>\n🔗 <a href=\"https://dev.to/georgekobaidze/c-15-unpacked-collection-expressions-finally-take-arguments-47mm\">Read Source</a>",
+      "🌐 <b>Global Developer Pulse (Part 2)</b>\n────────────────────────\n\n<b>9. [Systems] Node can finally mask WebSocket frames without a native addon</b>\nNode 26.12 added http.websocketMask() and websocketUnmask(), and ws quietly adopted them weeks later. I measured the builtin against ws&#x27;s old JS fallback: up to 50x faster at realistic frame sizes, slower below about 32 bytes, with its own documented refusals. Currently trending on DEV.to with 6 developer upvotes and 2 technical comments.\n<i>DEV.to · ▲ 6 · @alexgeorgiev17</i>\n🔗 <a href=\"https://dev.to/alexgeorgiev17/node-can-finally-mask-websocket-frames-without-a-native-addon-1aef\">Read Source</a>\n\n<b>10. [AI/ML] Rules My Agent Actually Follows (and How a Violation Log Taught Me to Write Them)</b>\nRules My Agent Actually Follows (and How a Violation Log Taught Me to Write Them) I keep a. Currently trending on DEV.to with 23 developer upvotes and 13 technical comments.\n<i>DEV.to · ▲ 23 · @debashish_ghosal</i>\n🔗 <a href=\"https://dev.to/debashish_ghosal/rules-my-agent-actually-follows-and-how-a-violation-log-taught-me-to-write-them-21p7\">Read Source</a>"
+    ]
+  },
+  {
     "generated_at": "2026-11-29T06:11:35.217730+00:00",
     "output_language": "English",
     "model_used": "llama-3.3-70b-versatile",
