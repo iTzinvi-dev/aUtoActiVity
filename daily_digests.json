@@ -1,5 +1,166 @@
 [
   {
+    "generated_at": "2026-11-30T06:52:46.459587+00:00",
+    "output_language": "English",
+    "model_used": "llama-3.3-70b-versatile",
+    "editorial_headline": "Curated 6-hour pulse of 10 high-signal engineering stories across Hacker News and DEV.to.",
+    "items": [
+      {
+        "uid": "hn_50689816",
+        "source": "Hacker News",
+        "title": "If you want failover to work well, use it often",
+        "category_tag": "[System Design]",
+        "takeaway": "Hacker News discussion (370 points, 89 comments). Currently trending on Hacker News with 370 developer upvotes and 89 technical comments.",
+        "url": "https://bencane.com/posts/2026-11-25-failover-often/",
+        "discussion_url": "https://news.ycombinator.com/item?id=50689816",
+        "author": "madflojo",
+        "score": 370,
+        "comments_count": 89,
+        "published_at": "2026-11-29T17:02:54+00:00"
+      },
+      {
+        "uid": "hn_50693649",
+        "source": "Hacker News",
+        "title": "Claude and I found a dwarf planet candidate",
+        "category_tag": "[AI/ML]",
+        "takeaway": "<a href=\"https:&#x2F;&#x2F;www.scientificamerican.com&#x2F;article&#x2F;amateur-astronomers-and-ai-spot-a-potential-dwarf-planet&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;www.scientificamerican.com&#x2F;article&#x2F;amateur-astronome...</a>. Currently trending on Hacker News with 287 developer upvotes and 121 technical comments.",
+        "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
+        "discussion_url": "https://news.ycombinator.com/item?id=50693649",
+        "author": "nhatcher",
+        "score": 287,
+        "comments_count": 121,
+        "published_at": "2026-11-29T23:39:37+00:00"
+      },
+      {
+        "uid": "hn_50693569",
+        "source": "Hacker News",
+        "title": "Post-quantum encryption adoption",
+        "category_tag": "[Security]",
+        "takeaway": "Hacker News discussion (207 points, 89 comments). Currently trending on Hacker News with 207 developer upvotes and 89 technical comments.",
+        "url": "https://radar.cloudflare.com/post-quantum",
+        "discussion_url": "https://news.ycombinator.com/item?id=50693569",
+        "author": "mfiguiere",
+        "score": 207,
+        "comments_count": 89,
+        "published_at": "2026-11-29T23:31:48+00:00"
+      },
+      {
+        "uid": "hn_50693701",
+        "source": "Hacker News",
+        "title": "Ozempic indirectly boosts fertility, causing surprise pregnancies",
+        "category_tag": "[System Design]",
+        "takeaway": "Hacker News discussion (125 points, 78 comments). Currently trending on Hacker News with 125 developer upvotes and 78 technical comments.",
+        "url": "https://health.clevelandclinic.org/ozempic-babies",
+        "discussion_url": "https://news.ycombinator.com/item?id=50693701",
+        "author": "illidan1000",
+        "score": 125,
+        "comments_count": 78,
+        "published_at": "2026-11-29T23:42:42+00:00"
+      },
+      {
+        "uid": "hn_50693617",
+        "source": "Hacker News",
+        "title": "Self-hosted software development factory",
+        "category_tag": "[System Design]",
+        "takeaway": "Hacker News discussion (124 points, 50 comments). Currently trending on Hacker News with 124 developer upvotes and 50 technical comments.",
+        "url": "https://kudmitry.com/articles/self-hosted-software-development-factory/",
+        "discussion_url": "https://news.ycombinator.com/item?id=50693617",
+        "author": "ingve",
+        "score": 124,
+        "comments_count": 50,
+        "published_at": "2026-11-29T23:36:19+00:00"
+      },
+      {
+        "uid": "devto_5147322",
+        "source": "DEV.to",
+        "title": "A Minimal WebMCP Demo in Chrome: Typed, Tested Headless, and Driven by an Agent",
+        "category_tag": "[AI/ML]",
+        "takeaway": "One static page registers four WebMCP tools. A type check, a headless Chrome test and Google's webmcp-evals smoke runner verify them with no model and no API key. Driven by webmcp-extension with Gemini, the agent made every expected tool call in 20 of 20 conversations and quoted the page's own count. Currently trending on DEV.to with 4 developer upvotes and 1 technical comments.",
+        "url": "https://dev.to/gde/a-minimal-webmcp-demo-in-chrome-typed-tested-headless-and-driven-by-an-agent-109e",
+        "discussion_url": "https://dev.to/gde/a-minimal-webmcp-demo-in-chrome-typed-tested-headless-and-driven-by-an-agent-109e",
+        "author": "xbill",
+        "score": 4,
+        "comments_count": 1,
+        "published_at": "2026-11-29T23:45:29Z"
+      },
+      {
+        "uid": "devto_5145786",
+        "source": "DEV.to",
+        "title": "No model grades the model. Then who grades the gate?",
+        "category_tag": "[AI/ML]",
+        "takeaway": "Sarvar Nadaf built a gate that rejects an AI agent's pull request when the agent cannot prove the. Currently trending on DEV.to with 4 developer upvotes and 7 technical comments.",
+        "url": "https://dev.to/nikolai_38/no-model-grades-the-model-then-who-grades-the-gate-i2c",
+        "discussion_url": "https://dev.to/nikolai_38/no-model-grades-the-model-then-who-grades-the-gate-i2c",
+        "author": "nikolai_38",
+        "score": 4,
+        "comments_count": 7,
+        "published_at": "2026-11-29T17:17:04Z"
+      },
+      {
+        "uid": "devto_5096618",
+        "source": "DEV.to",
+        "title": "A WebMCP Tool Is Registered but Failing: Debug the Contract in Chrome",
+        "category_tag": "[AI/ML]",
+        "takeaway": "The agent finds the right tool. Chrome shows a registration. The application still returns. Currently trending on DEV.to with 10 developer upvotes and 8 technical comments.",
+        "url": "https://dev.to/gde/a-webmcp-tool-is-registered-but-failing-debug-the-contract-in-chrome-187k",
+        "discussion_url": "https://dev.to/gde/a-webmcp-tool-is-registered-but-failing-debug-the-contract-in-chrome-187k",
+        "author": "raju_dandigam",
+        "score": 10,
+        "comments_count": 8,
+        "published_at": "2026-11-29T15:10:00Z"
+      },
+      {
+        "uid": "devto_5145627",
+        "source": "DEV.to",
+        "title": "BeeLadybug: born from a daydream",
+        "category_tag": "[Web Dev]",
+        "takeaway": "It was a normal evening. My eyes were open, but for a second I saw a ladybug that wasn't really. Currently trending on DEV.to with 22 developer upvotes and 2 technical comments.",
+        "url": "https://dev.to/necoz/beeladybug-born-from-a-daydream-59j7",
+        "discussion_url": "https://dev.to/necoz/beeladybug-born-from-a-daydream-59j7",
+        "author": "antonioprosperi2svg",
+        "score": 22,
+        "comments_count": 2,
+        "published_at": "2026-11-29T16:33:02Z"
+      },
+      {
+        "uid": "devto_5146158",
+        "source": "DEV.to",
+        "title": "Who Pages You When Your Incident Bot Breaks?",
+        "category_tag": "[Security]",
+        "takeaway": "An AWS incident response drill for the failure nobody gets paged about, with two diagrams and a five-case Python exercise. Currently trending on DEV.to with 15 developer upvotes and 3 technical comments.",
+        "url": "https://dev.to/le_beltagy/who-pages-you-when-your-incident-bot-breaks-19g3",
+        "discussion_url": "https://dev.to/le_beltagy/who-pages-you-when-your-incident-bot-breaks-19g3",
+        "author": "le_beltagy",
+        "score": 15,
+        "comments_count": 3,
+        "published_at": "2026-11-29T18:30:27Z"
+      }
+    ],
+    "telegram_delivery": {
+      "delivered": true,
+      "chunks_sent": 6,
+      "message_ids": [
+        357,
+        358,
+        359,
+        360,
+        361,
+        362
+      ],
+      "reason": null,
+      "recipients_count": 3,
+      "delivered_chat_ids": [
+        "7175508208",
+        "6921365227",
+        "7047992911"
+      ]
+    },
+    "formatted_messages": [
+      "🌐 <b>Global Developer Pulse &amp; Tech Digest</b>\n<i>Language: English · 6h Automated Pulse</i>\n\n💡 Curated 6-hour pulse of 10 high-signal engineering stories across Hacker News and DEV.to.\n────────────────────────\n\n<b>1. [System Design] If you want failover to work well, use it often</b>\nHacker News discussion (370 points, 89 comments). Currently trending on Hacker News with 370 developer upvotes and 89 technical comments.\n<i>Hacker News · ▲ 370 · @madflojo</i>\n🔗 <a href=\"https://bencane.com/posts/2026-11-25-failover-often/\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50689816\">HN Discussion (89)</a>\n\n<b>2. [AI/ML] Claude and I found a dwarf planet candidate</b>\n&lt;a href=&quot;https:&amp;#x2F;&amp;#x2F;www.scientificamerican.com&amp;#x2F;article&amp;#x2F;amateur-astronomers-and-ai-spot-a-potential-dwarf-planet&amp;#x2F;&quot; rel=&quot;nofollow&quot;&gt;https:&amp;#x2F;&amp;#x2F;www.scientificamerican.com&amp;#x2F;article&amp;#x2F;amateur-astronome...&lt;/a&gt;. Currently trending on Hacker News with 287 developer upvotes and 121 technical comments.\n<i>Hacker News · ▲ 287 · @nhatcher</i>\n🔗 <a href=\"https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50693649\">HN Discussion (121)</a>\n\n<b>3. [Security] Post-quantum encryption adoption</b>\nHacker News discussion (207 points, 89 comments). Currently trending on Hacker News with 207 developer upvotes and 89 technical comments.\n<i>Hacker News · ▲ 207 · @mfiguiere</i>\n🔗 <a href=\"https://radar.cloudflare.com/post-quantum\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50693569\">HN Discussion (89)</a>\n\n<b>4. [System Design] Ozempic indirectly boosts fertility, causing surprise pregnancies</b>\nHacker News discussion (125 points, 78 comments). Currently trending on Hacker News with 125 developer upvotes and 78 technical comments.\n<i>Hacker News · ▲ 125 · @illidan1000</i>\n🔗 <a href=\"https://health.clevelandclinic.org/ozempic-babies\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50693701\">HN Discussion (78)</a>\n\n<b>5. [System Design] Self-hosted software development factory</b>\nHacker News discussion (124 points, 50 comments). Currently trending on Hacker News with 124 developer upvotes and 50 technical comments.\n<i>Hacker News · ▲ 124 · @ingve</i>\n🔗 <a href=\"https://kudmitry.com/articles/self-hosted-software-development-factory/\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50693617\">HN Discussion (50)</a>\n\n<b>6. [AI/ML] A Minimal WebMCP Demo in Chrome: Typed, Tested Headless, and Driven by an Agent</b>\nOne static page registers four WebMCP tools. A type check, a headless Chrome test and Google&#x27;s webmcp-evals smoke runner verify them with no model and no API key. Driven by webmcp-extension with Gemini, the agent made every expected tool call in 20 of 20 conversations and quoted the page&#x27;s own count. Currently trending on DEV.to with 4 developer upvotes and 1 technical comments.\n<i>DEV.to · ▲ 4 · @xbill</i>\n🔗 <a href=\"https://dev.to/gde/a-minimal-webmcp-demo-in-chrome-typed-tested-headless-and-driven-by-an-agent-109e\">Read Source</a>\n\n<b>7. [AI/ML] No model grades the model. Then who grades the gate?</b>\nSarvar Nadaf built a gate that rejects an AI agent&#x27;s pull request when the agent cannot prove the. Currently trending on DEV.to with 4 developer upvotes and 7 technical comments.\n<i>DEV.to · ▲ 4 · @nikolai_38</i>\n🔗 <a href=\"https://dev.to/nikolai_38/no-model-grades-the-model-then-who-grades-the-gate-i2c\">Read Source</a>",
+      "🌐 <b>Global Developer Pulse (Part 2)</b>\n────────────────────────\n\n<b>8. [AI/ML] A WebMCP Tool Is Registered but Failing: Debug the Contract in Chrome</b>\nThe agent finds the right tool. Chrome shows a registration. The application still returns. Currently trending on DEV.to with 10 developer upvotes and 8 technical comments.\n<i>DEV.to · ▲ 10 · @raju_dandigam</i>\n🔗 <a href=\"https://dev.to/gde/a-webmcp-tool-is-registered-but-failing-debug-the-contract-in-chrome-187k\">Read Source</a>\n\n<b>9. [Web Dev] BeeLadybug: born from a daydream</b>\nIt was a normal evening. My eyes were open, but for a second I saw a ladybug that wasn&#x27;t really. Currently trending on DEV.to with 22 developer upvotes and 2 technical comments.\n<i>DEV.to · ▲ 22 · @antonioprosperi2svg</i>\n🔗 <a href=\"https://dev.to/necoz/beeladybug-born-from-a-daydream-59j7\">Read Source</a>\n\n<b>10. [Security] Who Pages You When Your Incident Bot Breaks?</b>\nAn AWS incident response drill for the failure nobody gets paged about, with two diagrams and a five-case Python exercise. Currently trending on DEV.to with 15 developer upvotes and 3 technical comments.\n<i>DEV.to · ▲ 15 · @le_beltagy</i>\n🔗 <a href=\"https://dev.to/le_beltagy/who-pages-you-when-your-incident-bot-breaks-19g3\">Read Source</a>"
+    ]
+  },
+  {
     "generated_at": "2026-11-29T20:04:19.717423+00:00",
     "output_language": "English",
     "model_used": "llama-3.3-70b-versatile",
