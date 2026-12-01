@@ -1,5 +1,166 @@
 [
   {
+    "generated_at": "2026-12-01T01:22:44.198771+00:00",
+    "output_language": "English",
+    "model_used": "llama-3.3-70b-versatile",
+    "editorial_headline": "Curated 6-hour pulse of 10 high-signal engineering stories across Hacker News and DEV.to.",
+    "items": [
+      {
+        "uid": "hn_50698903",
+        "source": "Hacker News",
+        "title": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
+        "category_tag": "[Systems]",
+        "takeaway": "Hacker News discussion (795 points, 397 comments). Currently trending on Hacker News with 795 developer upvotes and 397 technical comments.",
+        "url": "https://github.com/QuixiAI/nvdriver",
+        "discussion_url": "https://news.ycombinator.com/item?id=50698903",
+        "author": "rreyes1979",
+        "score": 795,
+        "comments_count": 397,
+        "published_at": "2026-11-30T12:24:47+00:00"
+      },
+      {
+        "uid": "hn_50701252",
+        "source": "Hacker News",
+        "title": "Cryptanalytic result from Anthropic: paper title leaked",
+        "category_tag": "[Security]",
+        "takeaway": "See also <a href=\"https:&#x2F;&#x2F;www.theguardian.com&#x2F;technology&#x2F;2026&#x2F;nov&#x2F;30&#x2F;anthropic-to-announce-it-has-cracked-encryption-designed-to-protect-against-quantum-computers\" rel=\"nofollow\">https:&#x2F;&#x2F;www.theguardian.com&#x2F;technology&#x2F;2026&#x2F;nov&#x2F;30&#x2F. Currently trending on Hacker News with 511 developer upvotes and 706 technical comments.",
+        "url": "https://twitter.com/justalexoki/status/2127397764250456277",
+        "discussion_url": "https://news.ycombinator.com/item?id=50701252",
+        "author": "aklein",
+        "score": 511,
+        "comments_count": 706,
+        "published_at": "2026-11-30T15:41:36+00:00"
+      },
+      {
+        "uid": "hn_50699217",
+        "source": "Hacker News",
+        "title": "I built an LLM where Gemini 4 wrote the initial weights as code",
+        "category_tag": "[AI/ML]",
+        "takeaway": "Hacker News discussion (478 points, 157 comments). Currently trending on Hacker News with 478 developer upvotes and 157 technical comments.",
+        "url": "https://weights-as-code.pages.dev/",
+        "discussion_url": "https://news.ycombinator.com/item?id=50699217",
+        "author": "umjunsik132",
+        "score": 478,
+        "comments_count": 157,
+        "published_at": "2026-11-30T13:00:19+00:00"
+      },
+      {
+        "uid": "hn_50699609",
+        "source": "Hacker News",
+        "title": "We Must Pace the Frontier, Part 2",
+        "category_tag": "[AI/ML]",
+        "takeaway": "<a href=\"https:&#x2F;&#x2F;www.cnn.com&#x2F;2026&#x2F;11&#x2F;30&#x2F;tech&#x2F;anthropic-pause-ai-models-safety-concerns\" rel=\"nofollow\">https:&#x2F;&#x2F;www.cnn.com&#x2F;2026&#x2F;11&#x2F;30&#x2F;tech&#x2F;anthropic-pause-ai-model...</a>. Currently trending on Hacker News with 360 developer upvotes and 710 technical comments.",
+        "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+        "discussion_url": "https://news.ycombinator.com/item?id=50699609",
+        "author": "denysvitali",
+        "score": 360,
+        "comments_count": 710,
+        "published_at": "2026-11-30T13:35:52+00:00"
+      },
+      {
+        "uid": "hn_50705136",
+        "source": "Hacker News",
+        "title": "CrowdGPT – A Collaboratively Trained AI",
+        "category_tag": "[AI/ML]",
+        "takeaway": "Hacker News discussion (293 points, 116 comments). Currently trending on Hacker News with 293 developer upvotes and 116 technical comments.",
+        "url": "https://www.crowdgpt.net/",
+        "discussion_url": "https://news.ycombinator.com/item?id=50705136",
+        "author": "Vxtzq",
+        "score": 293,
+        "comments_count": 116,
+        "published_at": "2026-11-30T19:48:01+00:00"
+      },
+      {
+        "uid": "devto_5146876",
+        "source": "DEV.to",
+        "title": "Everyone Can Code Now: 8 Tips for Becoming a Senior Developer in the AI Era",
+        "category_tag": "[AI/ML]",
+        "takeaway": "There's a lot of talk about how AI is changing the job market and how coding agents can now do things. Currently trending on DEV.to with 105 developer upvotes and 39 technical comments.",
+        "url": "https://dev.to/sylwia-lask/everyone-can-code-now-8-tips-for-becoming-a-senior-developer-in-the-ai-era-3ig8",
+        "discussion_url": "https://dev.to/sylwia-lask/everyone-can-code-now-8-tips-for-becoming-a-senior-developer-in-the-ai-era-3ig8",
+        "author": "sylwia-lask",
+        "score": 105,
+        "comments_count": 39,
+        "published_at": "2026-11-30T08:33:45Z"
+      },
+      {
+        "uid": "devto_5119621",
+        "source": "DEV.to",
+        "title": "🗓️ Monthly Dev Report: November 2026",
+        "category_tag": "[Open Source]",
+        "takeaway": "Hey everyone! I bring you my development journey on what I have discovered, accomplishments for this. Currently trending on DEV.to with 74 developer upvotes and 16 technical comments.",
+        "url": "https://dev.to/francistrdev/monthly-dev-report-november-2026-29ml",
+        "discussion_url": "https://dev.to/francistrdev/monthly-dev-report-november-2026-29ml",
+        "author": "francistrdev",
+        "score": 74,
+        "comments_count": 16,
+        "published_at": "2026-11-30T14:47:45Z"
+      },
+      {
+        "uid": "devto_5151123",
+        "source": "DEV.to",
+        "title": "The Third Cup: Still Unfinished Things",
+        "category_tag": "[AI/ML]",
+        "takeaway": "A Young Visitor, an Old Story, and a Conversation That Continues. It was a quiet Monday afternoon. Currently trending on DEV.to with 92 developer upvotes and 38 technical comments.",
+        "url": "https://dev.to/thethirdcup/the-third-cup-still-unfinished-things-2fia",
+        "discussion_url": "https://dev.to/thethirdcup/the-third-cup-still-unfinished-things-2fia",
+        "author": "xulingfeng",
+        "score": 92,
+        "comments_count": 38,
+        "published_at": "2026-11-30T11:16:16Z"
+      },
+      {
+        "uid": "devto_5017667",
+        "source": "DEV.to",
+        "title": "Placeholder não é instrução: uma lição de UX no meu MVP",
+        "category_tag": "[System Design]",
+        "takeaway": "Você já ouviu a frase \"o usuário é burro\"? Eu quase pensei isso, mas a verdade é que o erro foi meu. Currently trending on DEV.to with 91 developer upvotes and 2 technical comments.",
+        "url": "https://dev.to/he4rt/placeholder-nao-e-instrucao-uma-licao-de-ux-no-meu-mvp-2203",
+        "discussion_url": "https://dev.to/he4rt/placeholder-nao-e-instrucao-uma-licao-de-ux-no-meu-mvp-2203",
+        "author": "evelyndsl",
+        "score": 91,
+        "comments_count": 2,
+        "published_at": "2026-11-30T17:45:27Z"
+      },
+      {
+        "uid": "devto_5148939",
+        "source": "DEV.to",
+        "title": "2026 Developer Advent Calendars.",
+        "category_tag": "[System Design]",
+        "takeaway": "Tomorrow is the first of December. It is time for the advent calendars. In recent years there been. Currently trending on DEV.to with 11 developer upvotes and 2 technical comments.",
+        "url": "https://dev.to/jarvisscript/2026-developer-advent-calendars-djd",
+        "discussion_url": "https://dev.to/jarvisscript/2026-developer-advent-calendars-djd",
+        "author": "jarvisscript",
+        "score": 11,
+        "comments_count": 2,
+        "published_at": "2026-11-30T20:29:53Z"
+      }
+    ],
+    "telegram_delivery": {
+      "delivered": true,
+      "chunks_sent": 6,
+      "message_ids": [
+        363,
+        364,
+        365,
+        366,
+        367,
+        368
+      ],
+      "reason": null,
+      "recipients_count": 3,
+      "delivered_chat_ids": [
+        "7175508208",
+        "6921365227",
+        "7047992911"
+      ]
+    },
+    "formatted_messages": [
+      "🌐 <b>Global Developer Pulse &amp; Tech Digest</b>\n<i>Language: English · 6h Automated Pulse</i>\n\n💡 Curated 6-hour pulse of 10 high-signal engineering stories across Hacker News and DEV.to.\n────────────────────────\n\n<b>1. [Systems] Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs</b>\nHacker News discussion (795 points, 397 comments). Currently trending on Hacker News with 795 developer upvotes and 397 technical comments.\n<i>Hacker News · ▲ 795 · @rreyes1979</i>\n🔗 <a href=\"https://github.com/QuixiAI/nvdriver\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50698903\">HN Discussion (397)</a>\n\n<b>2. [Security] Cryptanalytic result from Anthropic: paper title leaked</b>\nSee also &lt;a href=&quot;https:&amp;#x2F;&amp;#x2F;www.theguardian.com&amp;#x2F;technology&amp;#x2F;2026&amp;#x2F;nov&amp;#x2F;30&amp;#x2F;anthropic-to-announce-it-has-cracked-encryption-designed-to-protect-against-quantum-computers&quot; rel=&quot;nofollow&quot;&gt;https:&amp;#x2F;&amp;#x2F;www.theguardian.com&amp;#x2F;technology&amp;#x2F;2026&amp;#x2F;nov&amp;#x2F;30&amp;#x2F. Currently trending on Hacker News with 511 developer upvotes and 706 technical comments.\n<i>Hacker News · ▲ 511 · @aklein</i>\n🔗 <a href=\"https://twitter.com/justalexoki/status/2127397764250456277\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50701252\">HN Discussion (706)</a>\n\n<b>3. [AI/ML] I built an LLM where Gemini 4 wrote the initial weights as code</b>\nHacker News discussion (478 points, 157 comments). Currently trending on Hacker News with 478 developer upvotes and 157 technical comments.\n<i>Hacker News · ▲ 478 · @umjunsik132</i>\n🔗 <a href=\"https://weights-as-code.pages.dev/\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50699217\">HN Discussion (157)</a>\n\n<b>4. [AI/ML] We Must Pace the Frontier, Part 2</b>\n&lt;a href=&quot;https:&amp;#x2F;&amp;#x2F;www.cnn.com&amp;#x2F;2026&amp;#x2F;11&amp;#x2F;30&amp;#x2F;tech&amp;#x2F;anthropic-pause-ai-models-safety-concerns&quot; rel=&quot;nofollow&quot;&gt;https:&amp;#x2F;&amp;#x2F;www.cnn.com&amp;#x2F;2026&amp;#x2F;11&amp;#x2F;30&amp;#x2F;tech&amp;#x2F;anthropic-pause-ai-model...&lt;/a&gt;. Currently trending on Hacker News with 360 developer upvotes and 710 technical comments.\n<i>Hacker News · ▲ 360 · @denysvitali</i>\n🔗 <a href=\"https://darioamodei.com/post/we-must-pace-the-frontier-part-2\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50699609\">HN Discussion (710)</a>\n\n<b>5. [AI/ML] CrowdGPT – A Collaboratively Trained AI</b>\nHacker News discussion (293 points, 116 comments). Currently trending on Hacker News with 293 developer upvotes and 116 technical comments.\n<i>Hacker News · ▲ 293 · @Vxtzq</i>\n🔗 <a href=\"https://www.crowdgpt.net/\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50705136\">HN Discussion (116)</a>\n\n<b>6. [AI/ML] Everyone Can Code Now: 8 Tips for Becoming a Senior Developer in the AI Era</b>\nThere&#x27;s a lot of talk about how AI is changing the job market and how coding agents can now do things. Currently trending on DEV.to with 105 developer upvotes and 39 technical comments.\n<i>DEV.to · ▲ 105 · @sylwia-lask</i>\n🔗 <a href=\"https://dev.to/sylwia-lask/everyone-can-code-now-8-tips-for-becoming-a-senior-developer-in-the-ai-era-3ig8\">Read Source</a>\n\n<b>7. [Open Source] 🗓️ Monthly Dev Report: November 2026</b>\nHey everyone! I bring you my development journey on what I have discovered, accomplishments for this. Currently trending on DEV.to with 74 developer upvotes and 16 technical comments.\n<i>DEV.to · ▲ 74 · @francistrdev</i>\n🔗 <a href=\"https://dev.to/francistrdev/monthly-dev-report-november-2026-29ml\">Read Source</a>",
+      "🌐 <b>Global Developer Pulse (Part 2)</b>\n────────────────────────\n\n<b>8. [AI/ML] The Third Cup: Still Unfinished Things</b>\nA Young Visitor, an Old Story, and a Conversation That Continues. It was a quiet Monday afternoon. Currently trending on DEV.to with 92 developer upvotes and 38 technical comments.\n<i>DEV.to · ▲ 92 · @xulingfeng</i>\n🔗 <a href=\"https://dev.to/thethirdcup/the-third-cup-still-unfinished-things-2fia\">Read Source</a>\n\n<b>9. [System Design] Placeholder não é instrução: uma lição de UX no meu MVP</b>\nVocê já ouviu a frase &quot;o usuário é burro&quot;? Eu quase pensei isso, mas a verdade é que o erro foi meu. Currently trending on DEV.to with 91 developer upvotes and 2 technical comments.\n<i>DEV.to · ▲ 91 · @evelyndsl</i>\n🔗 <a href=\"https://dev.to/he4rt/placeholder-nao-e-instrucao-uma-licao-de-ux-no-meu-mvp-2203\">Read Source</a>\n\n<b>10. [System Design] 2026 Developer Advent Calendars.</b>\nTomorrow is the first of December. It is time for the advent calendars. In recent years there been. Currently trending on DEV.to with 11 developer upvotes and 2 technical comments.\n<i>DEV.to · ▲ 11 · @jarvisscript</i>\n🔗 <a href=\"https://dev.to/jarvisscript/2026-developer-advent-calendars-djd\">Read Source</a>"
+    ]
+  },
+  {
     "generated_at": "2026-11-30T06:52:46.459587+00:00",
     "output_language": "English",
     "model_used": "llama-3.3-70b-versatile",
