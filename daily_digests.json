@@ -1,5 +1,166 @@
 [
   {
+    "generated_at": "2026-12-02T01:33:24.661849+00:00",
+    "output_language": "English",
+    "model_used": "llama-3.3-70b-versatile",
+    "editorial_headline": "Curated 6-hour pulse of 10 high-signal engineering stories across Hacker News and DEV.to.",
+    "items": [
+      {
+        "uid": "hn_50722317",
+        "source": "Hacker News",
+        "title": "Warren Buffett has died",
+        "category_tag": "[System Design]",
+        "takeaway": "<a href=\"https:&#x2F;&#x2F;berkshirehathaway.com&#x2F;dec0126.pdf\" rel=\"nofollow\">https:&#x2F;&#x2F;berkshirehathaway.com&#x2F;dec0126.pdf</a><p><a href=\"https:&#x2F;&#x2F;www.nbcnews.com&#x2F;business&#x2F;business-news&#x2F;warren-buffett-legendary-investor-oracle-omaha-dies-96-rcna130676\" rel=\"no. Currently trending on Hacker News with 963 developer upvotes and 377 technical comments.",
+        "url": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
+        "discussion_url": "https://news.ycombinator.com/item?id=50722317",
+        "author": "United857",
+        "score": 963,
+        "comments_count": 377,
+        "published_at": "2026-12-01T23:04:12+00:00"
+      },
+      {
+        "uid": "hn_50718402",
+        "source": "Hacker News",
+        "title": "Amazon Ergo: A fast, cost-effective open-weights model",
+        "category_tag": "[AI/ML]",
+        "takeaway": "<a href=\"https:&#x2F;&#x2F;techcrunch.com&#x2F;2026&#x2F;12&#x2F;01&#x2F;amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;techcrunch.com&#x2F;2026&#x2F;12&#x2F;01&#x2F;amazon-releases-its-first-...</a><p><a href=\"https:&#x2F;&#x2F. Currently trending on Hacker News with 951 developer upvotes and 399 technical comments.",
+        "url": "https://www.aboutamazon.com/amazon-ergo",
+        "discussion_url": "https://news.ycombinator.com/item?id=50718402",
+        "author": "mtw14",
+        "score": 951,
+        "comments_count": 399,
+        "published_at": "2026-12-01T17:52:30+00:00"
+      },
+      {
+        "uid": "hn_50717444",
+        "source": "Hacker News",
+        "title": "Ty 1.0: Fast Python type checker and language server",
+        "category_tag": "[System Design]",
+        "takeaway": "Hacker News discussion (431 points, 108 comments). Currently trending on Hacker News with 431 developer upvotes and 108 technical comments.",
+        "url": "https://astral.sh/blog/ty-1.0",
+        "discussion_url": "https://news.ycombinator.com/item?id=50717444",
+        "author": "burntsushi",
+        "score": 431,
+        "comments_count": 108,
+        "published_at": "2026-12-01T16:55:20+00:00"
+      },
+      {
+        "uid": "hn_50698717",
+        "source": "Hacker News",
+        "title": "Advent of Code 2026",
+        "category_tag": "[System Design]",
+        "takeaway": "Hacker News discussion (360 points, 508 comments). Currently trending on Hacker News with 360 developer upvotes and 508 technical comments.",
+        "url": "https://adventofcode.com/",
+        "discussion_url": "https://news.ycombinator.com/item?id=50698717",
+        "author": "saisundar",
+        "score": 360,
+        "comments_count": 508,
+        "published_at": "2026-11-30T11:52:50+00:00"
+      },
+      {
+        "uid": "hn_50719485",
+        "source": "Hacker News",
+        "title": "ATProto's private data protocol is now in beta",
+        "category_tag": "[System Design]",
+        "takeaway": "Hacker News discussion (225 points, 97 comments). Currently trending on Hacker News with 225 developer upvotes and 97 technical comments.",
+        "url": "https://atproto.com/blog/the-spaces-public-beta-is-now-live",
+        "discussion_url": "https://news.ycombinator.com/item?id=50719485",
+        "author": "pfraze",
+        "score": 225,
+        "comments_count": 97,
+        "published_at": "2026-12-01T19:07:37+00:00"
+      },
+      {
+        "uid": "devto_5051814",
+        "source": "DEV.to",
+        "title": "I didn't know what a \"git forge\" was until last month",
+        "category_tag": "[AI/ML]",
+        "takeaway": "We recently announced a partnership with Entire, the Git forge for agent-human collaboration. Do you. Currently trending on DEV.to with 42 developer upvotes and 6 technical comments.",
+        "url": "https://dev.to/jess/i-didnt-know-what-a-git-forge-was-until-last-month-2g0k",
+        "discussion_url": "https://dev.to/jess/i-didnt-know-what-a-git-forge-was-until-last-month-2g0k",
+        "author": "jess",
+        "score": 42,
+        "comments_count": 6,
+        "published_at": "2026-12-01T16:31:17Z"
+      },
+      {
+        "uid": "devto_5147006",
+        "source": "DEV.to",
+        "title": "One Unprotected AI Endpoint Can Drain Your Startup's API Budget Overnight",
+        "category_tag": "[AI/ML]",
+        "takeaway": "Why standard request-based rate limiting fails for LLM endpoints, how a 10-request test exposed the gap, and a 4-step defense to cap your AI costs. Currently trending on DEV.to with 28 developer upvotes and 12 technical comments.",
+        "url": "https://dev.to/startupcafe/one-unprotected-ai-endpoint-can-drain-your-startups-api-budget-overnight-nhj",
+        "discussion_url": "https://dev.to/startupcafe/one-unprotected-ai-endpoint-can-drain-your-startups-api-budget-overnight-nhj",
+        "author": "johnnylemonny",
+        "score": 28,
+        "comments_count": 12,
+        "published_at": "2026-12-01T16:30:00Z"
+      },
+      {
+        "uid": "devto_5159079",
+        "source": "DEV.to",
+        "title": "Trying My Hand at Writing WGSL Shaders",
+        "category_tag": "[Systems]",
+        "takeaway": "Bevy's standard materials and lighting are easy to experiment with. I tried adjusting the settings. Currently trending on DEV.to with 5 developer upvotes and 2 technical comments.",
+        "url": "https://dev.to/masamori/writing-wgsl-shaders-for-forest-ground-and-lake-water-in-bevy-254p",
+        "discussion_url": "https://dev.to/masamori/writing-wgsl-shaders-for-forest-ground-and-lake-water-in-bevy-254p",
+        "author": "masamori",
+        "score": 5,
+        "comments_count": 2,
+        "published_at": "2026-12-01T11:30:48Z"
+      },
+      {
+        "uid": "devto_5157245",
+        "source": "DEV.to",
+        "title": "The Third Cup: Where Do I Go From Here?",
+        "category_tag": "[System Design]",
+        "takeaway": "Before finding my place, I wasn't even sure where I was heading next. ☕ A little story before the. Currently trending on DEV.to with 48 developer upvotes and 28 technical comments.",
+        "url": "https://dev.to/thethirdcup/the-third-cup-where-do-i-go-from-here-2p3d",
+        "discussion_url": "https://dev.to/thethirdcup/the-third-cup-where-do-i-go-from-here-2p3d",
+        "author": "acatnigh",
+        "score": 48,
+        "comments_count": 28,
+        "published_at": "2026-12-01T07:03:08Z"
+      },
+      {
+        "uid": "devto_5159371",
+        "source": "DEV.to",
+        "title": "Your Network Is Your Net Worth. Does It Actually Matter?",
+        "category_tag": "[System Design]",
+        "takeaway": "You've probably seen this line on LinkedIn a hundred times. It sounds smart, but it's also a bit. Currently trending on DEV.to with 29 developer upvotes and 3 technical comments.",
+        "url": "https://dev.to/startupcafe/your-network-is-your-net-worth-does-it-actually-matter-1lkn",
+        "discussion_url": "https://dev.to/startupcafe/your-network-is-your-net-worth-does-it-actually-matter-1lkn",
+        "author": "hanzla",
+        "score": 29,
+        "comments_count": 3,
+        "published_at": "2026-12-01T12:22:30Z"
+      }
+    ],
+    "telegram_delivery": {
+      "delivered": true,
+      "chunks_sent": 6,
+      "message_ids": [
+        370,
+        371,
+        372,
+        373,
+        374,
+        375
+      ],
+      "reason": null,
+      "recipients_count": 3,
+      "delivered_chat_ids": [
+        "7175508208",
+        "6921365227",
+        "7047992911"
+      ]
+    },
+    "formatted_messages": [
+      "🌐 <b>Global Developer Pulse &amp; Tech Digest</b>\n<i>Language: English · 6h Automated Pulse</i>\n\n💡 Curated 6-hour pulse of 10 high-signal engineering stories across Hacker News and DEV.to.\n────────────────────────\n\n<b>1. [System Design] Warren Buffett has died</b>\n&lt;a href=&quot;https:&amp;#x2F;&amp;#x2F;berkshirehathaway.com&amp;#x2F;dec0126.pdf&quot; rel=&quot;nofollow&quot;&gt;https:&amp;#x2F;&amp;#x2F;berkshirehathaway.com&amp;#x2F;dec0126.pdf&lt;/a&gt;&lt;p&gt;&lt;a href=&quot;https:&amp;#x2F;&amp;#x2F;www.nbcnews.com&amp;#x2F;business&amp;#x2F;business-news&amp;#x2F;warren-buffett-legendary-investor-oracle-omaha-dies-96-rcna130676&quot; rel=&quot;no. Currently trending on Hacker News with 963 developer upvotes and 377 technical comments.\n<i>Hacker News · ▲ 963 · @United857</i>\n🔗 <a href=\"https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50722317\">HN Discussion (377)</a>\n\n<b>2. [AI/ML] Amazon Ergo: A fast, cost-effective open-weights model</b>\n&lt;a href=&quot;https:&amp;#x2F;&amp;#x2F;techcrunch.com&amp;#x2F;2026&amp;#x2F;12&amp;#x2F;01&amp;#x2F;amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust&amp;#x2F;&quot; rel=&quot;nofollow&quot;&gt;https:&amp;#x2F;&amp;#x2F;techcrunch.com&amp;#x2F;2026&amp;#x2F;12&amp;#x2F;01&amp;#x2F;amazon-releases-its-first-...&lt;/a&gt;&lt;p&gt;&lt;a href=&quot;https:&amp;#x2F;&amp;#x2F. Currently trending on Hacker News with 951 developer upvotes and 399 technical comments.\n<i>Hacker News · ▲ 951 · @mtw14</i>\n🔗 <a href=\"https://www.aboutamazon.com/amazon-ergo\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50718402\">HN Discussion (399)</a>\n\n<b>3. [System Design] Ty 1.0: Fast Python type checker and language server</b>\nHacker News discussion (431 points, 108 comments). Currently trending on Hacker News with 431 developer upvotes and 108 technical comments.\n<i>Hacker News · ▲ 431 · @burntsushi</i>\n🔗 <a href=\"https://astral.sh/blog/ty-1.0\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50717444\">HN Discussion (108)</a>\n\n<b>4. [System Design] Advent of Code 2026</b>\nHacker News discussion (360 points, 508 comments). Currently trending on Hacker News with 360 developer upvotes and 508 technical comments.\n<i>Hacker News · ▲ 360 · @saisundar</i>\n🔗 <a href=\"https://adventofcode.com/\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50698717\">HN Discussion (508)</a>\n\n<b>5. [System Design] ATProto&#x27;s private data protocol is now in beta</b>\nHacker News discussion (225 points, 97 comments). Currently trending on Hacker News with 225 developer upvotes and 97 technical comments.\n<i>Hacker News · ▲ 225 · @pfraze</i>\n🔗 <a href=\"https://atproto.com/blog/the-spaces-public-beta-is-now-live\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50719485\">HN Discussion (97)</a>\n\n<b>6. [AI/ML] I didn&#x27;t know what a &quot;git forge&quot; was until last month</b>\nWe recently announced a partnership with Entire, the Git forge for agent-human collaboration. Do you. Currently trending on DEV.to with 42 developer upvotes and 6 technical comments.\n<i>DEV.to · ▲ 42 · @jess</i>\n🔗 <a href=\"https://dev.to/jess/i-didnt-know-what-a-git-forge-was-until-last-month-2g0k\">Read Source</a>\n\n<b>7. [AI/ML] One Unprotected AI Endpoint Can Drain Your Startup&#x27;s API Budget Overnight</b>\nWhy standard request-based rate limiting fails for LLM endpoints, how a 10-request test exposed the gap, and a 4-step defense to cap your AI costs. Currently trending on DEV.to with 28 developer upvotes and 12 technical comments.\n<i>DEV.to · ▲ 28 · @johnnylemonny</i>\n🔗 <a href=\"https://dev.to/startupcafe/one-unprotected-ai-endpoint-can-drain-your-startups-api-budget-overnight-nhj\">Read Source</a>",
+      "🌐 <b>Global Developer Pulse (Part 2)</b>\n────────────────────────\n\n<b>8. [Systems] Trying My Hand at Writing WGSL Shaders</b>\nBevy&#x27;s standard materials and lighting are easy to experiment with. I tried adjusting the settings. Currently trending on DEV.to with 5 developer upvotes and 2 technical comments.\n<i>DEV.to · ▲ 5 · @masamori</i>\n🔗 <a href=\"https://dev.to/masamori/writing-wgsl-shaders-for-forest-ground-and-lake-water-in-bevy-254p\">Read Source</a>\n\n<b>9. [System Design] The Third Cup: Where Do I Go From Here?</b>\nBefore finding my place, I wasn&#x27;t even sure where I was heading next. ☕ A little story before the. Currently trending on DEV.to with 48 developer upvotes and 28 technical comments.\n<i>DEV.to · ▲ 48 · @acatnigh</i>\n🔗 <a href=\"https://dev.to/thethirdcup/the-third-cup-where-do-i-go-from-here-2p3d\">Read Source</a>\n\n<b>10. [System Design] Your Network Is Your Net Worth. Does It Actually Matter?</b>\nYou&#x27;ve probably seen this line on LinkedIn a hundred times. It sounds smart, but it&#x27;s also a bit. Currently trending on DEV.to with 29 developer upvotes and 3 technical comments.\n<i>DEV.to · ▲ 29 · @hanzla</i>\n🔗 <a href=\"https://dev.to/startupcafe/your-network-is-your-net-worth-does-it-actually-matter-1lkn\">Read Source</a>"
+    ]
+  },
+  {
     "generated_at": "2026-12-01T01:22:44.198771+00:00",
     "output_language": "English",
     "model_used": "llama-3.3-70b-versatile",
