@@ -1,5 +1,166 @@
 [
   {
+    "generated_at": "2026-12-03T06:31:48.590830+00:00",
+    "output_language": "English",
+    "model_used": "llama-3.3-70b-versatile",
+    "editorial_headline": "Curated 6-hour pulse of 10 high-signal engineering stories across Hacker News and DEV.to.",
+    "items": [
+      {
+        "uid": "hn_50730738",
+        "source": "Hacker News",
+        "title": "NSA advises immediate transition to post-quantum cryptography",
+        "category_tag": "[System Design]",
+        "takeaway": "Hacker News discussion (1949 points, 935 comments). Currently trending on Hacker News with 1949 developer upvotes and 935 technical comments.",
+        "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+        "discussion_url": "https://news.ycombinator.com/item?id=50730738",
+        "author": "intunderflow",
+        "score": 1949,
+        "comments_count": 935,
+        "published_at": "2026-12-02T15:52:27+00:00"
+      },
+      {
+        "uid": "hn_50734452",
+        "source": "Hacker News",
+        "title": "What to Make of the NSA Advisory",
+        "category_tag": "[System Design]",
+        "takeaway": "Hacker News discussion (754 points, 222 comments). Currently trending on Hacker News with 754 developer upvotes and 222 technical comments.",
+        "url": "https://words.filippo.io/nsa-advisory/",
+        "discussion_url": "https://news.ycombinator.com/item?id=50734452",
+        "author": "jvdheyden",
+        "score": 754,
+        "comments_count": 222,
+        "published_at": "2026-12-02T19:24:41+00:00"
+      },
+      {
+        "uid": "hn_50736464",
+        "source": "Hacker News",
+        "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
+        "category_tag": "[AI/ML]",
+        "takeaway": "Hacker News discussion (647 points, 148 comments). Currently trending on Hacker News with 647 developer upvotes and 148 technical comments.",
+        "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
+        "discussion_url": "https://news.ycombinator.com/item?id=50736464",
+        "author": "cpach",
+        "score": 647,
+        "comments_count": 148,
+        "published_at": "2026-12-02T21:26:00+00:00"
+      },
+      {
+        "uid": "hn_50732864",
+        "source": "Hacker News",
+        "title": "The end of freelance web development",
+        "category_tag": "[Web Dev]",
+        "takeaway": "Hacker News discussion (446 points, 383 comments). Currently trending on Hacker News with 446 developer upvotes and 383 technical comments.",
+        "url": "https://marcarea.com/weblog/2026/11/04/ai-and-me",
+        "discussion_url": "https://news.ycombinator.com/item?id=50732864",
+        "author": "vishnugupta",
+        "score": 446,
+        "comments_count": 383,
+        "published_at": "2026-12-02T18:00:41+00:00"
+      },
+      {
+        "uid": "hn_50730556",
+        "source": "Hacker News",
+        "title": "Nvidia partners with SpaceX to launch datacenters into space",
+        "category_tag": "[System Design]",
+        "takeaway": "Hacker News discussion (404 points, 1144 comments). Currently trending on Hacker News with 404 developer upvotes and 1144 technical comments.",
+        "url": "https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880",
+        "discussion_url": "https://news.ycombinator.com/item?id=50730556",
+        "author": "jonbaer",
+        "score": 404,
+        "comments_count": 1144,
+        "published_at": "2026-12-02T15:41:51+00:00"
+      },
+      {
+        "uid": "devto_5153695",
+        "source": "DEV.to",
+        "title": "is-kit Reached 200 Stars ⭐🎉 It's No Longer Just My Project!",
+        "category_tag": "[Open Source]",
+        "takeaway": "Hoi hoi!👋 YAAAAAY!!! 😸🎉🎉🎉 is-kit has reached 200 GitHub stars!! ⭐ . Currently trending on DEV.to with 77 developer upvotes and 14 technical comments.",
+        "url": "https://dev.to/necoz/is-kit-reached-200-stars-its-no-longer-just-my-project-4l5f",
+        "discussion_url": "https://dev.to/necoz/is-kit-reached-200-stars-its-no-longer-just-my-project-4l5f",
+        "author": "nyaomaru",
+        "score": 77,
+        "comments_count": 14,
+        "published_at": "2026-12-02T17:50:13Z"
+      },
+      {
+        "uid": "devto_5115160",
+        "source": "DEV.to",
+        "title": "My read-only AI agent found 3 AWS root causes in seconds. Then I learned why it was never wrong.",
+        "category_tag": "[AI/ML]",
+        "takeaway": "I broke SQS, Step Functions and Lambda. A read-only AI agent named each cause in 2 to 6 seconds. Then I found my own code had told it two of them. Currently trending on DEV.to with 23 developer upvotes and 12 technical comments.",
+        "url": "https://dev.to/aws-builders/my-read-only-ai-agent-found-3-aws-root-causes-in-seconds-then-i-learned-why-it-was-never-wrong-1odd",
+        "discussion_url": "https://dev.to/aws-builders/my-read-only-ai-agent-found-3-aws-root-causes-in-seconds-then-i-learned-why-it-was-never-wrong-1odd",
+        "author": "sarvar_04",
+        "score": 23,
+        "comments_count": 12,
+        "published_at": "2026-12-02T13:12:41Z"
+      },
+      {
+        "uid": "devto_5139375",
+        "source": "DEV.to",
+        "title": "I Provisioned My Keycloak Infrastructure With Terraform. Here’s What I’d Automate",
+        "category_tag": "[Security]",
+        "takeaway": "Keycloak Terraform automation gives teams a way to manage identity infrastructure through. Currently trending on DEV.to with 45 developer upvotes and 5 technical comments.",
+        "url": "https://dev.to/hadil/i-provisioned-my-keycloak-infrastructure-with-terraform-heres-what-id-automate-57oa",
+        "discussion_url": "https://dev.to/hadil/i-provisioned-my-keycloak-infrastructure-with-terraform-heres-what-id-automate-57oa",
+        "author": "hadil",
+        "score": 45,
+        "comments_count": 5,
+        "published_at": "2026-12-02T09:34:26Z"
+      },
+      {
+        "uid": "devto_5152984",
+        "source": "DEV.to",
+        "title": "Gemma 4 as an Agent on an 8 GB GPU: E2B, E4B or 12B?",
+        "category_tag": "[AI/ML]",
+        "takeaway": "Gemma 4 12B, as served on an 8 GB RTX 3050, answered 485 of 500 tool-calling tasks. E4B needs thinking on to reach 435, at 2.19x the time; E2B misses most of them. For an agent on this card, serve the 12B with its drafter. Currently trending on DEV.to with 16 developer upvotes and 11 technical comments.",
+        "url": "https://dev.to/gde/gemma-4-as-an-agent-on-an-8-gb-gpu-e2b-e4b-or-12b-4l8",
+        "discussion_url": "https://dev.to/gde/gemma-4-as-an-agent-on-an-8-gb-gpu-e2b-e4b-or-12b-4l8",
+        "author": "xbill",
+        "score": 16,
+        "comments_count": 11,
+        "published_at": "2026-12-02T15:36:37Z"
+      },
+      {
+        "uid": "devto_5166234",
+        "source": "DEV.to",
+        "title": "Claude Code Sabotage: My engine ran 300x slower, every motion ballooned to 2,000 lines, and the logic completely broke",
+        "category_tag": "[AI/ML]",
+        "takeaway": "TL;DR The engine was supposedly faster. It ran hundreds of times slower. Claude Code’s. Currently trending on DEV.to with 11 developer upvotes and 7 technical comments.",
+        "url": "https://dev.to/samchon/claude-code-sabotage-my-engine-ran-300x-slower-every-motion-ballooned-to-2000-lines-and-the-44an",
+        "discussion_url": "https://dev.to/samchon/claude-code-sabotage-my-engine-ran-300x-slower-every-motion-ballooned-to-2000-lines-and-the-44an",
+        "author": "samchon",
+        "score": 11,
+        "comments_count": 7,
+        "published_at": "2026-12-02T10:03:11Z"
+      }
+    ],
+    "telegram_delivery": {
+      "delivered": true,
+      "chunks_sent": 6,
+      "message_ids": [
+        376,
+        377,
+        378,
+        379,
+        380,
+        381
+      ],
+      "reason": null,
+      "recipients_count": 3,
+      "delivered_chat_ids": [
+        "7175508208",
+        "6921365227",
+        "7047992911"
+      ]
+    },
+    "formatted_messages": [
+      "🌐 <b>Global Developer Pulse &amp; Tech Digest</b>\n<i>Language: English · 6h Automated Pulse</i>\n\n💡 Curated 6-hour pulse of 10 high-signal engineering stories across Hacker News and DEV.to.\n────────────────────────\n\n<b>1. [System Design] NSA advises immediate transition to post-quantum cryptography</b>\nHacker News discussion (1949 points, 935 comments). Currently trending on Hacker News with 1949 developer upvotes and 935 technical comments.\n<i>Hacker News · ▲ 1949 · @intunderflow</i>\n🔗 <a href=\"https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50730738\">HN Discussion (935)</a>\n\n<b>2. [System Design] What to Make of the NSA Advisory</b>\nHacker News discussion (754 points, 222 comments). Currently trending on Hacker News with 754 developer upvotes and 222 technical comments.\n<i>Hacker News · ▲ 754 · @jvdheyden</i>\n🔗 <a href=\"https://words.filippo.io/nsa-advisory/\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50734452\">HN Discussion (222)</a>\n\n<b>3. [AI/ML] Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth</b>\nHacker News discussion (647 points, 148 comments). Currently trending on Hacker News with 647 developer upvotes and 148 technical comments.\n<i>Hacker News · ▲ 647 · @cpach</i>\n🔗 <a href=\"https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50736464\">HN Discussion (148)</a>\n\n<b>4. [Web Dev] The end of freelance web development</b>\nHacker News discussion (446 points, 383 comments). Currently trending on Hacker News with 446 developer upvotes and 383 technical comments.\n<i>Hacker News · ▲ 446 · @vishnugupta</i>\n🔗 <a href=\"https://marcarea.com/weblog/2026/11/04/ai-and-me\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50732864\">HN Discussion (383)</a>\n\n<b>5. [System Design] Nvidia partners with SpaceX to launch datacenters into space</b>\nHacker News discussion (404 points, 1144 comments). Currently trending on Hacker News with 404 developer upvotes and 1144 technical comments.\n<i>Hacker News · ▲ 404 · @jonbaer</i>\n🔗 <a href=\"https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50730556\">HN Discussion (1144)</a>\n\n<b>6. [Open Source] is-kit Reached 200 Stars ⭐🎉 It&#x27;s No Longer Just My Project!</b>\nHoi hoi!👋 YAAAAAY!!! 😸🎉🎉🎉 is-kit has reached 200 GitHub stars!! ⭐ . Currently trending on DEV.to with 77 developer upvotes and 14 technical comments.\n<i>DEV.to · ▲ 77 · @nyaomaru</i>\n🔗 <a href=\"https://dev.to/necoz/is-kit-reached-200-stars-its-no-longer-just-my-project-4l5f\">Read Source</a>\n\n<b>7. [AI/ML] My read-only AI agent found 3 AWS root causes in seconds. Then I learned why it was never wrong.</b>\nI broke SQS, Step Functions and Lambda. A read-only AI agent named each cause in 2 to 6 seconds. Then I found my own code had told it two of them. Currently trending on DEV.to with 23 developer upvotes and 12 technical comments.\n<i>DEV.to · ▲ 23 · @sarvar_04</i>\n🔗 <a href=\"https://dev.to/aws-builders/my-read-only-ai-agent-found-3-aws-root-causes-in-seconds-then-i-learned-why-it-was-never-wrong-1odd\">Read Source</a>\n\n<b>8. [Security] I Provisioned My Keycloak Infrastructure With Terraform. Here’s What I’d Automate</b>\nKeycloak Terraform automation gives teams a way to manage identity infrastructure through. Currently trending on DEV.to with 45 developer upvotes and 5 technical comments.\n<i>DEV.to · ▲ 45 · @hadil</i>\n🔗 <a href=\"https://dev.to/hadil/i-provisioned-my-keycloak-infrastructure-with-terraform-heres-what-id-automate-57oa\">Read Source</a>",
+      "🌐 <b>Global Developer Pulse (Part 2)</b>\n────────────────────────\n\n<b>9. [AI/ML] Gemma 4 as an Agent on an 8 GB GPU: E2B, E4B or 12B?</b>\nGemma 4 12B, as served on an 8 GB RTX 3050, answered 485 of 500 tool-calling tasks. E4B needs thinking on to reach 435, at 2.19x the time; E2B misses most of them. For an agent on this card, serve the 12B with its drafter. Currently trending on DEV.to with 16 developer upvotes and 11 technical comments.\n<i>DEV.to · ▲ 16 · @xbill</i>\n🔗 <a href=\"https://dev.to/gde/gemma-4-as-an-agent-on-an-8-gb-gpu-e2b-e4b-or-12b-4l8\">Read Source</a>\n\n<b>10. [AI/ML] Claude Code Sabotage: My engine ran 300x slower, every motion ballooned to 2,000 lines, and the logic completely broke</b>\nTL;DR The engine was supposedly faster. It ran hundreds of times slower. Claude Code’s. Currently trending on DEV.to with 11 developer upvotes and 7 technical comments.\n<i>DEV.to · ▲ 11 · @samchon</i>\n🔗 <a href=\"https://dev.to/samchon/claude-code-sabotage-my-engine-ran-300x-slower-every-motion-ballooned-to-2000-lines-and-the-44an\">Read Source</a>"
+    ]
+  },
+  {
     "generated_at": "2026-12-02T01:33:24.661849+00:00",
     "output_language": "English",
     "model_used": "llama-3.3-70b-versatile",
