@@ -1,5 +1,166 @@
 [
   {
+    "generated_at": "2026-12-04T20:27:31.239896+00:00",
+    "output_language": "English",
+    "model_used": "llama-3.3-70b-versatile",
+    "editorial_headline": "Curated 6-hour pulse of 10 high-signal engineering stories across Hacker News and DEV.to.",
+    "items": [
+      {
+        "uid": "hn_50762585",
+        "source": "Hacker News",
+        "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+        "category_tag": "[AI/ML]",
+        "takeaway": "Hacker News discussion (510 points, 341 comments). Currently trending on Hacker News with 510 developer upvotes and 341 technical comments.",
+        "url": "https://an.dywa.ng/ecc.html",
+        "discussion_url": "https://news.ycombinator.com/item?id=50762585",
+        "author": "cbeuw",
+        "score": 510,
+        "comments_count": 341,
+        "published_at": "2026-12-04T16:00:11+00:00"
+      },
+      {
+        "uid": "hn_50762368",
+        "source": "Hacker News",
+        "title": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
+        "category_tag": "[System Design]",
+        "takeaway": "Hacker News discussion (238 points, 99 comments). Currently trending on Hacker News with 238 developer upvotes and 99 technical comments.",
+        "url": "https://cleanyour.tv",
+        "discussion_url": "https://news.ycombinator.com/item?id=50762368",
+        "author": "kls0e",
+        "score": 238,
+        "comments_count": 99,
+        "published_at": "2026-12-04T15:44:29+00:00"
+      },
+      {
+        "uid": "hn_50764475",
+        "source": "Hacker News",
+        "title": "Claude still falls for old jailbreak exploits",
+        "category_tag": "[System Design]",
+        "takeaway": "Hacker News discussion (151 points, 67 comments). Currently trending on Hacker News with 151 developer upvotes and 67 technical comments.",
+        "url": "https://spectrum.ieee.org/anthropic-ipo-security",
+        "discussion_url": "https://news.ycombinator.com/item?id=50764475",
+        "author": "speckx",
+        "score": 151,
+        "comments_count": 67,
+        "published_at": "2026-12-04T18:03:19+00:00"
+      },
+      {
+        "uid": "hn_50764235",
+        "source": "Hacker News",
+        "title": "Into which trinitarian heresy hath ye fallen?",
+        "category_tag": "[System Design]",
+        "takeaway": "Hacker News discussion (148 points, 91 comments). Currently trending on Hacker News with 148 developer upvotes and 91 technical comments.",
+        "url": "https://blesswrong.com",
+        "discussion_url": "https://news.ycombinator.com/item?id=50764235",
+        "author": "rachelshu",
+        "score": 148,
+        "comments_count": 91,
+        "published_at": "2026-12-04T17:48:54+00:00"
+      },
+      {
+        "uid": "hn_50762625",
+        "source": "Hacker News",
+        "title": "Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX",
+        "category_tag": "[Systems]",
+        "takeaway": "Hi HN, I built Weavon, a drop-in Pandoc 3.13 replacement written in safe Rust.<p>Pandoc ships as a 195 MB binary, and producing PDFs usually requires installing gigabytes of TeX Live. Weavon is a single 9.3 MB stripped binary on macOS ARM64 with no runtime dependencies beyond libSystem. It supports. Currently trending on Hacker News with 141 developer upvotes and 62 technical comments.",
+        "url": "https://github.com/weavon/weavon",
+        "discussion_url": "https://news.ycombinator.com/item?id=50762625",
+        "author": "deyvium",
+        "score": 141,
+        "comments_count": 62,
+        "published_at": "2026-12-04T16:03:19+00:00"
+      },
+      {
+        "uid": "devto_5185286",
+        "source": "DEV.to",
+        "title": "Her AI Studio's year-end fundraiser is live, and we'd love your help!",
+        "category_tag": "[AI/ML]",
+        "takeaway": "Back in June, @jenlooper announced a new nonprofit called Her AI Studio. I left a comment saying I'd. Currently trending on DEV.to with 50 developer upvotes and 3 technical comments.",
+        "url": "https://dev.to/heraistudio/her-ai-studios-year-end-fundraiser-is-live-and-wed-love-your-help-25ha",
+        "discussion_url": "https://dev.to/heraistudio/her-ai-studios-year-end-fundraiser-is-live-and-wed-love-your-help-25ha",
+        "author": "jess",
+        "score": 50,
+        "comments_count": 3,
+        "published_at": "2026-12-04T17:14:11Z"
+      },
+      {
+        "uid": "devto_5077193",
+        "source": "DEV.to",
+        "title": "What was your win this week?",
+        "category_tag": "[System Design]",
+        "takeaway": "👋👋👋👋 Looking back on your week -- what was something you're proud of? All wins count -- big or small. Currently trending on DEV.to with 65 developer upvotes and 40 technical comments.",
+        "url": "https://dev.to/devteam/what-was-your-win-this-week-2j2k",
+        "discussion_url": "https://dev.to/devteam/what-was-your-win-this-week-2j2k",
+        "author": "jess",
+        "score": 65,
+        "comments_count": 40,
+        "published_at": "2026-12-04T14:00:00Z"
+      },
+      {
+        "uid": "devto_5185234",
+        "source": "DEV.to",
+        "title": "Congrats to November's MLH x DEV Writing Challenge Winner!",
+        "category_tag": "[System Design]",
+        "takeaway": "November's MLH x DEV Writing Challenge is a wrap! This is our way of celebrating MLH hackers who take. Currently trending on DEV.to with 31 developer upvotes and 2 technical comments.",
+        "url": "https://dev.to/devteam/congrats-to-novembers-mlh-x-dev-writing-challenge-winner-293e",
+        "discussion_url": "https://dev.to/devteam/congrats-to-novembers-mlh-x-dev-writing-challenge-winner-293e",
+        "author": "heyitsjem",
+        "score": 31,
+        "comments_count": 2,
+        "published_at": "2026-12-04T19:19:45Z"
+      },
+      {
+        "uid": "devto_5160772",
+        "source": "DEV.to",
+        "title": "I built a VS Code extension to replace paid AI coding agents by exploiting free chatbots 😈",
+        "category_tag": "[AI/ML]",
+        "takeaway": "Here's a simplified look at what happens behind the scenes when an AI agent works: You type a. Currently trending on DEV.to with 85 developer upvotes and 56 technical comments.",
+        "url": "https://dev.to/necoz/i-built-a-vs-code-extension-to-replace-paid-ai-coding-agents-by-exploiting-free-chatbots-366d",
+        "discussion_url": "https://dev.to/necoz/i-built-a-vs-code-extension-to-replace-paid-ai-coding-agents-by-exploiting-free-chatbots-366d",
+        "author": "effessdev",
+        "score": 85,
+        "comments_count": 56,
+        "published_at": "2026-12-04T11:36:26Z"
+      },
+      {
+        "uid": "devto_5183219",
+        "source": "DEV.to",
+        "title": "Has an AI Agent Ever Deleted Your Data? Tell Us What Happened",
+        "category_tag": "[AI/ML]",
+        "takeaway": "Hi friends! 👋 Raise your hand if an AI agent has ever done something to your data that made your. Currently trending on DEV.to with 12 developer upvotes and 0 technical comments.",
+        "url": "https://dev.to/codenewbie/has-an-ai-agent-ever-deleted-your-data-tell-us-what-happened-4j9a",
+        "discussion_url": "https://dev.to/codenewbie/has-an-ai-agent-ever-deleted-your-data-tell-us-what-happened-4j9a",
+        "author": "lolocoding",
+        "score": 12,
+        "comments_count": 0,
+        "published_at": "2026-12-04T14:10:23Z"
+      }
+    ],
+    "telegram_delivery": {
+      "delivered": true,
+      "chunks_sent": 6,
+      "message_ids": [
+        388,
+        389,
+        390,
+        391,
+        392,
+        393
+      ],
+      "reason": null,
+      "recipients_count": 3,
+      "delivered_chat_ids": [
+        "7175508208",
+        "6921365227",
+        "7047992911"
+      ]
+    },
+    "formatted_messages": [
+      "🌐 <b>Global Developer Pulse &amp; Tech Digest</b>\n<i>Language: English · 6h Automated Pulse</i>\n\n💡 Curated 6-hour pulse of 10 high-signal engineering stories across Hacker News and DEV.to.\n────────────────────────\n\n<b>1. [AI/ML] Did AI rediscover a cryptographic attack NSA had known since 2015?</b>\nHacker News discussion (510 points, 341 comments). Currently trending on Hacker News with 510 developer upvotes and 341 technical comments.\n<i>Hacker News · ▲ 510 · @cbeuw</i>\n🔗 <a href=\"https://an.dywa.ng/ecc.html\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50762585\">HN Discussion (341)</a>\n\n<b>2. [System Design] CleanYourTV: Remove Ads and Bloat from Android TV and Google TV</b>\nHacker News discussion (238 points, 99 comments). Currently trending on Hacker News with 238 developer upvotes and 99 technical comments.\n<i>Hacker News · ▲ 238 · @kls0e</i>\n🔗 <a href=\"https://cleanyour.tv\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50762368\">HN Discussion (99)</a>\n\n<b>3. [System Design] Claude still falls for old jailbreak exploits</b>\nHacker News discussion (151 points, 67 comments). Currently trending on Hacker News with 151 developer upvotes and 67 technical comments.\n<i>Hacker News · ▲ 151 · @speckx</i>\n🔗 <a href=\"https://spectrum.ieee.org/anthropic-ipo-security\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50764475\">HN Discussion (67)</a>\n\n<b>4. [System Design] Into which trinitarian heresy hath ye fallen?</b>\nHacker News discussion (148 points, 91 comments). Currently trending on Hacker News with 148 developer upvotes and 91 technical comments.\n<i>Hacker News · ▲ 148 · @rachelshu</i>\n🔗 <a href=\"https://blesswrong.com\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50764235\">HN Discussion (91)</a>\n\n<b>5. [Systems] Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX</b>\nHi HN, I built Weavon, a drop-in Pandoc 3.13 replacement written in safe Rust.&lt;p&gt;Pandoc ships as a 195 MB binary, and producing PDFs usually requires installing gigabytes of TeX Live. Weavon is a single 9.3 MB stripped binary on macOS ARM64 with no runtime dependencies beyond libSystem. It supports. Currently trending on Hacker News with 141 developer upvotes and 62 technical comments.\n<i>Hacker News · ▲ 141 · @deyvium</i>\n🔗 <a href=\"https://github.com/weavon/weavon\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50762625\">HN Discussion (62)</a>\n\n<b>6. [AI/ML] Her AI Studio&#x27;s year-end fundraiser is live, and we&#x27;d love your help!</b>\nBack in June, @jenlooper announced a new nonprofit called Her AI Studio. I left a comment saying I&#x27;d. Currently trending on DEV.to with 50 developer upvotes and 3 technical comments.\n<i>DEV.to · ▲ 50 · @jess</i>\n🔗 <a href=\"https://dev.to/heraistudio/her-ai-studios-year-end-fundraiser-is-live-and-wed-love-your-help-25ha\">Read Source</a>\n\n<b>7. [System Design] What was your win this week?</b>\n👋👋👋👋 Looking back on your week -- what was something you&#x27;re proud of? All wins count -- big or small. Currently trending on DEV.to with 65 developer upvotes and 40 technical comments.\n<i>DEV.to · ▲ 65 · @jess</i>\n🔗 <a href=\"https://dev.to/devteam/what-was-your-win-this-week-2j2k\">Read Source</a>\n\n<b>8. [System Design] Congrats to November&#x27;s MLH x DEV Writing Challenge Winner!</b>\nNovember&#x27;s MLH x DEV Writing Challenge is a wrap! This is our way of celebrating MLH hackers who take. Currently trending on DEV.to with 31 developer upvotes and 2 technical comments.\n<i>DEV.to · ▲ 31 · @heyitsjem</i>\n🔗 <a href=\"https://dev.to/devteam/congrats-to-novembers-mlh-x-dev-writing-challenge-winner-293e\">Read Source</a>",
+      "🌐 <b>Global Developer Pulse (Part 2)</b>\n────────────────────────\n\n<b>9. [AI/ML] I built a VS Code extension to replace paid AI coding agents by exploiting free chatbots 😈</b>\nHere&#x27;s a simplified look at what happens behind the scenes when an AI agent works: You type a. Currently trending on DEV.to with 85 developer upvotes and 56 technical comments.\n<i>DEV.to · ▲ 85 · @effessdev</i>\n🔗 <a href=\"https://dev.to/necoz/i-built-a-vs-code-extension-to-replace-paid-ai-coding-agents-by-exploiting-free-chatbots-366d\">Read Source</a>\n\n<b>10. [AI/ML] Has an AI Agent Ever Deleted Your Data? Tell Us What Happened</b>\nHi friends! 👋 Raise your hand if an AI agent has ever done something to your data that made your. Currently trending on DEV.to with 12 developer upvotes and 0 technical comments.\n<i>DEV.to · ▲ 12 · @lolocoding</i>\n🔗 <a href=\"https://dev.to/codenewbie/has-an-ai-agent-ever-deleted-your-data-tell-us-what-happened-4j9a\">Read Source</a>"
+    ]
+  },
+  {
     "generated_at": "2026-12-04T07:36:03.172169+00:00",
     "output_language": "English",
     "model_used": "llama-3.3-70b-versatile",
