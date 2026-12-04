@@ -1,5 +1,166 @@
 [
   {
+    "generated_at": "2026-12-04T07:36:03.172169+00:00",
+    "output_language": "English",
+    "model_used": "llama-3.3-70b-versatile",
+    "editorial_headline": "Curated 6-hour pulse of 10 high-signal engineering stories across Hacker News and DEV.to.",
+    "items": [
+      {
+        "uid": "hn_50744609",
+        "source": "Hacker News",
+        "title": "Cloudflare will be fully post-quantum in 2027",
+        "category_tag": "[System Design]",
+        "takeaway": "Hacker News discussion (822 points, 421 comments). Currently trending on Hacker News with 822 developer upvotes and 421 technical comments.",
+        "url": "https://blog.cloudflare.com/project-quantum-leap/",
+        "discussion_url": "https://news.ycombinator.com/item?id=50744609",
+        "author": "jupenur",
+        "score": 822,
+        "comments_count": 421,
+        "published_at": "2026-12-03T12:26:38+00:00"
+      },
+      {
+        "uid": "hn_50749139",
+        "source": "Hacker News",
+        "title": "Rex is now available to everyone",
+        "category_tag": "[System Design]",
+        "takeaway": "Hacker News discussion (816 points, 273 comments). Currently trending on Hacker News with 816 developer upvotes and 273 technical comments.",
+        "url": "https://www.superlogical.com/updates/rex-available-to-everyone",
+        "discussion_url": "https://news.ycombinator.com/item?id=50749139",
+        "author": "kylebarron",
+        "score": 816,
+        "comments_count": 273,
+        "published_at": "2026-12-03T17:20:53+00:00"
+      },
+      {
+        "uid": "hn_50748168",
+        "source": "Hacker News",
+        "title": "How far behind are open-weight models?",
+        "category_tag": "[System Design]",
+        "takeaway": "Hacker News discussion (629 points, 498 comments). Currently trending on Hacker News with 629 developer upvotes and 498 technical comments.",
+        "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
+        "discussion_url": "https://news.ycombinator.com/item?id=50748168",
+        "author": "ModelForge",
+        "score": 629,
+        "comments_count": 498,
+        "published_at": "2026-12-03T16:22:57+00:00"
+      },
+      {
+        "uid": "hn_50755448",
+        "source": "Hacker News",
+        "title": "Qwen4-35B-A3B",
+        "category_tag": "[AI/ML]",
+        "takeaway": "<a href=\"https:&#x2F;&#x2F;artificialanalysis.ai&#x2F;models&#x2F;qwen4-35b-a3b\" rel=\"nofollow\">https:&#x2F;&#x2F;artificialanalysis.ai&#x2F;models&#x2F;qwen4-35b-a3b</a>. Currently trending on Hacker News with 554 developer upvotes and 123 technical comments.",
+        "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+        "discussion_url": "https://news.ycombinator.com/item?id=50755448",
+        "author": "Philpax",
+        "score": 554,
+        "comments_count": 123,
+        "published_at": "2026-12-04T02:12:12+00:00"
+      },
+      {
+        "uid": "hn_50747624",
+        "source": "Hacker News",
+        "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
+        "category_tag": "[AI/ML]",
+        "takeaway": "Hacker News discussion (478 points, 157 comments). Currently trending on Hacker News with 478 developer upvotes and 157 technical comments.",
+        "url": "https://github.com/MiniMax-AI/MiniMax-M4",
+        "discussion_url": "https://news.ycombinator.com/item?id=50747624",
+        "author": "cmrdporcupine",
+        "score": 478,
+        "comments_count": 157,
+        "published_at": "2026-12-03T15:52:34+00:00"
+      },
+      {
+        "uid": "devto_5174043",
+        "source": "DEV.to",
+        "title": "The Third Cup: A Place to Land",
+        "category_tag": "[Open Source]",
+        "takeaway": "A quiet afternoon, a delayed release, and a few questions left for another cup. The. Currently trending on DEV.to with 103 developer upvotes and 43 technical comments.",
+        "url": "https://dev.to/thethirdcup/the-third-cup-a-place-to-land-2kec",
+        "discussion_url": "https://dev.to/thethirdcup/the-third-cup-a-place-to-land-2kec",
+        "author": "xulingfeng",
+        "score": 103,
+        "comments_count": 43,
+        "published_at": "2026-12-03T09:14:18Z"
+      },
+      {
+        "uid": "devto_5176728",
+        "source": "DEV.to",
+        "title": "How I Turned Gemini Neon Into a Full Video Production Pipeline",
+        "category_tag": "[AI/ML]",
+        "takeaway": "Part of my job as a staff engineer at Google Cloud is creating content: videos, blogs, and. Currently trending on DEV.to with 30 developer upvotes and 5 technical comments.",
+        "url": "https://dev.to/googleai/how-i-turned-gemini-neon-into-a-full-video-production-pipeline-2k85",
+        "discussion_url": "https://dev.to/googleai/how-i-turned-gemini-neon-into-a-full-video-production-pipeline-2k85",
+        "author": "patrickjohnkelly",
+        "score": 30,
+        "comments_count": 5,
+        "published_at": "2026-12-03T15:40:37Z"
+      },
+      {
+        "uid": "devto_5147135",
+        "source": "DEV.to",
+        "title": "Your 400 Bookmarked Articles Are Not a Knowledge Base",
+        "category_tag": "[System Design]",
+        "takeaway": "I audited 50 articles I bookmarked over 90 days and found I only used one. Here is why saving links feels like learning and the 4-step filter I use instead. Currently trending on DEV.to with 43 developer upvotes and 7 technical comments.",
+        "url": "https://dev.to/necoz/your-400-bookmarked-articles-are-not-a-knowledge-base-3fna",
+        "discussion_url": "https://dev.to/necoz/your-400-bookmarked-articles-are-not-a-knowledge-base-3fna",
+        "author": "johnnylemonny",
+        "score": 43,
+        "comments_count": 7,
+        "published_at": "2026-12-03T16:30:00Z"
+      },
+      {
+        "uid": "devto_5096671",
+        "source": "DEV.to",
+        "title": "Do Better WebMCP Descriptions Improve Tool Selection? Build a Controlled Evaluation",
+        "category_tag": "[AI/ML]",
+        "takeaway": "A description such as “Prepare event” leaves several interpretations open. Does the tool read the. Currently trending on DEV.to with 20 developer upvotes and 17 technical comments.",
+        "url": "https://dev.to/gde/do-better-webmcp-descriptions-improve-tool-selection-build-a-controlled-evaluation-10ai",
+        "discussion_url": "https://dev.to/gde/do-better-webmcp-descriptions-improve-tool-selection-build-a-controlled-evaluation-10ai",
+        "author": "raju_dandigam",
+        "score": 20,
+        "comments_count": 17,
+        "published_at": "2026-12-03T14:53:00Z"
+      },
+      {
+        "uid": "devto_5146588",
+        "source": "DEV.to",
+        "title": "Trading maintenance branches for build complexity",
+        "category_tag": "[System Design]",
+        "takeaway": "I spent the first 17 years of my career as a consultant, going from project to project. As a. Currently trending on DEV.to with 8 developer upvotes and 0 technical comments.",
+        "url": "https://dev.to/nfrankel/trading-maintenance-branches-for-build-complexity-3835",
+        "discussion_url": "https://dev.to/nfrankel/trading-maintenance-branches-for-build-complexity-3835",
+        "author": "nfrankel",
+        "score": 8,
+        "comments_count": 0,
+        "published_at": "2026-12-03T09:02:00Z"
+      }
+    ],
+    "telegram_delivery": {
+      "delivered": true,
+      "chunks_sent": 6,
+      "message_ids": [
+        382,
+        383,
+        384,
+        385,
+        386,
+        387
+      ],
+      "reason": null,
+      "recipients_count": 3,
+      "delivered_chat_ids": [
+        "7175508208",
+        "6921365227",
+        "7047992911"
+      ]
+    },
+    "formatted_messages": [
+      "🌐 <b>Global Developer Pulse &amp; Tech Digest</b>\n<i>Language: English · 6h Automated Pulse</i>\n\n💡 Curated 6-hour pulse of 10 high-signal engineering stories across Hacker News and DEV.to.\n────────────────────────\n\n<b>1. [System Design] Cloudflare will be fully post-quantum in 2027</b>\nHacker News discussion (822 points, 421 comments). Currently trending on Hacker News with 822 developer upvotes and 421 technical comments.\n<i>Hacker News · ▲ 822 · @jupenur</i>\n🔗 <a href=\"https://blog.cloudflare.com/project-quantum-leap/\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50744609\">HN Discussion (421)</a>\n\n<b>2. [System Design] Rex is now available to everyone</b>\nHacker News discussion (816 points, 273 comments). Currently trending on Hacker News with 816 developer upvotes and 273 technical comments.\n<i>Hacker News · ▲ 816 · @kylebarron</i>\n🔗 <a href=\"https://www.superlogical.com/updates/rex-available-to-everyone\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50749139\">HN Discussion (273)</a>\n\n<b>3. [System Design] How far behind are open-weight models?</b>\nHacker News discussion (629 points, 498 comments). Currently trending on Hacker News with 629 developer upvotes and 498 technical comments.\n<i>Hacker News · ▲ 629 · @ModelForge</i>\n🔗 <a href=\"https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50748168\">HN Discussion (498)</a>\n\n<b>4. [AI/ML] Qwen4-35B-A3B</b>\n&lt;a href=&quot;https:&amp;#x2F;&amp;#x2F;artificialanalysis.ai&amp;#x2F;models&amp;#x2F;qwen4-35b-a3b&quot; rel=&quot;nofollow&quot;&gt;https:&amp;#x2F;&amp;#x2F;artificialanalysis.ai&amp;#x2F;models&amp;#x2F;qwen4-35b-a3b&lt;/a&gt;. Currently trending on Hacker News with 554 developer upvotes and 123 technical comments.\n<i>Hacker News · ▲ 554 · @Philpax</i>\n🔗 <a href=\"https://huggingface.co/Qwen/Qwen4-35B-A3B\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50755448\">HN Discussion (123)</a>\n\n<b>5. [AI/ML] MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model</b>\nHacker News discussion (478 points, 157 comments). Currently trending on Hacker News with 478 developer upvotes and 157 technical comments.\n<i>Hacker News · ▲ 478 · @cmrdporcupine</i>\n🔗 <a href=\"https://github.com/MiniMax-AI/MiniMax-M4\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50747624\">HN Discussion (157)</a>\n\n<b>6. [Open Source] The Third Cup: A Place to Land</b>\nA quiet afternoon, a delayed release, and a few questions left for another cup. The. Currently trending on DEV.to with 103 developer upvotes and 43 technical comments.\n<i>DEV.to · ▲ 103 · @xulingfeng</i>\n🔗 <a href=\"https://dev.to/thethirdcup/the-third-cup-a-place-to-land-2kec\">Read Source</a>\n\n<b>7. [AI/ML] How I Turned Gemini Neon Into a Full Video Production Pipeline</b>\nPart of my job as a staff engineer at Google Cloud is creating content: videos, blogs, and. Currently trending on DEV.to with 30 developer upvotes and 5 technical comments.\n<i>DEV.to · ▲ 30 · @patrickjohnkelly</i>\n🔗 <a href=\"https://dev.to/googleai/how-i-turned-gemini-neon-into-a-full-video-production-pipeline-2k85\">Read Source</a>\n\n<b>8. [System Design] Your 400 Bookmarked Articles Are Not a Knowledge Base</b>\nI audited 50 articles I bookmarked over 90 days and found I only used one. Here is why saving links feels like learning and the 4-step filter I use instead. Currently trending on DEV.to with 43 developer upvotes and 7 technical comments.\n<i>DEV.to · ▲ 43 · @johnnylemonny</i>\n🔗 <a href=\"https://dev.to/necoz/your-400-bookmarked-articles-are-not-a-knowledge-base-3fna\">Read Source</a>",
+      "🌐 <b>Global Developer Pulse (Part 2)</b>\n────────────────────────\n\n<b>9. [AI/ML] Do Better WebMCP Descriptions Improve Tool Selection? Build a Controlled Evaluation</b>\nA description such as “Prepare event” leaves several interpretations open. Does the tool read the. Currently trending on DEV.to with 20 developer upvotes and 17 technical comments.\n<i>DEV.to · ▲ 20 · @raju_dandigam</i>\n🔗 <a href=\"https://dev.to/gde/do-better-webmcp-descriptions-improve-tool-selection-build-a-controlled-evaluation-10ai\">Read Source</a>\n\n<b>10. [System Design] Trading maintenance branches for build complexity</b>\nI spent the first 17 years of my career as a consultant, going from project to project. As a. Currently trending on DEV.to with 8 developer upvotes and 0 technical comments.\n<i>DEV.to · ▲ 8 · @nfrankel</i>\n🔗 <a href=\"https://dev.to/nfrankel/trading-maintenance-branches-for-build-complexity-3835\">Read Source</a>"
+    ]
+  },
+  {
     "generated_at": "2026-12-03T06:31:48.590830+00:00",
     "output_language": "English",
     "model_used": "llama-3.3-70b-versatile",
