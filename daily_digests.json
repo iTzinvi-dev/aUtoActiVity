@@ -1,5 +1,166 @@
 [
   {
+    "generated_at": "2026-12-05T06:36:45.711443+00:00",
+    "output_language": "English",
+    "model_used": "llama-3.3-70b-versatile",
+    "editorial_headline": "Curated 6-hour pulse of 10 high-signal engineering stories across Hacker News and DEV.to.",
+    "items": [
+      {
+        "uid": "hn_50768834",
+        "source": "Hacker News",
+        "title": "My OpenAI Dot made a discovery without me asking",
+        "category_tag": "[System Design]",
+        "takeaway": "Hacker News discussion (436 points, 181 comments). Currently trending on Hacker News with 436 developer upvotes and 181 technical comments.",
+        "url": "https://echo.ls/dots-cwc/",
+        "discussion_url": "https://news.ycombinator.com/item?id=50768834",
+        "author": "maplet",
+        "score": 436,
+        "comments_count": 181,
+        "published_at": "2026-12-05T00:32:42+00:00"
+      },
+      {
+        "uid": "hn_50764364",
+        "source": "Hacker News",
+        "title": "Rare books destroyed in truck crash, upending Oakland man's future",
+        "category_tag": "[System Design]",
+        "takeaway": "<a href=\"https:&#x2F;&#x2F;oaklandside.org&#x2F;2026&#x2F;06&#x2F;15&#x2F;pratum-eviction-occult-books-for-sale-oakland&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;oaklandside.org&#x2F;2026&#x2F;06&#x2F;15&#x2F;pratum-eviction-occult-bo...</a><p><a href=\"https:&#x2F;&#x2F;oaklandside.org&#x2F;2026&#x2F;. Currently trending on Hacker News with 236 developer upvotes and 71 technical comments.",
+        "url": "https://oaklandside.org/2026/11/25/pratum-rare-books-big-rig-crash-wuum/",
+        "discussion_url": "https://news.ycombinator.com/item?id=50764364",
+        "author": "gnabgib",
+        "score": 236,
+        "comments_count": 71,
+        "published_at": "2026-12-04T17:56:12+00:00"
+      },
+      {
+        "uid": "hn_50767789",
+        "source": "Hacker News",
+        "title": "How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519",
+        "category_tag": "[System Design]",
+        "takeaway": "Hacker News discussion (211 points, 84 comments). Currently trending on Hacker News with 211 developer upvotes and 84 technical comments.",
+        "url": "https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys",
+        "discussion_url": "https://news.ycombinator.com/item?id=50767789",
+        "author": "lumpa",
+        "score": 211,
+        "comments_count": 84,
+        "published_at": "2026-12-04T22:28:51+00:00"
+      },
+      {
+        "uid": "hn_50769342",
+        "source": "Hacker News",
+        "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
+        "category_tag": "[Open Source]",
+        "takeaway": "<a href=\"https:&#x2F;&#x2F;github.com&#x2F;openai&#x2F;math&#x2F;tree&#x2F;main&#x2F;preprints&#x2F;Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;openai&#x2F;math&#x2F;tree&#x2F;main&#x2F;preprints&#x2F;Exotic-fo...</a>. Currently trending on Hacker News with 154 developer upvotes and 84 technical comments.",
+        "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
+        "discussion_url": "https://news.ycombinator.com/item?id=50769342",
+        "author": "xhevahir",
+        "score": 154,
+        "comments_count": 84,
+        "published_at": "2026-12-05T01:56:13+00:00"
+      },
+      {
+        "uid": "hn_50767519",
+        "source": "Hacker News",
+        "title": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
+        "category_tag": "[System Design]",
+        "takeaway": "<a href=\"https:&#x2F;&#x2F;archive.ph&#x2F;vNsW4\" rel=\"nofollow\">https:&#x2F;&#x2F;archive.ph&#x2F;vNsW4</a>. Currently trending on Hacker News with 146 developer upvotes and 22 technical comments.",
+        "url": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/",
+        "discussion_url": "https://news.ycombinator.com/item?id=50767519",
+        "author": "shinryuu",
+        "score": 146,
+        "comments_count": 22,
+        "published_at": "2026-12-04T22:01:24+00:00"
+      },
+      {
+        "uid": "devto_5185831",
+        "source": "DEV.to",
+        "title": "Dev Opportunity Radar #28: $1M Equity-Free Startup Grants, OpenAI Foundation Fellowship, and Free Google Play x Unity Game Developer Program",
+        "category_tag": "[Open Source]",
+        "takeaway": "TL;DR Welcome back to Dev Opportunity Radar! 💙 This is a weekly series where I share. Currently trending on DEV.to with 77 developer upvotes and 15 technical comments.",
+        "url": "https://dev.to/devengers/dev-opportunity-radar-28-1m-equity-free-startup-grants-openai-foundation-fellowship-and-free-3h3e",
+        "discussion_url": "https://dev.to/devengers/dev-opportunity-radar-28-1m-equity-free-startup-grants-openai-foundation-fellowship-and-free-3h3e",
+        "author": "hemapriya_kanagala",
+        "score": 77,
+        "comments_count": 15,
+        "published_at": "2026-12-04T18:28:40Z"
+      },
+      {
+        "uid": "devto_5181781",
+        "source": "DEV.to",
+        "title": "☕ The Weekly Coffee #01 💟",
+        "category_tag": "[System Design]",
+        "takeaway": "Welcome to Episode📺 Hello everyone! ❤️ This week, I thought of bringing a few of those. Currently trending on DEV.to with 49 developer upvotes and 28 technical comments.",
+        "url": "https://dev.to/thethirdcup/the-weekly-coffee-01-2374",
+        "discussion_url": "https://dev.to/thethirdcup/the-weekly-coffee-01-2374",
+        "author": "star123",
+        "score": 49,
+        "comments_count": 28,
+        "published_at": "2026-12-04T10:15:21Z"
+      },
+      {
+        "uid": "devto_5153374",
+        "source": "DEV.to",
+        "title": "Long Contexts on Constrained Deployments: Gemma 4 E2B on a 4 GB GTX 1650 Ti",
+        "category_tag": "[AI/ML]",
+        "takeaway": "A 4 GB GTX 1650 Ti runs Gemma 4 E2B as accurately as an 8 GB RTX 3050, and on both cards E2B finds about one hidden code in eight in a 127k-token document. The 4 GB card takes 27 minutes to read it. Currently trending on DEV.to with 12 developer upvotes and 3 technical comments.",
+        "url": "https://dev.to/gde/long-contexts-on-constrained-deployments-gemma-4-e2b-on-a-4-gb-gtx-1650-ti-34mj",
+        "discussion_url": "https://dev.to/gde/long-contexts-on-constrained-deployments-gemma-4-e2b-on-a-4-gb-gtx-1650-ti-34mj",
+        "author": "xbill",
+        "score": 12,
+        "comments_count": 3,
+        "published_at": "2026-12-04T17:57:43Z"
+      },
+      {
+        "uid": "devto_5164871",
+        "source": "DEV.to",
+        "title": "Day 99: One Link Short and a Header I Did Not Send",
+        "category_tag": "[Cloud/DevOps]",
+        "takeaway": "Day 99 of DevOps, Day 49 of Azure. Both tasks gave me a reading that is correct and means less than. Currently trending on DEV.to with 22 developer upvotes and 5 technical comments.",
+        "url": "https://dev.to/ndcodes/day-99-one-link-short-and-a-header-i-did-not-send-3m4k",
+        "discussion_url": "https://dev.to/ndcodes/day-99-one-link-short-and-a-header-i-did-not-send-3m4k",
+        "author": "ndcodes",
+        "score": 22,
+        "comments_count": 5,
+        "published_at": "2026-12-04T18:00:00Z"
+      },
+      {
+        "uid": "devto_5169408",
+        "source": "DEV.to",
+        "title": "What Becoming a Developer Taught Me",
+        "category_tag": "[System Design]",
+        "takeaway": "Overview This isn't a tutorial. There's no code to copy and nothing to install. What. Currently trending on DEV.to with 28 developer upvotes and 2 technical comments.",
+        "url": "https://dev.to/startupcafe/what-becoming-a-developer-taught-me-46m7",
+        "discussion_url": "https://dev.to/startupcafe/what-becoming-a-developer-taught-me-46m7",
+        "author": "dvalin99",
+        "score": 28,
+        "comments_count": 2,
+        "published_at": "2026-12-04T08:00:00Z"
+      }
+    ],
+    "telegram_delivery": {
+      "delivered": true,
+      "chunks_sent": 6,
+      "message_ids": [
+        394,
+        395,
+        396,
+        397,
+        398,
+        399
+      ],
+      "reason": null,
+      "recipients_count": 3,
+      "delivered_chat_ids": [
+        "7175508208",
+        "6921365227",
+        "7047992911"
+      ]
+    },
+    "formatted_messages": [
+      "🌐 <b>Global Developer Pulse &amp; Tech Digest</b>\n<i>Language: English · 6h Automated Pulse</i>\n\n💡 Curated 6-hour pulse of 10 high-signal engineering stories across Hacker News and DEV.to.\n────────────────────────\n\n<b>1. [System Design] My OpenAI Dot made a discovery without me asking</b>\nHacker News discussion (436 points, 181 comments). Currently trending on Hacker News with 436 developer upvotes and 181 technical comments.\n<i>Hacker News · ▲ 436 · @maplet</i>\n🔗 <a href=\"https://echo.ls/dots-cwc/\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50768834\">HN Discussion (181)</a>\n\n<b>2. [System Design] Rare books destroyed in truck crash, upending Oakland man&#x27;s future</b>\n&lt;a href=&quot;https:&amp;#x2F;&amp;#x2F;oaklandside.org&amp;#x2F;2026&amp;#x2F;06&amp;#x2F;15&amp;#x2F;pratum-eviction-occult-books-for-sale-oakland&amp;#x2F;&quot; rel=&quot;nofollow&quot;&gt;https:&amp;#x2F;&amp;#x2F;oaklandside.org&amp;#x2F;2026&amp;#x2F;06&amp;#x2F;15&amp;#x2F;pratum-eviction-occult-bo...&lt;/a&gt;&lt;p&gt;&lt;a href=&quot;https:&amp;#x2F;&amp;#x2F;oaklandside.org&amp;#x2F;2026&amp;#x2F;. Currently trending on Hacker News with 236 developer upvotes and 71 technical comments.\n<i>Hacker News · ▲ 236 · @gnabgib</i>\n🔗 <a href=\"https://oaklandside.org/2026/11/25/pratum-rare-books-big-rig-crash-wuum/\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50764364\">HN Discussion (71)</a>\n\n<b>3. [System Design] How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519</b>\nHacker News discussion (211 points, 84 comments). Currently trending on Hacker News with 211 developer upvotes and 84 technical comments.\n<i>Hacker News · ▲ 211 · @lumpa</i>\n🔗 <a href=\"https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50767789\">HN Discussion (84)</a>\n\n<b>4. [Open Source] OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]</b>\n&lt;a href=&quot;https:&amp;#x2F;&amp;#x2F;github.com&amp;#x2F;openai&amp;#x2F;math&amp;#x2F;tree&amp;#x2F;main&amp;#x2F;preprints&amp;#x2F;Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026&quot; rel=&quot;nofollow&quot;&gt;https:&amp;#x2F;&amp;#x2F;github.com&amp;#x2F;openai&amp;#x2F;math&amp;#x2F;tree&amp;#x2F;main&amp;#x2F;preprints&amp;#x2F;Exotic-fo...&lt;/a&gt;. Currently trending on Hacker News with 154 developer upvotes and 84 technical comments.\n<i>Hacker News · ▲ 154 · @xhevahir</i>\n🔗 <a href=\"https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50769342\">HN Discussion (84)</a>\n\n<b>5. [System Design] OpenAI&#x27;s matrix multiplication paper solved a harder problem in computer science</b>\n&lt;a href=&quot;https:&amp;#x2F;&amp;#x2F;archive.ph&amp;#x2F;vNsW4&quot; rel=&quot;nofollow&quot;&gt;https:&amp;#x2F;&amp;#x2F;archive.ph&amp;#x2F;vNsW4&lt;/a&gt;. Currently trending on Hacker News with 146 developer upvotes and 22 technical comments.\n<i>Hacker News · ▲ 146 · @shinryuu</i>\n🔗 <a href=\"https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50767519\">HN Discussion (22)</a>\n\n<b>6. [Open Source] Dev Opportunity Radar #28: $1M Equity-Free Startup Grants, OpenAI Foundation Fellowship, and Free Google Play x Unity Game Developer Program</b>\nTL;DR Welcome back to Dev Opportunity Radar! 💙 This is a weekly series where I share. Currently trending on DEV.to with 77 developer upvotes and 15 technical comments.\n<i>DEV.to · ▲ 77 · @hemapriya_kanagala</i>\n🔗 <a href=\"https://dev.to/devengers/dev-opportunity-radar-28-1m-equity-free-startup-grants-openai-foundation-fellowship-and-free-3h3e\">Read Source</a>",
+      "🌐 <b>Global Developer Pulse (Part 2)</b>\n────────────────────────\n\n<b>7. [System Design] ☕ The Weekly Coffee #01 💟</b>\nWelcome to Episode📺 Hello everyone! ❤️ This week, I thought of bringing a few of those. Currently trending on DEV.to with 49 developer upvotes and 28 technical comments.\n<i>DEV.to · ▲ 49 · @star123</i>\n🔗 <a href=\"https://dev.to/thethirdcup/the-weekly-coffee-01-2374\">Read Source</a>\n\n<b>8. [AI/ML] Long Contexts on Constrained Deployments: Gemma 4 E2B on a 4 GB GTX 1650 Ti</b>\nA 4 GB GTX 1650 Ti runs Gemma 4 E2B as accurately as an 8 GB RTX 3050, and on both cards E2B finds about one hidden code in eight in a 127k-token document. The 4 GB card takes 27 minutes to read it. Currently trending on DEV.to with 12 developer upvotes and 3 technical comments.\n<i>DEV.to · ▲ 12 · @xbill</i>\n🔗 <a href=\"https://dev.to/gde/long-contexts-on-constrained-deployments-gemma-4-e2b-on-a-4-gb-gtx-1650-ti-34mj\">Read Source</a>\n\n<b>9. [Cloud/DevOps] Day 99: One Link Short and a Header I Did Not Send</b>\nDay 99 of DevOps, Day 49 of Azure. Both tasks gave me a reading that is correct and means less than. Currently trending on DEV.to with 22 developer upvotes and 5 technical comments.\n<i>DEV.to · ▲ 22 · @ndcodes</i>\n🔗 <a href=\"https://dev.to/ndcodes/day-99-one-link-short-and-a-header-i-did-not-send-3m4k\">Read Source</a>\n\n<b>10. [System Design] What Becoming a Developer Taught Me</b>\nOverview This isn&#x27;t a tutorial. There&#x27;s no code to copy and nothing to install. What. Currently trending on DEV.to with 28 developer upvotes and 2 technical comments.\n<i>DEV.to · ▲ 28 · @dvalin99</i>\n🔗 <a href=\"https://dev.to/startupcafe/what-becoming-a-developer-taught-me-46m7\">Read Source</a>"
+    ]
+  },
+  {
     "generated_at": "2026-12-04T20:27:31.239896+00:00",
     "output_language": "English",
     "model_used": "llama-3.3-70b-versatile",
