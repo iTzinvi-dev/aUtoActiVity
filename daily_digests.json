@@ -1,5 +1,166 @@
 [
   {
+    "generated_at": "2026-12-05T20:00:30.359994+00:00",
+    "output_language": "English",
+    "model_used": "llama-3.3-70b-versatile",
+    "editorial_headline": "Curated 6-hour pulse of 10 high-signal engineering stories across Hacker News and DEV.to.",
+    "items": [
+      {
+        "uid": "hn_50770970",
+        "source": "Hacker News",
+        "title": "Google Play Integrity locks out alternative operating systems",
+        "category_tag": "[System Design]",
+        "takeaway": "Hacker News discussion (681 points, 313 comments). Currently trending on Hacker News with 681 developer upvotes and 313 technical comments.",
+        "url": "https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems",
+        "discussion_url": "https://news.ycombinator.com/item?id=50770970",
+        "author": "DeepLogin",
+        "score": 681,
+        "comments_count": 313,
+        "published_at": "2026-12-05T06:44:19+00:00"
+      },
+      {
+        "uid": "hn_50775641",
+        "source": "Hacker News",
+        "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+        "category_tag": "[System Design]",
+        "takeaway": "<a href=\"https:&#x2F;&#x2F;openai.com&#x2F;index&#x2F;joint-statement-recent-advances-cryptography&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;openai.com&#x2F;index&#x2F;joint-statement-recent-advances-cry...</a>. Currently trending on Hacker News with 432 developer upvotes and 372 technical comments.",
+        "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+        "discussion_url": "https://news.ycombinator.com/item?id=50775641",
+        "author": "aghuang",
+        "score": 432,
+        "comments_count": 372,
+        "published_at": "2026-12-05T17:22:31+00:00"
+      },
+      {
+        "uid": "hn_50772977",
+        "source": "Hacker News",
+        "title": "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
+        "category_tag": "[Web Dev]",
+        "takeaway": "<a href=\"https:&#x2F;&#x2F;www.undeadly.org&#x2F;cgi?action=article;sid=20261205121940\" rel=\"nofollow\">https:&#x2F;&#x2F;www.undeadly.org&#x2F;cgi?action=article;sid=202612051219...</a><p><a href=\"https:&#x2F;&#x2F;web.archive.org&#x2F;web&#x2F;20261205154533&#x2F;https:&#x2F;&#x2F;www.undeadly.org&. Currently trending on Hacker News with 430 developer upvotes and 215 technical comments.",
+        "url": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8",
+        "discussion_url": "https://news.ycombinator.com/item?id=50772977",
+        "author": "throw0101d",
+        "score": 430,
+        "comments_count": 215,
+        "published_at": "2026-12-05T12:51:07+00:00"
+      },
+      {
+        "uid": "hn_50774578",
+        "source": "Hacker News",
+        "title": "Mistral Vibe: The coding agent for chonky codebases",
+        "category_tag": "[AI/ML]",
+        "takeaway": "Hacker News discussion (183 points, 63 comments). Currently trending on Hacker News with 183 developer upvotes and 63 technical comments.",
+        "url": "https://mistral.ai/products/vibe/",
+        "discussion_url": "https://news.ycombinator.com/item?id=50774578",
+        "author": "doener",
+        "score": 183,
+        "comments_count": 63,
+        "published_at": "2026-12-05T15:38:36+00:00"
+      },
+      {
+        "uid": "hn_50773224",
+        "source": "Hacker News",
+        "title": "Why not rewrite ESLint in Rust?",
+        "category_tag": "[Systems]",
+        "takeaway": "Hacker News discussion (167 points, 168 comments). Currently trending on Hacker News with 167 developer upvotes and 168 technical comments.",
+        "url": "https://github.com/eslint/eslint/discussions/21626",
+        "discussion_url": "https://news.ycombinator.com/item?id=50773224",
+        "author": "ksec",
+        "score": 167,
+        "comments_count": 168,
+        "published_at": "2026-12-05T13:19:55+00:00"
+      },
+      {
+        "uid": "devto_5189484",
+        "source": "DEV.to",
+        "title": "I Built a Programming Language with Inline Assembly in 5 Hours (On a $150 Phone). Here’s How H-Code Works.",
+        "category_tag": "[System Design]",
+        "takeaway": "I just spent the last 5 hours building a programming language. I didn't use a laptop. I didn't use. Currently trending on DEV.to with 33 developer upvotes and 5 technical comments.",
+        "url": "https://dev.to/hynaweb/i-built-a-programming-language-with-inline-assembly-in-5-hours-on-a-150-phone-heres-how-h-code-54i8",
+        "discussion_url": "https://dev.to/hynaweb/i-built-a-programming-language-with-inline-assembly-in-5-hours-on-a-150-phone-heres-how-h-code-54i8",
+        "author": "koda2026",
+        "score": 33,
+        "comments_count": 5,
+        "published_at": "2026-12-05T09:04:17Z"
+      },
+      {
+        "uid": "devto_5190773",
+        "source": "DEV.to",
+        "title": "I Wanted to Build Something Using AI... So I Made a Ninja Game That Learns From You",
+        "category_tag": "[AI/ML]",
+        "takeaway": "Yo Developers!! So, a few days ago, I was thinking about building something using AI. I didn't want. Currently trending on DEV.to with 50 developer upvotes and 23 technical comments.",
+        "url": "https://dev.to/necoz/i-wanted-to-build-something-using-ai-so-i-made-a-ninja-game-that-learns-from-you-2dpn",
+        "discussion_url": "https://dev.to/necoz/i-wanted-to-build-something-using-ai-so-i-made-a-ninja-game-that-learns-from-you-2dpn",
+        "author": "puneetkumar2010",
+        "score": 50,
+        "comments_count": 23,
+        "published_at": "2026-12-05T12:22:36Z"
+      },
+      {
+        "uid": "devto_5191256",
+        "source": "DEV.to",
+        "title": "Monuments of India, Part 5: 24 Courts and Colleges, an Anatomy View and Camera Angles for Every Monument",
+        "category_tag": "[Web Dev]",
+        "takeaway": "Part 4 was about breadth: the project went from 101 monuments to 201, and the map reached every. Currently trending on DEV.to with 13 developer upvotes and 0 technical comments.",
+        "url": "https://dev.to/amananandrai/monuments-of-india-part-5-24-courts-and-colleges-an-anatomy-view-and-camera-angles-for-every-i9c",
+        "discussion_url": "https://dev.to/amananandrai/monuments-of-india-part-5-24-courts-and-colleges-an-anatomy-view-and-camera-angles-for-every-i9c",
+        "author": "amananandrai",
+        "score": 13,
+        "comments_count": 0,
+        "published_at": "2026-12-05T14:03:19Z"
+      },
+      {
+        "uid": "devto_5096677",
+        "source": "DEV.to",
+        "title": "Keep Concurrent AI Requests Separate in NestJS with AsyncLocalStorage",
+        "category_tag": "[AI/ML]",
+        "takeaway": "Two users start agent work at the same time. One closes the connection. The other request continues. Currently trending on DEV.to with 8 developer upvotes and 4 technical comments.",
+        "url": "https://dev.to/gde/keep-concurrent-ai-requests-separate-in-nestjs-with-asynclocalstorage-39lj",
+        "discussion_url": "https://dev.to/gde/keep-concurrent-ai-requests-separate-in-nestjs-with-asynclocalstorage-39lj",
+        "author": "raju_dandigam",
+        "score": 8,
+        "comments_count": 4,
+        "published_at": "2026-12-05T14:54:00Z"
+      },
+      {
+        "uid": "devto_5187337",
+        "source": "DEV.to",
+        "title": "AI and post-quantum cryptography: don't panic, but take inventory",
+        "category_tag": "[AI/ML]",
+        "takeaway": "Introduction Early December 2026, an announcement was enough to raise an eyebrow: an AI. Currently trending on DEV.to with 17 developer upvotes and 6 technical comments.",
+        "url": "https://dev.to/thomasbnt/ai-and-post-quantum-cryptography-dont-panic-but-take-inventory-2k8h",
+        "discussion_url": "https://dev.to/thomasbnt/ai-and-post-quantum-cryptography-dont-panic-but-take-inventory-2k8h",
+        "author": "thomasbnt",
+        "score": 17,
+        "comments_count": 6,
+        "published_at": "2026-12-05T01:54:09Z"
+      }
+    ],
+    "telegram_delivery": {
+      "delivered": true,
+      "chunks_sent": 6,
+      "message_ids": [
+        400,
+        401,
+        402,
+        403,
+        404,
+        405
+      ],
+      "reason": null,
+      "recipients_count": 3,
+      "delivered_chat_ids": [
+        "7175508208",
+        "6921365227",
+        "7047992911"
+      ]
+    },
+    "formatted_messages": [
+      "🌐 <b>Global Developer Pulse &amp; Tech Digest</b>\n<i>Language: English · 6h Automated Pulse</i>\n\n💡 Curated 6-hour pulse of 10 high-signal engineering stories across Hacker News and DEV.to.\n────────────────────────\n\n<b>1. [System Design] Google Play Integrity locks out alternative operating systems</b>\nHacker News discussion (681 points, 313 comments). Currently trending on Hacker News with 681 developer upvotes and 313 technical comments.\n<i>Hacker News · ▲ 681 · @DeepLogin</i>\n🔗 <a href=\"https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50770970\">HN Discussion (313)</a>\n\n<b>2. [System Design] Joint statement from Anthropic and OpenAI on recent advances in cryptography</b>\n&lt;a href=&quot;https:&amp;#x2F;&amp;#x2F;openai.com&amp;#x2F;index&amp;#x2F;joint-statement-recent-advances-cryptography&amp;#x2F;&quot; rel=&quot;nofollow&quot;&gt;https:&amp;#x2F;&amp;#x2F;openai.com&amp;#x2F;index&amp;#x2F;joint-statement-recent-advances-cry...&lt;/a&gt;. Currently trending on Hacker News with 432 developer upvotes and 372 technical comments.\n<i>Hacker News · ▲ 432 · @aghuang</i>\n🔗 <a href=\"https://www.anthropic.com/news/joint-statement-cryptography\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50775641\">HN Discussion (372)</a>\n\n<b>3. [Web Dev] OpenSSH: &quot;switch default key type generated to ECDSA NISTP384&quot;</b>\n&lt;a href=&quot;https:&amp;#x2F;&amp;#x2F;www.undeadly.org&amp;#x2F;cgi?action=article;sid=20261205121940&quot; rel=&quot;nofollow&quot;&gt;https:&amp;#x2F;&amp;#x2F;www.undeadly.org&amp;#x2F;cgi?action=article;sid=202612051219...&lt;/a&gt;&lt;p&gt;&lt;a href=&quot;https:&amp;#x2F;&amp;#x2F;web.archive.org&amp;#x2F;web&amp;#x2F;20261205154533&amp;#x2F;https:&amp;#x2F;&amp;#x2F;www.undeadly.org&amp;. Currently trending on Hacker News with 430 developer upvotes and 215 technical comments.\n<i>Hacker News · ▲ 430 · @throw0101d</i>\n🔗 <a href=\"https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50772977\">HN Discussion (215)</a>\n\n<b>4. [AI/ML] Mistral Vibe: The coding agent for chonky codebases</b>\nHacker News discussion (183 points, 63 comments). Currently trending on Hacker News with 183 developer upvotes and 63 technical comments.\n<i>Hacker News · ▲ 183 · @doener</i>\n🔗 <a href=\"https://mistral.ai/products/vibe/\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50774578\">HN Discussion (63)</a>\n\n<b>5. [Systems] Why not rewrite ESLint in Rust?</b>\nHacker News discussion (167 points, 168 comments). Currently trending on Hacker News with 167 developer upvotes and 168 technical comments.\n<i>Hacker News · ▲ 167 · @ksec</i>\n🔗 <a href=\"https://github.com/eslint/eslint/discussions/21626\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50773224\">HN Discussion (168)</a>\n\n<b>6. [System Design] I Built a Programming Language with Inline Assembly in 5 Hours (On a $150 Phone). Here’s How H-Code Works.</b>\nI just spent the last 5 hours building a programming language. I didn&#x27;t use a laptop. I didn&#x27;t use. Currently trending on DEV.to with 33 developer upvotes and 5 technical comments.\n<i>DEV.to · ▲ 33 · @koda2026</i>\n🔗 <a href=\"https://dev.to/hynaweb/i-built-a-programming-language-with-inline-assembly-in-5-hours-on-a-150-phone-heres-how-h-code-54i8\">Read Source</a>\n\n<b>7. [AI/ML] I Wanted to Build Something Using AI... So I Made a Ninja Game That Learns From You</b>\nYo Developers!! So, a few days ago, I was thinking about building something using AI. I didn&#x27;t want. Currently trending on DEV.to with 50 developer upvotes and 23 technical comments.\n<i>DEV.to · ▲ 50 · @puneetkumar2010</i>\n🔗 <a href=\"https://dev.to/necoz/i-wanted-to-build-something-using-ai-so-i-made-a-ninja-game-that-learns-from-you-2dpn\">Read Source</a>",
+      "🌐 <b>Global Developer Pulse (Part 2)</b>\n────────────────────────\n\n<b>8. [Web Dev] Monuments of India, Part 5: 24 Courts and Colleges, an Anatomy View and Camera Angles for Every Monument</b>\nPart 4 was about breadth: the project went from 101 monuments to 201, and the map reached every. Currently trending on DEV.to with 13 developer upvotes and 0 technical comments.\n<i>DEV.to · ▲ 13 · @amananandrai</i>\n🔗 <a href=\"https://dev.to/amananandrai/monuments-of-india-part-5-24-courts-and-colleges-an-anatomy-view-and-camera-angles-for-every-i9c\">Read Source</a>\n\n<b>9. [AI/ML] Keep Concurrent AI Requests Separate in NestJS with AsyncLocalStorage</b>\nTwo users start agent work at the same time. One closes the connection. The other request continues. Currently trending on DEV.to with 8 developer upvotes and 4 technical comments.\n<i>DEV.to · ▲ 8 · @raju_dandigam</i>\n🔗 <a href=\"https://dev.to/gde/keep-concurrent-ai-requests-separate-in-nestjs-with-asynclocalstorage-39lj\">Read Source</a>\n\n<b>10. [AI/ML] AI and post-quantum cryptography: don&#x27;t panic, but take inventory</b>\nIntroduction Early December 2026, an announcement was enough to raise an eyebrow: an AI. Currently trending on DEV.to with 17 developer upvotes and 6 technical comments.\n<i>DEV.to · ▲ 17 · @thomasbnt</i>\n🔗 <a href=\"https://dev.to/thomasbnt/ai-and-post-quantum-cryptography-dont-panic-but-take-inventory-2k8h\">Read Source</a>"
+    ]
+  },
+  {
     "generated_at": "2026-12-05T06:36:45.711443+00:00",
     "output_language": "English",
     "model_used": "llama-3.3-70b-versatile",
