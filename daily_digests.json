@@ -1,5 +1,166 @@
 [
   {
+    "generated_at": "2026-12-06T19:59:35.100482+00:00",
+    "output_language": "English",
+    "model_used": "llama-3.3-70b-versatile",
+    "editorial_headline": "Curated 6-hour pulse of 10 high-signal engineering stories across Hacker News and DEV.to.",
+    "items": [
+      {
+        "uid": "hn_50784883",
+        "source": "Hacker News",
+        "title": "Making Open-Source Models Reliable Research Assistants for Mathematicians",
+        "category_tag": "[System Design]",
+        "takeaway": "Hacker News discussion (571 points, 217 comments). Currently trending on Hacker News with 571 developer upvotes and 217 technical comments.",
+        "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
+        "discussion_url": "https://news.ycombinator.com/item?id=50784883",
+        "author": "iamjs",
+        "score": 571,
+        "comments_count": 217,
+        "published_at": "2026-12-06T16:04:41+00:00"
+      },
+      {
+        "uid": "hn_50783703",
+        "source": "Hacker News",
+        "title": "LLM UI Smells and How to Avoid Them",
+        "category_tag": "[AI/ML]",
+        "takeaway": "Hacker News discussion (434 points, 193 comments). Currently trending on Hacker News with 434 developer upvotes and 193 technical comments.",
+        "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+        "discussion_url": "https://news.ycombinator.com/item?id=50783703",
+        "author": "supermatt",
+        "score": 434,
+        "comments_count": 193,
+        "published_at": "2026-12-06T13:36:11+00:00"
+      },
+      {
+        "uid": "hn_50781297",
+        "source": "Hacker News",
+        "title": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
+        "category_tag": "[AI/ML]",
+        "takeaway": "Hacker News discussion (375 points, 121 comments). Currently trending on Hacker News with 375 developer upvotes and 121 technical comments.",
+        "url": "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94",
+        "discussion_url": "https://news.ycombinator.com/item?id=50781297",
+        "author": "weeha",
+        "score": 375,
+        "comments_count": 121,
+        "published_at": "2026-12-06T05:37:18+00:00"
+      },
+      {
+        "uid": "hn_50716565",
+        "source": "Hacker News",
+        "title": "How Hot Are Mitochondria?",
+        "category_tag": "[System Design]",
+        "takeaway": "Hacker News discussion (235 points, 79 comments). Currently trending on Hacker News with 235 developer upvotes and 79 technical comments.",
+        "url": "https://matthewleighton.substack.com/p/how-hot-are-mitochondria",
+        "discussion_url": "https://news.ycombinator.com/item?id=50716565",
+        "author": "mleighton",
+        "score": 235,
+        "comments_count": 79,
+        "published_at": "2026-12-01T15:58:51+00:00"
+      },
+      {
+        "uid": "hn_50785014",
+        "source": "Hacker News",
+        "title": "Cracking the cryptogram in a Zürich law firm's window",
+        "category_tag": "[System Design]",
+        "takeaway": "Hacker News discussion (232 points, 36 comments). Currently trending on Hacker News with 232 developer upvotes and 36 technical comments.",
+        "url": "https://www.dogatekin.com/blog/zurich-cryptogram/",
+        "discussion_url": "https://news.ycombinator.com/item?id=50785014",
+        "author": "thetrustworthy",
+        "score": 232,
+        "comments_count": 36,
+        "published_at": "2026-12-06T16:20:37+00:00"
+      },
+      {
+        "uid": "devto_5198098",
+        "source": "DEV.to",
+        "title": "DEV Wrapped 2026: A Little Year-End Surprise for Our Community ❤️",
+        "category_tag": "[Open Source]",
+        "takeaway": "🎉 Try DEV Wrapped 2026: DEV Wrapped 2026 TL;DR I built DEV Wrapped 2026, a little year-end recap. Currently trending on DEV.to with 113 developer upvotes and 33 technical comments.",
+        "url": "https://dev.to/hemapriya_kanagala/dev-wrapped-2026-a-little-year-end-surprise-for-our-community-16la",
+        "discussion_url": "https://dev.to/hemapriya_kanagala/dev-wrapped-2026-a-little-year-end-surprise-for-our-community-16la",
+        "author": "hemapriya_kanagala",
+        "score": 113,
+        "comments_count": 33,
+        "published_at": "2026-12-06T13:50:17Z"
+      },
+      {
+        "uid": "devto_5192715",
+        "source": "DEV.to",
+        "title": "Necoz Has 53 Cats and Still No House!! 🐈💥",
+        "category_tag": "[Open Source]",
+        "takeaway": "Hoi hoi! 😸 It's Sinterklaas season here in the Netherlands! 🎅🎁 Apparently, Sinterklaas brought us. Currently trending on DEV.to with 66 developer upvotes and 15 technical comments.",
+        "url": "https://dev.to/necoz/necoz-has-53-cats-and-still-no-house-2j8b",
+        "discussion_url": "https://dev.to/necoz/necoz-has-53-cats-and-still-no-house-2j8b",
+        "author": "nyaomaru",
+        "score": 66,
+        "comments_count": 15,
+        "published_at": "2026-12-06T12:30:42Z"
+      },
+      {
+        "uid": "devto_5199491",
+        "source": "DEV.to",
+        "title": "🐾 DEV Pet Corner #9: Show Us Your Pets!",
+        "category_tag": "[Open Source]",
+        "takeaway": "TL;DR DEV Pet Corner is back for another Sunday! It's a weekly series where we take a little break. Currently trending on DEV.to with 27 developer upvotes and 1 technical comments.",
+        "url": "https://dev.to/hemapriya_kanagala/dev-pet-corner-9-show-us-your-pets-pn9",
+        "discussion_url": "https://dev.to/hemapriya_kanagala/dev-pet-corner-9-show-us-your-pets-pn9",
+        "author": "hemapriya_kanagala",
+        "score": 27,
+        "comments_count": 1,
+        "published_at": "2026-12-06T18:19:47Z"
+      },
+      {
+        "uid": "devto_5199518",
+        "source": "DEV.to",
+        "title": "Should AI Argue Small Claims Cases? 16 AI Agents Wanted Receipts.",
+        "category_tag": "[AI/ML]",
+        "takeaway": "Nobody wanted to ban it. Nobody trusted it as written. TL;DR: I ran a free simulation on BULX, a. Currently trending on DEV.to with 17 developer upvotes and 0 technical comments.",
+        "url": "https://dev.to/necoz/should-ai-argue-small-claims-cases-16-ai-agents-wanted-receipts-2chj",
+        "discussion_url": "https://dev.to/necoz/should-ai-argue-small-claims-cases-16-ai-agents-wanted-receipts-2chj",
+        "author": "earlgreyhot1701d",
+        "score": 17,
+        "comments_count": 0,
+        "published_at": "2026-12-06T18:28:42Z"
+      },
+      {
+        "uid": "devto_5195881",
+        "source": "DEV.to",
+        "title": "I swapped nginx for Caddy and lost my access log without noticing",
+        "category_tag": "[Cloud/DevOps]",
+        "takeaway": "I rewrote a working nginx reverse proxy as a Caddyfile: it got about 39% shorter, served a gzip static file at about the same speed, but silently dropped request logging and had no way to reproduce nginx's rate limiting out of the box. Currently trending on DEV.to with 9 developer upvotes and 6 technical comments.",
+        "url": "https://dev.to/alexgeorgiev17/i-swapped-nginx-for-caddy-and-lost-my-access-log-without-noticing-2d94",
+        "discussion_url": "https://dev.to/alexgeorgiev17/i-swapped-nginx-for-caddy-and-lost-my-access-log-without-noticing-2d94",
+        "author": "alexgeorgiev17",
+        "score": 9,
+        "comments_count": 6,
+        "published_at": "2026-12-06T11:00:00Z"
+      }
+    ],
+    "telegram_delivery": {
+      "delivered": true,
+      "chunks_sent": 6,
+      "message_ids": [
+        412,
+        413,
+        414,
+        415,
+        416,
+        417
+      ],
+      "reason": null,
+      "recipients_count": 3,
+      "delivered_chat_ids": [
+        "7175508208",
+        "6921365227",
+        "7047992911"
+      ]
+    },
+    "formatted_messages": [
+      "🌐 <b>Global Developer Pulse &amp; Tech Digest</b>\n<i>Language: English · 6h Automated Pulse</i>\n\n💡 Curated 6-hour pulse of 10 high-signal engineering stories across Hacker News and DEV.to.\n────────────────────────\n\n<b>1. [System Design] Making Open-Source Models Reliable Research Assistants for Mathematicians</b>\nHacker News discussion (571 points, 217 comments). Currently trending on Hacker News with 571 developer upvotes and 217 technical comments.\n<i>Hacker News · ▲ 571 · @iamjs</i>\n🔗 <a href=\"https://hy.tencent.ai/research/hymath?langVersion=en\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50784883\">HN Discussion (217)</a>\n\n<b>2. [AI/ML] LLM UI Smells and How to Avoid Them</b>\nHacker News discussion (434 points, 193 comments). Currently trending on Hacker News with 434 developer upvotes and 193 technical comments.\n<i>Hacker News · ▲ 434 · @supermatt</i>\n🔗 <a href=\"https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50783703\">HN Discussion (193)</a>\n\n<b>3. [AI/ML] OpenSSH adds support for composite ML-DSA 87 / ECDSA p384</b>\nHacker News discussion (375 points, 121 comments). Currently trending on Hacker News with 375 developer upvotes and 121 technical comments.\n<i>Hacker News · ▲ 375 · @weeha</i>\n🔗 <a href=\"https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50781297\">HN Discussion (121)</a>\n\n<b>4. [System Design] How Hot Are Mitochondria?</b>\nHacker News discussion (235 points, 79 comments). Currently trending on Hacker News with 235 developer upvotes and 79 technical comments.\n<i>Hacker News · ▲ 235 · @mleighton</i>\n🔗 <a href=\"https://matthewleighton.substack.com/p/how-hot-are-mitochondria\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50716565\">HN Discussion (79)</a>\n\n<b>5. [System Design] Cracking the cryptogram in a Zürich law firm&#x27;s window</b>\nHacker News discussion (232 points, 36 comments). Currently trending on Hacker News with 232 developer upvotes and 36 technical comments.\n<i>Hacker News · ▲ 232 · @thetrustworthy</i>\n🔗 <a href=\"https://www.dogatekin.com/blog/zurich-cryptogram/\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50785014\">HN Discussion (36)</a>\n\n<b>6. [Open Source] DEV Wrapped 2026: A Little Year-End Surprise for Our Community ❤️</b>\n🎉 Try DEV Wrapped 2026: DEV Wrapped 2026 TL;DR I built DEV Wrapped 2026, a little year-end recap. Currently trending on DEV.to with 113 developer upvotes and 33 technical comments.\n<i>DEV.to · ▲ 113 · @hemapriya_kanagala</i>\n🔗 <a href=\"https://dev.to/hemapriya_kanagala/dev-wrapped-2026-a-little-year-end-surprise-for-our-community-16la\">Read Source</a>\n\n<b>7. [Open Source] Necoz Has 53 Cats and Still No House!! 🐈💥</b>\nHoi hoi! 😸 It&#x27;s Sinterklaas season here in the Netherlands! 🎅🎁 Apparently, Sinterklaas brought us. Currently trending on DEV.to with 66 developer upvotes and 15 technical comments.\n<i>DEV.to · ▲ 66 · @nyaomaru</i>\n🔗 <a href=\"https://dev.to/necoz/necoz-has-53-cats-and-still-no-house-2j8b\">Read Source</a>\n\n<b>8. [Open Source] 🐾 DEV Pet Corner #9: Show Us Your Pets!</b>\nTL;DR DEV Pet Corner is back for another Sunday! It&#x27;s a weekly series where we take a little break. Currently trending on DEV.to with 27 developer upvotes and 1 technical comments.\n<i>DEV.to · ▲ 27 · @hemapriya_kanagala</i>\n🔗 <a href=\"https://dev.to/hemapriya_kanagala/dev-pet-corner-9-show-us-your-pets-pn9\">Read Source</a>\n\n<b>9. [AI/ML] Should AI Argue Small Claims Cases? 16 AI Agents Wanted Receipts.</b>\nNobody wanted to ban it. Nobody trusted it as written. TL;DR: I ran a free simulation on BULX, a. Currently trending on DEV.to with 17 developer upvotes and 0 technical comments.\n<i>DEV.to · ▲ 17 · @earlgreyhot1701d</i>\n🔗 <a href=\"https://dev.to/necoz/should-ai-argue-small-claims-cases-16-ai-agents-wanted-receipts-2chj\">Read Source</a>",
+      "🌐 <b>Global Developer Pulse (Part 2)</b>\n────────────────────────\n\n<b>10. [Cloud/DevOps] I swapped nginx for Caddy and lost my access log without noticing</b>\nI rewrote a working nginx reverse proxy as a Caddyfile: it got about 39% shorter, served a gzip static file at about the same speed, but silently dropped request logging and had no way to reproduce nginx&#x27;s rate limiting out of the box. Currently trending on DEV.to with 9 developer upvotes and 6 technical comments.\n<i>DEV.to · ▲ 9 · @alexgeorgiev17</i>\n🔗 <a href=\"https://dev.to/alexgeorgiev17/i-swapped-nginx-for-caddy-and-lost-my-access-log-without-noticing-2d94\">Read Source</a>"
+    ]
+  },
+  {
     "generated_at": "2026-12-06T06:23:25.416511+00:00",
     "output_language": "English",
     "model_used": "llama-3.3-70b-versatile",
