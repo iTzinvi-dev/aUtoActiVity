@@ -1,5 +1,166 @@
 [
   {
+    "generated_at": "2026-12-06T06:23:25.416511+00:00",
+    "output_language": "English",
+    "model_used": "llama-3.3-70b-versatile",
+    "editorial_headline": "Curated 6-hour pulse of 10 high-signal engineering stories across Hacker News and DEV.to.",
+    "items": [
+      {
+        "uid": "hn_50778049",
+        "source": "Hacker News",
+        "title": "OpenBridge, a modern standard for industrial UIs",
+        "category_tag": "[System Design]",
+        "takeaway": "Hacker News discussion (258 points, 48 comments). Currently trending on Hacker News with 258 developer upvotes and 48 technical comments.",
+        "url": "https://www.openbridge.no",
+        "discussion_url": "https://news.ycombinator.com/item?id=50778049",
+        "author": "starkparker",
+        "score": 258,
+        "comments_count": 48,
+        "published_at": "2026-12-05T21:31:51+00:00"
+      },
+      {
+        "uid": "hn_50779419",
+        "source": "Hacker News",
+        "title": "The bitter lesson for agent memory",
+        "category_tag": "[AI/ML]",
+        "takeaway": "Hacker News discussion (229 points, 76 comments). Currently trending on Hacker News with 229 developer upvotes and 76 technical comments.",
+        "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+        "discussion_url": "https://news.ycombinator.com/item?id=50779419",
+        "author": "tosh",
+        "score": 229,
+        "comments_count": 76,
+        "published_at": "2026-12-06T00:06:28+00:00"
+      },
+      {
+        "uid": "hn_50778976",
+        "source": "Hacker News",
+        "title": "I gave Claude a $100 drone and some instructions",
+        "category_tag": "[System Design]",
+        "takeaway": "Hacker News discussion (132 points, 38 comments). Currently trending on Hacker News with 132 developer upvotes and 38 technical comments.",
+        "url": "https://oleksgorpynich.com/blog/claude-drone",
+        "discussion_url": "https://news.ycombinator.com/item?id=50778976",
+        "author": "oleksg",
+        "score": 132,
+        "comments_count": 38,
+        "published_at": "2026-12-05T23:13:03+00:00"
+      },
+      {
+        "uid": "hn_50780836",
+        "source": "Hacker News",
+        "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
+        "category_tag": "[System Design]",
+        "takeaway": "Hacker News discussion (115 points, 25 comments). Currently trending on Hacker News with 115 developer upvotes and 25 technical comments.",
+        "url": "https://microsoft.ai/news/mai-transcribe-2-5/",
+        "discussion_url": "https://news.ycombinator.com/item?id=50780836",
+        "author": "gmays",
+        "score": 115,
+        "comments_count": 25,
+        "published_at": "2026-12-06T04:03:56+00:00"
+      },
+      {
+        "uid": "hn_50779630",
+        "source": "Hacker News",
+        "title": "Linux 7.3 on a stock 4 MB Macintosh Plus",
+        "category_tag": "[Systems]",
+        "takeaway": "Hacker News discussion (101 points, 30 comments). Currently trending on Hacker News with 101 developer upvotes and 30 technical comments.",
+        "url": "https://github.com/ActionRetro/nugget-linux",
+        "discussion_url": "https://news.ycombinator.com/item?id=50779630",
+        "author": "hochmartinez",
+        "score": 101,
+        "comments_count": 30,
+        "published_at": "2026-12-06T00:37:45+00:00"
+      },
+      {
+        "uid": "devto_5192639",
+        "source": "DEV.to",
+        "title": "Why Your AGENTS.md Rots: The 9.87% Reflex Ceiling, the D < N * C Law, and Keeping Agent Guardrails Fresh After Compaction",
+        "category_tag": "[AI/ML]",
+        "takeaway": "Answering the toughest engineering questions from Part 5: why prose rules still lose 9.87% of the time, the D < N * C crossover law for deterministic locks, garbage-collecting stale scars with Turn-2 probes, and surviving context compaction and anchoring. Currently trending on DEV.to with 15 developer upvotes and 20 technical comments.",
+        "url": "https://dev.to/gde/why-your-agentsmd-rots-the-987-reflex-ceiling-the-d-n-c-law-and-keeping-agent-guardrails-3dj4",
+        "discussion_url": "https://dev.to/gde/why-your-agentsmd-rots-the-987-reflex-ceiling-the-d-n-c-law-and-keeping-agent-guardrails-3dj4",
+        "author": "randalschwartz",
+        "score": 15,
+        "comments_count": 20,
+        "published_at": "2026-12-05T18:13:52Z"
+      },
+      {
+        "uid": "devto_5195669",
+        "source": "DEV.to",
+        "title": "The Flower Hair-Clip Hotfix: A 6:30 AM Bus Ride Lesson in Problem Solving",
+        "category_tag": "[System Design]",
+        "takeaway": "Semester 7 just wrapped up, and it got me thinking back to some commute lore from Phase 1—about three. Currently trending on DEV.to with 24 developer upvotes and 10 technical comments.",
+        "url": "https://dev.to/thethirdcup/the-flower-hair-clip-hotfix-a-630-am-bus-ride-lesson-in-problem-solving-41lg",
+        "discussion_url": "https://dev.to/thethirdcup/the-flower-hair-clip-hotfix-a-630-am-bus-ride-lesson-in-problem-solving-41lg",
+        "author": "dj29",
+        "score": 24,
+        "comments_count": 10,
+        "published_at": "2026-12-06T04:53:46Z"
+      },
+      {
+        "uid": "devto_5190566",
+        "source": "DEV.to",
+        "title": "The AI Was Right, but the UI Made It Look Wrong",
+        "category_tag": "[AI/ML]",
+        "takeaway": "What building a real-time Angular dashboard taught me about snapshots, asynchronous responses, and. Currently trending on DEV.to with 6 developer upvotes and 2 technical comments.",
+        "url": "https://dev.to/soumayaerradi/the-ai-was-right-but-the-ui-made-it-look-wrong-4901",
+        "discussion_url": "https://dev.to/soumayaerradi/the-ai-was-right-but-the-ui-made-it-look-wrong-4901",
+        "author": "soumayaerradi",
+        "score": 6,
+        "comments_count": 2,
+        "published_at": "2026-12-05T12:05:44Z"
+      },
+      {
+        "uid": "devto_5191401",
+        "source": "DEV.to",
+        "title": "C# 15 Unpacked: Extension Indexers, or How to Teach Old Types New Tricks",
+        "category_tag": "[Open Source]",
+        "takeaway": "All the code in this series is available on GitHub. Clone it, run it, and try breaking it yourself. Currently trending on DEV.to with 16 developer upvotes and 0 technical comments.",
+        "url": "https://dev.to/georgekobaidze/c-15-unpacked-extension-indexers-or-how-to-teach-old-types-new-tricks-2epa",
+        "discussion_url": "https://dev.to/georgekobaidze/c-15-unpacked-extension-indexers-or-how-to-teach-old-types-new-tricks-2epa",
+        "author": "georgekobaidze",
+        "score": 16,
+        "comments_count": 0,
+        "published_at": "2026-12-05T17:33:07Z"
+      },
+      {
+        "uid": "devto_5164931",
+        "source": "DEV.to",
+        "title": "Day 100: An Alarm With No Subscriber and App Gateway Built in Seconds",
+        "category_tag": "[Cloud/DevOps]",
+        "takeaway": "Day 100 of DevOps, Day 50 of Azure. The last ones, and the two halves, say opposite things about the. Currently trending on DEV.to with 32 developer upvotes and 13 technical comments.",
+        "url": "https://dev.to/ndcodes/day-100-an-alarm-with-no-subscriber-and-app-gateway-built-in-seconds-4g6i",
+        "discussion_url": "https://dev.to/ndcodes/day-100-an-alarm-with-no-subscriber-and-app-gateway-built-in-seconds-4g6i",
+        "author": "ndcodes",
+        "score": 32,
+        "comments_count": 13,
+        "published_at": "2026-12-05T10:00:00Z"
+      }
+    ],
+    "telegram_delivery": {
+      "delivered": true,
+      "chunks_sent": 6,
+      "message_ids": [
+        406,
+        407,
+        408,
+        409,
+        410,
+        411
+      ],
+      "reason": null,
+      "recipients_count": 3,
+      "delivered_chat_ids": [
+        "7175508208",
+        "6921365227",
+        "7047992911"
+      ]
+    },
+    "formatted_messages": [
+      "🌐 <b>Global Developer Pulse &amp; Tech Digest</b>\n<i>Language: English · 6h Automated Pulse</i>\n\n💡 Curated 6-hour pulse of 10 high-signal engineering stories across Hacker News and DEV.to.\n────────────────────────\n\n<b>1. [System Design] OpenBridge, a modern standard for industrial UIs</b>\nHacker News discussion (258 points, 48 comments). Currently trending on Hacker News with 258 developer upvotes and 48 technical comments.\n<i>Hacker News · ▲ 258 · @starkparker</i>\n🔗 <a href=\"https://www.openbridge.no\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50778049\">HN Discussion (48)</a>\n\n<b>2. [AI/ML] The bitter lesson for agent memory</b>\nHacker News discussion (229 points, 76 comments). Currently trending on Hacker News with 229 developer upvotes and 76 technical comments.\n<i>Hacker News · ▲ 229 · @tosh</i>\n🔗 <a href=\"https://hatchery.build/blog/the-bitter-lesson-for-agent-memory\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50779419\">HN Discussion (76)</a>\n\n<b>3. [System Design] I gave Claude a $100 drone and some instructions</b>\nHacker News discussion (132 points, 38 comments). Currently trending on Hacker News with 132 developer upvotes and 38 technical comments.\n<i>Hacker News · ▲ 132 · @oleksg</i>\n🔗 <a href=\"https://oleksgorpynich.com/blog/claude-drone\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50778976\">HN Discussion (38)</a>\n\n<b>4. [System Design] MAI Transcribe 2.5: The new frontier of speech recognition</b>\nHacker News discussion (115 points, 25 comments). Currently trending on Hacker News with 115 developer upvotes and 25 technical comments.\n<i>Hacker News · ▲ 115 · @gmays</i>\n🔗 <a href=\"https://microsoft.ai/news/mai-transcribe-2-5/\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50780836\">HN Discussion (25)</a>\n\n<b>5. [Systems] Linux 7.3 on a stock 4 MB Macintosh Plus</b>\nHacker News discussion (101 points, 30 comments). Currently trending on Hacker News with 101 developer upvotes and 30 technical comments.\n<i>Hacker News · ▲ 101 · @hochmartinez</i>\n🔗 <a href=\"https://github.com/ActionRetro/nugget-linux\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50779630\">HN Discussion (30)</a>\n\n<b>6. [AI/ML] Why Your AGENTS.md Rots: The 9.87% Reflex Ceiling, the D &lt; N * C Law, and Keeping Agent Guardrails Fresh After Compaction</b>\nAnswering the toughest engineering questions from Part 5: why prose rules still lose 9.87% of the time, the D &lt; N * C crossover law for deterministic locks, garbage-collecting stale scars with Turn-2 probes, and surviving context compaction and anchoring. Currently trending on DEV.to with 15 developer upvotes and 20 technical comments.\n<i>DEV.to · ▲ 15 · @randalschwartz</i>\n🔗 <a href=\"https://dev.to/gde/why-your-agentsmd-rots-the-987-reflex-ceiling-the-d-n-c-law-and-keeping-agent-guardrails-3dj4\">Read Source</a>\n\n<b>7. [System Design] The Flower Hair-Clip Hotfix: A 6:30 AM Bus Ride Lesson in Problem Solving</b>\nSemester 7 just wrapped up, and it got me thinking back to some commute lore from Phase 1—about three. Currently trending on DEV.to with 24 developer upvotes and 10 technical comments.\n<i>DEV.to · ▲ 24 · @dj29</i>\n🔗 <a href=\"https://dev.to/thethirdcup/the-flower-hair-clip-hotfix-a-630-am-bus-ride-lesson-in-problem-solving-41lg\">Read Source</a>\n\n<b>8. [AI/ML] The AI Was Right, but the UI Made It Look Wrong</b>\nWhat building a real-time Angular dashboard taught me about snapshots, asynchronous responses, and. Currently trending on DEV.to with 6 developer upvotes and 2 technical comments.\n<i>DEV.to · ▲ 6 · @soumayaerradi</i>\n🔗 <a href=\"https://dev.to/soumayaerradi/the-ai-was-right-but-the-ui-made-it-look-wrong-4901\">Read Source</a>",
+      "🌐 <b>Global Developer Pulse (Part 2)</b>\n────────────────────────\n\n<b>9. [Open Source] C# 15 Unpacked: Extension Indexers, or How to Teach Old Types New Tricks</b>\nAll the code in this series is available on GitHub. Clone it, run it, and try breaking it yourself. Currently trending on DEV.to with 16 developer upvotes and 0 technical comments.\n<i>DEV.to · ▲ 16 · @georgekobaidze</i>\n🔗 <a href=\"https://dev.to/georgekobaidze/c-15-unpacked-extension-indexers-or-how-to-teach-old-types-new-tricks-2epa\">Read Source</a>\n\n<b>10. [Cloud/DevOps] Day 100: An Alarm With No Subscriber and App Gateway Built in Seconds</b>\nDay 100 of DevOps, Day 50 of Azure. The last ones, and the two halves, say opposite things about the. Currently trending on DEV.to with 32 developer upvotes and 13 technical comments.\n<i>DEV.to · ▲ 32 · @ndcodes</i>\n🔗 <a href=\"https://dev.to/ndcodes/day-100-an-alarm-with-no-subscriber-and-app-gateway-built-in-seconds-4g6i\">Read Source</a>"
+    ]
+  },
+  {
     "generated_at": "2026-12-05T20:00:30.359994+00:00",
     "output_language": "English",
     "model_used": "llama-3.3-70b-versatile",
