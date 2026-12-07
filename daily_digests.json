@@ -1,5 +1,166 @@
 [
   {
+    "generated_at": "2026-12-07T06:52:23.472216+00:00",
+    "output_language": "English",
+    "model_used": "llama-3.3-70b-versatile",
+    "editorial_headline": "Curated 6-hour pulse of 10 high-signal engineering stories across Hacker News and DEV.to.",
+    "items": [
+      {
+        "uid": "hn_50716851",
+        "source": "Hacker News",
+        "title": "I randomly started caring about coconut water",
+        "category_tag": "[Web Dev]",
+        "takeaway": "<a href=\"https:&#x2F;&#x2F;natewooding.com&#x2F;coconut-water-data.html\" rel=\"nofollow\">https:&#x2F;&#x2F;natewooding.com&#x2F;coconut-water-data.html</a>. Currently trending on Hacker News with 405 developer upvotes and 280 technical comments.",
+        "url": "https://natewooding.com/blog/how-i-randomly-started-caring-about-coconut-water.html",
+        "discussion_url": "https://news.ycombinator.com/item?id=50716851",
+        "author": "mcbobgorge",
+        "score": 405,
+        "comments_count": 280,
+        "published_at": "2026-12-01T16:14:11+00:00"
+      },
+      {
+        "uid": "hn_50790743",
+        "source": "Hacker News",
+        "title": "Pelican Ride – a 3D ASCII pelican on a bicycle, rendered in a single <pre>",
+        "category_tag": "[System Design]",
+        "takeaway": "Hacker News discussion (332 points, 70 comments). Currently trending on Hacker News with 332 developer upvotes and 70 technical comments.",
+        "url": "https://chetaslua.github.io/pelican-ride/",
+        "discussion_url": "https://news.ycombinator.com/item?id=50790743",
+        "author": "FiderHi",
+        "score": 332,
+        "comments_count": 70,
+        "published_at": "2026-12-07T03:41:28+00:00"
+      },
+      {
+        "uid": "hn_50790089",
+        "source": "Hacker News",
+        "title": "Anonymous Lean proof of resolution of singularities",
+        "category_tag": "[System Design]",
+        "takeaway": "Hacker News discussion (294 points, 139 comments). Currently trending on Hacker News with 294 developer upvotes and 139 technical comments.",
+        "url": "https://www.math.ias.edu/~bhatt/resolutions/index.html",
+        "discussion_url": "https://news.ycombinator.com/item?id=50790089",
+        "author": "fireflysentinel",
+        "score": 294,
+        "comments_count": 139,
+        "published_at": "2026-12-07T01:58:58+00:00"
+      },
+      {
+        "uid": "hn_50787397",
+        "source": "Hacker News",
+        "title": "NSA weighing restrictions on AI-powered cryptography work",
+        "category_tag": "[AI/ML]",
+        "takeaway": "Hacker News discussion (264 points, 258 comments). Currently trending on Hacker News with 264 developer upvotes and 258 technical comments.",
+        "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
+        "discussion_url": "https://news.ycombinator.com/item?id=50787397",
+        "author": "m-hodges",
+        "score": 264,
+        "comments_count": 258,
+        "published_at": "2026-12-06T20:29:13+00:00"
+      },
+      {
+        "uid": "hn_50788025",
+        "source": "Hacker News",
+        "title": "Open source firmware for MediaTek MT7601U USB WiFi cards",
+        "category_tag": "[Open Source]",
+        "takeaway": "Hacker News discussion (154 points, 45 comments). Currently trending on Hacker News with 154 developer upvotes and 45 technical comments.",
+        "url": "https://github.com/matu6968/open-mt7601u-fw",
+        "discussion_url": "https://news.ycombinator.com/item?id=50788025",
+        "author": "mateusz6768",
+        "score": 154,
+        "comments_count": 45,
+        "published_at": "2026-12-06T21:33:36+00:00"
+      },
+      {
+        "uid": "devto_5201380",
+        "source": "DEV.to",
+        "title": "From Self-Sustaining Agents to \"Binge Building\": Are We Entering Software’s Avatar Era?",
+        "category_tag": "[AI/ML]",
+        "takeaway": "Two of the sharpest minds in AI, one from Microsoft AI (MAI) and one from Google DeepMind, recently. Currently trending on DEV.to with 18 developer upvotes and 1 technical comments.",
+        "url": "https://dev.to/amananandrai/from-self-sustaining-agents-to-binge-building-are-we-entering-softwares-avatar-era-16ci",
+        "discussion_url": "https://dev.to/amananandrai/from-self-sustaining-agents-to-binge-building-are-we-entering-softwares-avatar-era-16ci",
+        "author": "amananandrai",
+        "score": 18,
+        "comments_count": 1,
+        "published_at": "2026-12-07T02:16:13Z"
+      },
+      {
+        "uid": "devto_5199079",
+        "source": "DEV.to",
+        "title": "browser() — A React API for Browser-Only UI 🎉",
+        "category_tag": "[Web Dev]",
+        "takeaway": "Hello Developers 👋, You add a tiny widget that reads from localStorage. It works in the browser. Currently trending on DEV.to with 18 developer upvotes and 3 technical comments.",
+        "url": "https://dev.to/taqui/browser-a-react-api-for-browser-only-ui-1gi3",
+        "discussion_url": "https://dev.to/taqui/browser-a-react-api-for-browser-only-ui-1gi3",
+        "author": "taqui",
+        "score": 18,
+        "comments_count": 3,
+        "published_at": "2026-12-06T16:49:05Z"
+      },
+      {
+        "uid": "devto_5197080",
+        "source": "DEV.to",
+        "title": "From Slides to Websites: I Gave My Speaker Notes a Promotion",
+        "category_tag": "[System Design]",
+        "takeaway": "We have all sat through this slide. It has nine bullet points in a small font, and the speaker reads. Currently trending on DEV.to with 20 developer upvotes and 8 technical comments.",
+        "url": "https://dev.to/kate_astrid/from-slides-to-websites-i-gave-my-speaker-notes-a-promotion-2d23",
+        "discussion_url": "https://dev.to/kate_astrid/from-slides-to-websites-i-gave-my-speaker-notes-a-promotion-2d23",
+        "author": "kate_astrid",
+        "score": 20,
+        "comments_count": 8,
+        "published_at": "2026-12-06T10:28:34Z"
+      },
+      {
+        "uid": "devto_5199679",
+        "source": "DEV.to",
+        "title": "Hashing an open file in Rust without /dev/fd",
+        "category_tag": "[Systems]",
+        "takeaway": "/dev/fd/&lt;n&gt; does at least three different things on Apple platforms, and I covered two of them. Currently trending on DEV.to with 1 developer upvotes and 1 technical comments.",
+        "url": "https://dev.to/puritanic/hashing-an-open-file-in-rust-without-devfd-2kjp",
+        "discussion_url": "https://dev.to/puritanic/hashing-an-open-file-in-rust-without-devfd-2kjp",
+        "author": "puritanic",
+        "score": 1,
+        "comments_count": 1,
+        "published_at": "2026-12-06T19:08:33Z"
+      },
+      {
+        "uid": "devto_5200301",
+        "source": "DEV.to",
+        "title": "Steer Your Coding Agents, Don't Babysit Them",
+        "category_tag": "[AI/ML]",
+        "takeaway": "In the evening, I label a few GitHub issues agent-ready across my personal projects. By morning, most. Currently trending on DEV.to with 0 developer upvotes and 2 technical comments.",
+        "url": "https://dev.to/helderberto/steer-your-coding-agents-dont-babysit-them-3l0m",
+        "discussion_url": "https://dev.to/helderberto/steer-your-coding-agents-dont-babysit-them-3l0m",
+        "author": "helderberto",
+        "score": 0,
+        "comments_count": 2,
+        "published_at": "2026-12-06T21:04:08Z"
+      }
+    ],
+    "telegram_delivery": {
+      "delivered": true,
+      "chunks_sent": 6,
+      "message_ids": [
+        418,
+        419,
+        420,
+        421,
+        422,
+        423
+      ],
+      "reason": null,
+      "recipients_count": 3,
+      "delivered_chat_ids": [
+        "7175508208",
+        "6921365227",
+        "7047992911"
+      ]
+    },
+    "formatted_messages": [
+      "🌐 <b>Global Developer Pulse &amp; Tech Digest</b>\n<i>Language: English · 6h Automated Pulse</i>\n\n💡 Curated 6-hour pulse of 10 high-signal engineering stories across Hacker News and DEV.to.\n────────────────────────\n\n<b>1. [Web Dev] I randomly started caring about coconut water</b>\n&lt;a href=&quot;https:&amp;#x2F;&amp;#x2F;natewooding.com&amp;#x2F;coconut-water-data.html&quot; rel=&quot;nofollow&quot;&gt;https:&amp;#x2F;&amp;#x2F;natewooding.com&amp;#x2F;coconut-water-data.html&lt;/a&gt;. Currently trending on Hacker News with 405 developer upvotes and 280 technical comments.\n<i>Hacker News · ▲ 405 · @mcbobgorge</i>\n🔗 <a href=\"https://natewooding.com/blog/how-i-randomly-started-caring-about-coconut-water.html\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50716851\">HN Discussion (280)</a>\n\n<b>2. [System Design] Pelican Ride – a 3D ASCII pelican on a bicycle, rendered in a single &lt;pre&gt;</b>\nHacker News discussion (332 points, 70 comments). Currently trending on Hacker News with 332 developer upvotes and 70 technical comments.\n<i>Hacker News · ▲ 332 · @FiderHi</i>\n🔗 <a href=\"https://chetaslua.github.io/pelican-ride/\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50790743\">HN Discussion (70)</a>\n\n<b>3. [System Design] Anonymous Lean proof of resolution of singularities</b>\nHacker News discussion (294 points, 139 comments). Currently trending on Hacker News with 294 developer upvotes and 139 technical comments.\n<i>Hacker News · ▲ 294 · @fireflysentinel</i>\n🔗 <a href=\"https://www.math.ias.edu/~bhatt/resolutions/index.html\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50790089\">HN Discussion (139)</a>\n\n<b>4. [AI/ML] NSA weighing restrictions on AI-powered cryptography work</b>\nHacker News discussion (264 points, 258 comments). Currently trending on Hacker News with 264 developer upvotes and 258 technical comments.\n<i>Hacker News · ▲ 264 · @m-hodges</i>\n🔗 <a href=\"https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50787397\">HN Discussion (258)</a>\n\n<b>5. [Open Source] Open source firmware for MediaTek MT7601U USB WiFi cards</b>\nHacker News discussion (154 points, 45 comments). Currently trending on Hacker News with 154 developer upvotes and 45 technical comments.\n<i>Hacker News · ▲ 154 · @mateusz6768</i>\n🔗 <a href=\"https://github.com/matu6968/open-mt7601u-fw\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50788025\">HN Discussion (45)</a>\n\n<b>6. [AI/ML] From Self-Sustaining Agents to &quot;Binge Building&quot;: Are We Entering Software’s Avatar Era?</b>\nTwo of the sharpest minds in AI, one from Microsoft AI (MAI) and one from Google DeepMind, recently. Currently trending on DEV.to with 18 developer upvotes and 1 technical comments.\n<i>DEV.to · ▲ 18 · @amananandrai</i>\n🔗 <a href=\"https://dev.to/amananandrai/from-self-sustaining-agents-to-binge-building-are-we-entering-softwares-avatar-era-16ci\">Read Source</a>\n\n<b>7. [Web Dev] browser() — A React API for Browser-Only UI 🎉</b>\nHello Developers 👋, You add a tiny widget that reads from localStorage. It works in the browser. Currently trending on DEV.to with 18 developer upvotes and 3 technical comments.\n<i>DEV.to · ▲ 18 · @taqui</i>\n🔗 <a href=\"https://dev.to/taqui/browser-a-react-api-for-browser-only-ui-1gi3\">Read Source</a>\n\n<b>8. [System Design] From Slides to Websites: I Gave My Speaker Notes a Promotion</b>\nWe have all sat through this slide. It has nine bullet points in a small font, and the speaker reads. Currently trending on DEV.to with 20 developer upvotes and 8 technical comments.\n<i>DEV.to · ▲ 20 · @kate_astrid</i>\n🔗 <a href=\"https://dev.to/kate_astrid/from-slides-to-websites-i-gave-my-speaker-notes-a-promotion-2d23\">Read Source</a>",
+      "🌐 <b>Global Developer Pulse (Part 2)</b>\n────────────────────────\n\n<b>9. [Systems] Hashing an open file in Rust without /dev/fd</b>\n/dev/fd/&amp;lt;n&amp;gt; does at least three different things on Apple platforms, and I covered two of them. Currently trending on DEV.to with 1 developer upvotes and 1 technical comments.\n<i>DEV.to · ▲ 1 · @puritanic</i>\n🔗 <a href=\"https://dev.to/puritanic/hashing-an-open-file-in-rust-without-devfd-2kjp\">Read Source</a>\n\n<b>10. [AI/ML] Steer Your Coding Agents, Don&#x27;t Babysit Them</b>\nIn the evening, I label a few GitHub issues agent-ready across my personal projects. By morning, most. Currently trending on DEV.to with 0 developer upvotes and 2 technical comments.\n<i>DEV.to · ▲ 0 · @helderberto</i>\n🔗 <a href=\"https://dev.to/helderberto/steer-your-coding-agents-dont-babysit-them-3l0m\">Read Source</a>"
+    ]
+  },
+  {
     "generated_at": "2026-12-06T19:59:35.100482+00:00",
     "output_language": "English",
     "model_used": "llama-3.3-70b-versatile",
