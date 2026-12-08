@@ -1,5 +1,166 @@
 [
   {
+    "generated_at": "2026-12-08T01:29:57.168741+00:00",
+    "output_language": "English",
+    "model_used": "llama-3.3-70b-versatile",
+    "editorial_headline": "Curated 6-hour pulse of 10 high-signal engineering stories across Hacker News and DEV.to.",
+    "items": [
+      {
+        "uid": "hn_50798828",
+        "source": "Hacker News",
+        "title": "Thank You HN: Six Years of Mathematics",
+        "category_tag": "[System Design]",
+        "takeaway": "Six years ago, the HN comment <a href=\"https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=22407624\">https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=22407624</a> inspired me to sign up for a mathematics module at the Open University, Milton Keynes, United Kingdom. I had a full-time job and had. Currently trending on Hacker News with 643 developer upvotes and 78 technical comments.",
+        "url": "https://news.ycombinator.com/item?id=50798828",
+        "discussion_url": "https://news.ycombinator.com/item?id=50798828",
+        "author": "susam",
+        "score": 643,
+        "comments_count": 78,
+        "published_at": "2026-12-07T18:46:09+00:00"
+      },
+      {
+        "uid": "hn_50797510",
+        "source": "Hacker News",
+        "title": "They are vibecoding in the field",
+        "category_tag": "[System Design]",
+        "takeaway": "Hacker News discussion (438 points, 260 comments). Currently trending on Hacker News with 438 developer upvotes and 260 technical comments.",
+        "url": "https://fig.blue/posts/they-are-vibecoding-in-the-field/",
+        "discussion_url": "https://news.ycombinator.com/item?id=50797510",
+        "author": "nathanfig",
+        "score": 438,
+        "comments_count": 260,
+        "published_at": "2026-12-07T17:00:54+00:00"
+      },
+      {
+        "uid": "hn_50800677",
+        "source": "Hacker News",
+        "title": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
+        "category_tag": "[Systems]",
+        "takeaway": "<a href=\"https:&#x2F;&#x2F;agus.red&#x2F;writeups&#x2F;tcp-port-hijack&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;agus.red&#x2F;writeups&#x2F;tcp-port-hijack&#x2F;</a>. Currently trending on Hacker News with 364 developer upvotes and 76 technical comments.",
+        "url": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
+        "discussion_url": "https://news.ycombinator.com/item?id=50800677",
+        "author": "acossta",
+        "score": 364,
+        "comments_count": 76,
+        "published_at": "2026-12-07T21:06:26+00:00"
+      },
+      {
+        "uid": "hn_50797973",
+        "source": "Hacker News",
+        "title": "Ask HN: Is Learning a Waste of Time?",
+        "category_tag": "[System Design]",
+        "takeaway": "I spent the last 3 years or so and ~3.1k hours building a time tracker that I always wished existed.<p>I was proud of a small design for the timer I had put into the app, so I shared it on Reddit. Soon after, even though I had only really asked for feedback on the timer design, someone came into the. Currently trending on Hacker News with 310 developer upvotes and 309 technical comments.",
+        "url": "https://news.ycombinator.com/item?id=50797973",
+        "discussion_url": "https://news.ycombinator.com/item?id=50797973",
+        "author": "dylanhouli",
+        "score": 310,
+        "comments_count": 309,
+        "published_at": "2026-12-07T17:37:36+00:00"
+      },
+      {
+        "uid": "hn_50799662",
+        "source": "Hacker News",
+        "title": "Cohere Transcribe 2: Open-Weight Speech Recognition",
+        "category_tag": "[System Design]",
+        "takeaway": "Hacker News discussion (242 points, 82 comments). Currently trending on Hacker News with 242 developer upvotes and 82 technical comments.",
+        "url": "https://cohere.com/blog/transcribe-2",
+        "discussion_url": "https://news.ycombinator.com/item?id=50799662",
+        "author": "handfuloflight",
+        "score": 242,
+        "comments_count": 82,
+        "published_at": "2026-12-07T19:49:54+00:00"
+      },
+      {
+        "uid": "devto_5199733",
+        "source": "DEV.to",
+        "title": "DEVengers Pushing to the Theoretical Limits with Exclusive Early Access Organization Features on DEV!",
+        "category_tag": "[Open Source]",
+        "takeaway": "Hello everyone! Some of you may already seen the message of the status of our. Currently trending on DEV.to with 67 developer upvotes and 12 technical comments.",
+        "url": "https://dev.to/devengers/devengers-pushing-to-the-theoretical-limits-with-exclusive-early-access-organization-features-on-m55",
+        "discussion_url": "https://dev.to/devengers/devengers-pushing-to-the-theoretical-limits-with-exclusive-early-access-organization-features-on-m55",
+        "author": "francistrdev",
+        "score": 67,
+        "comments_count": 12,
+        "published_at": "2026-12-07T15:10:45Z"
+      },
+      {
+        "uid": "devto_5206351",
+        "source": "DEV.to",
+        "title": "The latent heat of developer tools",
+        "category_tag": "[System Design]",
+        "takeaway": "Switching out parts in your developer stack can be expensive. Sure, agentic coding makes it faster. Currently trending on DEV.to with 20 developer upvotes and 0 technical comments.",
+        "url": "https://blog.mlh.com/the-latent-heat-of-developer-tools-529b",
+        "discussion_url": "https://blog.mlh.com/the-latent-heat-of-developer-tools-529b",
+        "author": "matthewrevell",
+        "score": 20,
+        "comments_count": 0,
+        "published_at": "2026-12-07T14:11:25Z"
+      },
+      {
+        "uid": "devto_5197174",
+        "source": "DEV.to",
+        "title": "I built a Necoz-inspired website to see who doesn't follow you back on GitHub 🙈🙉",
+        "category_tag": "[AI/ML]",
+        "takeaway": "Personally, I'm a much bigger fan of a \"connections\" model, the kind LinkedIn uses, than the. Currently trending on DEV.to with 56 developer upvotes and 74 technical comments.",
+        "url": "https://dev.to/necoz/i-built-a-necoz-inspired-website-to-see-who-doesnt-follow-you-back-on-github-570g",
+        "discussion_url": "https://dev.to/necoz/i-built-a-necoz-inspired-website-to-see-who-doesnt-follow-you-back-on-github-570g",
+        "author": "effessdev",
+        "score": 56,
+        "comments_count": 74,
+        "published_at": "2026-12-07T12:10:48Z"
+      },
+      {
+        "uid": "devto_5204448",
+        "source": "DEV.to",
+        "title": "The Startup Café, Part 3: 17 More Chairs at the Table ☕",
+        "category_tag": "[Open Source]",
+        "takeaway": "📌 Quick note: DEV only lets a post mention 10 people. So 10 of you are tagged with an @, and the. Currently trending on DEV.to with 68 developer upvotes and 9 technical comments.",
+        "url": "https://dev.to/startupcafe/the-startup-cafe-part-3-17-more-chairs-at-the-table-3fp2",
+        "discussion_url": "https://dev.to/startupcafe/the-startup-cafe-part-3-17-more-chairs-at-the-table-3fp2",
+        "author": "hanzla",
+        "score": 68,
+        "comments_count": 9,
+        "published_at": "2026-12-07T09:58:22Z"
+      },
+      {
+        "uid": "devto_5206085",
+        "source": "DEV.to",
+        "title": "I Just Wanted to Experiment With AI... But Somehow Ended Up Releasing NinjaDuel V2💀 (Part 2)",
+        "category_tag": "[AI/ML]",
+        "takeaway": "So... remember that little ninja game I made as an experiment? Yeah, THAT one. If you haven't read. Currently trending on DEV.to with 37 developer upvotes and 3 technical comments.",
+        "url": "https://dev.to/necoz/i-just-wanted-to-experiment-with-ai-but-somehow-ended-up-releasing-ninjaduel-v2-part-2-mn3",
+        "discussion_url": "https://dev.to/necoz/i-just-wanted-to-experiment-with-ai-but-somehow-ended-up-releasing-ninjaduel-v2-part-2-mn3",
+        "author": "puneetkumar2010",
+        "score": 37,
+        "comments_count": 3,
+        "published_at": "2026-12-07T13:05:47Z"
+      }
+    ],
+    "telegram_delivery": {
+      "delivered": true,
+      "chunks_sent": 6,
+      "message_ids": [
+        424,
+        425,
+        426,
+        427,
+        428,
+        429
+      ],
+      "reason": null,
+      "recipients_count": 3,
+      "delivered_chat_ids": [
+        "7175508208",
+        "6921365227",
+        "7047992911"
+      ]
+    },
+    "formatted_messages": [
+      "🌐 <b>Global Developer Pulse &amp; Tech Digest</b>\n<i>Language: English · 6h Automated Pulse</i>\n\n💡 Curated 6-hour pulse of 10 high-signal engineering stories across Hacker News and DEV.to.\n────────────────────────\n\n<b>1. [System Design] Thank You HN: Six Years of Mathematics</b>\nSix years ago, the HN comment &lt;a href=&quot;https:&amp;#x2F;&amp;#x2F;news.ycombinator.com&amp;#x2F;item?id=22407624&quot;&gt;https:&amp;#x2F;&amp;#x2F;news.ycombinator.com&amp;#x2F;item?id=22407624&lt;/a&gt; inspired me to sign up for a mathematics module at the Open University, Milton Keynes, United Kingdom. I had a full-time job and had. Currently trending on Hacker News with 643 developer upvotes and 78 technical comments.\n<i>Hacker News · ▲ 643 · @susam</i>\n🔗 <a href=\"https://news.ycombinator.com/item?id=50798828\">Read Source</a>\n\n<b>2. [System Design] They are vibecoding in the field</b>\nHacker News discussion (438 points, 260 comments). Currently trending on Hacker News with 438 developer upvotes and 260 technical comments.\n<i>Hacker News · ▲ 438 · @nathanfig</i>\n🔗 <a href=\"https://fig.blue/posts/they-are-vibecoding-in-the-field/\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50797510\">HN Discussion (260)</a>\n\n<b>3. [Systems] Unprivileged users can hijack TCP ports on Linux kernels since 4.11</b>\n&lt;a href=&quot;https:&amp;#x2F;&amp;#x2F;agus.red&amp;#x2F;writeups&amp;#x2F;tcp-port-hijack&amp;#x2F;&quot; rel=&quot;nofollow&quot;&gt;https:&amp;#x2F;&amp;#x2F;agus.red&amp;#x2F;writeups&amp;#x2F;tcp-port-hijack&amp;#x2F;&lt;/a&gt;. Currently trending on Hacker News with 364 developer upvotes and 76 technical comments.\n<i>Hacker News · ▲ 364 · @acossta</i>\n🔗 <a href=\"https://www.openwall.com/lists/oss-security/2026/12/07/3\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50800677\">HN Discussion (76)</a>\n\n<b>4. [System Design] Ask HN: Is Learning a Waste of Time?</b>\nI spent the last 3 years or so and ~3.1k hours building a time tracker that I always wished existed.&lt;p&gt;I was proud of a small design for the timer I had put into the app, so I shared it on Reddit. Soon after, even though I had only really asked for feedback on the timer design, someone came into the. Currently trending on Hacker News with 310 developer upvotes and 309 technical comments.\n<i>Hacker News · ▲ 310 · @dylanhouli</i>\n🔗 <a href=\"https://news.ycombinator.com/item?id=50797973\">Read Source</a>\n\n<b>5. [System Design] Cohere Transcribe 2: Open-Weight Speech Recognition</b>\nHacker News discussion (242 points, 82 comments). Currently trending on Hacker News with 242 developer upvotes and 82 technical comments.\n<i>Hacker News · ▲ 242 · @handfuloflight</i>\n🔗 <a href=\"https://cohere.com/blog/transcribe-2\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50799662\">HN Discussion (82)</a>\n\n<b>6. [Open Source] DEVengers Pushing to the Theoretical Limits with Exclusive Early Access Organization Features on DEV!</b>\nHello everyone! Some of you may already seen the message of the status of our. Currently trending on DEV.to with 67 developer upvotes and 12 technical comments.\n<i>DEV.to · ▲ 67 · @francistrdev</i>\n🔗 <a href=\"https://dev.to/devengers/devengers-pushing-to-the-theoretical-limits-with-exclusive-early-access-organization-features-on-m55\">Read Source</a>\n\n<b>7. [System Design] The latent heat of developer tools</b>\nSwitching out parts in your developer stack can be expensive. Sure, agentic coding makes it faster. Currently trending on DEV.to with 20 developer upvotes and 0 technical comments.\n<i>DEV.to · ▲ 20 · @matthewrevell</i>\n🔗 <a href=\"https://blog.mlh.com/the-latent-heat-of-developer-tools-529b\">Read Source</a>",
+      "🌐 <b>Global Developer Pulse (Part 2)</b>\n────────────────────────\n\n<b>8. [AI/ML] I built a Necoz-inspired website to see who doesn&#x27;t follow you back on GitHub 🙈🙉</b>\nPersonally, I&#x27;m a much bigger fan of a &quot;connections&quot; model, the kind LinkedIn uses, than the. Currently trending on DEV.to with 56 developer upvotes and 74 technical comments.\n<i>DEV.to · ▲ 56 · @effessdev</i>\n🔗 <a href=\"https://dev.to/necoz/i-built-a-necoz-inspired-website-to-see-who-doesnt-follow-you-back-on-github-570g\">Read Source</a>\n\n<b>9. [Open Source] The Startup Café, Part 3: 17 More Chairs at the Table ☕</b>\n📌 Quick note: DEV only lets a post mention 10 people. So 10 of you are tagged with an @, and the. Currently trending on DEV.to with 68 developer upvotes and 9 technical comments.\n<i>DEV.to · ▲ 68 · @hanzla</i>\n🔗 <a href=\"https://dev.to/startupcafe/the-startup-cafe-part-3-17-more-chairs-at-the-table-3fp2\">Read Source</a>\n\n<b>10. [AI/ML] I Just Wanted to Experiment With AI... But Somehow Ended Up Releasing NinjaDuel V2💀 (Part 2)</b>\nSo... remember that little ninja game I made as an experiment? Yeah, THAT one. If you haven&#x27;t read. Currently trending on DEV.to with 37 developer upvotes and 3 technical comments.\n<i>DEV.to · ▲ 37 · @puneetkumar2010</i>\n🔗 <a href=\"https://dev.to/necoz/i-just-wanted-to-experiment-with-ai-but-somehow-ended-up-releasing-ninjaduel-v2-part-2-mn3\">Read Source</a>"
+    ]
+  },
+  {
     "generated_at": "2026-12-07T06:52:23.472216+00:00",
     "output_language": "English",
     "model_used": "llama-3.3-70b-versatile",
