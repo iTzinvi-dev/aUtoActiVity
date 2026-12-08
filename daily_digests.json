@@ -1,5 +1,166 @@
 [
   {
+    "generated_at": "2026-12-08T17:49:46.417557+00:00",
+    "output_language": "English",
+    "model_used": "llama-3.3-70b-versatile",
+    "editorial_headline": "Curated 6-hour pulse of 10 high-signal engineering stories across Hacker News and DEV.to.",
+    "items": [
+      {
+        "uid": "hn_50805617",
+        "source": "Hacker News",
+        "title": "Ten years ago I asked HN for help",
+        "category_tag": "[System Design]",
+        "takeaway": "2016: <a href=\"https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=13134183\">https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=13134183</a><p>2018: <a href=\"https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=17745688\">https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=17745688</a><p>10 years ago. Currently trending on Hacker News with 1151 developer upvotes and 186 technical comments.",
+        "url": "https://news.ycombinator.com/item?id=50805617",
+        "discussion_url": "https://news.ycombinator.com/item?id=50805617",
+        "author": "throwAwayXYZ69",
+        "score": 1151,
+        "comments_count": 186,
+        "published_at": "2026-12-08T08:17:34+00:00"
+      },
+      {
+        "uid": "hn_50807594",
+        "source": "Hacker News",
+        "title": "Security Update Regarding HashiCorp CI Systems",
+        "category_tag": "[Security]",
+        "takeaway": "Hacker News discussion (644 points, 250 comments). Currently trending on Hacker News with 644 developer upvotes and 250 technical comments.",
+        "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844",
+        "discussion_url": "https://news.ycombinator.com/item?id=50807594",
+        "author": "Arqu",
+        "score": 644,
+        "comments_count": 250,
+        "published_at": "2026-12-08T12:57:15+00:00"
+      },
+      {
+        "uid": "hn_50809071",
+        "source": "Hacker News",
+        "title": "Donald Knuth, Near the End",
+        "category_tag": "[System Design]",
+        "takeaway": "Hacker News discussion (283 points, 204 comments). Currently trending on Hacker News with 283 developer upvotes and 204 technical comments.",
+        "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
+        "discussion_url": "https://news.ycombinator.com/item?id=50809071",
+        "author": "encyclopedism",
+        "score": 283,
+        "comments_count": 204,
+        "published_at": "2026-12-08T14:48:53+00:00"
+      },
+      {
+        "uid": "hn_50807349",
+        "source": "Hacker News",
+        "title": "'War Thunder' Forum, Famous for Leaking Government Secrets, Is Shutting Down",
+        "category_tag": "[System Design]",
+        "takeaway": "Hacker News discussion (239 points, 166 comments). Currently trending on Hacker News with 239 developer upvotes and 166 technical comments.",
+        "url": "https://warthunder.com/en/news/10366-the-war-thunder-forum-closure-en",
+        "discussion_url": "https://news.ycombinator.com/item?id=50807349",
+        "author": "DeepLogin",
+        "score": 239,
+        "comments_count": 166,
+        "published_at": "2026-12-08T12:29:24+00:00"
+      },
+      {
+        "uid": "hn_50810966",
+        "source": "Hacker News",
+        "title": "Nano Banana 3",
+        "category_tag": "[System Design]",
+        "takeaway": "Hacker News discussion (165 points, 70 comments). Currently trending on Hacker News with 165 developer upvotes and 70 technical comments.",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+        "discussion_url": "https://news.ycombinator.com/item?id=50810966",
+        "author": "ollin",
+        "score": 165,
+        "comments_count": 70,
+        "published_at": "2026-12-08T17:03:55+00:00"
+      },
+      {
+        "uid": "devto_5211477",
+        "source": "DEV.to",
+        "title": "Be Honest: How Much of Your Code Did AI Write in 2026? (I Asked a Room Full of Developers First)",
+        "category_tag": "[AI/ML]",
+        "takeaway": "Last week I went to a tech meetup in London. You know the type. Free pizza, lanyards, a talk you half. Currently trending on DEV.to with 87 developer upvotes and 44 technical comments.",
+        "url": "https://dev.to/maame-codes/be-honest-how-much-of-your-code-did-ai-write-in-2026-i-asked-a-room-full-of-developers-first-58n1",
+        "discussion_url": "https://dev.to/maame-codes/be-honest-how-much-of-your-code-did-ai-write-in-2026-i-asked-a-room-full-of-developers-first-58n1",
+        "author": "maame-codes",
+        "score": 87,
+        "comments_count": 44,
+        "published_at": "2026-12-08T06:24:53Z"
+      },
+      {
+        "uid": "devto_5208629",
+        "source": "DEV.to",
+        "title": "Who Tests the Tests? Building an Open Source Test Quality Analyzer",
+        "category_tag": "[AI/ML]",
+        "takeaway": "Nowadays there are a lot of tools to help teams check the quality of the code they are building, and. Currently trending on DEV.to with 45 developer upvotes and 10 technical comments.",
+        "url": "https://dev.to/m4rri4nne/who-tests-the-tests-building-an-open-source-test-quality-analyzer-1hm4",
+        "discussion_url": "https://dev.to/m4rri4nne/who-tests-the-tests-building-an-open-source-test-quality-analyzer-1hm4",
+        "author": "m4rri4nne",
+        "score": 45,
+        "comments_count": 10,
+        "published_at": "2026-12-07T20:52:40Z"
+      },
+      {
+        "uid": "devto_5213376",
+        "source": "DEV.to",
+        "title": "The Third Cup: 30 Seconds to Write, 3 Hours to Debug",
+        "category_tag": "[AI/ML]",
+        "takeaway": "Everyone says anyone can code now. Nobody talks about what happens 20 minutes later, when the app. Currently trending on DEV.to with 60 developer upvotes and 39 technical comments.",
+        "url": "https://dev.to/thethirdcup/the-third-cup-30-seconds-to-write-3-hours-to-debug-32om",
+        "discussion_url": "https://dev.to/thethirdcup/the-third-cup-30-seconds-to-write-3-hours-to-debug-32om",
+        "author": "acatnigh",
+        "score": 60,
+        "comments_count": 39,
+        "published_at": "2026-12-08T10:07:41Z"
+      },
+      {
+        "uid": "devto_5202457",
+        "source": "DEV.to",
+        "title": "Ugly Sweater CSS: Grogu",
+        "category_tag": "[Web Dev]",
+        "takeaway": "Since 2020 I've made CSS art versions of the LEGO Figure ugly sweaters. Please see the previous post. Currently trending on DEV.to with 14 developer upvotes and 1 technical comments.",
+        "url": "https://dev.to/jarvisscript/ugly-sweater-css-grogu-1ema",
+        "discussion_url": "https://dev.to/jarvisscript/ugly-sweater-css-grogu-1ema",
+        "author": "jarvisscript",
+        "score": 14,
+        "comments_count": 1,
+        "published_at": "2026-12-08T14:56:53Z"
+      },
+      {
+        "uid": "devto_5211083",
+        "source": "DEV.to",
+        "title": "What a DigitalOcean Droplet's shutdown action actually does",
+        "category_tag": "[Cloud/DevOps]",
+        "takeaway": "I asked a fresh DigitalOcean Droplet to shut down gracefully and watched the action sit at in-progress for over 150 seconds, while a hard power-off on an identical Droplet finished in 4. Currently trending on DEV.to with 20 developer upvotes and 0 technical comments.",
+        "url": "https://dev.to/alexgeorgiev17/what-a-digitalocean-droplets-shutdown-action-actually-does-1e00",
+        "discussion_url": "https://dev.to/alexgeorgiev17/what-a-digitalocean-droplets-shutdown-action-actually-does-1e00",
+        "author": "alexgeorgiev17",
+        "score": 20,
+        "comments_count": 0,
+        "published_at": "2026-12-08T07:31:24Z"
+      }
+    ],
+    "telegram_delivery": {
+      "delivered": true,
+      "chunks_sent": 6,
+      "message_ids": [
+        430,
+        431,
+        432,
+        433,
+        434,
+        435
+      ],
+      "reason": null,
+      "recipients_count": 3,
+      "delivered_chat_ids": [
+        "7175508208",
+        "6921365227",
+        "7047992911"
+      ]
+    },
+    "formatted_messages": [
+      "🌐 <b>Global Developer Pulse &amp; Tech Digest</b>\n<i>Language: English · 6h Automated Pulse</i>\n\n💡 Curated 6-hour pulse of 10 high-signal engineering stories across Hacker News and DEV.to.\n────────────────────────\n\n<b>1. [System Design] Ten years ago I asked HN for help</b>\n2016: &lt;a href=&quot;https:&amp;#x2F;&amp;#x2F;news.ycombinator.com&amp;#x2F;item?id=13134183&quot;&gt;https:&amp;#x2F;&amp;#x2F;news.ycombinator.com&amp;#x2F;item?id=13134183&lt;/a&gt;&lt;p&gt;2018: &lt;a href=&quot;https:&amp;#x2F;&amp;#x2F;news.ycombinator.com&amp;#x2F;item?id=17745688&quot;&gt;https:&amp;#x2F;&amp;#x2F;news.ycombinator.com&amp;#x2F;item?id=17745688&lt;/a&gt;&lt;p&gt;10 years ago. Currently trending on Hacker News with 1151 developer upvotes and 186 technical comments.\n<i>Hacker News · ▲ 1151 · @throwAwayXYZ69</i>\n🔗 <a href=\"https://news.ycombinator.com/item?id=50805617\">Read Source</a>\n\n<b>2. [Security] Security Update Regarding HashiCorp CI Systems</b>\nHacker News discussion (644 points, 250 comments). Currently trending on Hacker News with 644 developer upvotes and 250 technical comments.\n<i>Hacker News · ▲ 644 · @Arqu</i>\n🔗 <a href=\"https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50807594\">HN Discussion (250)</a>\n\n<b>3. [System Design] Donald Knuth, Near the End</b>\nHacker News discussion (283 points, 204 comments). Currently trending on Hacker News with 283 developer upvotes and 204 technical comments.\n<i>Hacker News · ▲ 283 · @encyclopedism</i>\n🔗 <a href=\"https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50809071\">HN Discussion (204)</a>\n\n<b>4. [System Design] &#x27;War Thunder&#x27; Forum, Famous for Leaking Government Secrets, Is Shutting Down</b>\nHacker News discussion (239 points, 166 comments). Currently trending on Hacker News with 239 developer upvotes and 166 technical comments.\n<i>Hacker News · ▲ 239 · @DeepLogin</i>\n🔗 <a href=\"https://warthunder.com/en/news/10366-the-war-thunder-forum-closure-en\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50807349\">HN Discussion (166)</a>\n\n<b>5. [System Design] Nano Banana 3</b>\nHacker News discussion (165 points, 70 comments). Currently trending on Hacker News with 165 developer upvotes and 70 technical comments.\n<i>Hacker News · ▲ 165 · @ollin</i>\n🔗 <a href=\"https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50810966\">HN Discussion (70)</a>\n\n<b>6. [AI/ML] Be Honest: How Much of Your Code Did AI Write in 2026? (I Asked a Room Full of Developers First)</b>\nLast week I went to a tech meetup in London. You know the type. Free pizza, lanyards, a talk you half. Currently trending on DEV.to with 87 developer upvotes and 44 technical comments.\n<i>DEV.to · ▲ 87 · @maame-codes</i>\n🔗 <a href=\"https://dev.to/maame-codes/be-honest-how-much-of-your-code-did-ai-write-in-2026-i-asked-a-room-full-of-developers-first-58n1\">Read Source</a>\n\n<b>7. [AI/ML] Who Tests the Tests? Building an Open Source Test Quality Analyzer</b>\nNowadays there are a lot of tools to help teams check the quality of the code they are building, and. Currently trending on DEV.to with 45 developer upvotes and 10 technical comments.\n<i>DEV.to · ▲ 45 · @m4rri4nne</i>\n🔗 <a href=\"https://dev.to/m4rri4nne/who-tests-the-tests-building-an-open-source-test-quality-analyzer-1hm4\">Read Source</a>\n\n<b>8. [AI/ML] The Third Cup: 30 Seconds to Write, 3 Hours to Debug</b>\nEveryone says anyone can code now. Nobody talks about what happens 20 minutes later, when the app. Currently trending on DEV.to with 60 developer upvotes and 39 technical comments.\n<i>DEV.to · ▲ 60 · @acatnigh</i>\n🔗 <a href=\"https://dev.to/thethirdcup/the-third-cup-30-seconds-to-write-3-hours-to-debug-32om\">Read Source</a>",
+      "🌐 <b>Global Developer Pulse (Part 2)</b>\n────────────────────────\n\n<b>9. [Web Dev] Ugly Sweater CSS: Grogu</b>\nSince 2020 I&#x27;ve made CSS art versions of the LEGO Figure ugly sweaters. Please see the previous post. Currently trending on DEV.to with 14 developer upvotes and 1 technical comments.\n<i>DEV.to · ▲ 14 · @jarvisscript</i>\n🔗 <a href=\"https://dev.to/jarvisscript/ugly-sweater-css-grogu-1ema\">Read Source</a>\n\n<b>10. [Cloud/DevOps] What a DigitalOcean Droplet&#x27;s shutdown action actually does</b>\nI asked a fresh DigitalOcean Droplet to shut down gracefully and watched the action sit at in-progress for over 150 seconds, while a hard power-off on an identical Droplet finished in 4. Currently trending on DEV.to with 20 developer upvotes and 0 technical comments.\n<i>DEV.to · ▲ 20 · @alexgeorgiev17</i>\n🔗 <a href=\"https://dev.to/alexgeorgiev17/what-a-digitalocean-droplets-shutdown-action-actually-does-1e00\">Read Source</a>"
+    ]
+  },
+  {
     "generated_at": "2026-12-08T01:29:57.168741+00:00",
     "output_language": "English",
     "model_used": "llama-3.3-70b-versatile",
