@@ -1,5 +1,166 @@
 [
   {
+    "generated_at": "2026-12-09T03:24:29.757216+00:00",
+    "output_language": "English",
+    "model_used": "llama-3.3-70b-versatile",
+    "editorial_headline": "Curated 6-hour pulse of 10 high-signal engineering stories across Hacker News and DEV.to.",
+    "items": [
+      {
+        "uid": "hn_50808749",
+        "source": "Hacker News",
+        "title": "Ask HN: I'm burned out",
+        "category_tag": "[AI/ML]",
+        "takeaway": "I don&#x27;t think I&#x27;m alone, or at least I don&#x27;t want to think that I am, when I say that I&#x27;m equally excited about all the things that AI, agentic coding, and frontier models are allowing us to do. Yet at the same time, I don&#x27;t think I&#x27;ve been this burnt out in my entire c. Currently trending on Hacker News with 691 developer upvotes and 381 technical comments.",
+        "url": "https://news.ycombinator.com/item?id=50808749",
+        "discussion_url": "https://news.ycombinator.com/item?id=50808749",
+        "author": "allanmacgregor",
+        "score": 691,
+        "comments_count": 381,
+        "published_at": "2026-12-08T14:25:02+00:00"
+      },
+      {
+        "uid": "hn_50810899",
+        "source": "Hacker News",
+        "title": "State of AI, 2026",
+        "category_tag": "[AI/ML]",
+        "takeaway": "Hacker News discussion (339 points, 123 comments). Currently trending on Hacker News with 339 developer upvotes and 123 technical comments.",
+        "url": "https://openrouter.ai/state-of-ai/2026",
+        "discussion_url": "https://news.ycombinator.com/item?id=50810899",
+        "author": "vinhnx",
+        "score": 339,
+        "comments_count": 123,
+        "published_at": "2026-12-08T17:00:16+00:00"
+      },
+      {
+        "uid": "hn_50813095",
+        "source": "Hacker News",
+        "title": "Vega",
+        "category_tag": "[System Design]",
+        "takeaway": "Hacker News discussion (314 points, 82 comments). Currently trending on Hacker News with 314 developer upvotes and 82 technical comments.",
+        "url": "https://www.nianticspatial.com/blog/vega",
+        "discussion_url": "https://news.ycombinator.com/item?id=50813095",
+        "author": "lnivlac",
+        "score": 314,
+        "comments_count": 82,
+        "published_at": "2026-12-08T19:19:10+00:00"
+      },
+      {
+        "uid": "hn_50814491",
+        "source": "Hacker News",
+        "title": "After the Lead Detonation in Iowa",
+        "category_tag": "[System Design]",
+        "takeaway": "Hacker News discussion (301 points, 202 comments). Currently trending on Hacker News with 301 developer upvotes and 202 technical comments.",
+        "url": "https://www.science.org/content/blog-post/after-lead-detonation-iowa",
+        "discussion_url": "https://news.ycombinator.com/item?id=50814491",
+        "author": "maxall4",
+        "score": 301,
+        "comments_count": 202,
+        "published_at": "2026-12-08T20:58:32+00:00"
+      },
+      {
+        "uid": "hn_50806994",
+        "source": "Hacker News",
+        "title": "Local LLM development is here?",
+        "category_tag": "[AI/ML]",
+        "takeaway": "Hacker News discussion (269 points, 290 comments). Currently trending on Hacker News with 269 developer upvotes and 290 technical comments.",
+        "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
+        "discussion_url": "https://news.ycombinator.com/item?id=50806994",
+        "author": "mpweiher",
+        "score": 269,
+        "comments_count": 290,
+        "published_at": "2026-12-08T11:43:29+00:00"
+      },
+      {
+        "uid": "devto_5214375",
+        "source": "DEV.to",
+        "title": "What's the One Thing You Never Let AI Touch in Your Codebase?",
+        "category_tag": "[AI/ML]",
+        "takeaway": "Let's play a game. 🎮 Imagine your AI assistant has full access to your repo. It's fast, it's. Currently trending on DEV.to with 37 developer upvotes and 42 technical comments.",
+        "url": "https://dev.to/harsh2644/whats-the-one-thing-you-never-let-ai-touch-in-your-codebase-ken",
+        "discussion_url": "https://dev.to/harsh2644/whats-the-one-thing-you-never-let-ai-touch-in-your-codebase-ken",
+        "author": "harsh2644",
+        "score": 37,
+        "comments_count": 42,
+        "published_at": "2026-12-08T12:07:35Z"
+      },
+      {
+        "uid": "devto_5210564",
+        "source": "DEV.to",
+        "title": "Let Local Models Do the Heavy Lifting, Keep Claude for the Thinking: 70 Measured Sessions",
+        "category_tag": "[AI/ML]",
+        "takeaway": "Hybrid Assist hands big reads and long drafts to local models while Claude reviews. 70 measured sessions: what failed, what fixed it. Currently trending on DEV.to with 11 developer upvotes and 10 technical comments.",
+        "url": "https://dev.to/jeethendra_kumar_d59245b5/let-local-models-do-the-heavy-lifting-keep-claude-for-the-thinking-70-measured-sessions-578h",
+        "discussion_url": "https://dev.to/jeethendra_kumar_d59245b5/let-local-models-do-the-heavy-lifting-keep-claude-for-the-thinking-70-measured-sessions-578h",
+        "author": "jeethendra_kumar_d59245b5",
+        "score": 11,
+        "comments_count": 10,
+        "published_at": "2026-12-08T03:53:27Z"
+      },
+      {
+        "uid": "devto_5214449",
+        "source": "DEV.to",
+        "title": "Show DEV: Building Forxé Cozy Cabin — A Zero-Asset Interactive Christmas-special Holiday Web App (PART 1) 🎄☕🔥",
+        "category_tag": "[Web Dev]",
+        "takeaway": "How I built an interactive 3D-perspective holiday cabin with procedural Web Audio soundscapes, a multi-layered fluffy cat-fur rug canvas, and zero external MP3 or PNG assets. Currently trending on DEV.to with 43 developer upvotes and 26 technical comments.",
+        "url": "https://dev.to/necoz/show-dev-building-forxe-cozy-cabin-a-zero-asset-interactive-holiday-web-app-part-1-46ck",
+        "discussion_url": "https://dev.to/necoz/show-dev-building-forxe-cozy-cabin-a-zero-asset-interactive-holiday-web-app-part-1-46ck",
+        "author": "quantumtechcoder",
+        "score": 43,
+        "comments_count": 26,
+        "published_at": "2026-12-08T12:18:45Z"
+      },
+      {
+        "uid": "devto_5215507",
+        "source": "DEV.to",
+        "title": "BeeEngine & BeeLadybug now speak English, got a new look, and are looking for contributors 🐝🐞",
+        "category_tag": "[Web Dev]",
+        "takeaway": "Quick update from my little open-source corner. 🌍 Everything is in English now Until. Currently trending on DEV.to with 28 developer upvotes and 2 technical comments.",
+        "url": "https://dev.to/necoz/beeengine-beeladybug-now-speak-english-got-a-new-look-and-are-looking-for-contributors-1ck4",
+        "discussion_url": "https://dev.to/necoz/beeengine-beeladybug-now-speak-english-got-a-new-look-and-are-looking-for-contributors-1ck4",
+        "author": "antonioprosperi2svg",
+        "score": 28,
+        "comments_count": 2,
+        "published_at": "2026-12-08T15:02:37Z"
+      },
+      {
+        "uid": "devto_5152914",
+        "source": "DEV.to",
+        "title": "Why Your Date Formatter Will Silently Print 2026 in January 2027",
+        "category_tag": "[System Design]",
+        "takeaway": "From January 1 to January 3, 2027, uppercase YYYY tokens in Java, Swift, and Unicode LDML formatters will quietly output 2026. Here is how to catch and fix it before code freeze. Currently trending on DEV.to with 6 developer upvotes and 8 technical comments.",
+        "url": "https://dev.to/johnnylemonny/why-your-date-formatter-will-silently-print-2026-in-january-2027-2dem",
+        "discussion_url": "https://dev.to/johnnylemonny/why-your-date-formatter-will-silently-print-2026-in-january-2027-2dem",
+        "author": "johnnylemonny",
+        "score": 6,
+        "comments_count": 8,
+        "published_at": "2026-12-08T16:30:00Z"
+      }
+    ],
+    "telegram_delivery": {
+      "delivered": true,
+      "chunks_sent": 6,
+      "message_ids": [
+        436,
+        437,
+        438,
+        439,
+        440,
+        441
+      ],
+      "reason": null,
+      "recipients_count": 3,
+      "delivered_chat_ids": [
+        "7175508208",
+        "6921365227",
+        "7047992911"
+      ]
+    },
+    "formatted_messages": [
+      "🌐 <b>Global Developer Pulse &amp; Tech Digest</b>\n<i>Language: English · 6h Automated Pulse</i>\n\n💡 Curated 6-hour pulse of 10 high-signal engineering stories across Hacker News and DEV.to.\n────────────────────────\n\n<b>1. [AI/ML] Ask HN: I&#x27;m burned out</b>\nI don&amp;#x27;t think I&amp;#x27;m alone, or at least I don&amp;#x27;t want to think that I am, when I say that I&amp;#x27;m equally excited about all the things that AI, agentic coding, and frontier models are allowing us to do. Yet at the same time, I don&amp;#x27;t think I&amp;#x27;ve been this burnt out in my entire c. Currently trending on Hacker News with 691 developer upvotes and 381 technical comments.\n<i>Hacker News · ▲ 691 · @allanmacgregor</i>\n🔗 <a href=\"https://news.ycombinator.com/item?id=50808749\">Read Source</a>\n\n<b>2. [AI/ML] State of AI, 2026</b>\nHacker News discussion (339 points, 123 comments). Currently trending on Hacker News with 339 developer upvotes and 123 technical comments.\n<i>Hacker News · ▲ 339 · @vinhnx</i>\n🔗 <a href=\"https://openrouter.ai/state-of-ai/2026\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50810899\">HN Discussion (123)</a>\n\n<b>3. [System Design] Vega</b>\nHacker News discussion (314 points, 82 comments). Currently trending on Hacker News with 314 developer upvotes and 82 technical comments.\n<i>Hacker News · ▲ 314 · @lnivlac</i>\n🔗 <a href=\"https://www.nianticspatial.com/blog/vega\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50813095\">HN Discussion (82)</a>\n\n<b>4. [System Design] After the Lead Detonation in Iowa</b>\nHacker News discussion (301 points, 202 comments). Currently trending on Hacker News with 301 developer upvotes and 202 technical comments.\n<i>Hacker News · ▲ 301 · @maxall4</i>\n🔗 <a href=\"https://www.science.org/content/blog-post/after-lead-detonation-iowa\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50814491\">HN Discussion (202)</a>\n\n<b>5. [AI/ML] Local LLM development is here?</b>\nHacker News discussion (269 points, 290 comments). Currently trending on Hacker News with 269 developer upvotes and 290 technical comments.\n<i>Hacker News · ▲ 269 · @mpweiher</i>\n🔗 <a href=\"https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50806994\">HN Discussion (290)</a>\n\n<b>6. [AI/ML] What&#x27;s the One Thing You Never Let AI Touch in Your Codebase?</b>\nLet&#x27;s play a game. 🎮 Imagine your AI assistant has full access to your repo. It&#x27;s fast, it&#x27;s. Currently trending on DEV.to with 37 developer upvotes and 42 technical comments.\n<i>DEV.to · ▲ 37 · @harsh2644</i>\n🔗 <a href=\"https://dev.to/harsh2644/whats-the-one-thing-you-never-let-ai-touch-in-your-codebase-ken\">Read Source</a>\n\n<b>7. [AI/ML] Let Local Models Do the Heavy Lifting, Keep Claude for the Thinking: 70 Measured Sessions</b>\nHybrid Assist hands big reads and long drafts to local models while Claude reviews. 70 measured sessions: what failed, what fixed it. Currently trending on DEV.to with 11 developer upvotes and 10 technical comments.\n<i>DEV.to · ▲ 11 · @jeethendra_kumar_d59245b5</i>\n🔗 <a href=\"https://dev.to/jeethendra_kumar_d59245b5/let-local-models-do-the-heavy-lifting-keep-claude-for-the-thinking-70-measured-sessions-578h\">Read Source</a>\n\n<b>8. [Web Dev] Show DEV: Building Forxé Cozy Cabin — A Zero-Asset Interactive Christmas-special Holiday Web App (PART 1) 🎄☕🔥</b>\nHow I built an interactive 3D-perspective holiday cabin with procedural Web Audio soundscapes, a multi-layered fluffy cat-fur rug canvas, and zero external MP3 or PNG assets. Currently trending on DEV.to with 43 developer upvotes and 26 technical comments.\n<i>DEV.to · ▲ 43 · @quantumtechcoder</i>\n🔗 <a href=\"https://dev.to/necoz/show-dev-building-forxe-cozy-cabin-a-zero-asset-interactive-holiday-web-app-part-1-46ck\">Read Source</a>",
+      "🌐 <b>Global Developer Pulse (Part 2)</b>\n────────────────────────\n\n<b>9. [Web Dev] BeeEngine &amp; BeeLadybug now speak English, got a new look, and are looking for contributors 🐝🐞</b>\nQuick update from my little open-source corner. 🌍 Everything is in English now Until. Currently trending on DEV.to with 28 developer upvotes and 2 technical comments.\n<i>DEV.to · ▲ 28 · @antonioprosperi2svg</i>\n🔗 <a href=\"https://dev.to/necoz/beeengine-beeladybug-now-speak-english-got-a-new-look-and-are-looking-for-contributors-1ck4\">Read Source</a>\n\n<b>10. [System Design] Why Your Date Formatter Will Silently Print 2026 in January 2027</b>\nFrom January 1 to January 3, 2027, uppercase YYYY tokens in Java, Swift, and Unicode LDML formatters will quietly output 2026. Here is how to catch and fix it before code freeze. Currently trending on DEV.to with 6 developer upvotes and 8 technical comments.\n<i>DEV.to · ▲ 6 · @johnnylemonny</i>\n🔗 <a href=\"https://dev.to/johnnylemonny/why-your-date-formatter-will-silently-print-2026-in-january-2027-2dem\">Read Source</a>"
+    ]
+  },
+  {
     "generated_at": "2026-12-08T17:49:46.417557+00:00",
     "output_language": "English",
     "model_used": "llama-3.3-70b-versatile",
