@@ -1,5 +1,166 @@
 [
   {
+    "generated_at": "2026-12-10T13:33:04.557030+00:00",
+    "output_language": "English",
+    "model_used": "llama-3.3-70b-versatile",
+    "editorial_headline": "Curated 6-hour pulse of 10 high-signal engineering stories across Hacker News and DEV.to.",
+    "items": [
+      {
+        "uid": "hn_50837118",
+        "source": "Hacker News",
+        "title": "GitHub Sponsors took a $1k fee on a $1k donation",
+        "category_tag": "[Open Source]",
+        "takeaway": "Hacker News discussion (575 points, 79 comments). Currently trending on Hacker News with 575 developer upvotes and 79 technical comments.",
+        "url": "https://hyperknot.com/blog/github-sponsors-fee-bug/",
+        "discussion_url": "https://news.ycombinator.com/item?id=50837118",
+        "author": "hyperknot",
+        "score": 575,
+        "comments_count": 79,
+        "published_at": "2026-12-10T12:11:35+00:00"
+      },
+      {
+        "uid": "hn_50836021",
+        "source": "Hacker News",
+        "title": "Cloudflare's forced withdrawal of 1.1.1.1 from Belgium",
+        "category_tag": "[System Design]",
+        "takeaway": "Hacker News discussion (465 points, 286 comments). Currently trending on Hacker News with 465 developer upvotes and 286 technical comments.",
+        "url": "https://blog.cloudflare.com/1111-withdrawal-from-belgium/",
+        "discussion_url": "https://news.ycombinator.com/item?id=50836021",
+        "author": "janee",
+        "score": 465,
+        "comments_count": 286,
+        "published_at": "2026-12-10T10:10:33+00:00"
+      },
+      {
+        "uid": "hn_50833569",
+        "source": "Hacker News",
+        "title": "Run iOS 27 as an App on Android",
+        "category_tag": "[System Design]",
+        "takeaway": "Hacker News discussion (366 points, 132 comments). Currently trending on Hacker News with 366 developer upvotes and 132 technical comments.",
+        "url": "https://github.com/tiann/iDroid",
+        "discussion_url": "https://news.ycombinator.com/item?id=50833569",
+        "author": "jeswin",
+        "score": 366,
+        "comments_count": 132,
+        "published_at": "2026-12-10T04:39:10+00:00"
+      },
+      {
+        "uid": "hn_50836606",
+        "source": "Hacker News",
+        "title": "Danish nonprofit Facebook alternative passed its two-year user goal in two days",
+        "category_tag": "[System Design]",
+        "takeaway": "Hacker News discussion (288 points, 145 comments). Currently trending on Hacker News with 288 developer upvotes and 145 technical comments.",
+        "url": "https://maccus.fr/en/theta-danish-social-network/",
+        "discussion_url": "https://news.ycombinator.com/item?id=50836606",
+        "author": "qznc",
+        "score": 288,
+        "comments_count": 145,
+        "published_at": "2026-12-10T11:14:54+00:00"
+      },
+      {
+        "uid": "hn_50817238",
+        "source": "Hacker News",
+        "title": "Vevo Is Ending Operations, but the Music Videos Will Remain",
+        "category_tag": "[System Design]",
+        "takeaway": "Hacker News discussion (141 points, 62 comments). Currently trending on Hacker News with 141 developer upvotes and 62 technical comments.",
+        "url": "https://www.rollingstone.com/music/music-news/vevo-ending-operations-music-videos-1235672327/",
+        "discussion_url": "https://news.ycombinator.com/item?id=50817238",
+        "author": "toomuchtodo",
+        "score": 141,
+        "comments_count": 62,
+        "published_at": "2026-12-09T01:34:33+00:00"
+      },
+      {
+        "uid": "devto_5230058",
+        "source": "DEV.to",
+        "title": "The 36 Stratagems: Beyond the Final Page",
+        "category_tag": "[AI/ML]",
+        "takeaway": "The 36 Stratagems: Beyond the Final Page An invitation from The Third Cup to readers who. Currently trending on DEV.to with 78 developer upvotes and 28 technical comments.",
+        "url": "https://dev.to/thethirdcup/the-36-stratagems-beyond-the-final-page-1cg0",
+        "discussion_url": "https://dev.to/thethirdcup/the-36-stratagems-beyond-the-final-page-1cg0",
+        "author": "xulingfeng",
+        "score": 78,
+        "comments_count": 28,
+        "published_at": "2026-12-10T09:36:13Z"
+      },
+      {
+        "uid": "devto_5207716",
+        "source": "DEV.to",
+        "title": "More Tests, Less Confidence: Unit Testing in the AI Age",
+        "category_tag": "[AI/ML]",
+        "takeaway": "Recently, I've seen a few posts about unit testing in the AI age, and I've also spoken with several. Currently trending on DEV.to with 48 developer upvotes and 26 technical comments.",
+        "url": "https://dev.to/gramli/more-tests-less-confidence-unit-testing-in-the-ai-age-40gp",
+        "discussion_url": "https://dev.to/gramli/more-tests-less-confidence-unit-testing-in-the-ai-age-40gp",
+        "author": "gramli",
+        "score": 48,
+        "comments_count": 26,
+        "published_at": "2026-12-10T08:02:14Z"
+      },
+      {
+        "uid": "devto_5226068",
+        "source": "DEV.to",
+        "title": "I'm officially a WordPress Plugin Developer 🎉🐞",
+        "category_tag": "[System Design]",
+        "takeaway": "After two blocked accounts, BeeLadybug is finally live on WordPress.org, and I got my Plugin Developer badge 🐝. Currently trending on DEV.to with 62 developer upvotes and 21 technical comments.",
+        "url": "https://dev.to/necoz/im-officially-a-wordpress-plugin-developer-pk8",
+        "discussion_url": "https://dev.to/necoz/im-officially-a-wordpress-plugin-developer-pk8",
+        "author": "antonioprosperi2svg",
+        "score": 62,
+        "comments_count": 21,
+        "published_at": "2026-12-09T21:11:18Z"
+      },
+      {
+        "uid": "devto_3851611",
+        "source": "DEV.to",
+        "title": "You're a real Technical Writer only if...",
+        "category_tag": "[System Design]",
+        "takeaway": "Recently I've been writing about quite serious topics, and I felt like writing something lighter for. Currently trending on DEV.to with 32 developer upvotes and 11 technical comments.",
+        "url": "https://dev.to/klaudiagrz/youre-a-real-technical-writer-only-if-3m5k",
+        "discussion_url": "https://dev.to/klaudiagrz/youre-a-real-technical-writer-only-if-3m5k",
+        "author": "klaudiagrz",
+        "score": 32,
+        "comments_count": 11,
+        "published_at": "2026-12-10T10:48:11Z"
+      },
+      {
+        "uid": "devto_5222234",
+        "source": "DEV.to",
+        "title": "React 19 use(): Why 103 Fetch Requests Never Left Suspense",
+        "category_tag": "[Web Dev]",
+        "takeaway": "I wrapped a fetch() in use(), added a nice skeleton fallback, and opened the page. The skeleton. Currently trending on DEV.to with 51 developer upvotes and 19 technical comments.",
+        "url": "https://dev.to/shubhradev/react-19-use-why-103-fetch-requests-never-left-suspense-3ld1",
+        "discussion_url": "https://dev.to/shubhradev/react-19-use-why-103-fetch-requests-never-left-suspense-3ld1",
+        "author": "shubhradev",
+        "score": 51,
+        "comments_count": 19,
+        "published_at": "2026-12-09T15:39:30Z"
+      }
+    ],
+    "telegram_delivery": {
+      "delivered": true,
+      "chunks_sent": 6,
+      "message_ids": [
+        448,
+        449,
+        450,
+        451,
+        452,
+        453
+      ],
+      "reason": null,
+      "recipients_count": 3,
+      "delivered_chat_ids": [
+        "7175508208",
+        "6921365227",
+        "7047992911"
+      ]
+    },
+    "formatted_messages": [
+      "🌐 <b>Global Developer Pulse &amp; Tech Digest</b>\n<i>Language: English · 6h Automated Pulse</i>\n\n💡 Curated 6-hour pulse of 10 high-signal engineering stories across Hacker News and DEV.to.\n────────────────────────\n\n<b>1. [Open Source] GitHub Sponsors took a $1k fee on a $1k donation</b>\nHacker News discussion (575 points, 79 comments). Currently trending on Hacker News with 575 developer upvotes and 79 technical comments.\n<i>Hacker News · ▲ 575 · @hyperknot</i>\n🔗 <a href=\"https://hyperknot.com/blog/github-sponsors-fee-bug/\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50837118\">HN Discussion (79)</a>\n\n<b>2. [System Design] Cloudflare&#x27;s forced withdrawal of 1.1.1.1 from Belgium</b>\nHacker News discussion (465 points, 286 comments). Currently trending on Hacker News with 465 developer upvotes and 286 technical comments.\n<i>Hacker News · ▲ 465 · @janee</i>\n🔗 <a href=\"https://blog.cloudflare.com/1111-withdrawal-from-belgium/\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50836021\">HN Discussion (286)</a>\n\n<b>3. [System Design] Run iOS 27 as an App on Android</b>\nHacker News discussion (366 points, 132 comments). Currently trending on Hacker News with 366 developer upvotes and 132 technical comments.\n<i>Hacker News · ▲ 366 · @jeswin</i>\n🔗 <a href=\"https://github.com/tiann/iDroid\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50833569\">HN Discussion (132)</a>\n\n<b>4. [System Design] Danish nonprofit Facebook alternative passed its two-year user goal in two days</b>\nHacker News discussion (288 points, 145 comments). Currently trending on Hacker News with 288 developer upvotes and 145 technical comments.\n<i>Hacker News · ▲ 288 · @qznc</i>\n🔗 <a href=\"https://maccus.fr/en/theta-danish-social-network/\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50836606\">HN Discussion (145)</a>\n\n<b>5. [System Design] Vevo Is Ending Operations, but the Music Videos Will Remain</b>\nHacker News discussion (141 points, 62 comments). Currently trending on Hacker News with 141 developer upvotes and 62 technical comments.\n<i>Hacker News · ▲ 141 · @toomuchtodo</i>\n🔗 <a href=\"https://www.rollingstone.com/music/music-news/vevo-ending-operations-music-videos-1235672327/\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50817238\">HN Discussion (62)</a>\n\n<b>6. [AI/ML] The 36 Stratagems: Beyond the Final Page</b>\nThe 36 Stratagems: Beyond the Final Page An invitation from The Third Cup to readers who. Currently trending on DEV.to with 78 developer upvotes and 28 technical comments.\n<i>DEV.to · ▲ 78 · @xulingfeng</i>\n🔗 <a href=\"https://dev.to/thethirdcup/the-36-stratagems-beyond-the-final-page-1cg0\">Read Source</a>\n\n<b>7. [AI/ML] More Tests, Less Confidence: Unit Testing in the AI Age</b>\nRecently, I&#x27;ve seen a few posts about unit testing in the AI age, and I&#x27;ve also spoken with several. Currently trending on DEV.to with 48 developer upvotes and 26 technical comments.\n<i>DEV.to · ▲ 48 · @gramli</i>\n🔗 <a href=\"https://dev.to/gramli/more-tests-less-confidence-unit-testing-in-the-ai-age-40gp\">Read Source</a>\n\n<b>8. [System Design] I&#x27;m officially a WordPress Plugin Developer 🎉🐞</b>\nAfter two blocked accounts, BeeLadybug is finally live on WordPress.org, and I got my Plugin Developer badge 🐝. Currently trending on DEV.to with 62 developer upvotes and 21 technical comments.\n<i>DEV.to · ▲ 62 · @antonioprosperi2svg</i>\n🔗 <a href=\"https://dev.to/necoz/im-officially-a-wordpress-plugin-developer-pk8\">Read Source</a>\n\n<b>9. [System Design] You&#x27;re a real Technical Writer only if...</b>\nRecently I&#x27;ve been writing about quite serious topics, and I felt like writing something lighter for. Currently trending on DEV.to with 32 developer upvotes and 11 technical comments.\n<i>DEV.to · ▲ 32 · @klaudiagrz</i>\n🔗 <a href=\"https://dev.to/klaudiagrz/youre-a-real-technical-writer-only-if-3m5k\">Read Source</a>",
+      "🌐 <b>Global Developer Pulse (Part 2)</b>\n────────────────────────\n\n<b>10. [Web Dev] React 19 use(): Why 103 Fetch Requests Never Left Suspense</b>\nI wrapped a fetch() in use(), added a nice skeleton fallback, and opened the page. The skeleton. Currently trending on DEV.to with 51 developer upvotes and 19 technical comments.\n<i>DEV.to · ▲ 51 · @shubhradev</i>\n🔗 <a href=\"https://dev.to/shubhradev/react-19-use-why-103-fetch-requests-never-left-suspense-3ld1\">Read Source</a>"
+    ]
+  },
+  {
     "generated_at": "2026-12-09T20:10:27.380701+00:00",
     "output_language": "English",
     "model_used": "llama-3.3-70b-versatile",
