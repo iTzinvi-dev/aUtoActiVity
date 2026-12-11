@@ -1,5 +1,166 @@
 [
   {
+    "generated_at": "2026-12-11T08:58:36.550473+00:00",
+    "output_language": "English",
+    "model_used": "llama-3.3-70b-versatile",
+    "editorial_headline": "Curated 6-hour pulse of 10 high-signal engineering stories across Hacker News and DEV.to.",
+    "items": [
+      {
+        "uid": "hn_50842081",
+        "source": "Hacker News",
+        "title": "Evangelion UI",
+        "category_tag": "[System Design]",
+        "takeaway": "Hacker News discussion (675 points, 122 comments). Currently trending on Hacker News with 675 developer upvotes and 122 technical comments.",
+        "url": "https://www.ff.bio/ui/evangelion",
+        "discussion_url": "https://news.ycombinator.com/item?id=50842081",
+        "author": "frownyface",
+        "score": 675,
+        "comments_count": 122,
+        "published_at": "2026-12-10T18:28:53+00:00"
+      },
+      {
+        "uid": "hn_50843712",
+        "source": "Hacker News",
+        "title": "GitLab pushes a prompt injection to every instance",
+        "category_tag": "[System Design]",
+        "takeaway": "Hacker News discussion (612 points, 327 comments). Currently trending on Hacker News with 612 developer upvotes and 327 technical comments.",
+        "url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/",
+        "discussion_url": "https://news.ycombinator.com/item?id=50843712",
+        "author": "gwehrli",
+        "score": 612,
+        "comments_count": 327,
+        "published_at": "2026-12-10T20:13:06+00:00"
+      },
+      {
+        "uid": "hn_50843521",
+        "source": "Hacker News",
+        "title": "Attention really is all you need",
+        "category_tag": "[System Design]",
+        "takeaway": "Hacker News discussion (566 points, 196 comments). Currently trending on Hacker News with 566 developer upvotes and 196 technical comments.",
+        "url": "https://nickalexander.org/attention-really-is-all-you-need.html",
+        "discussion_url": "https://news.ycombinator.com/item?id=50843521",
+        "author": "nick007",
+        "score": 566,
+        "comments_count": 196,
+        "published_at": "2026-12-10T20:01:47+00:00"
+      },
+      {
+        "uid": "hn_50847856",
+        "source": "Hacker News",
+        "title": "US govt and frontier AI labs plotting to kill off open-weight AI models?",
+        "category_tag": "[AI/ML]",
+        "takeaway": "Hacker News discussion (544 points, 270 comments). Currently trending on Hacker News with 544 developer upvotes and 270 technical comments.",
+        "url": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
+        "discussion_url": "https://news.ycombinator.com/item?id=50847856",
+        "author": "toss1",
+        "score": 544,
+        "comments_count": 270,
+        "published_at": "2026-12-11T02:39:54+00:00"
+      },
+      {
+        "uid": "hn_50844197",
+        "source": "Hacker News",
+        "title": "Bring back netbooks please",
+        "category_tag": "[System Design]",
+        "takeaway": "Hacker News discussion (384 points, 391 comments). Currently trending on Hacker News with 384 developer upvotes and 391 technical comments.",
+        "url": "https://jetgirl.art/bring-back-netbooks-please/",
+        "discussion_url": "https://news.ycombinator.com/item?id=50844197",
+        "author": "speckx",
+        "score": 384,
+        "comments_count": 391,
+        "published_at": "2026-12-10T20:48:43+00:00"
+      },
+      {
+        "uid": "devto_5206200",
+        "source": "DEV.to",
+        "title": "You don't have to want to be a developer to build something anymore 🛠️",
+        "category_tag": "[AI/ML]",
+        "takeaway": "Hi friends! A few weeks ago, I shared that the podcast I learned to code with is back. That I used. Currently trending on DEV.to with 43 developer upvotes and 6 technical comments.",
+        "url": "https://dev.to/codenewbie/you-dont-have-to-want-to-be-a-developer-to-build-something-anymore-10ac",
+        "discussion_url": "https://dev.to/codenewbie/you-dont-have-to-want-to-be-a-developer-to-build-something-anymore-10ac",
+        "author": "lolocoding",
+        "score": 43,
+        "comments_count": 6,
+        "published_at": "2026-12-10T12:21:02Z"
+      },
+      {
+        "uid": "devto_5233223",
+        "source": "DEV.to",
+        "title": "Congrats to the Presage SmartSpectra SDK Challenge Winners!",
+        "category_tag": "[AI/ML]",
+        "takeaway": "We are excited to announce the winners of the Presage SmartSpectra SDK Challenge! We asked you to. Currently trending on DEV.to with 48 developer upvotes and 8 technical comments.",
+        "url": "https://dev.to/devteam/congrats-to-the-presage-smartspectra-sdk-challenge-winners-563b",
+        "discussion_url": "https://dev.to/devteam/congrats-to-the-presage-smartspectra-sdk-challenge-winners-563b",
+        "author": "heyitsjem",
+        "score": 48,
+        "comments_count": 8,
+        "published_at": "2026-12-10T19:42:55Z"
+      },
+      {
+        "uid": "devto_5234801",
+        "source": "DEV.to",
+        "title": "TypeScript Is Not Your Friend: The Illusion of Safety",
+        "category_tag": "[Web Dev]",
+        "takeaway": "Is TypeScript really a reliable tool that will protect us from all the evil in the universe? Let's. Currently trending on DEV.to with 42 developer upvotes and 13 technical comments.",
+        "url": "https://dev.to/sylwia-lask/typescript-is-not-your-friend-the-illusion-of-safety-5d58",
+        "discussion_url": "https://dev.to/sylwia-lask/typescript-is-not-your-friend-the-illusion-of-safety-5d58",
+        "author": "sylwia-lask",
+        "score": 42,
+        "comments_count": 13,
+        "published_at": "2026-12-11T07:08:23Z"
+      },
+      {
+        "uid": "devto_5178640",
+        "source": "DEV.to",
+        "title": "Which Three Cypress Tests Would You Keep for Checkout?",
+        "category_tag": "[Web Dev]",
+        "takeaway": "Four travelers got a receipt headed Reservation created. Only one had the booking I would want to. Currently trending on DEV.to with 20 developer upvotes and 5 technical comments.",
+        "url": "https://dev.to/gde/which-three-cypress-tests-would-you-keep-for-checkout-233m",
+        "discussion_url": "https://dev.to/gde/which-three-cypress-tests-would-you-keep-for-checkout-233m",
+        "author": "raju_dandigam",
+        "score": 20,
+        "comments_count": 5,
+        "published_at": "2026-12-10T14:58:00Z"
+      },
+      {
+        "uid": "devto_5228421",
+        "source": "DEV.to",
+        "title": "Checking whether my sortable UUIDs actually stayed sorted in Postgres",
+        "category_tag": "[Cloud/DevOps]",
+        "takeaway": "I generated UUIDv7 fast enough that half of consecutive values came out of order, and the resulting Postgres index ended up less dense than one keyed on plain random UUIDs. A 12-bit monotonic counter fixed it to 89.99% leaf density and zero fragmentation. Currently trending on DEV.to with 20 developer upvotes and 3 technical comments.",
+        "url": "https://dev.to/alexgeorgiev17/checking-whether-my-sortable-uuids-actually-stayed-sorted-in-postgres-43cd",
+        "discussion_url": "https://dev.to/alexgeorgiev17/checking-whether-my-sortable-uuids-actually-stayed-sorted-in-postgres-43cd",
+        "author": "alexgeorgiev17",
+        "score": 20,
+        "comments_count": 3,
+        "published_at": "2026-12-10T11:00:00Z"
+      }
+    ],
+    "telegram_delivery": {
+      "delivered": true,
+      "chunks_sent": 6,
+      "message_ids": [
+        454,
+        455,
+        456,
+        457,
+        458,
+        459
+      ],
+      "reason": null,
+      "recipients_count": 3,
+      "delivered_chat_ids": [
+        "7175508208",
+        "6921365227",
+        "7047992911"
+      ]
+    },
+    "formatted_messages": [
+      "🌐 <b>Global Developer Pulse &amp; Tech Digest</b>\n<i>Language: English · 6h Automated Pulse</i>\n\n💡 Curated 6-hour pulse of 10 high-signal engineering stories across Hacker News and DEV.to.\n────────────────────────\n\n<b>1. [System Design] Evangelion UI</b>\nHacker News discussion (675 points, 122 comments). Currently trending on Hacker News with 675 developer upvotes and 122 technical comments.\n<i>Hacker News · ▲ 675 · @frownyface</i>\n🔗 <a href=\"https://www.ff.bio/ui/evangelion\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50842081\">HN Discussion (122)</a>\n\n<b>2. [System Design] GitLab pushes a prompt injection to every instance</b>\nHacker News discussion (612 points, 327 comments). Currently trending on Hacker News with 612 developer upvotes and 327 technical comments.\n<i>Hacker News · ▲ 612 · @gwehrli</i>\n🔗 <a href=\"https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50843712\">HN Discussion (327)</a>\n\n<b>3. [System Design] Attention really is all you need</b>\nHacker News discussion (566 points, 196 comments). Currently trending on Hacker News with 566 developer upvotes and 196 technical comments.\n<i>Hacker News · ▲ 566 · @nick007</i>\n🔗 <a href=\"https://nickalexander.org/attention-really-is-all-you-need.html\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50843521\">HN Discussion (196)</a>\n\n<b>4. [AI/ML] US govt and frontier AI labs plotting to kill off open-weight AI models?</b>\nHacker News discussion (544 points, 270 comments). Currently trending on Hacker News with 544 developer upvotes and 270 technical comments.\n<i>Hacker News · ▲ 544 · @toss1</i>\n🔗 <a href=\"https://twitter.com/franzbruckhoff/status/2130839147124519241\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50847856\">HN Discussion (270)</a>\n\n<b>5. [System Design] Bring back netbooks please</b>\nHacker News discussion (384 points, 391 comments). Currently trending on Hacker News with 384 developer upvotes and 391 technical comments.\n<i>Hacker News · ▲ 384 · @speckx</i>\n🔗 <a href=\"https://jetgirl.art/bring-back-netbooks-please/\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50844197\">HN Discussion (391)</a>\n\n<b>6. [AI/ML] You don&#x27;t have to want to be a developer to build something anymore 🛠️</b>\nHi friends! A few weeks ago, I shared that the podcast I learned to code with is back. That I used. Currently trending on DEV.to with 43 developer upvotes and 6 technical comments.\n<i>DEV.to · ▲ 43 · @lolocoding</i>\n🔗 <a href=\"https://dev.to/codenewbie/you-dont-have-to-want-to-be-a-developer-to-build-something-anymore-10ac\">Read Source</a>\n\n<b>7. [AI/ML] Congrats to the Presage SmartSpectra SDK Challenge Winners!</b>\nWe are excited to announce the winners of the Presage SmartSpectra SDK Challenge! We asked you to. Currently trending on DEV.to with 48 developer upvotes and 8 technical comments.\n<i>DEV.to · ▲ 48 · @heyitsjem</i>\n🔗 <a href=\"https://dev.to/devteam/congrats-to-the-presage-smartspectra-sdk-challenge-winners-563b\">Read Source</a>\n\n<b>8. [Web Dev] TypeScript Is Not Your Friend: The Illusion of Safety</b>\nIs TypeScript really a reliable tool that will protect us from all the evil in the universe? Let&#x27;s. Currently trending on DEV.to with 42 developer upvotes and 13 technical comments.\n<i>DEV.to · ▲ 42 · @sylwia-lask</i>\n🔗 <a href=\"https://dev.to/sylwia-lask/typescript-is-not-your-friend-the-illusion-of-safety-5d58\">Read Source</a>\n\n<b>9. [Web Dev] Which Three Cypress Tests Would You Keep for Checkout?</b>\nFour travelers got a receipt headed Reservation created. Only one had the booking I would want to. Currently trending on DEV.to with 20 developer upvotes and 5 technical comments.\n<i>DEV.to · ▲ 20 · @raju_dandigam</i>\n🔗 <a href=\"https://dev.to/gde/which-three-cypress-tests-would-you-keep-for-checkout-233m\">Read Source</a>",
+      "🌐 <b>Global Developer Pulse (Part 2)</b>\n────────────────────────\n\n<b>10. [Cloud/DevOps] Checking whether my sortable UUIDs actually stayed sorted in Postgres</b>\nI generated UUIDv7 fast enough that half of consecutive values came out of order, and the resulting Postgres index ended up less dense than one keyed on plain random UUIDs. A 12-bit monotonic counter fixed it to 89.99% leaf density and zero fragmentation. Currently trending on DEV.to with 20 developer upvotes and 3 technical comments.\n<i>DEV.to · ▲ 20 · @alexgeorgiev17</i>\n🔗 <a href=\"https://dev.to/alexgeorgiev17/checking-whether-my-sortable-uuids-actually-stayed-sorted-in-postgres-43cd\">Read Source</a>"
+    ]
+  },
+  {
     "generated_at": "2026-12-10T13:33:04.557030+00:00",
     "output_language": "English",
     "model_used": "llama-3.3-70b-versatile",
