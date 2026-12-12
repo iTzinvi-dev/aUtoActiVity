@@ -1,5 +1,166 @@
 [
   {
+    "generated_at": "2026-12-12T05:23:40.396819+00:00",
+    "output_language": "English",
+    "model_used": "llama-3.3-70b-versatile",
+    "editorial_headline": "Curated 6-hour pulse of 10 high-signal engineering stories across Hacker News and DEV.to.",
+    "items": [
+      {
+        "uid": "hn_50857431",
+        "source": "Hacker News",
+        "title": "GPT-6.3 Astra",
+        "category_tag": "[AI/ML]",
+        "takeaway": "<a href=\"https:&#x2F;&#x2F;x.com&#x2F;ArtificialAnlys&#x2F;status&#x2F;2131467792155312418\" rel=\"nofollow\">https:&#x2F;&#x2F;x.com&#x2F;ArtificialAnlys&#x2F;status&#x2F;2131467792155312418</a>. Currently trending on Hacker News with 1277 developer upvotes and 720 technical comments.",
+        "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+        "discussion_url": "https://news.ycombinator.com/item?id=50857431",
+        "author": "sfkgtbor",
+        "score": 1277,
+        "comments_count": 720,
+        "published_at": "2026-12-11T18:57:48+00:00"
+      },
+      {
+        "uid": "hn_50857365",
+        "source": "Hacker News",
+        "title": "Jank is being renamed to ClojureNative",
+        "category_tag": "[System Design]",
+        "takeaway": "Hacker News discussion (331 points, 65 comments). Currently trending on Hacker News with 331 developer upvotes and 65 technical comments.",
+        "url": "https://jank-lang.org/blog/2026-12-11-clojurenative/",
+        "discussion_url": "https://news.ycombinator.com/item?id=50857365",
+        "author": "sourdecor",
+        "score": 331,
+        "comments_count": 65,
+        "published_at": "2026-12-11T18:53:40+00:00"
+      },
+      {
+        "uid": "hn_50859578",
+        "source": "Hacker News",
+        "title": "Portable Markdown – A PDF Alternative",
+        "category_tag": "[System Design]",
+        "takeaway": "Hacker News discussion (293 points, 134 comments). Currently trending on Hacker News with 293 developer upvotes and 134 technical comments.",
+        "url": "https://portablemarkdown.com",
+        "discussion_url": "https://news.ycombinator.com/item?id=50859578",
+        "author": "tilt",
+        "score": 293,
+        "comments_count": 134,
+        "published_at": "2026-12-11T21:32:56+00:00"
+      },
+      {
+        "uid": "hn_50859662",
+        "source": "Hacker News",
+        "title": "Detecting unreported random number generation in scientific papers",
+        "category_tag": "[System Design]",
+        "takeaway": "Hacker News discussion (220 points, 31 comments). Currently trending on Hacker News with 220 developer upvotes and 31 technical comments.",
+        "url": "https://moreisdifferent.blog/p/detecting-random-number-generator",
+        "discussion_url": "https://news.ycombinator.com/item?id=50859662",
+        "author": "RachelF",
+        "score": 220,
+        "comments_count": 31,
+        "published_at": "2026-12-11T21:40:53+00:00"
+      },
+      {
+        "uid": "hn_50860580",
+        "source": "Hacker News",
+        "title": "Cosmopolitan v5.0",
+        "category_tag": "[System Design]",
+        "takeaway": "Hacker News discussion (202 points, 43 comments). Currently trending on Hacker News with 202 developer upvotes and 43 technical comments.",
+        "url": "https://github.com/jart/cosmopolitan/releases/tag/5.0.0",
+        "discussion_url": "https://news.ycombinator.com/item?id=50860580",
+        "author": "rowbin",
+        "score": 202,
+        "comments_count": 43,
+        "published_at": "2026-12-11T23:10:41+00:00"
+      },
+      {
+        "uid": "devto_5236300",
+        "source": "DEV.to",
+        "title": "Losing a Hackathon Is Cheap: Study the Winners",
+        "category_tag": "[AI/ML]",
+        "takeaway": "On December 10, the winners of the Presage SmartSpectra SDK Challenge were announced, and let's just. Currently trending on DEV.to with 42 developer upvotes and 19 technical comments.",
+        "url": "https://dev.to/dannwaneri/losing-a-hackathon-is-cheap-study-the-winners-25ig",
+        "discussion_url": "https://dev.to/dannwaneri/losing-a-hackathon-is-cheap-study-the-winners-25ig",
+        "author": "dannwaneri",
+        "score": 42,
+        "comments_count": 19,
+        "published_at": "2026-12-11T08:58:12Z"
+      },
+      {
+        "uid": "devto_5231929",
+        "source": "DEV.to",
+        "title": "What if a zombie apocalypse started? (a 13-year-old's guide)",
+        "category_tag": "[Security]",
+        "takeaway": "Hi everyone, it's me, the 13-year-old who should be doing homework but is instead planning for the. Currently trending on DEV.to with 43 developer upvotes and 59 technical comments.",
+        "url": "https://dev.to/akhourianmolkumar/what-if-a-zombie-apocalypse-started-a-13-year-olds-guide-305i",
+        "discussion_url": "https://dev.to/akhourianmolkumar/what-if-a-zombie-apocalypse-started-a-13-year-olds-guide-305i",
+        "author": "akhourianmolkumar",
+        "score": 43,
+        "comments_count": 59,
+        "published_at": "2026-12-11T10:42:14Z"
+      },
+      {
+        "uid": "devto_5233404",
+        "source": "DEV.to",
+        "title": "Gemma 4 E2B on an Intel Iris Xe Laptop at Every Power Profile",
+        "category_tag": "[AI/ML]",
+        "takeaway": "Gemma 4 E2B on the Iris Xe GPU and the CPU of a Core i7-1360P laptop, through llama.cpp, under the low-power, balanced and performance platform profiles, three passes each. The GPU reads prompts of 64 tokens or more 1.81x to 4.01x faster than the CPU; the two generate level at balanced and performance; at low-power the GPU's speed follows the clock it holds. Currently trending on DEV.to with 11 developer upvotes and 2 technical comments.",
+        "url": "https://dev.to/gde/gemma-4-e2b-on-an-intel-iris-xe-laptop-at-every-power-profile-1lo2",
+        "discussion_url": "https://dev.to/gde/gemma-4-e2b-on-an-intel-iris-xe-laptop-at-every-power-profile-1lo2",
+        "author": "xbill",
+        "score": 11,
+        "comments_count": 2,
+        "published_at": "2026-12-11T16:32:03Z"
+      },
+      {
+        "uid": "devto_5243466",
+        "source": "DEV.to",
+        "title": "Littlewick: the pixel town that lives behind my windows",
+        "category_tag": "[Systems]",
+        "takeaway": "Littlewick is one of the pieces of CLOUDWERX OS, the desktop I built for myself. There's a town. Currently trending on DEV.to with 18 developer upvotes and 1 technical comments.",
+        "url": "https://dev.to/cloudwerx/littlewick-the-pixel-town-that-lives-behind-my-windows-1gpp",
+        "discussion_url": "https://dev.to/cloudwerx/littlewick-the-pixel-town-that-lives-behind-my-windows-1gpp",
+        "author": "cloudwerx",
+        "score": 18,
+        "comments_count": 1,
+        "published_at": "2026-12-11T23:22:07Z"
+      },
+      {
+        "uid": "devto_5230265",
+        "source": "DEV.to",
+        "title": "The Café's Happy Hour Happened Twice. Then It Didn't Happen at All",
+        "category_tag": "[Web Dev]",
+        "takeaway": "The café was open twenty-four hours a day, which sounds like a business plan and is mostly a staffing. Currently trending on DEV.to with 36 developer upvotes and 18 technical comments.",
+        "url": "https://dev.to/thethirdcup/the-cafes-happy-hour-happened-twice-then-it-didnt-happen-at-all-4d12",
+        "discussion_url": "https://dev.to/thethirdcup/the-cafes-happy-hour-happened-twice-then-it-didnt-happen-at-all-4d12",
+        "author": "shubhradev",
+        "score": 36,
+        "comments_count": 18,
+        "published_at": "2026-12-11T14:40:19Z"
+      }
+    ],
+    "telegram_delivery": {
+      "delivered": true,
+      "chunks_sent": 6,
+      "message_ids": [
+        460,
+        461,
+        462,
+        463,
+        464,
+        465
+      ],
+      "reason": null,
+      "recipients_count": 3,
+      "delivered_chat_ids": [
+        "7175508208",
+        "6921365227",
+        "7047992911"
+      ]
+    },
+    "formatted_messages": [
+      "🌐 <b>Global Developer Pulse &amp; Tech Digest</b>\n<i>Language: English · 6h Automated Pulse</i>\n\n💡 Curated 6-hour pulse of 10 high-signal engineering stories across Hacker News and DEV.to.\n────────────────────────\n\n<b>1. [AI/ML] GPT-6.3 Astra</b>\n&lt;a href=&quot;https:&amp;#x2F;&amp;#x2F;x.com&amp;#x2F;ArtificialAnlys&amp;#x2F;status&amp;#x2F;2131467792155312418&quot; rel=&quot;nofollow&quot;&gt;https:&amp;#x2F;&amp;#x2F;x.com&amp;#x2F;ArtificialAnlys&amp;#x2F;status&amp;#x2F;2131467792155312418&lt;/a&gt;. Currently trending on Hacker News with 1277 developer upvotes and 720 technical comments.\n<i>Hacker News · ▲ 1277 · @sfkgtbor</i>\n🔗 <a href=\"https://openai.com/index/introducing-gpt-6-3-astra/\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50857431\">HN Discussion (720)</a>\n\n<b>2. [System Design] Jank is being renamed to ClojureNative</b>\nHacker News discussion (331 points, 65 comments). Currently trending on Hacker News with 331 developer upvotes and 65 technical comments.\n<i>Hacker News · ▲ 331 · @sourdecor</i>\n🔗 <a href=\"https://jank-lang.org/blog/2026-12-11-clojurenative/\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50857365\">HN Discussion (65)</a>\n\n<b>3. [System Design] Portable Markdown – A PDF Alternative</b>\nHacker News discussion (293 points, 134 comments). Currently trending on Hacker News with 293 developer upvotes and 134 technical comments.\n<i>Hacker News · ▲ 293 · @tilt</i>\n🔗 <a href=\"https://portablemarkdown.com\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50859578\">HN Discussion (134)</a>\n\n<b>4. [System Design] Detecting unreported random number generation in scientific papers</b>\nHacker News discussion (220 points, 31 comments). Currently trending on Hacker News with 220 developer upvotes and 31 technical comments.\n<i>Hacker News · ▲ 220 · @RachelF</i>\n🔗 <a href=\"https://moreisdifferent.blog/p/detecting-random-number-generator\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50859662\">HN Discussion (31)</a>\n\n<b>5. [System Design] Cosmopolitan v5.0</b>\nHacker News discussion (202 points, 43 comments). Currently trending on Hacker News with 202 developer upvotes and 43 technical comments.\n<i>Hacker News · ▲ 202 · @rowbin</i>\n🔗 <a href=\"https://github.com/jart/cosmopolitan/releases/tag/5.0.0\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50860580\">HN Discussion (43)</a>\n\n<b>6. [AI/ML] Losing a Hackathon Is Cheap: Study the Winners</b>\nOn December 10, the winners of the Presage SmartSpectra SDK Challenge were announced, and let&#x27;s just. Currently trending on DEV.to with 42 developer upvotes and 19 technical comments.\n<i>DEV.to · ▲ 42 · @dannwaneri</i>\n🔗 <a href=\"https://dev.to/dannwaneri/losing-a-hackathon-is-cheap-study-the-winners-25ig\">Read Source</a>\n\n<b>7. [Security] What if a zombie apocalypse started? (a 13-year-old&#x27;s guide)</b>\nHi everyone, it&#x27;s me, the 13-year-old who should be doing homework but is instead planning for the. Currently trending on DEV.to with 43 developer upvotes and 59 technical comments.\n<i>DEV.to · ▲ 43 · @akhourianmolkumar</i>\n🔗 <a href=\"https://dev.to/akhourianmolkumar/what-if-a-zombie-apocalypse-started-a-13-year-olds-guide-305i\">Read Source</a>\n\n<b>8. [AI/ML] Gemma 4 E2B on an Intel Iris Xe Laptop at Every Power Profile</b>\nGemma 4 E2B on the Iris Xe GPU and the CPU of a Core i7-1360P laptop, through llama.cpp, under the low-power, balanced and performance platform profiles, three passes each. The GPU reads prompts of 64 tokens or more 1.81x to 4.01x faster than the CPU; the two generate level at balanced and performance; at low-power the GPU&#x27;s speed follows the clock it holds. Currently trending on DEV.to with 11 developer upvotes and 2 technical comments.\n<i>DEV.to · ▲ 11 · @xbill</i>\n🔗 <a href=\"https://dev.to/gde/gemma-4-e2b-on-an-intel-iris-xe-laptop-at-every-power-profile-1lo2\">Read Source</a>",
+      "🌐 <b>Global Developer Pulse (Part 2)</b>\n────────────────────────\n\n<b>9. [Systems] Littlewick: the pixel town that lives behind my windows</b>\nLittlewick is one of the pieces of CLOUDWERX OS, the desktop I built for myself. There&#x27;s a town. Currently trending on DEV.to with 18 developer upvotes and 1 technical comments.\n<i>DEV.to · ▲ 18 · @cloudwerx</i>\n🔗 <a href=\"https://dev.to/cloudwerx/littlewick-the-pixel-town-that-lives-behind-my-windows-1gpp\">Read Source</a>\n\n<b>10. [Web Dev] The Café&#x27;s Happy Hour Happened Twice. Then It Didn&#x27;t Happen at All</b>\nThe café was open twenty-four hours a day, which sounds like a business plan and is mostly a staffing. Currently trending on DEV.to with 36 developer upvotes and 18 technical comments.\n<i>DEV.to · ▲ 36 · @shubhradev</i>\n🔗 <a href=\"https://dev.to/thethirdcup/the-cafes-happy-hour-happened-twice-then-it-didnt-happen-at-all-4d12\">Read Source</a>"
+    ]
+  },
+  {
     "generated_at": "2026-12-11T08:58:36.550473+00:00",
     "output_language": "English",
     "model_used": "llama-3.3-70b-versatile",
