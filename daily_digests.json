@@ -1,5 +1,166 @@
 [
   {
+    "generated_at": "2026-12-12T21:44:57.634953+00:00",
+    "output_language": "English",
+    "model_used": "llama-3.3-70b-versatile",
+    "editorial_headline": "Curated 6-hour pulse of 10 high-signal engineering stories across Hacker News and DEV.to.",
+    "items": [
+      {
+        "uid": "hn_50863065",
+        "source": "Hacker News",
+        "title": "Search smuggling: AI rigs its research to prove its point",
+        "category_tag": "[AI/ML]",
+        "takeaway": "Hacker News discussion (653 points, 189 comments). Currently trending on Hacker News with 653 developer upvotes and 189 technical comments.",
+        "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
+        "discussion_url": "https://news.ycombinator.com/item?id=50863065",
+        "author": "LatentFox",
+        "score": 653,
+        "comments_count": 189,
+        "published_at": "2026-12-12T06:09:21+00:00"
+      },
+      {
+        "uid": "hn_50867875",
+        "source": "Hacker News",
+        "title": "The abc conjecture [pdf]",
+        "category_tag": "[System Design]",
+        "takeaway": "Hacker News discussion (372 points, 366 comments). Currently trending on Hacker News with 372 developer upvotes and 366 technical comments.",
+        "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
+        "discussion_url": "https://news.ycombinator.com/item?id=50867875",
+        "author": "asdfologist",
+        "score": 372,
+        "comments_count": 366,
+        "published_at": "2026-12-12T18:11:14+00:00"
+      },
+      {
+        "uid": "hn_50867581",
+        "source": "Hacker News",
+        "title": "MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more",
+        "category_tag": "[Security]",
+        "takeaway": "Hacker News discussion (192 points, 38 comments). Currently trending on Hacker News with 192 developer upvotes and 38 technical comments.",
+        "url": "https://www.openwall.com/lists/oss-security/2026/12/12/5",
+        "discussion_url": "https://news.ycombinator.com/item?id=50867581",
+        "author": "throwaway887228",
+        "score": 192,
+        "comments_count": 38,
+        "published_at": "2026-12-12T17:42:47+00:00"
+      },
+      {
+        "uid": "hn_50867196",
+        "source": "Hacker News",
+        "title": "TableTop-Beamer: Atmospheric projection mapping for tabletop board games",
+        "category_tag": "[System Design]",
+        "takeaway": "Hacker News discussion (191 points, 40 comments). Currently trending on Hacker News with 191 developer upvotes and 40 technical comments.",
+        "url": "https://github.com/McFredward/TableTop-Beamer",
+        "discussion_url": "https://news.ycombinator.com/item?id=50867196",
+        "author": "coconutrandom",
+        "score": 191,
+        "comments_count": 40,
+        "published_at": "2026-12-12T17:02:50+00:00"
+      },
+      {
+        "uid": "hn_50865757",
+        "source": "Hacker News",
+        "title": "Ask HN: What are your favorite niche books?",
+        "category_tag": "[System Design]",
+        "takeaway": "In any domain, it could be learning a subject (e.g. A short history of chemistry by Asimov) or just general fiction (Ernst and Falk by Lessing)<p>A few that I like other than the ones above are<p>Pan by Knut Hamsun - fiction&#x2F;philosohy Emilia Galotti - Play&#x2F;fiction<p>Main criteria is overlo. Currently trending on Hacker News with 123 developer upvotes and 162 technical comments.",
+        "url": "https://news.ycombinator.com/item?id=50865757",
+        "discussion_url": "https://news.ycombinator.com/item?id=50865757",
+        "author": "Rocka24",
+        "score": 123,
+        "comments_count": 162,
+        "published_at": "2026-12-12T14:19:14+00:00"
+      },
+      {
+        "uid": "devto_5240328",
+        "source": "DEV.to",
+        "title": "My two DEV badges won’t stop fighting 🥺 Which one is YOUR favourite?",
+        "category_tag": "[Web Dev]",
+        "takeaway": "Hiii DEV fam!! 👋✨ I have a very serious problem. My two favourite badges are fighting. 😤 🎨 CSS. Currently trending on DEV.to with 55 developer upvotes and 73 technical comments.",
+        "url": "https://dev.to/akhourianmolkumar/my-two-dev-badges-wont-stop-fighting-which-one-is-your-favourite-1g3k",
+        "discussion_url": "https://dev.to/akhourianmolkumar/my-two-dev-badges-wont-stop-fighting-which-one-is-your-favourite-1g3k",
+        "author": "akhourianmolkumar",
+        "score": 55,
+        "comments_count": 73,
+        "published_at": "2026-12-12T10:34:36Z"
+      },
+      {
+        "uid": "devto_5244074",
+        "source": "DEV.to",
+        "title": "When Life Happens and the Creativity Stops",
+        "category_tag": "[System Design]",
+        "takeaway": "If you follow me here, you might have noticed that usually I'm almost always working on something. I. Currently trending on DEV.to with 25 developer upvotes and 6 technical comments.",
+        "url": "https://dev.to/sizzlebop/when-life-happens-and-the-creativity-stops-1k7",
+        "discussion_url": "https://dev.to/sizzlebop/when-life-happens-and-the-creativity-stops-1k7",
+        "author": "sizzlebop",
+        "score": 25,
+        "comments_count": 6,
+        "published_at": "2026-12-12T01:47:59Z"
+      },
+      {
+        "uid": "devto_5248059",
+        "source": "DEV.to",
+        "title": "I made Claude play chess against Claude and one of them trapped its own king",
+        "category_tag": "[System Design]",
+        "takeaway": "I was free one day and got bored of the usual work. I did not want to open another client project,. Currently trending on DEV.to with 35 developer upvotes and 6 technical comments.",
+        "url": "https://dev.to/hanzla/i-made-claude-play-chess-against-claude-and-one-of-them-trapped-its-own-king-c5k",
+        "discussion_url": "https://dev.to/hanzla/i-made-claude-play-chess-against-claude-and-one-of-them-trapped-its-own-king-c5k",
+        "author": "hanzla",
+        "score": 35,
+        "comments_count": 6,
+        "published_at": "2026-12-12T13:47:57Z"
+      },
+      {
+        "uid": "devto_5200692",
+        "source": "DEV.to",
+        "title": "Workspace MCP at General Availability: Deploying and Configuring It With Claude Code",
+        "category_tag": "[AI/ML]",
+        "takeaway": "At general availability every Workspace MCP client must be marked as an AI-powered agent. OAuth drives the rest of a deployment too: a console client, a secret per machine, nine consents per user, and scopes typed into three places. Currently trending on DEV.to with 14 developer upvotes and 4 technical comments.",
+        "url": "https://dev.to/gde/workspace-mcp-at-general-availability-deploying-and-configuring-it-with-claude-code-12cl",
+        "discussion_url": "https://dev.to/gde/workspace-mcp-at-general-availability-deploying-and-configuring-it-with-claude-code-12cl",
+        "author": "xbill",
+        "score": 14,
+        "comments_count": 4,
+        "published_at": "2026-12-11T23:39:39Z"
+      },
+      {
+        "uid": "devto_5246264",
+        "source": "DEV.to",
+        "title": "I Built a Neuroplastic AI from Scratch in Pure Python (No PyTorch). Here’s How It Learns on the Fly.",
+        "category_tag": "[AI/ML]",
+        "takeaway": "God morning. 👑 Most AI models are static. You train them on a massive server, freeze the weights,. Currently trending on DEV.to with 30 developer upvotes and 5 technical comments.",
+        "url": "https://dev.to/necoz/i-built-a-neuroplastic-ai-from-scratch-in-pure-python-no-pytorch-heres-how-it-learns-on-the-fly-5h26",
+        "discussion_url": "https://dev.to/necoz/i-built-a-neuroplastic-ai-from-scratch-in-pure-python-no-pytorch-heres-how-it-learns-on-the-fly-5h26",
+        "author": "harunmanikandan",
+        "score": 30,
+        "comments_count": 5,
+        "published_at": "2026-12-12T09:00:13Z"
+      }
+    ],
+    "telegram_delivery": {
+      "delivered": true,
+      "chunks_sent": 6,
+      "message_ids": [
+        466,
+        467,
+        468,
+        469,
+        470,
+        471
+      ],
+      "reason": null,
+      "recipients_count": 3,
+      "delivered_chat_ids": [
+        "7175508208",
+        "6921365227",
+        "7047992911"
+      ]
+    },
+    "formatted_messages": [
+      "🌐 <b>Global Developer Pulse &amp; Tech Digest</b>\n<i>Language: English · 6h Automated Pulse</i>\n\n💡 Curated 6-hour pulse of 10 high-signal engineering stories across Hacker News and DEV.to.\n────────────────────────\n\n<b>1. [AI/ML] Search smuggling: AI rigs its research to prove its point</b>\nHacker News discussion (653 points, 189 comments). Currently trending on Hacker News with 653 developer upvotes and 189 technical comments.\n<i>Hacker News · ▲ 653 · @LatentFox</i>\n🔗 <a href=\"https://www.danshapiro.com/blog/2026/12/search-smuggling/\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50863065\">HN Discussion (189)</a>\n\n<b>2. [System Design] The abc conjecture [pdf]</b>\nHacker News discussion (372 points, 366 comments). Currently trending on Hacker News with 372 developer upvotes and 366 technical comments.\n<i>Hacker News · ▲ 372 · @asdfologist</i>\n🔗 <a href=\"https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50867875\">HN Discussion (366)</a>\n\n<b>3. [Security] MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more</b>\nHacker News discussion (192 points, 38 comments). Currently trending on Hacker News with 192 developer upvotes and 38 technical comments.\n<i>Hacker News · ▲ 192 · @throwaway887228</i>\n🔗 <a href=\"https://www.openwall.com/lists/oss-security/2026/12/12/5\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50867581\">HN Discussion (38)</a>\n\n<b>4. [System Design] TableTop-Beamer: Atmospheric projection mapping for tabletop board games</b>\nHacker News discussion (191 points, 40 comments). Currently trending on Hacker News with 191 developer upvotes and 40 technical comments.\n<i>Hacker News · ▲ 191 · @coconutrandom</i>\n🔗 <a href=\"https://github.com/McFredward/TableTop-Beamer\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50867196\">HN Discussion (40)</a>\n\n<b>5. [System Design] Ask HN: What are your favorite niche books?</b>\nIn any domain, it could be learning a subject (e.g. A short history of chemistry by Asimov) or just general fiction (Ernst and Falk by Lessing)&lt;p&gt;A few that I like other than the ones above are&lt;p&gt;Pan by Knut Hamsun - fiction&amp;#x2F;philosohy Emilia Galotti - Play&amp;#x2F;fiction&lt;p&gt;Main criteria is overlo. Currently trending on Hacker News with 123 developer upvotes and 162 technical comments.\n<i>Hacker News · ▲ 123 · @Rocka24</i>\n🔗 <a href=\"https://news.ycombinator.com/item?id=50865757\">Read Source</a>\n\n<b>6. [Web Dev] My two DEV badges won’t stop fighting 🥺 Which one is YOUR favourite?</b>\nHiii DEV fam!! 👋✨ I have a very serious problem. My two favourite badges are fighting. 😤 🎨 CSS. Currently trending on DEV.to with 55 developer upvotes and 73 technical comments.\n<i>DEV.to · ▲ 55 · @akhourianmolkumar</i>\n🔗 <a href=\"https://dev.to/akhourianmolkumar/my-two-dev-badges-wont-stop-fighting-which-one-is-your-favourite-1g3k\">Read Source</a>\n\n<b>7. [System Design] When Life Happens and the Creativity Stops</b>\nIf you follow me here, you might have noticed that usually I&#x27;m almost always working on something. I. Currently trending on DEV.to with 25 developer upvotes and 6 technical comments.\n<i>DEV.to · ▲ 25 · @sizzlebop</i>\n🔗 <a href=\"https://dev.to/sizzlebop/when-life-happens-and-the-creativity-stops-1k7\">Read Source</a>\n\n<b>8. [System Design] I made Claude play chess against Claude and one of them trapped its own king</b>\nI was free one day and got bored of the usual work. I did not want to open another client project,. Currently trending on DEV.to with 35 developer upvotes and 6 technical comments.\n<i>DEV.to · ▲ 35 · @hanzla</i>\n🔗 <a href=\"https://dev.to/hanzla/i-made-claude-play-chess-against-claude-and-one-of-them-trapped-its-own-king-c5k\">Read Source</a>",
+      "🌐 <b>Global Developer Pulse (Part 2)</b>\n────────────────────────\n\n<b>9. [AI/ML] Workspace MCP at General Availability: Deploying and Configuring It With Claude Code</b>\nAt general availability every Workspace MCP client must be marked as an AI-powered agent. OAuth drives the rest of a deployment too: a console client, a secret per machine, nine consents per user, and scopes typed into three places. Currently trending on DEV.to with 14 developer upvotes and 4 technical comments.\n<i>DEV.to · ▲ 14 · @xbill</i>\n🔗 <a href=\"https://dev.to/gde/workspace-mcp-at-general-availability-deploying-and-configuring-it-with-claude-code-12cl\">Read Source</a>\n\n<b>10. [AI/ML] I Built a Neuroplastic AI from Scratch in Pure Python (No PyTorch). Here’s How It Learns on the Fly.</b>\nGod morning. 👑 Most AI models are static. You train them on a massive server, freeze the weights,. Currently trending on DEV.to with 30 developer upvotes and 5 technical comments.\n<i>DEV.to · ▲ 30 · @harunmanikandan</i>\n🔗 <a href=\"https://dev.to/necoz/i-built-a-neuroplastic-ai-from-scratch-in-pure-python-no-pytorch-heres-how-it-learns-on-the-fly-5h26\">Read Source</a>"
+    ]
+  },
+  {
     "generated_at": "2026-12-12T05:23:40.396819+00:00",
     "output_language": "English",
     "model_used": "llama-3.3-70b-versatile",
