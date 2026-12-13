@@ -1,5 +1,166 @@
 [
   {
+    "generated_at": "2026-12-13T12:11:29.531748+00:00",
+    "output_language": "English",
+    "model_used": "llama-3.3-70b-versatile",
+    "editorial_headline": "Curated 6-hour pulse of 10 high-signal engineering stories across Hacker News and DEV.to.",
+    "items": [
+      {
+        "uid": "hn_50870018",
+        "source": "Hacker News",
+        "title": "I found re-used images in Alzheimer's papers",
+        "category_tag": "[System Design]",
+        "takeaway": "Hacker News discussion (562 points, 258 comments). Currently trending on Hacker News with 562 developer upvotes and 258 technical comments.",
+        "url": "https://science.caseyhandmer.com/alzheimers/",
+        "discussion_url": "https://news.ycombinator.com/item?id=50870018",
+        "author": "momentmaker",
+        "score": 562,
+        "comments_count": 258,
+        "published_at": "2026-12-12T21:44:48+00:00"
+      },
+      {
+        "uid": "hn_50870672",
+        "source": "Hacker News",
+        "title": "The extended Riemann hypothesis",
+        "category_tag": "[System Design]",
+        "takeaway": "Hacker News discussion (387 points, 217 comments). Currently trending on Hacker News with 387 developer upvotes and 217 technical comments.",
+        "url": "https://math.mit.edu/~drew/erh/",
+        "discussion_url": "https://news.ycombinator.com/item?id=50870672",
+        "author": "pelican0",
+        "score": 387,
+        "comments_count": 217,
+        "published_at": "2026-12-12T22:48:46+00:00"
+      },
+      {
+        "uid": "hn_50869171",
+        "source": "Hacker News",
+        "title": "Cat Petting Simulator",
+        "category_tag": "[System Design]",
+        "takeaway": "Hacker News discussion (335 points, 108 comments). Currently trending on Hacker News with 335 developer upvotes and 108 technical comments.",
+        "url": "https://pet-the-cat.pages.dev/",
+        "discussion_url": "https://news.ycombinator.com/item?id=50869171",
+        "author": "cainxinth",
+        "score": 335,
+        "comments_count": 108,
+        "published_at": "2026-12-12T20:19:27+00:00"
+      },
+      {
+        "uid": "hn_50871407",
+        "source": "Hacker News",
+        "title": "Installing PWA just became way easier",
+        "category_tag": "[System Design]",
+        "takeaway": "Hacker News discussion (219 points, 85 comments). Currently trending on Hacker News with 219 developer upvotes and 85 technical comments.",
+        "url": "https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/",
+        "discussion_url": "https://news.ycombinator.com/item?id=50871407",
+        "author": "sandromaglione",
+        "score": 219,
+        "comments_count": 85,
+        "published_at": "2026-12-13T00:21:40+00:00"
+      },
+      {
+        "uid": "hn_50872798",
+        "source": "Hacker News",
+        "title": "Ask HN: What are you optimistic about?",
+        "category_tag": "[System Design]",
+        "takeaway": "I’m trying to do a Brockman&#x2F;edge.org (https:&#x2F;&#x2F;www.edge.org&#x2F;annual-questions) style annual question series on HN.<p>Link to the question on edge.org (https:&#x2F;&#x2F;www.edge.org&#x2F;annual-question&#x2F;what-are-you-optimistic-about). Currently trending on Hacker News with 203 developer upvotes and 387 technical comments.",
+        "url": "https://news.ycombinator.com/item?id=50872798",
+        "discussion_url": "https://news.ycombinator.com/item?id=50872798",
+        "author": "joddystreet",
+        "score": 203,
+        "comments_count": 387,
+        "published_at": "2026-12-13T04:16:47+00:00"
+      },
+      {
+        "uid": "devto_5252799",
+        "source": "DEV.to",
+        "title": "The Keynote Had Me at Hello",
+        "category_tag": "[AI/ML]",
+        "takeaway": "DevFest LA 2026. Ten questions, one hive of bees, and a to-do list for my builds. TL;DR: At DevFest. Currently trending on DEV.to with 26 developer upvotes and 4 technical comments.",
+        "url": "https://dev.to/earlgreyhot1701d/the-keynote-had-me-at-hello-enk",
+        "discussion_url": "https://dev.to/earlgreyhot1701d/the-keynote-had-me-at-hello-enk",
+        "author": "earlgreyhot1701d",
+        "score": 26,
+        "comments_count": 4,
+        "published_at": "2026-12-13T06:51:41Z"
+      },
+      {
+        "uid": "devto_5249689",
+        "source": "DEV.to",
+        "title": "NeurIPS 2026: 10 Papers Worth Your Time (and What the Conference Was Really About)",
+        "category_tag": "[AI/ML]",
+        "takeaway": "NeurIPS turned 40 this year, and it celebrated by getting bigger than ever. The 2026 edition ran. Currently trending on DEV.to with 22 developer upvotes and 3 technical comments.",
+        "url": "https://dev.to/amananandrai/neurips-2026-10-papers-worth-your-time-and-what-the-conference-was-really-about-3mmk",
+        "discussion_url": "https://dev.to/amananandrai/neurips-2026-10-papers-worth-your-time-and-what-the-conference-was-really-about-3mmk",
+        "author": "amananandrai",
+        "score": 22,
+        "comments_count": 3,
+        "published_at": "2026-12-13T02:08:18Z"
+      },
+      {
+        "uid": "devto_5250636",
+        "source": "DEV.to",
+        "title": "The ADK Hello World on Gemma 4, From a 4 GB Laptop GPU",
+        "category_tag": "[AI/ML]",
+        "takeaway": "The ADK 2.x hello world agent on Gemma 4 E2B and E4B, served by llama.cpp on a 4 GB GTX 1650 Ti and scored by code over 200 sessions per setting. E2B answers right 199 times in 200 with two small additions: a retry for empty turns and a tool for time differences. Currently trending on DEV.to with 9 developer upvotes and 3 technical comments.",
+        "url": "https://dev.to/gde/the-adk-hello-world-on-gemma-4-from-a-4-gb-laptop-gpu-5a4o",
+        "discussion_url": "https://dev.to/gde/the-adk-hello-world-on-gemma-4-from-a-4-gb-laptop-gpu-5a4o",
+        "author": "xbill",
+        "score": 9,
+        "comments_count": 3,
+        "published_at": "2026-12-12T22:46:12Z"
+      },
+      {
+        "uid": "devto_5252747",
+        "source": "DEV.to",
+        "title": "Are We There Yet? A Pizza Tracker for My Builds.",
+        "category_tag": "[System Design]",
+        "takeaway": "Avanti is Italian for forward. The bar on my desktop is how I know I'm going that way. TL;DR: I. Currently trending on DEV.to with 38 developer upvotes and 0 technical comments.",
+        "url": "https://dev.to/necoz/are-we-there-yet-a-pizza-tracker-for-my-builds-3fpj",
+        "discussion_url": "https://dev.to/necoz/are-we-there-yet-a-pizza-tracker-for-my-builds-3fpj",
+        "author": "earlgreyhot1701d",
+        "score": 38,
+        "comments_count": 0,
+        "published_at": "2026-12-13T06:40:04Z"
+      },
+      {
+        "uid": "devto_5247956",
+        "source": "DEV.to",
+        "title": "I built a tool that reads Arabic freelance contracts, and the hard part was not the model",
+        "category_tag": "[AI/ML]",
+        "takeaway": "I don't have paid clients yet. I'm an AI engineer in Egypt, early in my career, and most work I see. Currently trending on DEV.to with 5 developer upvotes and 42 technical comments.",
+        "url": "https://dev.to/ahmed_talaat/i-built-a-tool-that-reads-arabic-freelance-contracts-and-the-hard-part-was-not-the-model-34of",
+        "discussion_url": "https://dev.to/ahmed_talaat/i-built-a-tool-that-reads-arabic-freelance-contracts-and-the-hard-part-was-not-the-model-34of",
+        "author": "ahmed_talaat",
+        "score": 5,
+        "comments_count": 42,
+        "published_at": "2026-12-12T13:28:35Z"
+      }
+    ],
+    "telegram_delivery": {
+      "delivered": true,
+      "chunks_sent": 6,
+      "message_ids": [
+        472,
+        473,
+        474,
+        475,
+        476,
+        477
+      ],
+      "reason": null,
+      "recipients_count": 3,
+      "delivered_chat_ids": [
+        "7175508208",
+        "6921365227",
+        "7047992911"
+      ]
+    },
+    "formatted_messages": [
+      "🌐 <b>Global Developer Pulse &amp; Tech Digest</b>\n<i>Language: English · 6h Automated Pulse</i>\n\n💡 Curated 6-hour pulse of 10 high-signal engineering stories across Hacker News and DEV.to.\n────────────────────────\n\n<b>1. [System Design] I found re-used images in Alzheimer&#x27;s papers</b>\nHacker News discussion (562 points, 258 comments). Currently trending on Hacker News with 562 developer upvotes and 258 technical comments.\n<i>Hacker News · ▲ 562 · @momentmaker</i>\n🔗 <a href=\"https://science.caseyhandmer.com/alzheimers/\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50870018\">HN Discussion (258)</a>\n\n<b>2. [System Design] The extended Riemann hypothesis</b>\nHacker News discussion (387 points, 217 comments). Currently trending on Hacker News with 387 developer upvotes and 217 technical comments.\n<i>Hacker News · ▲ 387 · @pelican0</i>\n🔗 <a href=\"https://math.mit.edu/~drew/erh/\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50870672\">HN Discussion (217)</a>\n\n<b>3. [System Design] Cat Petting Simulator</b>\nHacker News discussion (335 points, 108 comments). Currently trending on Hacker News with 335 developer upvotes and 108 technical comments.\n<i>Hacker News · ▲ 335 · @cainxinth</i>\n🔗 <a href=\"https://pet-the-cat.pages.dev/\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50869171\">HN Discussion (108)</a>\n\n<b>4. [System Design] Installing PWA just became way easier</b>\nHacker News discussion (219 points, 85 comments). Currently trending on Hacker News with 219 developer upvotes and 85 technical comments.\n<i>Hacker News · ▲ 219 · @sandromaglione</i>\n🔗 <a href=\"https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50871407\">HN Discussion (85)</a>\n\n<b>5. [System Design] Ask HN: What are you optimistic about?</b>\nI’m trying to do a Brockman&amp;#x2F;edge.org (https:&amp;#x2F;&amp;#x2F;www.edge.org&amp;#x2F;annual-questions) style annual question series on HN.&lt;p&gt;Link to the question on edge.org (https:&amp;#x2F;&amp;#x2F;www.edge.org&amp;#x2F;annual-question&amp;#x2F;what-are-you-optimistic-about). Currently trending on Hacker News with 203 developer upvotes and 387 technical comments.\n<i>Hacker News · ▲ 203 · @joddystreet</i>\n🔗 <a href=\"https://news.ycombinator.com/item?id=50872798\">Read Source</a>\n\n<b>6. [AI/ML] The Keynote Had Me at Hello</b>\nDevFest LA 2026. Ten questions, one hive of bees, and a to-do list for my builds. TL;DR: At DevFest. Currently trending on DEV.to with 26 developer upvotes and 4 technical comments.\n<i>DEV.to · ▲ 26 · @earlgreyhot1701d</i>\n🔗 <a href=\"https://dev.to/earlgreyhot1701d/the-keynote-had-me-at-hello-enk\">Read Source</a>\n\n<b>7. [AI/ML] NeurIPS 2026: 10 Papers Worth Your Time (and What the Conference Was Really About)</b>\nNeurIPS turned 40 this year, and it celebrated by getting bigger than ever. The 2026 edition ran. Currently trending on DEV.to with 22 developer upvotes and 3 technical comments.\n<i>DEV.to · ▲ 22 · @amananandrai</i>\n🔗 <a href=\"https://dev.to/amananandrai/neurips-2026-10-papers-worth-your-time-and-what-the-conference-was-really-about-3mmk\">Read Source</a>\n\n<b>8. [AI/ML] The ADK Hello World on Gemma 4, From a 4 GB Laptop GPU</b>\nThe ADK 2.x hello world agent on Gemma 4 E2B and E4B, served by llama.cpp on a 4 GB GTX 1650 Ti and scored by code over 200 sessions per setting. E2B answers right 199 times in 200 with two small additions: a retry for empty turns and a tool for time differences. Currently trending on DEV.to with 9 developer upvotes and 3 technical comments.\n<i>DEV.to · ▲ 9 · @xbill</i>\n🔗 <a href=\"https://dev.to/gde/the-adk-hello-world-on-gemma-4-from-a-4-gb-laptop-gpu-5a4o\">Read Source</a>",
+      "🌐 <b>Global Developer Pulse (Part 2)</b>\n────────────────────────\n\n<b>9. [System Design] Are We There Yet? A Pizza Tracker for My Builds.</b>\nAvanti is Italian for forward. The bar on my desktop is how I know I&#x27;m going that way. TL;DR: I. Currently trending on DEV.to with 38 developer upvotes and 0 technical comments.\n<i>DEV.to · ▲ 38 · @earlgreyhot1701d</i>\n🔗 <a href=\"https://dev.to/necoz/are-we-there-yet-a-pizza-tracker-for-my-builds-3fpj\">Read Source</a>\n\n<b>10. [AI/ML] I built a tool that reads Arabic freelance contracts, and the hard part was not the model</b>\nI don&#x27;t have paid clients yet. I&#x27;m an AI engineer in Egypt, early in my career, and most work I see. Currently trending on DEV.to with 5 developer upvotes and 42 technical comments.\n<i>DEV.to · ▲ 5 · @ahmed_talaat</i>\n🔗 <a href=\"https://dev.to/ahmed_talaat/i-built-a-tool-that-reads-arabic-freelance-contracts-and-the-hard-part-was-not-the-model-34of\">Read Source</a>"
+    ]
+  },
+  {
     "generated_at": "2026-12-12T21:44:57.634953+00:00",
     "output_language": "English",
     "model_used": "llama-3.3-70b-versatile",
