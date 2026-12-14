@@ -1,5 +1,166 @@
 [
   {
+    "generated_at": "2026-12-14T07:27:44.167723+00:00",
+    "output_language": "English",
+    "model_used": "llama-3.3-70b-versatile",
+    "editorial_headline": "Curated 6-hour pulse of 10 high-signal engineering stories across Hacker News and DEV.to.",
+    "items": [
+      {
+        "uid": "hn_50880229",
+        "source": "Hacker News",
+        "title": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
+        "category_tag": "[Systems]",
+        "takeaway": "Hacker News discussion (479 points, 209 comments). Currently trending on Hacker News with 479 developer upvotes and 209 technical comments.",
+        "url": "https://gravitylinux.org/blog/m4-release/",
+        "discussion_url": "https://news.ycombinator.com/item?id=50880229",
+        "author": "ADevWithAnIdea",
+        "score": 479,
+        "comments_count": 209,
+        "published_at": "2026-12-13T19:39:58+00:00"
+      },
+      {
+        "uid": "hn_50883914",
+        "source": "Hacker News",
+        "title": "Young viewers are losing interest in AI-made content",
+        "category_tag": "[AI/ML]",
+        "takeaway": "Hacker News discussion (412 points, 475 comments). Currently trending on Hacker News with 412 developer upvotes and 475 technical comments.",
+        "url": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/",
+        "discussion_url": "https://news.ycombinator.com/item?id=50883914",
+        "author": "randycupertino",
+        "score": 412,
+        "comments_count": 475,
+        "published_at": "2026-12-14T01:37:28+00:00"
+      },
+      {
+        "uid": "hn_50839932",
+        "source": "Hacker News",
+        "title": "The SØPHIA Android app can spot undercover cop cars using WiFi and Bluetooth",
+        "category_tag": "[System Design]",
+        "takeaway": "Hacker News discussion (319 points, 140 comments). Currently trending on Hacker News with 319 developer upvotes and 140 technical comments.",
+        "url": "https://www.thedrive.com/news/your-phone-can-spot-undercover-cop-cars-for-you-using-wifi-and-bluetooth",
+        "discussion_url": "https://news.ycombinator.com/item?id=50839932",
+        "author": "leephillips",
+        "score": 319,
+        "comments_count": 140,
+        "published_at": "2026-12-10T15:54:36+00:00"
+      },
+      {
+        "uid": "hn_50882876",
+        "source": "Hacker News",
+        "title": "I’m leaving Canonical and planning to support open source software in Namibia",
+        "category_tag": "[Open Source]",
+        "takeaway": "Hacker News discussion (304 points, 68 comments). Currently trending on Hacker News with 304 developer upvotes and 68 technical comments.",
+        "url": "https://vurt.org/articles/leaving-canonical/",
+        "discussion_url": "https://news.ycombinator.com/item?id=50882876",
+        "author": "lumpa",
+        "score": 304,
+        "comments_count": 68,
+        "published_at": "2026-12-13T23:31:19+00:00"
+      },
+      {
+        "uid": "hn_50883369",
+        "source": "Hacker News",
+        "title": "CVE-2026-146431: Dropbear SSH Timing Leak Allows Extraction of Ecdsa Private Key",
+        "category_tag": "[Security]",
+        "takeaway": "Hacker News discussion (245 points, 86 comments). Currently trending on Hacker News with 245 developer upvotes and 86 technical comments.",
+        "url": "https://nvd.nist.gov/vuln/detail/cve-2026-146431",
+        "discussion_url": "https://news.ycombinator.com/item?id=50883369",
+        "author": "cyphar",
+        "score": 245,
+        "comments_count": 86,
+        "published_at": "2026-12-14T00:31:21+00:00"
+      },
+      {
+        "uid": "devto_5246315",
+        "source": "DEV.to",
+        "title": "OSS Potluck Party Winner Is... 🏆🐈",
+        "category_tag": "[Open Source]",
+        "takeaway": "Hoi hoi! 😸 Two weeks ago, we held our very first OSS Potluck Party! 🍲🎉 🍲 Welcome to the OSS. Currently trending on DEV.to with 84 developer upvotes and 16 technical comments.",
+        "url": "https://dev.to/necoz/oss-potluck-party-winner-is-2i91",
+        "discussion_url": "https://dev.to/necoz/oss-potluck-party-winner-is-2i91",
+        "author": "nyaomaru",
+        "score": 84,
+        "comments_count": 16,
+        "published_at": "2026-12-13T13:14:32Z"
+      },
+      {
+        "uid": "devto_5255277",
+        "source": "DEV.to",
+        "title": "🐾 DEV Pet Corner #10: Show Us Your Pets!",
+        "category_tag": "[Open Source]",
+        "takeaway": "TL;DR DEV Pet Corner is back for another Sunday! It's a weekly series where we take a little break. Currently trending on DEV.to with 78 developer upvotes and 15 technical comments.",
+        "url": "https://dev.to/hemapriya_kanagala/dev-pet-corner-10-show-us-your-pets-2l1g",
+        "discussion_url": "https://dev.to/hemapriya_kanagala/dev-pet-corner-10-show-us-your-pets-2l1g",
+        "author": "hemapriya_kanagala",
+        "score": 78,
+        "comments_count": 15,
+        "published_at": "2026-12-13T14:50:12Z"
+      },
+      {
+        "uid": "devto_5254987",
+        "source": "DEV.to",
+        "title": "Our Product Hunt Demo Took Blender, Claude, Four Laptops and a Farm of Strangers",
+        "category_tag": "[AI/ML]",
+        "takeaway": "Hello, I'm Maneshwar, and I'm building LiveReview — a blast-radius aware AI code review built for. Currently trending on DEV.to with 43 developer upvotes and 3 technical comments.",
+        "url": "https://dev.to/lovestaco/our-product-hunt-demo-took-blender-claude-four-laptops-and-a-farm-of-strangers-2j30",
+        "discussion_url": "https://dev.to/lovestaco/our-product-hunt-demo-took-blender-claude-four-laptops-and-a-farm-of-strangers-2j30",
+        "author": "lovestaco",
+        "score": 43,
+        "comments_count": 3,
+        "published_at": "2026-12-13T14:02:59Z"
+      },
+      {
+        "uid": "devto_5252441",
+        "source": "DEV.to",
+        "title": "Keeping health check noise out of a Caddy access log",
+        "category_tag": "[Cloud/DevOps]",
+        "takeaway": "Caddy 2.11.8 added a log_level directive. I tested it against 2.11.7, ran it under 30 concurrent requests with zero mismatches, and checked whether it actually hides anything. Currently trending on DEV.to with 9 developer upvotes and 8 technical comments.",
+        "url": "https://dev.to/alexgeorgiev17/keeping-health-check-noise-out-of-a-caddy-access-log-3hp0",
+        "discussion_url": "https://dev.to/alexgeorgiev17/keeping-health-check-noise-out-of-a-caddy-access-log-3hp0",
+        "author": "alexgeorgiev17",
+        "score": 9,
+        "comments_count": 8,
+        "published_at": "2026-12-13T11:00:00Z"
+      },
+      {
+        "uid": "devto_5199103",
+        "source": "DEV.to",
+        "title": "Bridging IPFS and Solana with x402 and USDC payments",
+        "category_tag": "[System Design]",
+        "takeaway": "TL;DR I spent most of this week neck-deep in the intersection of decentralized storage and. Currently trending on DEV.to with 19 developer upvotes and 2 technical comments.",
+        "url": "https://dev.to/yashksaini/bridging-ipfs-and-solana-with-x402-and-usdc-payments-2ll4",
+        "discussion_url": "https://dev.to/yashksaini/bridging-ipfs-and-solana-with-x402-and-usdc-payments-2ll4",
+        "author": "yashksaini",
+        "score": 19,
+        "comments_count": 2,
+        "published_at": "2026-12-13T10:03:43Z"
+      }
+    ],
+    "telegram_delivery": {
+      "delivered": true,
+      "chunks_sent": 6,
+      "message_ids": [
+        478,
+        479,
+        480,
+        481,
+        482,
+        483
+      ],
+      "reason": null,
+      "recipients_count": 3,
+      "delivered_chat_ids": [
+        "7175508208",
+        "6921365227",
+        "7047992911"
+      ]
+    },
+    "formatted_messages": [
+      "🌐 <b>Global Developer Pulse &amp; Tech Digest</b>\n<i>Language: English · 6h Automated Pulse</i>\n\n💡 Curated 6-hour pulse of 10 high-signal engineering stories across Hacker News and DEV.to.\n────────────────────────\n\n<b>1. [Systems] Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release</b>\nHacker News discussion (479 points, 209 comments). Currently trending on Hacker News with 479 developer upvotes and 209 technical comments.\n<i>Hacker News · ▲ 479 · @ADevWithAnIdea</i>\n🔗 <a href=\"https://gravitylinux.org/blog/m4-release/\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50880229\">HN Discussion (209)</a>\n\n<b>2. [AI/ML] Young viewers are losing interest in AI-made content</b>\nHacker News discussion (412 points, 475 comments). Currently trending on Hacker News with 412 developer upvotes and 475 technical comments.\n<i>Hacker News · ▲ 412 · @randycupertino</i>\n🔗 <a href=\"https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50883914\">HN Discussion (475)</a>\n\n<b>3. [System Design] The SØPHIA Android app can spot undercover cop cars using WiFi and Bluetooth</b>\nHacker News discussion (319 points, 140 comments). Currently trending on Hacker News with 319 developer upvotes and 140 technical comments.\n<i>Hacker News · ▲ 319 · @leephillips</i>\n🔗 <a href=\"https://www.thedrive.com/news/your-phone-can-spot-undercover-cop-cars-for-you-using-wifi-and-bluetooth\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50839932\">HN Discussion (140)</a>\n\n<b>4. [Open Source] I’m leaving Canonical and planning to support open source software in Namibia</b>\nHacker News discussion (304 points, 68 comments). Currently trending on Hacker News with 304 developer upvotes and 68 technical comments.\n<i>Hacker News · ▲ 304 · @lumpa</i>\n🔗 <a href=\"https://vurt.org/articles/leaving-canonical/\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50882876\">HN Discussion (68)</a>\n\n<b>5. [Security] CVE-2026-146431: Dropbear SSH Timing Leak Allows Extraction of Ecdsa Private Key</b>\nHacker News discussion (245 points, 86 comments). Currently trending on Hacker News with 245 developer upvotes and 86 technical comments.\n<i>Hacker News · ▲ 245 · @cyphar</i>\n🔗 <a href=\"https://nvd.nist.gov/vuln/detail/cve-2026-146431\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50883369\">HN Discussion (86)</a>\n\n<b>6. [Open Source] OSS Potluck Party Winner Is... 🏆🐈</b>\nHoi hoi! 😸 Two weeks ago, we held our very first OSS Potluck Party! 🍲🎉 🍲 Welcome to the OSS. Currently trending on DEV.to with 84 developer upvotes and 16 technical comments.\n<i>DEV.to · ▲ 84 · @nyaomaru</i>\n🔗 <a href=\"https://dev.to/necoz/oss-potluck-party-winner-is-2i91\">Read Source</a>\n\n<b>7. [Open Source] 🐾 DEV Pet Corner #10: Show Us Your Pets!</b>\nTL;DR DEV Pet Corner is back for another Sunday! It&#x27;s a weekly series where we take a little break. Currently trending on DEV.to with 78 developer upvotes and 15 technical comments.\n<i>DEV.to · ▲ 78 · @hemapriya_kanagala</i>\n🔗 <a href=\"https://dev.to/hemapriya_kanagala/dev-pet-corner-10-show-us-your-pets-2l1g\">Read Source</a>\n\n<b>8. [AI/ML] Our Product Hunt Demo Took Blender, Claude, Four Laptops and a Farm of Strangers</b>\nHello, I&#x27;m Maneshwar, and I&#x27;m building LiveReview — a blast-radius aware AI code review built for. Currently trending on DEV.to with 43 developer upvotes and 3 technical comments.\n<i>DEV.to · ▲ 43 · @lovestaco</i>\n🔗 <a href=\"https://dev.to/lovestaco/our-product-hunt-demo-took-blender-claude-four-laptops-and-a-farm-of-strangers-2j30\">Read Source</a>",
+      "🌐 <b>Global Developer Pulse (Part 2)</b>\n────────────────────────\n\n<b>9. [Cloud/DevOps] Keeping health check noise out of a Caddy access log</b>\nCaddy 2.11.8 added a log_level directive. I tested it against 2.11.7, ran it under 30 concurrent requests with zero mismatches, and checked whether it actually hides anything. Currently trending on DEV.to with 9 developer upvotes and 8 technical comments.\n<i>DEV.to · ▲ 9 · @alexgeorgiev17</i>\n🔗 <a href=\"https://dev.to/alexgeorgiev17/keeping-health-check-noise-out-of-a-caddy-access-log-3hp0\">Read Source</a>\n\n<b>10. [System Design] Bridging IPFS and Solana with x402 and USDC payments</b>\nTL;DR I spent most of this week neck-deep in the intersection of decentralized storage and. Currently trending on DEV.to with 19 developer upvotes and 2 technical comments.\n<i>DEV.to · ▲ 19 · @yashksaini</i>\n🔗 <a href=\"https://dev.to/yashksaini/bridging-ipfs-and-solana-with-x402-and-usdc-payments-2ll4\">Read Source</a>"
+    ]
+  },
+  {
     "generated_at": "2026-12-13T12:11:29.531748+00:00",
     "output_language": "English",
     "model_used": "llama-3.3-70b-versatile",
