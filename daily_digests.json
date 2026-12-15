@@ -1,5 +1,166 @@
 [
   {
+    "generated_at": "2026-12-15T09:41:30.126255+00:00",
+    "output_language": "English",
+    "model_used": "llama-3.3-70b-versatile",
+    "editorial_headline": "Curated 6-hour pulse of 10 high-signal engineering stories across Hacker News and DEV.to.",
+    "items": [
+      {
+        "uid": "hn_50889013",
+        "source": "Hacker News",
+        "title": "DeepSeek-v4.1-Flash-1214",
+        "category_tag": "[System Design]",
+        "takeaway": "Hacker News discussion (2148 points, 905 comments). Currently trending on Hacker News with 2148 developer upvotes and 905 technical comments.",
+        "url": "https://api-docs.deepseek.com/zh-cn/updates/",
+        "discussion_url": "https://news.ycombinator.com/item?id=50889013",
+        "author": "dares2573",
+        "score": 2148,
+        "comments_count": 905,
+        "published_at": "2026-12-14T12:40:17+00:00"
+      },
+      {
+        "uid": "hn_50895017",
+        "source": "Hacker News",
+        "title": "Skydive",
+        "category_tag": "[System Design]",
+        "takeaway": "Hacker News discussion (1406 points, 1189 comments). Currently trending on Hacker News with 1406 developer upvotes and 1189 technical comments.",
+        "url": "https://openai.com/index/meet-skydive/",
+        "discussion_url": "https://news.ycombinator.com/item?id=50895017",
+        "author": "amima",
+        "score": 1406,
+        "comments_count": 1189,
+        "published_at": "2026-12-14T19:02:44+00:00"
+      },
+      {
+        "uid": "hn_50899404",
+        "source": "Hacker News",
+        "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+        "category_tag": "[AI/ML]",
+        "takeaway": "Hacker News discussion (598 points, 267 comments). Currently trending on Hacker News with 598 developer upvotes and 267 technical comments.",
+        "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+        "discussion_url": "https://news.ycombinator.com/item?id=50899404",
+        "author": "bigwheels",
+        "score": 598,
+        "comments_count": 267,
+        "published_at": "2026-12-15T00:41:50+00:00"
+      },
+      {
+        "uid": "hn_50895419",
+        "source": "Hacker News",
+        "title": "Technical Review at Oxide",
+        "category_tag": "[System Design]",
+        "takeaway": "Hacker News discussion (363 points, 109 comments). Currently trending on Hacker News with 363 developer upvotes and 109 technical comments.",
+        "url": "https://rfd.shared.oxide.computer/rfd/0801",
+        "discussion_url": "https://news.ycombinator.com/item?id=50895419",
+        "author": "steveklabnik",
+        "score": 363,
+        "comments_count": 109,
+        "published_at": "2026-12-14T19:25:33+00:00"
+      },
+      {
+        "uid": "hn_50896804",
+        "source": "Hacker News",
+        "title": "MacBooks can feel what you type: read keystrokes from the built-in motion sensor",
+        "category_tag": "[System Design]",
+        "takeaway": "Hacker News discussion (324 points, 96 comments). Currently trending on Hacker News with 324 developer upvotes and 96 technical comments.",
+        "url": "https://github.com/ds-kimi/keytremor",
+        "discussion_url": "https://news.ycombinator.com/item?id=50896804",
+        "author": "daRealDodo",
+        "score": 324,
+        "comments_count": 96,
+        "published_at": "2026-12-14T20:43:21+00:00"
+      },
+      {
+        "uid": "devto_5261657",
+        "source": "DEV.to",
+        "title": "I Just Wanted a Browser Translator That Felt Right ☕",
+        "category_tag": "[AI/ML]",
+        "takeaway": "An AI did most of the coding. I brought the ideas, tried each version, and kept asking for one more. Currently trending on DEV.to with 90 developer upvotes and 57 technical comments.",
+        "url": "https://dev.to/thethirdcup/i-just-wanted-a-browser-translator-that-felt-right-4dki",
+        "discussion_url": "https://dev.to/thethirdcup/i-just-wanted-a-browser-translator-that-felt-right-4dki",
+        "author": "xulingfeng",
+        "score": 90,
+        "comments_count": 57,
+        "published_at": "2026-12-14T11:19:51Z"
+      },
+      {
+        "uid": "devto_5244576",
+        "source": "DEV.to",
+        "title": "The DEV Gift Exchange",
+        "category_tag": "[Open Source]",
+        "takeaway": "At the office we are doing Secret Santa this year with my colleagues! Secret Santa is a holiday. Currently trending on DEV.to with 63 developer upvotes and 22 technical comments.",
+        "url": "https://dev.to/javz/the-dev-gift-exchange-2ob8",
+        "discussion_url": "https://dev.to/javz/the-dev-gift-exchange-2ob8",
+        "author": "javz",
+        "score": 63,
+        "comments_count": 22,
+        "published_at": "2026-12-14T12:51:47Z"
+      },
+      {
+        "uid": "devto_5262922",
+        "source": "DEV.to",
+        "title": "music monday",
+        "category_tag": "[System Design]",
+        "takeaway": "Let's make our mondays a little more magical with music! 🎶 Sometimes a song can brighten our day,. Currently trending on DEV.to with 61 developer upvotes and 19 technical comments.",
+        "url": "https://dev.to/necoz/music-monday-3ifp",
+        "discussion_url": "https://dev.to/necoz/music-monday-3ifp",
+        "author": "star123",
+        "score": 61,
+        "comments_count": 19,
+        "published_at": "2026-12-14T14:06:30Z"
+      },
+      {
+        "uid": "devto_5240542",
+        "source": "DEV.to",
+        "title": "Primary Speaker Isolation (Voice Focus) Models for Developers, Tested Hands-On",
+        "category_tag": "[AI/ML]",
+        "takeaway": "A mic signal with you, a colleague and a fan, and what each tool removes Picture a voice agent. Currently trending on DEV.to with 30 developer upvotes and 2 technical comments.",
+        "url": "https://dev.to/lovestaco/primary-speaker-isolation-voice-focus-models-for-developers-tested-hands-on-18m1",
+        "discussion_url": "https://dev.to/lovestaco/primary-speaker-isolation-voice-focus-models-for-developers-tested-hands-on-18m1",
+        "author": "lovestaco",
+        "score": 30,
+        "comments_count": 2,
+        "published_at": "2026-12-14T13:49:40Z"
+      },
+      {
+        "uid": "devto_5262767",
+        "source": "DEV.to",
+        "title": "The 8 Claude Code mods I'm using right now",
+        "category_tag": "[AI/ML]",
+        "takeaway": "I have two 49-inch monitors stacked on top of each other and I still manage to run out of space in a. Currently trending on DEV.to with 16 developer upvotes and 6 technical comments.",
+        "url": "https://dev.to/playfulprogramming/the-8-claude-code-mods-im-using-right-now-1fg5",
+        "discussion_url": "https://dev.to/playfulprogramming/the-8-claude-code-mods-im-using-right-now-1fg5",
+        "author": "kasuken",
+        "score": 16,
+        "comments_count": 6,
+        "published_at": "2026-12-14T12:55:19Z"
+      }
+    ],
+    "telegram_delivery": {
+      "delivered": true,
+      "chunks_sent": 6,
+      "message_ids": [
+        484,
+        485,
+        486,
+        487,
+        488,
+        489
+      ],
+      "reason": null,
+      "recipients_count": 3,
+      "delivered_chat_ids": [
+        "7175508208",
+        "6921365227",
+        "7047992911"
+      ]
+    },
+    "formatted_messages": [
+      "🌐 <b>Global Developer Pulse &amp; Tech Digest</b>\n<i>Language: English · 6h Automated Pulse</i>\n\n💡 Curated 6-hour pulse of 10 high-signal engineering stories across Hacker News and DEV.to.\n────────────────────────\n\n<b>1. [System Design] DeepSeek-v4.1-Flash-1214</b>\nHacker News discussion (2148 points, 905 comments). Currently trending on Hacker News with 2148 developer upvotes and 905 technical comments.\n<i>Hacker News · ▲ 2148 · @dares2573</i>\n🔗 <a href=\"https://api-docs.deepseek.com/zh-cn/updates/\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50889013\">HN Discussion (905)</a>\n\n<b>2. [System Design] Skydive</b>\nHacker News discussion (1406 points, 1189 comments). Currently trending on Hacker News with 1406 developer upvotes and 1189 technical comments.\n<i>Hacker News · ▲ 1406 · @amima</i>\n🔗 <a href=\"https://openai.com/index/meet-skydive/\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50895017\">HN Discussion (1189)</a>\n\n<b>3. [AI/ML] GPT-6.3 Astra is a beast at video creation and 3D modeling</b>\nHacker News discussion (598 points, 267 comments). Currently trending on Hacker News with 598 developer upvotes and 267 technical comments.\n<i>Hacker News · ▲ 598 · @bigwheels</i>\n🔗 <a href=\"https://simonwillison.net/2026/Dec/13/astra-is-a-beast/\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50899404\">HN Discussion (267)</a>\n\n<b>4. [System Design] Technical Review at Oxide</b>\nHacker News discussion (363 points, 109 comments). Currently trending on Hacker News with 363 developer upvotes and 109 technical comments.\n<i>Hacker News · ▲ 363 · @steveklabnik</i>\n🔗 <a href=\"https://rfd.shared.oxide.computer/rfd/0801\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50895419\">HN Discussion (109)</a>\n\n<b>5. [System Design] MacBooks can feel what you type: read keystrokes from the built-in motion sensor</b>\nHacker News discussion (324 points, 96 comments). Currently trending on Hacker News with 324 developer upvotes and 96 technical comments.\n<i>Hacker News · ▲ 324 · @daRealDodo</i>\n🔗 <a href=\"https://github.com/ds-kimi/keytremor\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50896804\">HN Discussion (96)</a>\n\n<b>6. [AI/ML] I Just Wanted a Browser Translator That Felt Right ☕</b>\nAn AI did most of the coding. I brought the ideas, tried each version, and kept asking for one more. Currently trending on DEV.to with 90 developer upvotes and 57 technical comments.\n<i>DEV.to · ▲ 90 · @xulingfeng</i>\n🔗 <a href=\"https://dev.to/thethirdcup/i-just-wanted-a-browser-translator-that-felt-right-4dki\">Read Source</a>\n\n<b>7. [Open Source] The DEV Gift Exchange</b>\nAt the office we are doing Secret Santa this year with my colleagues! Secret Santa is a holiday. Currently trending on DEV.to with 63 developer upvotes and 22 technical comments.\n<i>DEV.to · ▲ 63 · @javz</i>\n🔗 <a href=\"https://dev.to/javz/the-dev-gift-exchange-2ob8\">Read Source</a>\n\n<b>8. [System Design] music monday</b>\nLet&#x27;s make our mondays a little more magical with music! 🎶 Sometimes a song can brighten our day,. Currently trending on DEV.to with 61 developer upvotes and 19 technical comments.\n<i>DEV.to · ▲ 61 · @star123</i>\n🔗 <a href=\"https://dev.to/necoz/music-monday-3ifp\">Read Source</a>\n\n<b>9. [AI/ML] Primary Speaker Isolation (Voice Focus) Models for Developers, Tested Hands-On</b>\nA mic signal with you, a colleague and a fan, and what each tool removes Picture a voice agent. Currently trending on DEV.to with 30 developer upvotes and 2 technical comments.\n<i>DEV.to · ▲ 30 · @lovestaco</i>\n🔗 <a href=\"https://dev.to/lovestaco/primary-speaker-isolation-voice-focus-models-for-developers-tested-hands-on-18m1\">Read Source</a>",
+      "🌐 <b>Global Developer Pulse (Part 2)</b>\n────────────────────────\n\n<b>10. [AI/ML] The 8 Claude Code mods I&#x27;m using right now</b>\nI have two 49-inch monitors stacked on top of each other and I still manage to run out of space in a. Currently trending on DEV.to with 16 developer upvotes and 6 technical comments.\n<i>DEV.to · ▲ 16 · @kasuken</i>\n🔗 <a href=\"https://dev.to/playfulprogramming/the-8-claude-code-mods-im-using-right-now-1fg5\">Read Source</a>"
+    ]
+  },
+  {
     "generated_at": "2026-12-14T07:27:44.167723+00:00",
     "output_language": "English",
     "model_used": "llama-3.3-70b-versatile",
