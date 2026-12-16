@@ -1,5 +1,166 @@
 [
   {
+    "generated_at": "2026-12-16T16:49:20.960985+00:00",
+    "output_language": "English",
+    "model_used": "llama-3.3-70b-versatile",
+    "editorial_headline": "Curated 6-hour pulse of 10 high-signal engineering stories across Hacker News and DEV.to.",
+    "items": [
+      {
+        "uid": "hn_50914441",
+        "source": "Hacker News",
+        "title": "AI attack tools are making margin calls on tech debt",
+        "category_tag": "[AI/ML]",
+        "takeaway": "Hacker News discussion (401 points, 246 comments). Currently trending on Hacker News with 401 developer upvotes and 246 technical comments.",
+        "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+        "discussion_url": "https://news.ycombinator.com/item?id=50914441",
+        "author": "notfried",
+        "score": 401,
+        "comments_count": 246,
+        "published_at": "2026-12-16T03:26:39+00:00"
+      },
+      {
+        "uid": "hn_50917360",
+        "source": "Hacker News",
+        "title": "Volumetric clouds in WebGL 2, rendered in real time in the browser",
+        "category_tag": "[System Design]",
+        "takeaway": "Hacker News discussion (342 points, 66 comments). Currently trending on Hacker News with 342 developer upvotes and 66 technical comments.",
+        "url": "https://cloud-lab-lovis.vercel.app",
+        "discussion_url": "https://news.ycombinator.com/item?id=50917360",
+        "author": "Ericuka",
+        "score": 342,
+        "comments_count": 66,
+        "published_at": "2026-12-16T10:14:21+00:00"
+      },
+      {
+        "uid": "hn_50918356",
+        "source": "Hacker News",
+        "title": "Ubiquiti Introduces UniFi Remote and Hardware KVM",
+        "category_tag": "[System Design]",
+        "takeaway": "Hacker News discussion (173 points, 70 comments). Currently trending on Hacker News with 173 developer upvotes and 70 technical comments.",
+        "url": "https://blog.ui.com/article/introducing-unifi-remote",
+        "discussion_url": "https://news.ycombinator.com/item?id=50918356",
+        "author": "reimertz",
+        "score": 173,
+        "comments_count": 70,
+        "published_at": "2026-12-16T12:02:30+00:00"
+      },
+      {
+        "uid": "hn_50920167",
+        "source": "Hacker News",
+        "title": "Micron and Apple expand partnership with American-made memory",
+        "category_tag": "[Systems]",
+        "takeaway": "Hacker News discussion (163 points, 47 comments). Currently trending on Hacker News with 163 developer upvotes and 47 technical comments.",
+        "url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/",
+        "discussion_url": "https://news.ycombinator.com/item?id=50920167",
+        "author": "frizlab",
+        "score": 163,
+        "comments_count": 47,
+        "published_at": "2026-12-16T14:29:14+00:00"
+      },
+      {
+        "uid": "hn_50921547",
+        "source": "Hacker News",
+        "title": "Gemini Titanium",
+        "category_tag": "[System Design]",
+        "takeaway": "Hacker News discussion (144 points, 68 comments). Currently trending on Hacker News with 144 developer upvotes and 68 technical comments.",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+        "discussion_url": "https://news.ycombinator.com/item?id=50921547",
+        "author": "acossta",
+        "score": 144,
+        "comments_count": 68,
+        "published_at": "2026-12-16T16:03:28+00:00"
+      },
+      {
+        "uid": "devto_5269716",
+        "source": "DEV.to",
+        "title": "The Third Cup Has a New Door: Now on GitHub ☕",
+        "category_tag": "[Open Source]",
+        "takeaway": "Some cafés have only one door. You walk in, order a coffee, find a seat, listen to someone else's. Currently trending on DEV.to with 102 developer upvotes and 27 technical comments.",
+        "url": "https://dev.to/thethirdcup/the-third-cup-has-a-new-door-now-on-github-30he",
+        "discussion_url": "https://dev.to/thethirdcup/the-third-cup-has-a-new-door-now-on-github-30he",
+        "author": "xulingfeng",
+        "score": 102,
+        "comments_count": 27,
+        "published_at": "2026-12-16T05:53:03Z"
+      },
+      {
+        "uid": "devto_5262294",
+        "source": "DEV.to",
+        "title": "What Happens When 1,000 People Show Up?",
+        "category_tag": "[System Design]",
+        "takeaway": "Hi friends! 👋 Episode 2 of the CodeNewbie Podcast is out 🎉 and this one answers a question I hear. Currently trending on DEV.to with 16 developer upvotes and 1 technical comments.",
+        "url": "https://dev.to/codenewbie/what-happens-when-1000-people-show-up-1a5m",
+        "discussion_url": "https://dev.to/codenewbie/what-happens-when-1000-people-show-up-1a5m",
+        "author": "lolocoding",
+        "score": 16,
+        "comments_count": 1,
+        "published_at": "2026-12-16T14:07:03Z"
+      },
+      {
+        "uid": "devto_5276404",
+        "source": "DEV.to",
+        "title": "Will MCP Apps Kill the Web? Let's Find Out (Live Demo🚀)",
+        "category_tag": "[AI/ML]",
+        "takeaway": "Will nobody use browsers anymore, with pieces of websites popping up inside our conversations with. Currently trending on DEV.to with 82 developer upvotes and 54 technical comments.",
+        "url": "https://dev.to/sylwia-lask/will-mcp-apps-kill-the-web-lets-find-out-live-demo-1dp2",
+        "discussion_url": "https://dev.to/sylwia-lask/will-mcp-apps-kill-the-web-lets-find-out-live-demo-1dp2",
+        "author": "sylwia-lask",
+        "score": 82,
+        "comments_count": 54,
+        "published_at": "2026-12-16T08:37:07Z"
+      },
+      {
+        "uid": "devto_5282331",
+        "source": "DEV.to",
+        "title": "I Hit 10,000 Followers and 50,000 Reads! 🎉",
+        "category_tag": "[Open Source]",
+        "takeaway": "I refreshed the page. Then I refreshed it again, because surely dev.to was broken. It wasn't. 10,000. Currently trending on DEV.to with 71 developer upvotes and 110 technical comments.",
+        "url": "https://dev.to/akhourianmolkumar/i-hit-10000-followers-and-50000-reads-4pa0",
+        "discussion_url": "https://dev.to/akhourianmolkumar/i-hit-10000-followers-and-50000-reads-4pa0",
+        "author": "akhourianmolkumar",
+        "score": 71,
+        "comments_count": 110,
+        "published_at": "2026-12-16T11:08:23Z"
+      },
+      {
+        "uid": "devto_5256371",
+        "source": "DEV.to",
+        "title": "is-kit Joins Standard Schema!!! 🎉🐈🚪",
+        "category_tag": "[Web Dev]",
+        "takeaway": "Hoi hoi! 😸 YAY!!! 🎉🎉🎉 is-kit is now listed on the official Standard Schema website!!! . Currently trending on DEV.to with 56 developer upvotes and 10 technical comments.",
+        "url": "https://dev.to/necoz/is-kit-joins-standard-schema-5o4",
+        "discussion_url": "https://dev.to/necoz/is-kit-joins-standard-schema-5o4",
+        "author": "nyaomaru",
+        "score": 56,
+        "comments_count": 10,
+        "published_at": "2026-12-16T13:56:07Z"
+      }
+    ],
+    "telegram_delivery": {
+      "delivered": true,
+      "chunks_sent": 6,
+      "message_ids": [
+        496,
+        497,
+        498,
+        499,
+        500,
+        501
+      ],
+      "reason": null,
+      "recipients_count": 3,
+      "delivered_chat_ids": [
+        "7175508208",
+        "6921365227",
+        "7047992911"
+      ]
+    },
+    "formatted_messages": [
+      "🌐 <b>Global Developer Pulse &amp; Tech Digest</b>\n<i>Language: English · 6h Automated Pulse</i>\n\n💡 Curated 6-hour pulse of 10 high-signal engineering stories across Hacker News and DEV.to.\n────────────────────────\n\n<b>1. [AI/ML] AI attack tools are making margin calls on tech debt</b>\nHacker News discussion (401 points, 246 comments). Currently trending on Hacker News with 401 developer upvotes and 246 technical comments.\n<i>Hacker News · ▲ 401 · @notfried</i>\n🔗 <a href=\"https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50914441\">HN Discussion (246)</a>\n\n<b>2. [System Design] Volumetric clouds in WebGL 2, rendered in real time in the browser</b>\nHacker News discussion (342 points, 66 comments). Currently trending on Hacker News with 342 developer upvotes and 66 technical comments.\n<i>Hacker News · ▲ 342 · @Ericuka</i>\n🔗 <a href=\"https://cloud-lab-lovis.vercel.app\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50917360\">HN Discussion (66)</a>\n\n<b>3. [System Design] Ubiquiti Introduces UniFi Remote and Hardware KVM</b>\nHacker News discussion (173 points, 70 comments). Currently trending on Hacker News with 173 developer upvotes and 70 technical comments.\n<i>Hacker News · ▲ 173 · @reimertz</i>\n🔗 <a href=\"https://blog.ui.com/article/introducing-unifi-remote\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50918356\">HN Discussion (70)</a>\n\n<b>4. [Systems] Micron and Apple expand partnership with American-made memory</b>\nHacker News discussion (163 points, 47 comments). Currently trending on Hacker News with 163 developer upvotes and 47 technical comments.\n<i>Hacker News · ▲ 163 · @frizlab</i>\n🔗 <a href=\"https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50920167\">HN Discussion (47)</a>\n\n<b>5. [System Design] Gemini Titanium</b>\nHacker News discussion (144 points, 68 comments). Currently trending on Hacker News with 144 developer upvotes and 68 technical comments.\n<i>Hacker News · ▲ 144 · @acossta</i>\n🔗 <a href=\"https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50921547\">HN Discussion (68)</a>\n\n<b>6. [Open Source] The Third Cup Has a New Door: Now on GitHub ☕</b>\nSome cafés have only one door. You walk in, order a coffee, find a seat, listen to someone else&#x27;s. Currently trending on DEV.to with 102 developer upvotes and 27 technical comments.\n<i>DEV.to · ▲ 102 · @xulingfeng</i>\n🔗 <a href=\"https://dev.to/thethirdcup/the-third-cup-has-a-new-door-now-on-github-30he\">Read Source</a>\n\n<b>7. [System Design] What Happens When 1,000 People Show Up?</b>\nHi friends! 👋 Episode 2 of the CodeNewbie Podcast is out 🎉 and this one answers a question I hear. Currently trending on DEV.to with 16 developer upvotes and 1 technical comments.\n<i>DEV.to · ▲ 16 · @lolocoding</i>\n🔗 <a href=\"https://dev.to/codenewbie/what-happens-when-1000-people-show-up-1a5m\">Read Source</a>\n\n<b>8. [AI/ML] Will MCP Apps Kill the Web? Let&#x27;s Find Out (Live Demo🚀)</b>\nWill nobody use browsers anymore, with pieces of websites popping up inside our conversations with. Currently trending on DEV.to with 82 developer upvotes and 54 technical comments.\n<i>DEV.to · ▲ 82 · @sylwia-lask</i>\n🔗 <a href=\"https://dev.to/sylwia-lask/will-mcp-apps-kill-the-web-lets-find-out-live-demo-1dp2\">Read Source</a>\n\n<b>9. [Open Source] I Hit 10,000 Followers and 50,000 Reads! 🎉</b>\nI refreshed the page. Then I refreshed it again, because surely dev.to was broken. It wasn&#x27;t. 10,000. Currently trending on DEV.to with 71 developer upvotes and 110 technical comments.\n<i>DEV.to · ▲ 71 · @akhourianmolkumar</i>\n🔗 <a href=\"https://dev.to/akhourianmolkumar/i-hit-10000-followers-and-50000-reads-4pa0\">Read Source</a>",
+      "🌐 <b>Global Developer Pulse (Part 2)</b>\n────────────────────────\n\n<b>10. [Web Dev] is-kit Joins Standard Schema!!! 🎉🐈🚪</b>\nHoi hoi! 😸 YAY!!! 🎉🎉🎉 is-kit is now listed on the official Standard Schema website!!! . Currently trending on DEV.to with 56 developer upvotes and 10 technical comments.\n<i>DEV.to · ▲ 56 · @nyaomaru</i>\n🔗 <a href=\"https://dev.to/necoz/is-kit-joins-standard-schema-5o4\">Read Source</a>"
+    ]
+  },
+  {
     "generated_at": "2026-12-16T05:40:25.590533+00:00",
     "output_language": "English",
     "model_used": "llama-3.3-70b-versatile",
