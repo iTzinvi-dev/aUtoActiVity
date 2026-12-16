@@ -1,5 +1,166 @@
 [
   {
+    "generated_at": "2026-12-16T23:50:34.513887+00:00",
+    "output_language": "English",
+    "model_used": "llama-3.3-70b-versatile",
+    "editorial_headline": "Curated 6-hour pulse of 10 high-signal engineering stories across Hacker News and DEV.to.",
+    "items": [
+      {
+        "uid": "hn_50924202",
+        "source": "Hacker News",
+        "title": "The end of Anna's Archive",
+        "category_tag": "[System Design]",
+        "takeaway": "Hacker News discussion (2018 points, 453 comments). Currently trending on Hacker News with 2018 developer upvotes and 453 technical comments.",
+        "url": "https://annas-archive.gl/",
+        "discussion_url": "https://news.ycombinator.com/item?id=50924202",
+        "author": "jarboot",
+        "score": 2018,
+        "comments_count": 453,
+        "published_at": "2026-12-16T18:58:40+00:00"
+      },
+      {
+        "uid": "hn_50925154",
+        "source": "Hacker News",
+        "title": "Own Your Phone Initiative",
+        "category_tag": "[System Design]",
+        "takeaway": "Hacker News discussion (545 points, 178 comments). Currently trending on Hacker News with 545 developer upvotes and 178 technical comments.",
+        "url": "https://www.ownyourphone.org/",
+        "discussion_url": "https://news.ycombinator.com/item?id=50925154",
+        "author": "todsacerdoti",
+        "score": 545,
+        "comments_count": 178,
+        "published_at": "2026-12-16T19:58:25+00:00"
+      },
+      {
+        "uid": "hn_50921804",
+        "source": "Hacker News",
+        "title": "AI undermines decades of research on effective problem solving",
+        "category_tag": "[AI/ML]",
+        "takeaway": "Hacker News discussion (338 points, 150 comments). Currently trending on Hacker News with 338 developer upvotes and 150 technical comments.",
+        "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
+        "discussion_url": "https://news.ycombinator.com/item?id=50921804",
+        "author": "eigenBasis",
+        "score": 338,
+        "comments_count": 150,
+        "published_at": "2026-12-16T16:23:17+00:00"
+      },
+      {
+        "uid": "hn_50924548",
+        "source": "Hacker News",
+        "title": "Tapping Don't Allow did not stop an app from accessing camera in iOS",
+        "category_tag": "[System Design]",
+        "takeaway": "Hacker News discussion (285 points, 80 comments). Currently trending on Hacker News with 285 developer upvotes and 80 technical comments.",
+        "url": "https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/",
+        "discussion_url": "https://news.ycombinator.com/item?id=50924548",
+        "author": "MrFinch",
+        "score": 285,
+        "comments_count": 80,
+        "published_at": "2026-12-16T19:19:40+00:00"
+      },
+      {
+        "uid": "hn_50923985",
+        "source": "Hacker News",
+        "title": "Redis confirms breach: 8.4 MB of backups from 26 customer databases taken",
+        "category_tag": "[System Design]",
+        "takeaway": "Hacker News discussion (219 points, 63 comments). Currently trending on Hacker News with 219 developer upvotes and 63 technical comments.",
+        "url": "https://redis.io/blog/security-incident-redis-development-systems-122026/",
+        "discussion_url": "https://news.ycombinator.com/item?id=50923985",
+        "author": "wondersky",
+        "score": 219,
+        "comments_count": 63,
+        "published_at": "2026-12-16T18:45:47+00:00"
+      },
+      {
+        "uid": "devto_5286036",
+        "source": "DEV.to",
+        "title": "Exploring Decision Models, Part 2: Testing Gemini Decision 2",
+        "category_tag": "[AI/ML]",
+        "takeaway": "Google's new Gemini Decision 2 is faster on small to medium tasks and unlocks new use cases that failed on Decision 1. Currently trending on DEV.to with 16 developer upvotes and 2 technical comments.",
+        "url": "https://dev.to/googleai/exploring-decision-models-part-2-testing-gemini-decision-2-j47",
+        "discussion_url": "https://dev.to/googleai/exploring-decision-models-part-2-testing-gemini-decision-2-j47",
+        "author": "patrickjohnkelly",
+        "score": 16,
+        "comments_count": 2,
+        "published_at": "2026-12-16T18:56:35Z"
+      },
+      {
+        "uid": "devto_5284752",
+        "source": "DEV.to",
+        "title": "I Built a 60fps Three.js & Canvas Studio for 14 YouTube Shorts—Got 16.9K Views, 16 Subs, and Pulled the Plug",
+        "category_tag": "[System Design]",
+        "takeaway": "First upload went live on December 4. Less than two weeks later (12 days total), instead of editing. Currently trending on DEV.to with 36 developer upvotes and 26 technical comments.",
+        "url": "https://dev.to/dj29/i-built-a-60fps-threejs-canvas-studio-for-14-youtube-shorts-got-169k-views-16-subs-and-pulled-4n49",
+        "discussion_url": "https://dev.to/dj29/i-built-a-60fps-threejs-canvas-studio-for-14-youtube-shorts-got-169k-views-16-subs-and-pulled-4n49",
+        "author": "dj29",
+        "score": 36,
+        "comments_count": 26,
+        "published_at": "2026-12-16T16:24:34Z"
+      },
+      {
+        "uid": "devto_5280028",
+        "source": "DEV.to",
+        "title": "Co-Researching Chemo Neuropathy for My Family with Gemini and Antigravity",
+        "category_tag": "[AI/ML]",
+        "takeaway": "Using AI swarms and physics simulation to find practical chemo-care choices Before my family. Currently trending on DEV.to with 14 developer upvotes and 2 technical comments.",
+        "url": "https://dev.to/gde/co-researching-chemo-neuropathy-for-my-family-with-gemini-and-antigravity-24o6",
+        "discussion_url": "https://dev.to/gde/co-researching-chemo-neuropathy-for-my-family-with-gemini-and-antigravity-24o6",
+        "author": "tanaike",
+        "score": 14,
+        "comments_count": 2,
+        "published_at": "2026-12-16T06:52:14Z"
+      },
+      {
+        "uid": "devto_5282530",
+        "source": "DEV.to",
+        "title": "What did you delete that made your project better?",
+        "category_tag": "[System Design]",
+        "takeaway": "Deleting code feels like admitting the hours were wasted, so most of us keep the feature, the. Currently trending on DEV.to with 15 developer upvotes and 30 technical comments.",
+        "url": "https://dev.to/userxnom/what-did-you-delete-that-made-your-project-better-438a",
+        "discussion_url": "https://dev.to/userxnom/what-did-you-delete-that-made-your-project-better-438a",
+        "author": "userxnom",
+        "score": 15,
+        "comments_count": 30,
+        "published_at": "2026-12-16T11:34:05Z"
+      },
+      {
+        "uid": "devto_5208477",
+        "source": "DEV.to",
+        "title": "Awesome Discoveries #1: TryHackMe & Hacksplaining",
+        "category_tag": "[System Design]",
+        "takeaway": "Cybersecurity has always been a hobby for me. I'm not a professional pentester. I'm just someone who. Currently trending on DEV.to with 30 developer upvotes and 2 technical comments.",
+        "url": "https://dev.to/necoz/awesome-discoveries-1-tryhackme-hacksplaining-2keh",
+        "discussion_url": "https://dev.to/necoz/awesome-discoveries-1-tryhackme-hacksplaining-2keh",
+        "author": "glnurltn",
+        "score": 30,
+        "comments_count": 2,
+        "published_at": "2026-12-16T06:00:00Z"
+      }
+    ],
+    "telegram_delivery": {
+      "delivered": true,
+      "chunks_sent": 6,
+      "message_ids": [
+        502,
+        503,
+        504,
+        505,
+        506,
+        507
+      ],
+      "reason": null,
+      "recipients_count": 3,
+      "delivered_chat_ids": [
+        "7175508208",
+        "6921365227",
+        "7047992911"
+      ]
+    },
+    "formatted_messages": [
+      "🌐 <b>Global Developer Pulse &amp; Tech Digest</b>\n<i>Language: English · 6h Automated Pulse</i>\n\n💡 Curated 6-hour pulse of 10 high-signal engineering stories across Hacker News and DEV.to.\n────────────────────────\n\n<b>1. [System Design] The end of Anna&#x27;s Archive</b>\nHacker News discussion (2018 points, 453 comments). Currently trending on Hacker News with 2018 developer upvotes and 453 technical comments.\n<i>Hacker News · ▲ 2018 · @jarboot</i>\n🔗 <a href=\"https://annas-archive.gl/\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50924202\">HN Discussion (453)</a>\n\n<b>2. [System Design] Own Your Phone Initiative</b>\nHacker News discussion (545 points, 178 comments). Currently trending on Hacker News with 545 developer upvotes and 178 technical comments.\n<i>Hacker News · ▲ 545 · @todsacerdoti</i>\n🔗 <a href=\"https://www.ownyourphone.org/\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50925154\">HN Discussion (178)</a>\n\n<b>3. [AI/ML] AI undermines decades of research on effective problem solving</b>\nHacker News discussion (338 points, 150 comments). Currently trending on Hacker News with 338 developer upvotes and 150 technical comments.\n<i>Hacker News · ▲ 338 · @eigenBasis</i>\n🔗 <a href=\"https://www.fast.ai/posts/2026-12-09-problem-finding/\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50921804\">HN Discussion (150)</a>\n\n<b>4. [System Design] Tapping Don&#x27;t Allow did not stop an app from accessing camera in iOS</b>\nHacker News discussion (285 points, 80 comments). Currently trending on Hacker News with 285 developer upvotes and 80 technical comments.\n<i>Hacker News · ▲ 285 · @MrFinch</i>\n🔗 <a href=\"https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50924548\">HN Discussion (80)</a>\n\n<b>5. [System Design] Redis confirms breach: 8.4 MB of backups from 26 customer databases taken</b>\nHacker News discussion (219 points, 63 comments). Currently trending on Hacker News with 219 developer upvotes and 63 technical comments.\n<i>Hacker News · ▲ 219 · @wondersky</i>\n🔗 <a href=\"https://redis.io/blog/security-incident-redis-development-systems-122026/\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50923985\">HN Discussion (63)</a>\n\n<b>6. [AI/ML] Exploring Decision Models, Part 2: Testing Gemini Decision 2</b>\nGoogle&#x27;s new Gemini Decision 2 is faster on small to medium tasks and unlocks new use cases that failed on Decision 1. Currently trending on DEV.to with 16 developer upvotes and 2 technical comments.\n<i>DEV.to · ▲ 16 · @patrickjohnkelly</i>\n🔗 <a href=\"https://dev.to/googleai/exploring-decision-models-part-2-testing-gemini-decision-2-j47\">Read Source</a>\n\n<b>7. [System Design] I Built a 60fps Three.js &amp; Canvas Studio for 14 YouTube Shorts—Got 16.9K Views, 16 Subs, and Pulled the Plug</b>\nFirst upload went live on December 4. Less than two weeks later (12 days total), instead of editing. Currently trending on DEV.to with 36 developer upvotes and 26 technical comments.\n<i>DEV.to · ▲ 36 · @dj29</i>\n🔗 <a href=\"https://dev.to/dj29/i-built-a-60fps-threejs-canvas-studio-for-14-youtube-shorts-got-169k-views-16-subs-and-pulled-4n49\">Read Source</a>\n\n<b>8. [AI/ML] Co-Researching Chemo Neuropathy for My Family with Gemini and Antigravity</b>\nUsing AI swarms and physics simulation to find practical chemo-care choices Before my family. Currently trending on DEV.to with 14 developer upvotes and 2 technical comments.\n<i>DEV.to · ▲ 14 · @tanaike</i>\n🔗 <a href=\"https://dev.to/gde/co-researching-chemo-neuropathy-for-my-family-with-gemini-and-antigravity-24o6\">Read Source</a>",
+      "🌐 <b>Global Developer Pulse (Part 2)</b>\n────────────────────────\n\n<b>9. [System Design] What did you delete that made your project better?</b>\nDeleting code feels like admitting the hours were wasted, so most of us keep the feature, the. Currently trending on DEV.to with 15 developer upvotes and 30 technical comments.\n<i>DEV.to · ▲ 15 · @userxnom</i>\n🔗 <a href=\"https://dev.to/userxnom/what-did-you-delete-that-made-your-project-better-438a\">Read Source</a>\n\n<b>10. [System Design] Awesome Discoveries #1: TryHackMe &amp; Hacksplaining</b>\nCybersecurity has always been a hobby for me. I&#x27;m not a professional pentester. I&#x27;m just someone who. Currently trending on DEV.to with 30 developer upvotes and 2 technical comments.\n<i>DEV.to · ▲ 30 · @glnurltn</i>\n🔗 <a href=\"https://dev.to/necoz/awesome-discoveries-1-tryhackme-hacksplaining-2keh\">Read Source</a>"
+    ]
+  },
+  {
     "generated_at": "2026-12-16T16:49:20.960985+00:00",
     "output_language": "English",
     "model_used": "llama-3.3-70b-versatile",
