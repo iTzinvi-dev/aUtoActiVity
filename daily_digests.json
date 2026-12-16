@@ -1,5 +1,166 @@
 [
   {
+    "generated_at": "2026-12-16T05:40:25.590533+00:00",
+    "output_language": "English",
+    "model_used": "llama-3.3-70b-versatile",
+    "editorial_headline": "Curated 6-hour pulse of 10 high-signal engineering stories across Hacker News and DEV.to.",
+    "items": [
+      {
+        "uid": "hn_50906571",
+        "source": "Hacker News",
+        "title": "Researcher releases iOS zero-day after no response from Apple",
+        "category_tag": "[System Design]",
+        "takeaway": "Hacker News discussion (1969 points, 1020 comments). Currently trending on Hacker News with 1969 developer upvotes and 1020 technical comments.",
+        "url": "https://github.com/lostfnm/hotd0g",
+        "discussion_url": "https://news.ycombinator.com/item?id=50906571",
+        "author": "edent",
+        "score": 1969,
+        "comments_count": 1020,
+        "published_at": "2026-12-15T16:03:32+00:00"
+      },
+      {
+        "uid": "hn_50909348",
+        "source": "Hacker News",
+        "title": "OpenPilot 1.0",
+        "category_tag": "[System Design]",
+        "takeaway": "Hacker News discussion (723 points, 275 comments). Currently trending on Hacker News with 723 developer upvotes and 275 technical comments.",
+        "url": "https://blog.comma.ai/openpilot1.0/",
+        "discussion_url": "https://news.ycombinator.com/item?id=50909348",
+        "author": "aghuang",
+        "score": 723,
+        "comments_count": 275,
+        "published_at": "2026-12-15T19:14:36+00:00"
+      },
+      {
+        "uid": "hn_50913048",
+        "source": "Hacker News",
+        "title": "We call upon Congress to protect open source and open-weight A.I.",
+        "category_tag": "[Open Source]",
+        "takeaway": "<a href=\"https:&#x2F;&#x2F;web.archive.org&#x2F;web&#x2F;20261216004833&#x2F;https:&#x2F;&#x2F;openintelligence.foundation&#x2F;protect-open-models&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;web.archive.org&#x2F;web&#x2F;20261216004833&#x2F;https:&#x2F;&#x2F;openintel...</a>. Currently trending on Hacker News with 586 developer upvotes and 230 technical comments.",
+        "url": "https://openintelligence.foundation/protect-open-models/",
+        "discussion_url": "https://news.ycombinator.com/item?id=50913048",
+        "author": "blueSky1989",
+        "score": 586,
+        "comments_count": 230,
+        "published_at": "2026-12-16T00:36:57+00:00"
+      },
+      {
+        "uid": "hn_50912948",
+        "source": "Hacker News",
+        "title": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
+        "category_tag": "[System Design]",
+        "takeaway": "Hacker News discussion (416 points, 86 comments). Currently trending on Hacker News with 416 developer upvotes and 86 technical comments.",
+        "url": "https://www.youtube.com/watch?v=1Lka-hNXP74",
+        "discussion_url": "https://news.ycombinator.com/item?id=50912948",
+        "author": "zdw",
+        "score": 416,
+        "comments_count": 86,
+        "published_at": "2026-12-16T00:26:59+00:00"
+      },
+      {
+        "uid": "hn_50910525",
+        "source": "Hacker News",
+        "title": "Privacy and Security Notice: Health100 Personal Health Records Privacy Policy",
+        "category_tag": "[Security]",
+        "takeaway": "Hacker News discussion (356 points, 101 comments). Currently trending on Hacker News with 356 developer upvotes and 101 technical comments.",
+        "url": "https://www.health100.com/phr_privacy_policy",
+        "discussion_url": "https://news.ycombinator.com/item?id=50910525",
+        "author": "sklargh",
+        "score": 356,
+        "comments_count": 101,
+        "published_at": "2026-12-15T20:48:44+00:00"
+      },
+      {
+        "uid": "devto_5243454",
+        "source": "DEV.to",
+        "title": "Nobody Talks About the Boring Parts of Being a Developer",
+        "category_tag": "[Systems]",
+        "takeaway": "We talk a lot about the exciting parts of software development. Building applications, solving. Currently trending on DEV.to with 79 developer upvotes and 58 technical comments.",
+        "url": "https://dev.to/thethirdcup/nobody-talks-about-the-boring-parts-of-being-a-developer-fk3",
+        "discussion_url": "https://dev.to/thethirdcup/nobody-talks-about-the-boring-parts-of-being-a-developer-fk3",
+        "author": "hadil",
+        "score": 79,
+        "comments_count": 58,
+        "published_at": "2026-12-15T09:11:23Z"
+      },
+      {
+        "uid": "devto_5264967",
+        "source": "DEV.to",
+        "title": "Top 7 Featured DEV Posts of the Week",
+        "category_tag": "[System Design]",
+        "takeaway": "Welcome to this week's Top 7, where the DEV editorial team handpicks their favorite posts from the. Currently trending on DEV.to with 69 developer upvotes and 16 technical comments.",
+        "url": "https://dev.to/devteam/top-7-featured-dev-posts-of-the-week-3d91",
+        "discussion_url": "https://dev.to/devteam/top-7-featured-dev-posts-of-the-week-3d91",
+        "author": "heyitsjem",
+        "score": 69,
+        "comments_count": 16,
+        "published_at": "2026-12-15T13:00:00Z"
+      },
+      {
+        "uid": "devto_5273962",
+        "source": "DEV.to",
+        "title": "📚 Year-End Book Exchange: Share the Books You Love!",
+        "category_tag": "[Open Source]",
+        "takeaway": "TL;DR With the year coming to an end, let's exchange some book recommendations ❤️ What's ONE book. Currently trending on DEV.to with 102 developer upvotes and 35 technical comments.",
+        "url": "https://dev.to/hemapriya_kanagala/year-end-book-exchange-share-the-books-you-love-c4d",
+        "discussion_url": "https://dev.to/hemapriya_kanagala/year-end-book-exchange-share-the-books-you-love-c4d",
+        "author": "hemapriya_kanagala",
+        "score": 102,
+        "comments_count": 35,
+        "published_at": "2026-12-15T15:40:19Z"
+      },
+      {
+        "uid": "devto_5274406",
+        "source": "DEV.to",
+        "title": "I ask this question 1 year ago and still no one is able to answer it: \"We Automated Writing Code. But WHO Is Going to Understand the System?\"",
+        "category_tag": "[System Design]",
+        "takeaway": "Some considerations after spending a few months keeping my mouth shut and observing the evolution of. Currently trending on DEV.to with 15 developer upvotes and 5 technical comments.",
+        "url": "https://dev.to/marcosomma/i-ask-this-question-1-year-ago-and-still-no-one-is-able-to-answer-it-we-automated-writing-code-4cgb",
+        "discussion_url": "https://dev.to/marcosomma/i-ask-this-question-1-year-ago-and-still-no-one-is-able-to-answer-it-we-automated-writing-code-4cgb",
+        "author": "marcosomma",
+        "score": 15,
+        "comments_count": 5,
+        "published_at": "2026-12-15T16:50:31Z"
+      },
+      {
+        "uid": "devto_5182455",
+        "source": "DEV.to",
+        "title": "I Tested 40 Prompt Injection Attacks on My AWS AI SRE. 12 Worked. Then I Fixed It.",
+        "category_tag": "[AI/ML]",
+        "takeaway": "The Well-Architected review skill found one hole in my read-only AI SRE on AWS. I attacked it live, fixed it and measured the result: steered root causes went from 12/40 to 0/40, with no latency cost. Currently trending on DEV.to with 26 developer upvotes and 34 technical comments.",
+        "url": "https://dev.to/aws-builders/i-tested-40-prompt-injection-attacks-on-my-aws-ai-sre-12-worked-then-i-fixed-it-1ojl",
+        "discussion_url": "https://dev.to/aws-builders/i-tested-40-prompt-injection-attacks-on-my-aws-ai-sre-12-worked-then-i-fixed-it-1ojl",
+        "author": "sarvar_04",
+        "score": 26,
+        "comments_count": 34,
+        "published_at": "2026-12-15T13:09:15Z"
+      }
+    ],
+    "telegram_delivery": {
+      "delivered": true,
+      "chunks_sent": 6,
+      "message_ids": [
+        490,
+        491,
+        492,
+        493,
+        494,
+        495
+      ],
+      "reason": null,
+      "recipients_count": 3,
+      "delivered_chat_ids": [
+        "7175508208",
+        "6921365227",
+        "7047992911"
+      ]
+    },
+    "formatted_messages": [
+      "🌐 <b>Global Developer Pulse &amp; Tech Digest</b>\n<i>Language: English · 6h Automated Pulse</i>\n\n💡 Curated 6-hour pulse of 10 high-signal engineering stories across Hacker News and DEV.to.\n────────────────────────\n\n<b>1. [System Design] Researcher releases iOS zero-day after no response from Apple</b>\nHacker News discussion (1969 points, 1020 comments). Currently trending on Hacker News with 1969 developer upvotes and 1020 technical comments.\n<i>Hacker News · ▲ 1969 · @edent</i>\n🔗 <a href=\"https://github.com/lostfnm/hotd0g\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50906571\">HN Discussion (1020)</a>\n\n<b>2. [System Design] OpenPilot 1.0</b>\nHacker News discussion (723 points, 275 comments). Currently trending on Hacker News with 723 developer upvotes and 275 technical comments.\n<i>Hacker News · ▲ 723 · @aghuang</i>\n🔗 <a href=\"https://blog.comma.ai/openpilot1.0/\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50909348\">HN Discussion (275)</a>\n\n<b>3. [Open Source] We call upon Congress to protect open source and open-weight A.I.</b>\n&lt;a href=&quot;https:&amp;#x2F;&amp;#x2F;web.archive.org&amp;#x2F;web&amp;#x2F;20261216004833&amp;#x2F;https:&amp;#x2F;&amp;#x2F;openintelligence.foundation&amp;#x2F;protect-open-models&amp;#x2F;&quot; rel=&quot;nofollow&quot;&gt;https:&amp;#x2F;&amp;#x2F;web.archive.org&amp;#x2F;web&amp;#x2F;20261216004833&amp;#x2F;https:&amp;#x2F;&amp;#x2F;openintel...&lt;/a&gt;. Currently trending on Hacker News with 586 developer upvotes and 230 technical comments.\n<i>Hacker News · ▲ 586 · @blueSky1989</i>\n🔗 <a href=\"https://openintelligence.foundation/protect-open-models/\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50913048\">HN Discussion (230)</a>\n\n<b>4. [System Design] Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]</b>\nHacker News discussion (416 points, 86 comments). Currently trending on Hacker News with 416 developer upvotes and 86 technical comments.\n<i>Hacker News · ▲ 416 · @zdw</i>\n🔗 <a href=\"https://www.youtube.com/watch?v=1Lka-hNXP74\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50912948\">HN Discussion (86)</a>\n\n<b>5. [Security] Privacy and Security Notice: Health100 Personal Health Records Privacy Policy</b>\nHacker News discussion (356 points, 101 comments). Currently trending on Hacker News with 356 developer upvotes and 101 technical comments.\n<i>Hacker News · ▲ 356 · @sklargh</i>\n🔗 <a href=\"https://www.health100.com/phr_privacy_policy\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50910525\">HN Discussion (101)</a>\n\n<b>6. [Systems] Nobody Talks About the Boring Parts of Being a Developer</b>\nWe talk a lot about the exciting parts of software development. Building applications, solving. Currently trending on DEV.to with 79 developer upvotes and 58 technical comments.\n<i>DEV.to · ▲ 79 · @hadil</i>\n🔗 <a href=\"https://dev.to/thethirdcup/nobody-talks-about-the-boring-parts-of-being-a-developer-fk3\">Read Source</a>\n\n<b>7. [System Design] Top 7 Featured DEV Posts of the Week</b>\nWelcome to this week&#x27;s Top 7, where the DEV editorial team handpicks their favorite posts from the. Currently trending on DEV.to with 69 developer upvotes and 16 technical comments.\n<i>DEV.to · ▲ 69 · @heyitsjem</i>\n🔗 <a href=\"https://dev.to/devteam/top-7-featured-dev-posts-of-the-week-3d91\">Read Source</a>\n\n<b>8. [Open Source] 📚 Year-End Book Exchange: Share the Books You Love!</b>\nTL;DR With the year coming to an end, let&#x27;s exchange some book recommendations ❤️ What&#x27;s ONE book. Currently trending on DEV.to with 102 developer upvotes and 35 technical comments.\n<i>DEV.to · ▲ 102 · @hemapriya_kanagala</i>\n🔗 <a href=\"https://dev.to/hemapriya_kanagala/year-end-book-exchange-share-the-books-you-love-c4d\">Read Source</a>",
+      "🌐 <b>Global Developer Pulse (Part 2)</b>\n────────────────────────\n\n<b>9. [System Design] I ask this question 1 year ago and still no one is able to answer it: &quot;We Automated Writing Code. But WHO Is Going to Understand the System?&quot;</b>\nSome considerations after spending a few months keeping my mouth shut and observing the evolution of. Currently trending on DEV.to with 15 developer upvotes and 5 technical comments.\n<i>DEV.to · ▲ 15 · @marcosomma</i>\n🔗 <a href=\"https://dev.to/marcosomma/i-ask-this-question-1-year-ago-and-still-no-one-is-able-to-answer-it-we-automated-writing-code-4cgb\">Read Source</a>\n\n<b>10. [AI/ML] I Tested 40 Prompt Injection Attacks on My AWS AI SRE. 12 Worked. Then I Fixed It.</b>\nThe Well-Architected review skill found one hole in my read-only AI SRE on AWS. I attacked it live, fixed it and measured the result: steered root causes went from 12/40 to 0/40, with no latency cost. Currently trending on DEV.to with 26 developer upvotes and 34 technical comments.\n<i>DEV.to · ▲ 26 · @sarvar_04</i>\n🔗 <a href=\"https://dev.to/aws-builders/i-tested-40-prompt-injection-attacks-on-my-aws-ai-sre-12-worked-then-i-fixed-it-1ojl\">Read Source</a>"
+    ]
+  },
+  {
     "generated_at": "2026-12-15T09:41:30.126255+00:00",
     "output_language": "English",
     "model_used": "llama-3.3-70b-versatile",
