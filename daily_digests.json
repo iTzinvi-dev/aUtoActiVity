@@ -1,5 +1,166 @@
 [
   {
+    "generated_at": "2026-12-17T12:35:18.641374+00:00",
+    "output_language": "English",
+    "model_used": "llama-3.3-70b-versatile",
+    "editorial_headline": "Curated 6-hour pulse of 10 high-signal engineering stories across Hacker News and DEV.to.",
+    "items": [
+      {
+        "uid": "hn_50920909",
+        "source": "Hacker News",
+        "title": "Opensky – Open-source alternative to OpenAI Skydive",
+        "category_tag": "[System Design]",
+        "takeaway": "Hacker News discussion (537 points, 142 comments). Currently trending on Hacker News with 537 developer upvotes and 142 technical comments.",
+        "url": "https://github.com/saadkamal/opensky",
+        "discussion_url": "https://news.ycombinator.com/item?id=50920909",
+        "author": "alfanick",
+        "score": 537,
+        "comments_count": 142,
+        "published_at": "2026-12-16T15:19:06+00:00"
+      },
+      {
+        "uid": "hn_50925121",
+        "source": "Hacker News",
+        "title": "Upcoming Critical PHP Security Release",
+        "category_tag": "[Security]",
+        "takeaway": "Hacker News discussion (308 points, 187 comments). Currently trending on Hacker News with 308 developer upvotes and 187 technical comments.",
+        "url": "https://www.php.net/archive/2026.php",
+        "discussion_url": "https://news.ycombinator.com/item?id=50925121",
+        "author": "xd",
+        "score": 308,
+        "comments_count": 187,
+        "published_at": "2026-12-16T19:56:01+00:00"
+      },
+      {
+        "uid": "hn_50928992",
+        "source": "Hacker News",
+        "title": "PgBouncer 1.26.2 fixes 10 CVEs, including login with the password 'MD5'",
+        "category_tag": "[System Design]",
+        "takeaway": "Hacker News discussion (222 points, 57 comments). Currently trending on Hacker News with 222 developer upvotes and 57 technical comments.",
+        "url": "https://www.pgbouncer.org/changelog.html#pgbouncer-126x",
+        "discussion_url": "https://news.ycombinator.com/item?id=50928992",
+        "author": "wondersky",
+        "score": 222,
+        "comments_count": 57,
+        "published_at": "2026-12-17T01:12:08+00:00"
+      },
+      {
+        "uid": "hn_50933107",
+        "source": "Hacker News",
+        "title": "Opus5.5 safeguards trigger when asking about Huawei GPU and local models",
+        "category_tag": "[Systems]",
+        "takeaway": "My prompt &quot;Do some research on HUawei Atlas300i, i am curious on how to use 2 of them in a setup to run local models. 192gb VRAM should be enough for alot of things. What drivers are there on linux, what hardware is required, what speeds can be reached? And while there is the atlas350 already a. Currently trending on Hacker News with 214 developer upvotes and 96 technical comments.",
+        "url": "https://news.ycombinator.com/item?id=50933107",
+        "discussion_url": "https://news.ycombinator.com/item?id=50933107",
+        "author": "busssard",
+        "score": 214,
+        "comments_count": 96,
+        "published_at": "2026-12-17T09:18:12+00:00"
+      },
+      {
+        "uid": "hn_50877720",
+        "source": "Hacker News",
+        "title": "2027 is prime year",
+        "category_tag": "[System Design]",
+        "takeaway": "Hacker News discussion (159 points, 33 comments). Currently trending on Hacker News with 159 developer upvotes and 33 technical comments.",
+        "url": "https://community.wolfram.com/t/2027-is-prime-year/28811",
+        "discussion_url": "https://news.ycombinator.com/item?id=50877720",
+        "author": "antononcube",
+        "score": 159,
+        "comments_count": 33,
+        "published_at": "2026-12-13T15:43:51+00:00"
+      },
+      {
+        "uid": "devto_5288180",
+        "source": "DEV.to",
+        "title": "The Third Cup: Less Is More",
+        "category_tag": "[AI/ML]",
+        "takeaway": "When Every Fix Adds Another Rule, Perhaps It's Time to Let Something Go. Lena arrived earlier. Currently trending on DEV.to with 80 developer upvotes and 38 technical comments.",
+        "url": "https://dev.to/thethirdcup/the-third-cup-less-is-more-2005",
+        "discussion_url": "https://dev.to/thethirdcup/the-third-cup-less-is-more-2005",
+        "author": "xulingfeng",
+        "score": 80,
+        "comments_count": 38,
+        "published_at": "2026-12-17T06:00:57Z"
+      },
+      {
+        "uid": "devto_5284660",
+        "source": "DEV.to",
+        "title": "Understanding Debt: Are We Shipping Faster Than We Understand?",
+        "category_tag": "[AI/ML]",
+        "takeaway": "Technical debt is the cost of shortcuts in code. Understanding Debt is the cost of shipping AI-generated code we haven't understood well enough to maintain. Currently trending on DEV.to with 15 developer upvotes and 5 technical comments.",
+        "url": "https://dev.to/dhaval_agrvat_6e65394a83/understanding-debt-are-we-shipping-faster-than-we-understand-4p3h",
+        "discussion_url": "https://dev.to/dhaval_agrvat_6e65394a83/understanding-debt-are-we-shipping-faster-than-we-understand-4p3h",
+        "author": "dhaval_agrvat_6e65394a83",
+        "score": 15,
+        "comments_count": 5,
+        "published_at": "2026-12-16T16:06:12Z"
+      },
+      {
+        "uid": "devto_5290999",
+        "source": "DEV.to",
+        "title": "Debugging the On-Call Agent: How Sentry Agent Tracing Caught a 99% Token Explosion and Silent Retry Loop",
+        "category_tag": "[AI/ML]",
+        "takeaway": "This is a submission for the Sentry Agent Tracing Challenge What I Built IncidentLens. Currently trending on DEV.to with 11 developer upvotes and 8 technical comments.",
+        "url": "https://dev.to/robinamirbahar/debugging-the-on-call-agent-how-sentry-agent-tracing-caught-a-99-token-explosion-and-silent-retry-1ig7",
+        "discussion_url": "https://dev.to/robinamirbahar/debugging-the-on-call-agent-how-sentry-agent-tracing-caught-a-99-token-explosion-and-silent-retry-1ig7",
+        "author": "robinamirbahar",
+        "score": 11,
+        "comments_count": 8,
+        "published_at": "2026-12-17T07:47:07Z"
+      },
+      {
+        "uid": "devto_5273986",
+        "source": "DEV.to",
+        "title": "How to Make ANY Free Chatbot Work With Your Multi-File Codebase",
+        "category_tag": "[AI/ML]",
+        "takeaway": "Every developer using free-tier chatbots runs into the same problem. You open ChatGPT, Claude, or. Currently trending on DEV.to with 54 developer upvotes and 9 technical comments.",
+        "url": "https://dev.to/reptclip/how-to-make-any-free-chatbot-work-with-your-multi-file-codebase-1h5n",
+        "discussion_url": "https://dev.to/reptclip/how-to-make-any-free-chatbot-work-with-your-multi-file-codebase-1h5n",
+        "author": "effessdev",
+        "score": 54,
+        "comments_count": 9,
+        "published_at": "2026-12-17T04:37:23Z"
+      },
+      {
+        "uid": "devto_5287441",
+        "source": "DEV.to",
+        "title": "Gemini Decision 2 vs Gemini Decision 1: Same Price, Sharper Answers",
+        "category_tag": "[AI/ML]",
+        "takeaway": "Gemini Decision 2 replaces Decision 1 on the Gemini Decisions API at the same price. Six benchmark runs per model on 48 labelled support tickets, a 1 to 100 question latency test, new confidence cutoffs, and an ADK agent switched over and tested in the terminal and the web UI. Currently trending on DEV.to with 21 developer upvotes and 2 technical comments.",
+        "url": "https://dev.to/gde/gemini-decision-2-vs-gemini-decision-1-same-price-sharper-answers-124j",
+        "discussion_url": "https://dev.to/gde/gemini-decision-2-vs-gemini-decision-1-same-price-sharper-answers-124j",
+        "author": "xbill",
+        "score": 21,
+        "comments_count": 2,
+        "published_at": "2026-12-16T22:04:09Z"
+      }
+    ],
+    "telegram_delivery": {
+      "delivered": true,
+      "chunks_sent": 6,
+      "message_ids": [
+        514,
+        515,
+        516,
+        517,
+        518,
+        519
+      ],
+      "reason": null,
+      "recipients_count": 3,
+      "delivered_chat_ids": [
+        "7175508208",
+        "6921365227",
+        "7047992911"
+      ]
+    },
+    "formatted_messages": [
+      "🌐 <b>Global Developer Pulse &amp; Tech Digest</b>\n<i>Language: English · 6h Automated Pulse</i>\n\n💡 Curated 6-hour pulse of 10 high-signal engineering stories across Hacker News and DEV.to.\n────────────────────────\n\n<b>1. [System Design] Opensky – Open-source alternative to OpenAI Skydive</b>\nHacker News discussion (537 points, 142 comments). Currently trending on Hacker News with 537 developer upvotes and 142 technical comments.\n<i>Hacker News · ▲ 537 · @alfanick</i>\n🔗 <a href=\"https://github.com/saadkamal/opensky\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50920909\">HN Discussion (142)</a>\n\n<b>2. [Security] Upcoming Critical PHP Security Release</b>\nHacker News discussion (308 points, 187 comments). Currently trending on Hacker News with 308 developer upvotes and 187 technical comments.\n<i>Hacker News · ▲ 308 · @xd</i>\n🔗 <a href=\"https://www.php.net/archive/2026.php\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50925121\">HN Discussion (187)</a>\n\n<b>3. [System Design] PgBouncer 1.26.2 fixes 10 CVEs, including login with the password &#x27;MD5&#x27;</b>\nHacker News discussion (222 points, 57 comments). Currently trending on Hacker News with 222 developer upvotes and 57 technical comments.\n<i>Hacker News · ▲ 222 · @wondersky</i>\n🔗 <a href=\"https://www.pgbouncer.org/changelog.html#pgbouncer-126x\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50928992\">HN Discussion (57)</a>\n\n<b>4. [Systems] Opus5.5 safeguards trigger when asking about Huawei GPU and local models</b>\nMy prompt &amp;quot;Do some research on HUawei Atlas300i, i am curious on how to use 2 of them in a setup to run local models. 192gb VRAM should be enough for alot of things. What drivers are there on linux, what hardware is required, what speeds can be reached? And while there is the atlas350 already a. Currently trending on Hacker News with 214 developer upvotes and 96 technical comments.\n<i>Hacker News · ▲ 214 · @busssard</i>\n🔗 <a href=\"https://news.ycombinator.com/item?id=50933107\">Read Source</a>\n\n<b>5. [System Design] 2027 is prime year</b>\nHacker News discussion (159 points, 33 comments). Currently trending on Hacker News with 159 developer upvotes and 33 technical comments.\n<i>Hacker News · ▲ 159 · @antononcube</i>\n🔗 <a href=\"https://community.wolfram.com/t/2027-is-prime-year/28811\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50877720\">HN Discussion (33)</a>\n\n<b>6. [AI/ML] The Third Cup: Less Is More</b>\nWhen Every Fix Adds Another Rule, Perhaps It&#x27;s Time to Let Something Go. Lena arrived earlier. Currently trending on DEV.to with 80 developer upvotes and 38 technical comments.\n<i>DEV.to · ▲ 80 · @xulingfeng</i>\n🔗 <a href=\"https://dev.to/thethirdcup/the-third-cup-less-is-more-2005\">Read Source</a>\n\n<b>7. [AI/ML] Understanding Debt: Are We Shipping Faster Than We Understand?</b>\nTechnical debt is the cost of shortcuts in code. Understanding Debt is the cost of shipping AI-generated code we haven&#x27;t understood well enough to maintain. Currently trending on DEV.to with 15 developer upvotes and 5 technical comments.\n<i>DEV.to · ▲ 15 · @dhaval_agrvat_6e65394a83</i>\n🔗 <a href=\"https://dev.to/dhaval_agrvat_6e65394a83/understanding-debt-are-we-shipping-faster-than-we-understand-4p3h\">Read Source</a>\n\n<b>8. [AI/ML] Debugging the On-Call Agent: How Sentry Agent Tracing Caught a 99% Token Explosion and Silent Retry Loop</b>\nThis is a submission for the Sentry Agent Tracing Challenge What I Built IncidentLens. Currently trending on DEV.to with 11 developer upvotes and 8 technical comments.\n<i>DEV.to · ▲ 11 · @robinamirbahar</i>\n🔗 <a href=\"https://dev.to/robinamirbahar/debugging-the-on-call-agent-how-sentry-agent-tracing-caught-a-99-token-explosion-and-silent-retry-1ig7\">Read Source</a>",
+      "🌐 <b>Global Developer Pulse (Part 2)</b>\n────────────────────────\n\n<b>9. [AI/ML] How to Make ANY Free Chatbot Work With Your Multi-File Codebase</b>\nEvery developer using free-tier chatbots runs into the same problem. You open ChatGPT, Claude, or. Currently trending on DEV.to with 54 developer upvotes and 9 technical comments.\n<i>DEV.to · ▲ 54 · @effessdev</i>\n🔗 <a href=\"https://dev.to/reptclip/how-to-make-any-free-chatbot-work-with-your-multi-file-codebase-1h5n\">Read Source</a>\n\n<b>10. [AI/ML] Gemini Decision 2 vs Gemini Decision 1: Same Price, Sharper Answers</b>\nGemini Decision 2 replaces Decision 1 on the Gemini Decisions API at the same price. Six benchmark runs per model on 48 labelled support tickets, a 1 to 100 question latency test, new confidence cutoffs, and an ADK agent switched over and tested in the terminal and the web UI. Currently trending on DEV.to with 21 developer upvotes and 2 technical comments.\n<i>DEV.to · ▲ 21 · @xbill</i>\n🔗 <a href=\"https://dev.to/gde/gemini-decision-2-vs-gemini-decision-1-same-price-sharper-answers-124j\">Read Source</a>"
+    ]
+  },
+  {
     "generated_at": "2026-12-17T04:59:48.462690+00:00",
     "output_language": "English",
     "model_used": "llama-3.3-70b-versatile",
