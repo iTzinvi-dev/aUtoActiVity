@@ -1,5 +1,166 @@
 [
   {
+    "generated_at": "2026-12-17T04:59:48.462690+00:00",
+    "output_language": "English",
+    "model_used": "llama-3.3-70b-versatile",
+    "editorial_headline": "Curated 6-hour pulse of 10 high-signal engineering stories across Hacker News and DEV.to.",
+    "items": [
+      {
+        "uid": "hn_50927980",
+        "source": "Hacker News",
+        "title": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
+        "category_tag": "[System Design]",
+        "takeaway": "According to the Canadian Civil Liberties Association, the bill lets the government order any digital service–your messaging apps, smart home devices, your laptop or your phone–to build surveillance tools into their products without judicial authorization, and companies could be forced to track ever. Currently trending on Hacker News with 826 developer upvotes and 329 technical comments.",
+        "url": "https://news.ycombinator.com/item?id=50927980",
+        "discussion_url": "https://news.ycombinator.com/item?id=50927980",
+        "author": "slopinthebag",
+        "score": 826,
+        "comments_count": 329,
+        "published_at": "2026-12-16T23:44:46+00:00"
+      },
+      {
+        "uid": "hn_50925298",
+        "source": "Hacker News",
+        "title": "Gemini Live 1 and Gemini Live Duplex 1",
+        "category_tag": "[System Design]",
+        "takeaway": "Hacker News discussion (267 points, 105 comments). Currently trending on Hacker News with 267 developer upvotes and 105 technical comments.",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+        "discussion_url": "https://news.ycombinator.com/item?id=50925298",
+        "author": "acossta",
+        "score": 267,
+        "comments_count": 105,
+        "published_at": "2026-12-16T20:07:25+00:00"
+      },
+      {
+        "uid": "hn_50928210",
+        "source": "Hacker News",
+        "title": "Linux privilege escalation on every kernel from v4.20",
+        "category_tag": "[Systems]",
+        "takeaway": "<a href=\"https:&#x2F;&#x2F;agus.red&#x2F;DirtyWrap\" rel=\"nofollow\">https:&#x2F;&#x2F;agus.red&#x2F;DirtyWrap</a>. Currently trending on Hacker News with 226 developer upvotes and 71 technical comments.",
+        "url": "https://seclists.org/oss-sec/2026/q4/1214",
+        "discussion_url": "https://news.ycombinator.com/item?id=50928210",
+        "author": "MarcScott",
+        "score": 226,
+        "comments_count": 71,
+        "published_at": "2026-12-17T00:04:32+00:00"
+      },
+      {
+        "uid": "hn_50926931",
+        "source": "Hacker News",
+        "title": "Windscribe Is Leaving Canada",
+        "category_tag": "[System Design]",
+        "takeaway": "Hacker News discussion (203 points, 22 comments). Currently trending on Hacker News with 203 developer upvotes and 22 technical comments.",
+        "url": "https://windscribe.com/blog/windscribe-is-leaving-canada/",
+        "discussion_url": "https://news.ycombinator.com/item?id=50926931",
+        "author": "sdko",
+        "score": 203,
+        "comments_count": 22,
+        "published_at": "2026-12-16T22:05:48+00:00"
+      },
+      {
+        "uid": "hn_50927560",
+        "source": "Hacker News",
+        "title": "Show HN: I'm 80 and built a wisdom playground with AI",
+        "category_tag": "[AI/ML]",
+        "takeaway": "Hi HN. I&#x27;m 80. Over a long life I&#x27;ve been a tailor, co-founded The Farm community in Tennessee and The Book Publishing Company, and spent six decades practicing Zen in Suzuki Roshi&#x27;s lineage. I&#x27;m not a programmer. I built this over a few months on my iPad, by talking it through w. Currently trending on Hacker News with 196 developer upvotes and 45 technical comments.",
+        "url": "https://wisdomtable.ai/",
+        "discussion_url": "https://news.ycombinator.com/item?id=50927560",
+        "author": "pmandelstein",
+        "score": 196,
+        "comments_count": 45,
+        "published_at": "2026-12-16T23:02:25+00:00"
+      },
+      {
+        "uid": "devto_5234584",
+        "source": "DEV.to",
+        "title": "I Trapped an AI Agent in a Dungeon. Every Decision Costs Tokens. 🏰",
+        "category_tag": "[AI/ML]",
+        "takeaway": "A pixel-art dungeon, an autonomous AI agent, and a 30,000-token budget. How Sentry helped me uncover a hidden memory problem, reduce token usage by 31.6%, and discover an unexpected prompt-caching tradeoff. Currently trending on DEV.to with 16 developer upvotes and 6 technical comments.",
+        "url": "https://dev.to/holasoymalva/i-trapped-an-ai-agent-in-a-dungeon-every-decision-costs-tokens-18h7",
+        "discussion_url": "https://dev.to/holasoymalva/i-trapped-an-ai-agent-in-a-dungeon-every-decision-costs-tokens-18h7",
+        "author": "holasoymalva",
+        "score": 16,
+        "comments_count": 6,
+        "published_at": "2026-12-16T22:33:43Z"
+      },
+      {
+        "uid": "devto_5257997",
+        "source": "DEV.to",
+        "title": "Twenty Runs per Case: Evaluating the Agents of an ADK Research Loop With adk eval",
+        "category_tag": "[AI/ML]",
+        "takeaway": "Evalsets for the researcher, judge and content builder of Google's multi-agent codelab, run 20 times per case on google-adk 2.16.1, with every count computed in code and a 95% range on every pass rate. Currently trending on DEV.to with 19 developer upvotes and 9 technical comments.",
+        "url": "https://dev.to/gde/twenty-runs-per-case-evaluating-the-agents-of-an-adk-research-loop-with-adk-eval-5eid",
+        "discussion_url": "https://dev.to/gde/twenty-runs-per-case-evaluating-the-agents-of-an-adk-research-loop-with-adk-eval-5eid",
+        "author": "xbill",
+        "score": 19,
+        "comments_count": 9,
+        "published_at": "2026-12-16T15:30:02Z"
+      },
+      {
+        "uid": "devto_5270163",
+        "source": "DEV.to",
+        "title": "React 19 ViewTransition Not Animating? I Counted the Calls",
+        "category_tag": "[Web Dev]",
+        "takeaway": "My &lt;ViewTransition&gt; did nothing. I'd wrapped a card, clicked the button, and the card changed. Currently trending on DEV.to with 43 developer upvotes and 7 technical comments.",
+        "url": "https://dev.to/shubhradev/react-19-viewtransition-not-animating-i-counted-the-calls-1iip",
+        "discussion_url": "https://dev.to/shubhradev/react-19-viewtransition-not-animating-i-counted-the-calls-1iip",
+        "author": "shubhradev",
+        "score": 43,
+        "comments_count": 7,
+        "published_at": "2026-12-16T14:42:37Z"
+      },
+      {
+        "uid": "devto_5178772",
+        "source": "DEV.to",
+        "title": "No Flights Found, or Did One Search Source Never Answer?",
+        "category_tag": "[AI/ML]",
+        "takeaway": "Two flight searches produced the same empty array. In one, both catalogs had answered and found. Currently trending on DEV.to with 23 developer upvotes and 8 technical comments.",
+        "url": "https://dev.to/gde/no-flights-found-or-did-one-search-source-never-answer-3ne2",
+        "discussion_url": "https://dev.to/gde/no-flights-found-or-did-one-search-source-never-answer-3ne2",
+        "author": "raju_dandigam",
+        "score": 23,
+        "comments_count": 8,
+        "published_at": "2026-12-16T14:54:00Z"
+      },
+      {
+        "uid": "devto_5284758",
+        "source": "DEV.to",
+        "title": "Show DEV: Forxé Cozy Cabin (PART 3) — 10-Day Advent Wall Calendar & Transistor Radio Mixer 🎄📻",
+        "category_tag": "[Web Dev]",
+        "takeaway": "Part 3 of our zero-asset interactive Christmas web app: revealing the wooden-and-linen 10-Day Advent Wall Calendar, a right-click vintage Transistor Radio sound mixer modal with master mute, and Cloudflare edge-verified daily unlocks. Currently trending on DEV.to with 30 developer upvotes and 4 technical comments.",
+        "url": "https://dev.to/necoz/show-dev-forxe-cozy-cabin-part-3-10-day-advent-wall-calendar-transistor-radio-mixer-31c8",
+        "discussion_url": "https://dev.to/necoz/show-dev-forxe-cozy-cabin-part-3-10-day-advent-wall-calendar-transistor-radio-mixer-31c8",
+        "author": "quantumtechcoder",
+        "score": 30,
+        "comments_count": 4,
+        "published_at": "2026-12-16T16:17:54Z"
+      }
+    ],
+    "telegram_delivery": {
+      "delivered": true,
+      "chunks_sent": 6,
+      "message_ids": [
+        508,
+        509,
+        510,
+        511,
+        512,
+        513
+      ],
+      "reason": null,
+      "recipients_count": 3,
+      "delivered_chat_ids": [
+        "7175508208",
+        "6921365227",
+        "7047992911"
+      ]
+    },
+    "formatted_messages": [
+      "🌐 <b>Global Developer Pulse &amp; Tech Digest</b>\n<i>Language: English · 6h Automated Pulse</i>\n\n💡 Curated 6-hour pulse of 10 high-signal engineering stories across Hacker News and DEV.to.\n────────────────────────\n\n<b>1. [System Design] Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving</b>\nAccording to the Canadian Civil Liberties Association, the bill lets the government order any digital service–your messaging apps, smart home devices, your laptop or your phone–to build surveillance tools into their products without judicial authorization, and companies could be forced to track ever. Currently trending on Hacker News with 826 developer upvotes and 329 technical comments.\n<i>Hacker News · ▲ 826 · @slopinthebag</i>\n🔗 <a href=\"https://news.ycombinator.com/item?id=50927980\">Read Source</a>\n\n<b>2. [System Design] Gemini Live 1 and Gemini Live Duplex 1</b>\nHacker News discussion (267 points, 105 comments). Currently trending on Hacker News with 267 developer upvotes and 105 technical comments.\n<i>Hacker News · ▲ 267 · @acossta</i>\n🔗 <a href=\"https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50925298\">HN Discussion (105)</a>\n\n<b>3. [Systems] Linux privilege escalation on every kernel from v4.20</b>\n&lt;a href=&quot;https:&amp;#x2F;&amp;#x2F;agus.red&amp;#x2F;DirtyWrap&quot; rel=&quot;nofollow&quot;&gt;https:&amp;#x2F;&amp;#x2F;agus.red&amp;#x2F;DirtyWrap&lt;/a&gt;. Currently trending on Hacker News with 226 developer upvotes and 71 technical comments.\n<i>Hacker News · ▲ 226 · @MarcScott</i>\n🔗 <a href=\"https://seclists.org/oss-sec/2026/q4/1214\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50928210\">HN Discussion (71)</a>\n\n<b>4. [System Design] Windscribe Is Leaving Canada</b>\nHacker News discussion (203 points, 22 comments). Currently trending on Hacker News with 203 developer upvotes and 22 technical comments.\n<i>Hacker News · ▲ 203 · @sdko</i>\n🔗 <a href=\"https://windscribe.com/blog/windscribe-is-leaving-canada/\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50926931\">HN Discussion (22)</a>\n\n<b>5. [AI/ML] Show HN: I&#x27;m 80 and built a wisdom playground with AI</b>\nHi HN. I&amp;#x27;m 80. Over a long life I&amp;#x27;ve been a tailor, co-founded The Farm community in Tennessee and The Book Publishing Company, and spent six decades practicing Zen in Suzuki Roshi&amp;#x27;s lineage. I&amp;#x27;m not a programmer. I built this over a few months on my iPad, by talking it through w. Currently trending on Hacker News with 196 developer upvotes and 45 technical comments.\n<i>Hacker News · ▲ 196 · @pmandelstein</i>\n🔗 <a href=\"https://wisdomtable.ai/\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50927560\">HN Discussion (45)</a>\n\n<b>6. [AI/ML] I Trapped an AI Agent in a Dungeon. Every Decision Costs Tokens. 🏰</b>\nA pixel-art dungeon, an autonomous AI agent, and a 30,000-token budget. How Sentry helped me uncover a hidden memory problem, reduce token usage by 31.6%, and discover an unexpected prompt-caching tradeoff. Currently trending on DEV.to with 16 developer upvotes and 6 technical comments.\n<i>DEV.to · ▲ 16 · @holasoymalva</i>\n🔗 <a href=\"https://dev.to/holasoymalva/i-trapped-an-ai-agent-in-a-dungeon-every-decision-costs-tokens-18h7\">Read Source</a>\n\n<b>7. [AI/ML] Twenty Runs per Case: Evaluating the Agents of an ADK Research Loop With adk eval</b>\nEvalsets for the researcher, judge and content builder of Google&#x27;s multi-agent codelab, run 20 times per case on google-adk 2.16.1, with every count computed in code and a 95% range on every pass rate. Currently trending on DEV.to with 19 developer upvotes and 9 technical comments.\n<i>DEV.to · ▲ 19 · @xbill</i>\n🔗 <a href=\"https://dev.to/gde/twenty-runs-per-case-evaluating-the-agents-of-an-adk-research-loop-with-adk-eval-5eid\">Read Source</a>",
+      "🌐 <b>Global Developer Pulse (Part 2)</b>\n────────────────────────\n\n<b>8. [Web Dev] React 19 ViewTransition Not Animating? I Counted the Calls</b>\nMy &amp;lt;ViewTransition&amp;gt; did nothing. I&#x27;d wrapped a card, clicked the button, and the card changed. Currently trending on DEV.to with 43 developer upvotes and 7 technical comments.\n<i>DEV.to · ▲ 43 · @shubhradev</i>\n🔗 <a href=\"https://dev.to/shubhradev/react-19-viewtransition-not-animating-i-counted-the-calls-1iip\">Read Source</a>\n\n<b>9. [AI/ML] No Flights Found, or Did One Search Source Never Answer?</b>\nTwo flight searches produced the same empty array. In one, both catalogs had answered and found. Currently trending on DEV.to with 23 developer upvotes and 8 technical comments.\n<i>DEV.to · ▲ 23 · @raju_dandigam</i>\n🔗 <a href=\"https://dev.to/gde/no-flights-found-or-did-one-search-source-never-answer-3ne2\">Read Source</a>\n\n<b>10. [Web Dev] Show DEV: Forxé Cozy Cabin (PART 3) — 10-Day Advent Wall Calendar &amp; Transistor Radio Mixer 🎄📻</b>\nPart 3 of our zero-asset interactive Christmas web app: revealing the wooden-and-linen 10-Day Advent Wall Calendar, a right-click vintage Transistor Radio sound mixer modal with master mute, and Cloudflare edge-verified daily unlocks. Currently trending on DEV.to with 30 developer upvotes and 4 technical comments.\n<i>DEV.to · ▲ 30 · @quantumtechcoder</i>\n🔗 <a href=\"https://dev.to/necoz/show-dev-forxe-cozy-cabin-part-3-10-day-advent-wall-calendar-transistor-radio-mixer-31c8\">Read Source</a>"
+    ]
+  },
+  {
     "generated_at": "2026-12-16T23:50:34.513887+00:00",
     "output_language": "English",
     "model_used": "llama-3.3-70b-versatile",
