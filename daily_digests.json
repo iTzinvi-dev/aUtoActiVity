@@ -1,5 +1,166 @@
 [
   {
+    "generated_at": "2026-12-17T21:52:34.595912+00:00",
+    "output_language": "English",
+    "model_used": "llama-3.3-70b-versatile",
+    "editorial_headline": "Curated 6-hour pulse of 10 high-signal engineering stories across Hacker News and DEV.to.",
+    "items": [
+      {
+        "uid": "hn_50936183",
+        "source": "Hacker News",
+        "title": "Bill C-22's passage is a generational mistake",
+        "category_tag": "[Security]",
+        "takeaway": "See also <a href=\"https:&#x2F;&#x2F;www.michaelgeist.ca&#x2F;2026&#x2F;12&#x2F;lawful-access-vs-cyber-security-how-bill-c-22-creates-the-data-target-the-governments-own-threat-assessment-warns-about&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;www.michaelgeist.ca&#x2F;2026&#x2F;12&#x2F;lawful-access-vs-c. Currently trending on Hacker News with 1077 developer upvotes and 292 technical comments.",
+        "url": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake",
+        "discussion_url": "https://news.ycombinator.com/item?id=50936183",
+        "author": "laurex",
+        "score": 1077,
+        "comments_count": 292,
+        "published_at": "2026-12-17T14:24:52+00:00"
+      },
+      {
+        "uid": "hn_50936753",
+        "source": "Hacker News",
+        "title": "Goodbye Electron: Native desktop and web on Rune",
+        "category_tag": "[Web Dev]",
+        "takeaway": "Hacker News discussion (713 points, 397 comments). Currently trending on Hacker News with 713 developer upvotes and 397 technical comments.",
+        "url": "https://opencode.ai/changelog/v2.6.0",
+        "discussion_url": "https://news.ycombinator.com/item?id=50936753",
+        "author": "wondersky",
+        "score": 713,
+        "comments_count": 397,
+        "published_at": "2026-12-17T15:01:06+00:00"
+      },
+      {
+        "uid": "hn_50940325",
+        "source": "Hacker News",
+        "title": "Mistral 5 Nano and Flash",
+        "category_tag": "[System Design]",
+        "takeaway": "Hacker News discussion (592 points, 188 comments). Currently trending on Hacker News with 592 developer upvotes and 188 technical comments.",
+        "url": "https://mistral.ai/news/mistral-5/",
+        "discussion_url": "https://news.ycombinator.com/item?id=50940325",
+        "author": "terramex",
+        "score": 592,
+        "comments_count": 188,
+        "published_at": "2026-12-17T18:33:57+00:00"
+      },
+      {
+        "uid": "hn_50938868",
+        "source": "Hacker News",
+        "title": "Claude Conjectures",
+        "category_tag": "[System Design]",
+        "takeaway": "Hacker News discussion (380 points, 218 comments). Currently trending on Hacker News with 380 developer upvotes and 218 technical comments.",
+        "url": "https://www.anthropic.com/conjectures",
+        "discussion_url": "https://news.ycombinator.com/item?id=50938868",
+        "author": "acossta",
+        "score": 380,
+        "comments_count": 218,
+        "published_at": "2026-12-17T17:05:34+00:00"
+      },
+      {
+        "uid": "hn_50939439",
+        "source": "Hacker News",
+        "title": "1Password autofill leaked name, email and partial card numbers",
+        "category_tag": "[System Design]",
+        "takeaway": "Hacker News discussion (188 points, 94 comments). Currently trending on Hacker News with 188 developer upvotes and 94 technical comments.",
+        "url": "https://www.terra.security/blog/1leak-1password-autofill-leak",
+        "discussion_url": "https://news.ycombinator.com/item?id=50939439",
+        "author": "mkmk",
+        "score": 188,
+        "comments_count": 94,
+        "published_at": "2026-12-17T17:43:42+00:00"
+      },
+      {
+        "uid": "devto_5296088",
+        "source": "DEV.to",
+        "title": "Vanishing Into a Meme Blog, Coming Out With a Career: My DEV Origin Story",
+        "category_tag": "[Open Source]",
+        "takeaway": "Very few life-changing arcs start with someone clicking on a programming meme in their Google Feed. Currently trending on DEV.to with 26 developer upvotes and 11 technical comments.",
+        "url": "https://dev.to/devengers/vanishing-into-a-meme-blog-coming-out-with-a-career-my-dev-origin-story-lmf",
+        "discussion_url": "https://dev.to/devengers/vanishing-into-a-meme-blog-coming-out-with-a-career-my-dev-origin-story-lmf",
+        "author": "dj29",
+        "score": 26,
+        "comments_count": 11,
+        "published_at": "2026-12-17T18:42:32Z"
+      },
+      {
+        "uid": "devto_5293118",
+        "source": "DEV.to",
+        "title": "Sky Wishes 2027",
+        "category_tag": "[Open Source]",
+        "takeaway": "🌌 Cosmic Summary Do you remember how beautiful this year was? It was great, you learned a. Currently trending on DEV.to with 55 developer upvotes and 12 technical comments.",
+        "url": "https://dev.to/star123/sky-wishes-2027-1a1g",
+        "discussion_url": "https://dev.to/star123/sky-wishes-2027-1a1g",
+        "author": "star123",
+        "score": 55,
+        "comments_count": 12,
+        "published_at": "2026-12-17T14:22:35Z"
+      },
+      {
+        "uid": "devto_5178814",
+        "source": "DEV.to",
+        "title": "Does a Second Gemini Agent Improve Travel Disruption Triage?",
+        "category_tag": "[AI/ML]",
+        "takeaway": "A 45-minute delay should trigger an alert in my synthetic travel policy. A 44-minute delay should. Currently trending on DEV.to with 19 developer upvotes and 8 technical comments.",
+        "url": "https://dev.to/gde/does-a-second-gemini-agent-improve-travel-disruption-triage-72e",
+        "discussion_url": "https://dev.to/gde/does-a-second-gemini-agent-improve-travel-disruption-triage-72e",
+        "author": "raju_dandigam",
+        "score": 19,
+        "comments_count": 8,
+        "published_at": "2026-12-17T14:55:00Z"
+      },
+      {
+        "uid": "devto_5291984",
+        "source": "DEV.to",
+        "title": "The Startup Café Weekly ☕ Edition 1, pull up a chair",
+        "category_tag": "[Open Source]",
+        "takeaway": "🗓️ Week of 7 to 13 December 2026 · Edition №1 · First pour Hey friend, you made it. Sit down, your. Currently trending on DEV.to with 52 developer upvotes and 8 technical comments.",
+        "url": "https://dev.to/startupcafe/the-startup-cafe-weekly-edition-1-pull-up-a-chair-400",
+        "discussion_url": "https://dev.to/startupcafe/the-startup-cafe-weekly-edition-1-pull-up-a-chair-400",
+        "author": "hanzla",
+        "score": 52,
+        "comments_count": 8,
+        "published_at": "2026-12-17T09:34:46Z"
+      },
+      {
+        "uid": "devto_5291640",
+        "source": "DEV.to",
+        "title": "Local Kubernetes on your Mac, without Docker Desktop",
+        "category_tag": "[Cloud/DevOps]",
+        "takeaway": "At some point most developers want a Kubernetes cluster on their own computer. Maybe you are learning. Currently trending on DEV.to with 39 developer upvotes and 3 technical comments.",
+        "url": "https://dev.to/necoz/local-kubernetes-on-your-mac-without-docker-desktop-1l34",
+        "discussion_url": "https://dev.to/necoz/local-kubernetes-on-your-mac-without-docker-desktop-1l34",
+        "author": "manlybeachlabs",
+        "score": 39,
+        "comments_count": 3,
+        "published_at": "2026-12-17T09:00:29Z"
+      }
+    ],
+    "telegram_delivery": {
+      "delivered": true,
+      "chunks_sent": 6,
+      "message_ids": [
+        520,
+        521,
+        522,
+        523,
+        524,
+        525
+      ],
+      "reason": null,
+      "recipients_count": 3,
+      "delivered_chat_ids": [
+        "7175508208",
+        "6921365227",
+        "7047992911"
+      ]
+    },
+    "formatted_messages": [
+      "🌐 <b>Global Developer Pulse &amp; Tech Digest</b>\n<i>Language: English · 6h Automated Pulse</i>\n\n💡 Curated 6-hour pulse of 10 high-signal engineering stories across Hacker News and DEV.to.\n────────────────────────\n\n<b>1. [Security] Bill C-22&#x27;s passage is a generational mistake</b>\nSee also &lt;a href=&quot;https:&amp;#x2F;&amp;#x2F;www.michaelgeist.ca&amp;#x2F;2026&amp;#x2F;12&amp;#x2F;lawful-access-vs-cyber-security-how-bill-c-22-creates-the-data-target-the-governments-own-threat-assessment-warns-about&amp;#x2F;&quot; rel=&quot;nofollow&quot;&gt;https:&amp;#x2F;&amp;#x2F;www.michaelgeist.ca&amp;#x2F;2026&amp;#x2F;12&amp;#x2F;lawful-access-vs-c. Currently trending on Hacker News with 1077 developer upvotes and 292 technical comments.\n<i>Hacker News · ▲ 1077 · @laurex</i>\n🔗 <a href=\"https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50936183\">HN Discussion (292)</a>\n\n<b>2. [Web Dev] Goodbye Electron: Native desktop and web on Rune</b>\nHacker News discussion (713 points, 397 comments). Currently trending on Hacker News with 713 developer upvotes and 397 technical comments.\n<i>Hacker News · ▲ 713 · @wondersky</i>\n🔗 <a href=\"https://opencode.ai/changelog/v2.6.0\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50936753\">HN Discussion (397)</a>\n\n<b>3. [System Design] Mistral 5 Nano and Flash</b>\nHacker News discussion (592 points, 188 comments). Currently trending on Hacker News with 592 developer upvotes and 188 technical comments.\n<i>Hacker News · ▲ 592 · @terramex</i>\n🔗 <a href=\"https://mistral.ai/news/mistral-5/\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50940325\">HN Discussion (188)</a>\n\n<b>4. [System Design] Claude Conjectures</b>\nHacker News discussion (380 points, 218 comments). Currently trending on Hacker News with 380 developer upvotes and 218 technical comments.\n<i>Hacker News · ▲ 380 · @acossta</i>\n🔗 <a href=\"https://www.anthropic.com/conjectures\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50938868\">HN Discussion (218)</a>\n\n<b>5. [System Design] 1Password autofill leaked name, email and partial card numbers</b>\nHacker News discussion (188 points, 94 comments). Currently trending on Hacker News with 188 developer upvotes and 94 technical comments.\n<i>Hacker News · ▲ 188 · @mkmk</i>\n🔗 <a href=\"https://www.terra.security/blog/1leak-1password-autofill-leak\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50939439\">HN Discussion (94)</a>\n\n<b>6. [Open Source] Vanishing Into a Meme Blog, Coming Out With a Career: My DEV Origin Story</b>\nVery few life-changing arcs start with someone clicking on a programming meme in their Google Feed. Currently trending on DEV.to with 26 developer upvotes and 11 technical comments.\n<i>DEV.to · ▲ 26 · @dj29</i>\n🔗 <a href=\"https://dev.to/devengers/vanishing-into-a-meme-blog-coming-out-with-a-career-my-dev-origin-story-lmf\">Read Source</a>\n\n<b>7. [Open Source] Sky Wishes 2027</b>\n🌌 Cosmic Summary Do you remember how beautiful this year was? It was great, you learned a. Currently trending on DEV.to with 55 developer upvotes and 12 technical comments.\n<i>DEV.to · ▲ 55 · @star123</i>\n🔗 <a href=\"https://dev.to/star123/sky-wishes-2027-1a1g\">Read Source</a>\n\n<b>8. [AI/ML] Does a Second Gemini Agent Improve Travel Disruption Triage?</b>\nA 45-minute delay should trigger an alert in my synthetic travel policy. A 44-minute delay should. Currently trending on DEV.to with 19 developer upvotes and 8 technical comments.\n<i>DEV.to · ▲ 19 · @raju_dandigam</i>\n🔗 <a href=\"https://dev.to/gde/does-a-second-gemini-agent-improve-travel-disruption-triage-72e\">Read Source</a>",
+      "🌐 <b>Global Developer Pulse (Part 2)</b>\n────────────────────────\n\n<b>9. [Open Source] The Startup Café Weekly ☕ Edition 1, pull up a chair</b>\n🗓️ Week of 7 to 13 December 2026 · Edition №1 · First pour Hey friend, you made it. Sit down, your. Currently trending on DEV.to with 52 developer upvotes and 8 technical comments.\n<i>DEV.to · ▲ 52 · @hanzla</i>\n🔗 <a href=\"https://dev.to/startupcafe/the-startup-cafe-weekly-edition-1-pull-up-a-chair-400\">Read Source</a>\n\n<b>10. [Cloud/DevOps] Local Kubernetes on your Mac, without Docker Desktop</b>\nAt some point most developers want a Kubernetes cluster on their own computer. Maybe you are learning. Currently trending on DEV.to with 39 developer upvotes and 3 technical comments.\n<i>DEV.to · ▲ 39 · @manlybeachlabs</i>\n🔗 <a href=\"https://dev.to/necoz/local-kubernetes-on-your-mac-without-docker-desktop-1l34\">Read Source</a>"
+    ]
+  },
+  {
     "generated_at": "2026-12-17T12:35:18.641374+00:00",
     "output_language": "English",
     "model_used": "llama-3.3-70b-versatile",
