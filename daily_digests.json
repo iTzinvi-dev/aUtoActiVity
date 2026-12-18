@@ -1,5 +1,166 @@
 [
   {
+    "generated_at": "2026-12-18T21:41:13.617766+00:00",
+    "output_language": "English",
+    "model_used": "llama-3.3-70b-versatile",
+    "editorial_headline": "Curated 6-hour pulse of 10 high-signal engineering stories across Hacker News and DEV.to.",
+    "items": [
+      {
+        "uid": "hn_50955002",
+        "source": "Hacker News",
+        "title": "Anna's Archive Torrent Swarm Triage",
+        "category_tag": "[System Design]",
+        "takeaway": "Hacker News discussion (616 points, 200 comments). Currently trending on Hacker News with 616 developer upvotes and 200 technical comments.",
+        "url": "https://project-elyx.github.io/ATor/",
+        "discussion_url": "https://news.ycombinator.com/item?id=50955002",
+        "author": "rendx",
+        "score": 616,
+        "comments_count": 200,
+        "published_at": "2026-12-18T18:06:01+00:00"
+      },
+      {
+        "uid": "hn_50953587",
+        "source": "Hacker News",
+        "title": "Gemini Helium",
+        "category_tag": "[System Design]",
+        "takeaway": "Hacker News discussion (487 points, 417 comments). Currently trending on Hacker News with 487 developer upvotes and 417 technical comments.",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+        "discussion_url": "https://news.ycombinator.com/item?id=50953587",
+        "author": "_hmj",
+        "score": 487,
+        "comments_count": 417,
+        "published_at": "2026-12-18T16:33:12+00:00"
+      },
+      {
+        "uid": "hn_50953208",
+        "source": "Hacker News",
+        "title": "GPT‑Live‑1.2 with full-duplex video",
+        "category_tag": "[AI/ML]",
+        "takeaway": "Hacker News discussion (338 points, 152 comments). Currently trending on Hacker News with 338 developer upvotes and 152 technical comments.",
+        "url": "https://openai.com/index/introducing-gpt-live-1-2/",
+        "discussion_url": "https://news.ycombinator.com/item?id=50953208",
+        "author": "ilkkao",
+        "score": 338,
+        "comments_count": 152,
+        "published_at": "2026-12-18T16:04:39+00:00"
+      },
+      {
+        "uid": "hn_50955223",
+        "source": "Hacker News",
+        "title": "British tax agency was hacked and never told 8.5M people their data was stolen",
+        "category_tag": "[System Design]",
+        "takeaway": "Hacker News discussion (234 points, 49 comments). Currently trending on Hacker News with 234 developer upvotes and 49 technical comments.",
+        "url": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
+        "discussion_url": "https://news.ycombinator.com/item?id=50955223",
+        "author": "dp-hackernews",
+        "score": 234,
+        "comments_count": 49,
+        "published_at": "2026-12-18T18:20:59+00:00"
+      },
+      {
+        "uid": "hn_50951802",
+        "source": "Hacker News",
+        "title": "The Future of Libjpeg-Turbo",
+        "category_tag": "[System Design]",
+        "takeaway": "Hacker News discussion (201 points, 98 comments). Currently trending on Hacker News with 201 developer upvotes and 98 technical comments.",
+        "url": "https://github.com/libjpeg-turbo/libjpeg-turbo/discussions/959",
+        "discussion_url": "https://news.ycombinator.com/item?id=50951802",
+        "author": "Y-bar",
+        "score": 201,
+        "comments_count": 98,
+        "published_at": "2026-12-18T14:18:32+00:00"
+      },
+      {
+        "uid": "devto_5077195",
+        "source": "DEV.to",
+        "title": "What was your win this week?!",
+        "category_tag": "[System Design]",
+        "takeaway": "👋👋👋👋 Looking back on your week -- what was something you're proud of? All wins count -- big or small. Currently trending on DEV.to with 70 developer upvotes and 28 technical comments.",
+        "url": "https://dev.to/devteam/what-was-your-win-this-week-4nn1",
+        "discussion_url": "https://dev.to/devteam/what-was-your-win-this-week-4nn1",
+        "author": "jess",
+        "score": 70,
+        "comments_count": 28,
+        "published_at": "2026-12-18T14:00:00Z"
+      },
+      {
+        "uid": "devto_5305907",
+        "source": "DEV.to",
+        "title": "Dev Opportunity Radar #30: $100K AWS Amplify Competition, Shopify Dev Degree, and AAIF Ambassador Program",
+        "category_tag": "[Cloud/DevOps]",
+        "takeaway": "TL;DR Welcome back to Dev Opportunity Radar 💙 This is a weekly series where I share opportunities,. Currently trending on DEV.to with 36 developer upvotes and 2 technical comments.",
+        "url": "https://dev.to/devengers/dev-opportunity-radar-30-100k-aws-amplify-competition-shopify-dev-degree-and-aaif-ambassador-59d7",
+        "discussion_url": "https://dev.to/devengers/dev-opportunity-radar-30-100k-aws-amplify-competition-shopify-dev-degree-and-aaif-ambassador-59d7",
+        "author": "hemapriya_kanagala",
+        "score": 36,
+        "comments_count": 2,
+        "published_at": "2026-12-18T18:27:20Z"
+      },
+      {
+        "uid": "devto_5302440",
+        "source": "DEV.to",
+        "title": "Execution Is Cheap Now. Attention Isn't.",
+        "category_tag": "[AI/ML]",
+        "takeaway": "I'm more productive with AI, but I'm noticing it also adds more context switching in my day. Currently trending on DEV.to with 55 developer upvotes and 19 technical comments.",
+        "url": "https://dev.to/dannwaneri/execution-is-cheap-now-attention-isnt-5dgl",
+        "discussion_url": "https://dev.to/dannwaneri/execution-is-cheap-now-attention-isnt-5dgl",
+        "author": "dannwaneri",
+        "score": 55,
+        "comments_count": 19,
+        "published_at": "2026-12-18T10:45:00Z"
+      },
+      {
+        "uid": "devto_5297846",
+        "source": "DEV.to",
+        "title": "Code Review in the Age of Coding Agents: Reviewing Code Without Looking at a Single Line of Code",
+        "category_tag": "[AI/ML]",
+        "takeaway": "There is a curious thing about code reviews: we spend a lot of time reviewing things that are easy to. Currently trending on DEV.to with 14 developer upvotes and 9 technical comments.",
+        "url": "https://dev.to/remojansen/code-review-in-the-age-of-coding-agents-reviewing-code-without-looking-at-a-single-line-of-code-368b",
+        "discussion_url": "https://dev.to/remojansen/code-review-in-the-age-of-coding-agents-reviewing-code-without-looking-at-a-single-line-of-code-368b",
+        "author": "remojansen",
+        "score": 14,
+        "comments_count": 9,
+        "published_at": "2026-12-18T07:59:34Z"
+      },
+      {
+        "uid": "devto_5301674",
+        "source": "DEV.to",
+        "title": "AI Agent Guardrails: The Café's New Barista Did Exactly What It Was Told",
+        "category_tag": "[AI/ML]",
+        "takeaway": "By 6 AM, Pip had finished every job on the list. No queue. No pending orders. No complaints. No. Currently trending on DEV.to with 44 developer upvotes and 11 technical comments.",
+        "url": "https://dev.to/thethirdcup/ai-agent-guardrails-the-cafes-new-barista-did-exactly-what-it-was-told-430",
+        "discussion_url": "https://dev.to/thethirdcup/ai-agent-guardrails-the-cafes-new-barista-did-exactly-what-it-was-told-430",
+        "author": "shubhradev",
+        "score": 44,
+        "comments_count": 11,
+        "published_at": "2026-12-18T15:17:01Z"
+      }
+    ],
+    "telegram_delivery": {
+      "delivered": true,
+      "chunks_sent": 6,
+      "message_ids": [
+        538,
+        539,
+        540,
+        541,
+        542,
+        543
+      ],
+      "reason": null,
+      "recipients_count": 3,
+      "delivered_chat_ids": [
+        "7175508208",
+        "6921365227",
+        "7047992911"
+      ]
+    },
+    "formatted_messages": [
+      "🌐 <b>Global Developer Pulse &amp; Tech Digest</b>\n<i>Language: English · 6h Automated Pulse</i>\n\n💡 Curated 6-hour pulse of 10 high-signal engineering stories across Hacker News and DEV.to.\n────────────────────────\n\n<b>1. [System Design] Anna&#x27;s Archive Torrent Swarm Triage</b>\nHacker News discussion (616 points, 200 comments). Currently trending on Hacker News with 616 developer upvotes and 200 technical comments.\n<i>Hacker News · ▲ 616 · @rendx</i>\n🔗 <a href=\"https://project-elyx.github.io/ATor/\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50955002\">HN Discussion (200)</a>\n\n<b>2. [System Design] Gemini Helium</b>\nHacker News discussion (487 points, 417 comments). Currently trending on Hacker News with 487 developer upvotes and 417 technical comments.\n<i>Hacker News · ▲ 487 · @_hmj</i>\n🔗 <a href=\"https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50953587\">HN Discussion (417)</a>\n\n<b>3. [AI/ML] GPT‑Live‑1.2 with full-duplex video</b>\nHacker News discussion (338 points, 152 comments). Currently trending on Hacker News with 338 developer upvotes and 152 technical comments.\n<i>Hacker News · ▲ 338 · @ilkkao</i>\n🔗 <a href=\"https://openai.com/index/introducing-gpt-live-1-2/\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50953208\">HN Discussion (152)</a>\n\n<b>4. [System Design] British tax agency was hacked and never told 8.5M people their data was stolen</b>\nHacker News discussion (234 points, 49 comments). Currently trending on Hacker News with 234 developer upvotes and 49 technical comments.\n<i>Hacker News · ▲ 234 · @dp-hackernews</i>\n🔗 <a href=\"https://therecord.media/british-tax-agency-hacked-and-never-told-victims\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50955223\">HN Discussion (49)</a>\n\n<b>5. [System Design] The Future of Libjpeg-Turbo</b>\nHacker News discussion (201 points, 98 comments). Currently trending on Hacker News with 201 developer upvotes and 98 technical comments.\n<i>Hacker News · ▲ 201 · @Y-bar</i>\n🔗 <a href=\"https://github.com/libjpeg-turbo/libjpeg-turbo/discussions/959\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50951802\">HN Discussion (98)</a>\n\n<b>6. [System Design] What was your win this week?!</b>\n👋👋👋👋 Looking back on your week -- what was something you&#x27;re proud of? All wins count -- big or small. Currently trending on DEV.to with 70 developer upvotes and 28 technical comments.\n<i>DEV.to · ▲ 70 · @jess</i>\n🔗 <a href=\"https://dev.to/devteam/what-was-your-win-this-week-4nn1\">Read Source</a>\n\n<b>7. [Cloud/DevOps] Dev Opportunity Radar #30: $100K AWS Amplify Competition, Shopify Dev Degree, and AAIF Ambassador Program</b>\nTL;DR Welcome back to Dev Opportunity Radar 💙 This is a weekly series where I share opportunities,. Currently trending on DEV.to with 36 developer upvotes and 2 technical comments.\n<i>DEV.to · ▲ 36 · @hemapriya_kanagala</i>\n🔗 <a href=\"https://dev.to/devengers/dev-opportunity-radar-30-100k-aws-amplify-competition-shopify-dev-degree-and-aaif-ambassador-59d7\">Read Source</a>\n\n<b>8. [AI/ML] Execution Is Cheap Now. Attention Isn&#x27;t.</b>\nI&#x27;m more productive with AI, but I&#x27;m noticing it also adds more context switching in my day. Currently trending on DEV.to with 55 developer upvotes and 19 technical comments.\n<i>DEV.to · ▲ 55 · @dannwaneri</i>\n🔗 <a href=\"https://dev.to/dannwaneri/execution-is-cheap-now-attention-isnt-5dgl\">Read Source</a>",
+      "🌐 <b>Global Developer Pulse (Part 2)</b>\n────────────────────────\n\n<b>9. [AI/ML] Code Review in the Age of Coding Agents: Reviewing Code Without Looking at a Single Line of Code</b>\nThere is a curious thing about code reviews: we spend a lot of time reviewing things that are easy to. Currently trending on DEV.to with 14 developer upvotes and 9 technical comments.\n<i>DEV.to · ▲ 14 · @remojansen</i>\n🔗 <a href=\"https://dev.to/remojansen/code-review-in-the-age-of-coding-agents-reviewing-code-without-looking-at-a-single-line-of-code-368b\">Read Source</a>\n\n<b>10. [AI/ML] AI Agent Guardrails: The Café&#x27;s New Barista Did Exactly What It Was Told</b>\nBy 6 AM, Pip had finished every job on the list. No queue. No pending orders. No complaints. No. Currently trending on DEV.to with 44 developer upvotes and 11 technical comments.\n<i>DEV.to · ▲ 44 · @shubhradev</i>\n🔗 <a href=\"https://dev.to/thethirdcup/ai-agent-guardrails-the-cafes-new-barista-did-exactly-what-it-was-told-430\">Read Source</a>"
+    ]
+  },
+  {
     "generated_at": "2026-12-18T12:10:18.083766+00:00",
     "output_language": "English",
     "model_used": "llama-3.3-70b-versatile",
