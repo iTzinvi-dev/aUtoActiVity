@@ -1,5 +1,166 @@
 [
   {
+    "generated_at": "2026-12-18T04:26:05.552376+00:00",
+    "output_language": "English",
+    "model_used": "llama-3.3-70b-versatile",
+    "editorial_headline": "Curated 6-hour pulse of 10 high-signal engineering stories across Hacker News and DEV.to.",
+    "items": [
+      {
+        "uid": "hn_50924121",
+        "source": "Hacker News",
+        "title": "Internet Friends",
+        "category_tag": "[System Design]",
+        "takeaway": "Related: <i>Reflections on xkcd&#x27;s “Internet Friends”</i> - <a href=\"https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=50931374\">https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=50931374</a>. Currently trending on Hacker News with 2201 developer upvotes and 446 technical comments.",
+        "url": "https://xkcd.com/3338/",
+        "discussion_url": "https://news.ycombinator.com/item?id=50924121",
+        "author": "bergie",
+        "score": 2201,
+        "comments_count": 446,
+        "published_at": "2026-12-16T18:53:47+00:00"
+      },
+      {
+        "uid": "hn_50930817",
+        "source": "Hacker News",
+        "title": "Unshredding the Epstein Files",
+        "category_tag": "[System Design]",
+        "takeaway": "<a href=\"https:&#x2F;&#x2F;jmail.world&#x2F;jshred\" rel=\"nofollow\">https:&#x2F;&#x2F;jmail.world&#x2F;jshred</a>. Currently trending on Hacker News with 511 developer upvotes and 191 technical comments.",
+        "url": "https://thijs.net/posts/epstein-files-unshredded",
+        "discussion_url": "https://news.ycombinator.com/item?id=50930817",
+        "author": "dvrp",
+        "score": 511,
+        "comments_count": 191,
+        "published_at": "2026-12-17T04:44:07+00:00"
+      },
+      {
+        "uid": "hn_50928360",
+        "source": "Hacker News",
+        "title": "Google Search now forcing login after 30 results",
+        "category_tag": "[System Design]",
+        "takeaway": "Hacker News discussion (414 points, 238 comments). Currently trending on Hacker News with 414 developer upvotes and 238 technical comments.",
+        "url": "https://www.seroundtable.com/google-search-login-30-results-42783.html",
+        "discussion_url": "https://news.ycombinator.com/item?id=50928360",
+        "author": "ihuman",
+        "score": 414,
+        "comments_count": 238,
+        "published_at": "2026-12-17T00:17:40+00:00"
+      },
+      {
+        "uid": "hn_50934614",
+        "source": "Hacker News",
+        "title": "UK House of Lords to be scrapped in Burnham's 10-year plan",
+        "category_tag": "[System Design]",
+        "takeaway": "Hacker News discussion (310 points, 319 comments). Currently trending on Hacker News with 310 developer upvotes and 319 technical comments.",
+        "url": "https://www.bbc.co.uk/news/live/c6n4e8gd77yrt",
+        "discussion_url": "https://news.ycombinator.com/item?id=50934614",
+        "author": "hcaz",
+        "score": 310,
+        "comments_count": 319,
+        "published_at": "2026-12-17T12:12:01+00:00"
+      },
+      {
+        "uid": "hn_50942394",
+        "source": "Hacker News",
+        "title": "Keycloak authentication bypass/account takeover vulnerability",
+        "category_tag": "[Security]",
+        "takeaway": "<a href=\"https:&#x2F;&#x2F;cert.europa.eu&#x2F;publications&#x2F;security-advisories&#x2F;2026-029\" rel=\"nofollow\">https:&#x2F;&#x2F;cert.europa.eu&#x2F;publications&#x2F;security-advisories&#x2F;2026...</a>. Currently trending on Hacker News with 309 developer upvotes and 85 technical comments.",
+        "url": "https://nvd.nist.gov/vuln/detail/cve-2026-127227",
+        "discussion_url": "https://news.ycombinator.com/item?id=50942394",
+        "author": "mahmoudimus",
+        "score": 309,
+        "comments_count": 85,
+        "published_at": "2026-12-17T20:44:55+00:00"
+      },
+      {
+        "uid": "devto_5296922",
+        "source": "DEV.to",
+        "title": "How SynthID hides a watermark in AI text (and why it skips code)",
+        "category_tag": "[AI/ML]",
+        "takeaway": "A couple of years ago you could catch AI images by counting fingers. Models got better, and people. Currently trending on DEV.to with 12 developer upvotes and 3 technical comments.",
+        "url": "https://dev.to/googleai/how-synthid-hides-a-watermark-in-ai-text-and-why-it-skips-code-475d",
+        "discussion_url": "https://dev.to/googleai/how-synthid-hides-a-watermark-in-ai-text-and-why-it-skips-code-475d",
+        "author": "annthurium",
+        "score": 12,
+        "comments_count": 3,
+        "published_at": "2026-12-17T21:24:34Z"
+      },
+      {
+        "uid": "devto_5242894",
+        "source": "DEV.to",
+        "title": "Your Type Is Not Your Contract",
+        "category_tag": "[AI/ML]",
+        "takeaway": "What type systems guarantee, what they don't, and why the distinction matters. Here is a Java method. Currently trending on DEV.to with 17 developer upvotes and 17 technical comments.",
+        "url": "https://dev.to/kenwalger/your-type-is-not-your-contract-5c4j",
+        "discussion_url": "https://dev.to/kenwalger/your-type-is-not-your-contract-5c4j",
+        "author": "kenwalger",
+        "score": 17,
+        "comments_count": 17,
+        "published_at": "2026-12-17T14:07:00Z"
+      },
+      {
+        "uid": "devto_5256581",
+        "source": "DEV.to",
+        "title": "My AI-guardrails for JVM projects",
+        "category_tag": "[AI/ML]",
+        "takeaway": "I got a lot of feedback on reviewing AI-generated code. In particular, readers asked what I meant by. Currently trending on DEV.to with 13 developer upvotes and 6 technical comments.",
+        "url": "https://dev.to/nfrankel/my-ai-guardrails-for-jvm-projects-1p0l",
+        "discussion_url": "https://dev.to/nfrankel/my-ai-guardrails-for-jvm-projects-1p0l",
+        "author": "nfrankel",
+        "score": 13,
+        "comments_count": 6,
+        "published_at": "2026-12-17T09:02:00Z"
+      },
+      {
+        "uid": "devto_5253283",
+        "source": "DEV.to",
+        "title": "My Typecheck Got 10x Faster. My Typed Lint Stopped Working.",
+        "category_tag": "[Systems]",
+        "takeaway": "TypeScript 7 ships a native compiler with no JavaScript API. Here's the two-alias setup that keeps ESLint, ts-jest, and Volar working while tsc runs 10x faster. Currently trending on DEV.to with 16 developer upvotes and 1 technical comments.",
+        "url": "https://dev.to/johnnylemonny/my-typecheck-got-10x-faster-my-typed-lint-stopped-working-102c",
+        "discussion_url": "https://dev.to/johnnylemonny/my-typecheck-got-10x-faster-my-typed-lint-stopped-working-102c",
+        "author": "johnnylemonny",
+        "score": 16,
+        "comments_count": 1,
+        "published_at": "2026-12-17T16:30:00Z"
+      },
+      {
+        "uid": "devto_5289874",
+        "source": "DEV.to",
+        "title": "What happened when I pointed a Valkey replica at my Redis primary",
+        "category_tag": "[Cloud/DevOps]",
+        "takeaway": "I pointed a Valkey 9.2 replica at a live Redis 8.4 primary to see if a REPLICAOF migration actually works. It failed in all 3 trials, the reverse direction synced cleanly in under 6 seconds, and the usual DUMP/RESTORE workaround failed both ways too. Currently trending on DEV.to with 8 developer upvotes and 2 technical comments.",
+        "url": "https://dev.to/alexgeorgiev17/what-happened-when-i-pointed-a-valkey-replica-at-my-redis-primary-32i9",
+        "discussion_url": "https://dev.to/alexgeorgiev17/what-happened-when-i-pointed-a-valkey-replica-at-my-redis-primary-32i9",
+        "author": "alexgeorgiev17",
+        "score": 8,
+        "comments_count": 2,
+        "published_at": "2026-12-17T11:00:00Z"
+      }
+    ],
+    "telegram_delivery": {
+      "delivered": true,
+      "chunks_sent": 6,
+      "message_ids": [
+        526,
+        527,
+        528,
+        529,
+        530,
+        531
+      ],
+      "reason": null,
+      "recipients_count": 3,
+      "delivered_chat_ids": [
+        "7175508208",
+        "6921365227",
+        "7047992911"
+      ]
+    },
+    "formatted_messages": [
+      "🌐 <b>Global Developer Pulse &amp; Tech Digest</b>\n<i>Language: English · 6h Automated Pulse</i>\n\n💡 Curated 6-hour pulse of 10 high-signal engineering stories across Hacker News and DEV.to.\n────────────────────────\n\n<b>1. [System Design] Internet Friends</b>\nRelated: &lt;i&gt;Reflections on xkcd&amp;#x27;s “Internet Friends”&lt;/i&gt; - &lt;a href=&quot;https:&amp;#x2F;&amp;#x2F;news.ycombinator.com&amp;#x2F;item?id=50931374&quot;&gt;https:&amp;#x2F;&amp;#x2F;news.ycombinator.com&amp;#x2F;item?id=50931374&lt;/a&gt;. Currently trending on Hacker News with 2201 developer upvotes and 446 technical comments.\n<i>Hacker News · ▲ 2201 · @bergie</i>\n🔗 <a href=\"https://xkcd.com/3338/\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50924121\">HN Discussion (446)</a>\n\n<b>2. [System Design] Unshredding the Epstein Files</b>\n&lt;a href=&quot;https:&amp;#x2F;&amp;#x2F;jmail.world&amp;#x2F;jshred&quot; rel=&quot;nofollow&quot;&gt;https:&amp;#x2F;&amp;#x2F;jmail.world&amp;#x2F;jshred&lt;/a&gt;. Currently trending on Hacker News with 511 developer upvotes and 191 technical comments.\n<i>Hacker News · ▲ 511 · @dvrp</i>\n🔗 <a href=\"https://thijs.net/posts/epstein-files-unshredded\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50930817\">HN Discussion (191)</a>\n\n<b>3. [System Design] Google Search now forcing login after 30 results</b>\nHacker News discussion (414 points, 238 comments). Currently trending on Hacker News with 414 developer upvotes and 238 technical comments.\n<i>Hacker News · ▲ 414 · @ihuman</i>\n🔗 <a href=\"https://www.seroundtable.com/google-search-login-30-results-42783.html\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50928360\">HN Discussion (238)</a>\n\n<b>4. [System Design] UK House of Lords to be scrapped in Burnham&#x27;s 10-year plan</b>\nHacker News discussion (310 points, 319 comments). Currently trending on Hacker News with 310 developer upvotes and 319 technical comments.\n<i>Hacker News · ▲ 310 · @hcaz</i>\n🔗 <a href=\"https://www.bbc.co.uk/news/live/c6n4e8gd77yrt\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50934614\">HN Discussion (319)</a>\n\n<b>5. [Security] Keycloak authentication bypass/account takeover vulnerability</b>\n&lt;a href=&quot;https:&amp;#x2F;&amp;#x2F;cert.europa.eu&amp;#x2F;publications&amp;#x2F;security-advisories&amp;#x2F;2026-029&quot; rel=&quot;nofollow&quot;&gt;https:&amp;#x2F;&amp;#x2F;cert.europa.eu&amp;#x2F;publications&amp;#x2F;security-advisories&amp;#x2F;2026...&lt;/a&gt;. Currently trending on Hacker News with 309 developer upvotes and 85 technical comments.\n<i>Hacker News · ▲ 309 · @mahmoudimus</i>\n🔗 <a href=\"https://nvd.nist.gov/vuln/detail/cve-2026-127227\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50942394\">HN Discussion (85)</a>\n\n<b>6. [AI/ML] How SynthID hides a watermark in AI text (and why it skips code)</b>\nA couple of years ago you could catch AI images by counting fingers. Models got better, and people. Currently trending on DEV.to with 12 developer upvotes and 3 technical comments.\n<i>DEV.to · ▲ 12 · @annthurium</i>\n🔗 <a href=\"https://dev.to/googleai/how-synthid-hides-a-watermark-in-ai-text-and-why-it-skips-code-475d\">Read Source</a>\n\n<b>7. [AI/ML] Your Type Is Not Your Contract</b>\nWhat type systems guarantee, what they don&#x27;t, and why the distinction matters. Here is a Java method. Currently trending on DEV.to with 17 developer upvotes and 17 technical comments.\n<i>DEV.to · ▲ 17 · @kenwalger</i>\n🔗 <a href=\"https://dev.to/kenwalger/your-type-is-not-your-contract-5c4j\">Read Source</a>\n\n<b>8. [AI/ML] My AI-guardrails for JVM projects</b>\nI got a lot of feedback on reviewing AI-generated code. In particular, readers asked what I meant by. Currently trending on DEV.to with 13 developer upvotes and 6 technical comments.\n<i>DEV.to · ▲ 13 · @nfrankel</i>\n🔗 <a href=\"https://dev.to/nfrankel/my-ai-guardrails-for-jvm-projects-1p0l\">Read Source</a>",
+      "🌐 <b>Global Developer Pulse (Part 2)</b>\n────────────────────────\n\n<b>9. [Systems] My Typecheck Got 10x Faster. My Typed Lint Stopped Working.</b>\nTypeScript 7 ships a native compiler with no JavaScript API. Here&#x27;s the two-alias setup that keeps ESLint, ts-jest, and Volar working while tsc runs 10x faster. Currently trending on DEV.to with 16 developer upvotes and 1 technical comments.\n<i>DEV.to · ▲ 16 · @johnnylemonny</i>\n🔗 <a href=\"https://dev.to/johnnylemonny/my-typecheck-got-10x-faster-my-typed-lint-stopped-working-102c\">Read Source</a>\n\n<b>10. [Cloud/DevOps] What happened when I pointed a Valkey replica at my Redis primary</b>\nI pointed a Valkey 9.2 replica at a live Redis 8.4 primary to see if a REPLICAOF migration actually works. It failed in all 3 trials, the reverse direction synced cleanly in under 6 seconds, and the usual DUMP/RESTORE workaround failed both ways too. Currently trending on DEV.to with 8 developer upvotes and 2 technical comments.\n<i>DEV.to · ▲ 8 · @alexgeorgiev17</i>\n🔗 <a href=\"https://dev.to/alexgeorgiev17/what-happened-when-i-pointed-a-valkey-replica-at-my-redis-primary-32i9\">Read Source</a>"
+    ]
+  },
+  {
     "generated_at": "2026-12-17T21:52:34.595912+00:00",
     "output_language": "English",
     "model_used": "llama-3.3-70b-versatile",
