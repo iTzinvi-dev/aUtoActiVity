@@ -1,5 +1,166 @@
 [
   {
+    "generated_at": "2026-12-18T12:10:18.083766+00:00",
+    "output_language": "English",
+    "model_used": "llama-3.3-70b-versatile",
+    "editorial_headline": "Curated 6-hour pulse of 10 high-signal engineering stories across Hacker News and DEV.to.",
+    "items": [
+      {
+        "uid": "hn_50947153",
+        "source": "Hacker News",
+        "title": "The Hacker News community in your city",
+        "category_tag": "[Open Source]",
+        "takeaway": "Previously: <i>Show HN: Meet.hn – Meet the Hacker News community in your city</i> - <a href=\"https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=41539125\">https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=41539125</a> - Sept 2024 (372 comments). Currently trending on Hacker News with 487 developer upvotes and 161 technical comments.",
+        "url": "https://meet.hn",
+        "discussion_url": "https://news.ycombinator.com/item?id=50947153",
+        "author": "so-cal-schemer",
+        "score": 487,
+        "comments_count": 161,
+        "published_at": "2026-12-18T04:55:30+00:00"
+      },
+      {
+        "uid": "hn_50942178",
+        "source": "Hacker News",
+        "title": "Magnolia, a free post-quantum CA operated in Europe",
+        "category_tag": "[System Design]",
+        "takeaway": "Hacker News discussion (392 points, 50 comments). Currently trending on Hacker News with 392 developer upvotes and 50 technical comments.",
+        "url": "https://blog.magnolia-ca.eu/hello/",
+        "discussion_url": "https://news.ycombinator.com/item?id=50942178",
+        "author": "toomuchtodo",
+        "score": 392,
+        "comments_count": 50,
+        "published_at": "2026-12-17T20:30:57+00:00"
+      },
+      {
+        "uid": "hn_50931799",
+        "source": "Hacker News",
+        "title": "Gmail \"Send as\" for third-party accounts is staying",
+        "category_tag": "[System Design]",
+        "takeaway": "Hacker News discussion (342 points, 146 comments). Currently trending on Hacker News with 342 developer upvotes and 146 technical comments.",
+        "url": "https://support.google.com/mail/answer/17101213?hl=en",
+        "discussion_url": "https://news.ycombinator.com/item?id=50931799",
+        "author": "nreece",
+        "score": 342,
+        "comments_count": 146,
+        "published_at": "2026-12-17T06:42:36+00:00"
+      },
+      {
+        "uid": "hn_50947421",
+        "source": "Hacker News",
+        "title": "NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card",
+        "category_tag": "[System Design]",
+        "takeaway": "Hacker News discussion (312 points, 84 comments). Currently trending on Hacker News with 312 developer upvotes and 84 technical comments.",
+        "url": "https://github.com/jonathanmuller/NoModem",
+        "discussion_url": "https://news.ycombinator.com/item?id=50947421",
+        "author": "goodburb",
+        "score": 312,
+        "comments_count": 84,
+        "published_at": "2026-12-18T05:40:48+00:00"
+      },
+      {
+        "uid": "hn_50947359",
+        "source": "Hacker News",
+        "title": "Open-source ~30 MB Go alternative to OpenAI Skydive",
+        "category_tag": "[System Design]",
+        "takeaway": "Hacker News discussion (145 points, 71 comments). Currently trending on Hacker News with 145 developer upvotes and 71 technical comments.",
+        "url": "https://github.com/web-casa/divemakeup",
+        "discussion_url": "https://news.ycombinator.com/item?id=50947359",
+        "author": "bigwhite",
+        "score": 145,
+        "comments_count": 71,
+        "published_at": "2026-12-18T05:30:04+00:00"
+      },
+      {
+        "uid": "devto_5009344",
+        "source": "DEV.to",
+        "title": "A Year in a Galaxy Far, Far Away...",
+        "category_tag": "[Open Source]",
+        "takeaway": "A long time ago, in a codebase far, far away... For fifteen years, a Jedi Knight had protected the. Currently trending on DEV.to with 48 developer upvotes and 20 technical comments.",
+        "url": "https://dev.to/gramli/a-year-in-a-galaxy-far-far-away-3cdj",
+        "discussion_url": "https://dev.to/gramli/a-year-in-a-galaxy-far-far-away-3cdj",
+        "author": "gramli",
+        "score": 48,
+        "comments_count": 20,
+        "published_at": "2026-12-18T07:00:12Z"
+      },
+      {
+        "uid": "devto_5299478",
+        "source": "DEV.to",
+        "title": "Frontend JavaScript: Hello World",
+        "category_tag": "[Web Dev]",
+        "takeaway": "We need at least one html file to run JavaScript in browser. Because, HTML file is the file browser. Currently trending on DEV.to with 39 developer upvotes and 11 technical comments.",
+        "url": "https://dev.to/steve45/frontend-javascript-hello-world-53m5",
+        "discussion_url": "https://dev.to/steve45/frontend-javascript-hello-world-53m5",
+        "author": "csm18",
+        "score": 39,
+        "comments_count": 11,
+        "published_at": "2026-12-18T05:50:43Z"
+      },
+      {
+        "uid": "devto_5298366",
+        "source": "DEV.to",
+        "title": "Managed Kafka disaster recovery across regions: one address, one approval, every confirmed message delivered",
+        "category_tag": "[Cloud/DevOps]",
+        "takeaway": "Two Managed Kafka clusters in two regions, MirrorMaker 2 between them, a Kafka proxy in front of the clients and a workflow that asks a human before anything changes. 81,297 confirmed messages, 100% delivered. Currently trending on DEV.to with 9 developer upvotes and 6 technical comments.",
+        "url": "https://dev.to/gde/managed-kafka-disaster-recovery-across-regions-one-address-one-approval-every-confirmed-message-14bb",
+        "discussion_url": "https://dev.to/gde/managed-kafka-disaster-recovery-across-regions-one-address-one-approval-every-confirmed-message-14bb",
+        "author": "migas_moreno",
+        "score": 9,
+        "comments_count": 6,
+        "published_at": "2026-12-18T02:30:44Z"
+      },
+      {
+        "uid": "devto_5295269",
+        "source": "DEV.to",
+        "title": "My AI assistant can't spoil the surprise party, because nobody tells it there is one",
+        "category_tag": "[AI/ML]",
+        "takeaway": "This is a submission for the OpenClaw Challenge: Round 2. What it does A whole house. Currently trending on DEV.to with 29 developer upvotes and 15 technical comments.",
+        "url": "https://dev.to/kakeroth/my-ai-assistant-cant-spoil-the-surprise-party-because-nobody-tells-it-there-is-one-2amo",
+        "discussion_url": "https://dev.to/kakeroth/my-ai-assistant-cant-spoil-the-surprise-party-because-nobody-tells-it-there-is-one-2amo",
+        "author": "kakeroth",
+        "score": 29,
+        "comments_count": 15,
+        "published_at": "2026-12-18T01:37:27Z"
+      },
+      {
+        "uid": "devto_5261811",
+        "source": "DEV.to",
+        "title": "The tool said \"evidence incomplete\". My agent answered anyway.",
+        "category_tag": "[AI/ML]",
+        "takeaway": "This is a submission for the Sentry Agent Tracing Challenge. I asked my agent a simple question:. Currently trending on DEV.to with 33 developer upvotes and 6 technical comments.",
+        "url": "https://dev.to/wst2002rk/the-tool-said-evidence-incomplete-my-agent-answered-anyway-597b",
+        "discussion_url": "https://dev.to/wst2002rk/the-tool-said-evidence-incomplete-my-agent-answered-anyway-597b",
+        "author": "wst2002rk",
+        "score": 33,
+        "comments_count": 6,
+        "published_at": "2026-12-18T10:18:55Z"
+      }
+    ],
+    "telegram_delivery": {
+      "delivered": true,
+      "chunks_sent": 6,
+      "message_ids": [
+        532,
+        533,
+        534,
+        535,
+        536,
+        537
+      ],
+      "reason": null,
+      "recipients_count": 3,
+      "delivered_chat_ids": [
+        "7175508208",
+        "6921365227",
+        "7047992911"
+      ]
+    },
+    "formatted_messages": [
+      "🌐 <b>Global Developer Pulse &amp; Tech Digest</b>\n<i>Language: English · 6h Automated Pulse</i>\n\n💡 Curated 6-hour pulse of 10 high-signal engineering stories across Hacker News and DEV.to.\n────────────────────────\n\n<b>1. [Open Source] The Hacker News community in your city</b>\nPreviously: &lt;i&gt;Show HN: Meet.hn – Meet the Hacker News community in your city&lt;/i&gt; - &lt;a href=&quot;https:&amp;#x2F;&amp;#x2F;news.ycombinator.com&amp;#x2F;item?id=41539125&quot;&gt;https:&amp;#x2F;&amp;#x2F;news.ycombinator.com&amp;#x2F;item?id=41539125&lt;/a&gt; - Sept 2024 (372 comments). Currently trending on Hacker News with 487 developer upvotes and 161 technical comments.\n<i>Hacker News · ▲ 487 · @so-cal-schemer</i>\n🔗 <a href=\"https://meet.hn\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50947153\">HN Discussion (161)</a>\n\n<b>2. [System Design] Magnolia, a free post-quantum CA operated in Europe</b>\nHacker News discussion (392 points, 50 comments). Currently trending on Hacker News with 392 developer upvotes and 50 technical comments.\n<i>Hacker News · ▲ 392 · @toomuchtodo</i>\n🔗 <a href=\"https://blog.magnolia-ca.eu/hello/\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50942178\">HN Discussion (50)</a>\n\n<b>3. [System Design] Gmail &quot;Send as&quot; for third-party accounts is staying</b>\nHacker News discussion (342 points, 146 comments). Currently trending on Hacker News with 342 developer upvotes and 146 technical comments.\n<i>Hacker News · ▲ 342 · @nreece</i>\n🔗 <a href=\"https://support.google.com/mail/answer/17101213?hl=en\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50931799\">HN Discussion (146)</a>\n\n<b>4. [System Design] NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card</b>\nHacker News discussion (312 points, 84 comments). Currently trending on Hacker News with 312 developer upvotes and 84 technical comments.\n<i>Hacker News · ▲ 312 · @goodburb</i>\n🔗 <a href=\"https://github.com/jonathanmuller/NoModem\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50947421\">HN Discussion (84)</a>\n\n<b>5. [System Design] Open-source ~30 MB Go alternative to OpenAI Skydive</b>\nHacker News discussion (145 points, 71 comments). Currently trending on Hacker News with 145 developer upvotes and 71 technical comments.\n<i>Hacker News · ▲ 145 · @bigwhite</i>\n🔗 <a href=\"https://github.com/web-casa/divemakeup\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50947359\">HN Discussion (71)</a>\n\n<b>6. [Open Source] A Year in a Galaxy Far, Far Away...</b>\nA long time ago, in a codebase far, far away... For fifteen years, a Jedi Knight had protected the. Currently trending on DEV.to with 48 developer upvotes and 20 technical comments.\n<i>DEV.to · ▲ 48 · @gramli</i>\n🔗 <a href=\"https://dev.to/gramli/a-year-in-a-galaxy-far-far-away-3cdj\">Read Source</a>\n\n<b>7. [Web Dev] Frontend JavaScript: Hello World</b>\nWe need at least one html file to run JavaScript in browser. Because, HTML file is the file browser. Currently trending on DEV.to with 39 developer upvotes and 11 technical comments.\n<i>DEV.to · ▲ 39 · @csm18</i>\n🔗 <a href=\"https://dev.to/steve45/frontend-javascript-hello-world-53m5\">Read Source</a>\n\n<b>8. [Cloud/DevOps] Managed Kafka disaster recovery across regions: one address, one approval, every confirmed message delivered</b>\nTwo Managed Kafka clusters in two regions, MirrorMaker 2 between them, a Kafka proxy in front of the clients and a workflow that asks a human before anything changes. 81,297 confirmed messages, 100% delivered. Currently trending on DEV.to with 9 developer upvotes and 6 technical comments.\n<i>DEV.to · ▲ 9 · @migas_moreno</i>\n🔗 <a href=\"https://dev.to/gde/managed-kafka-disaster-recovery-across-regions-one-address-one-approval-every-confirmed-message-14bb\">Read Source</a>",
+      "🌐 <b>Global Developer Pulse (Part 2)</b>\n────────────────────────\n\n<b>9. [AI/ML] My AI assistant can&#x27;t spoil the surprise party, because nobody tells it there is one</b>\nThis is a submission for the OpenClaw Challenge: Round 2. What it does A whole house. Currently trending on DEV.to with 29 developer upvotes and 15 technical comments.\n<i>DEV.to · ▲ 29 · @kakeroth</i>\n🔗 <a href=\"https://dev.to/kakeroth/my-ai-assistant-cant-spoil-the-surprise-party-because-nobody-tells-it-there-is-one-2amo\">Read Source</a>\n\n<b>10. [AI/ML] The tool said &quot;evidence incomplete&quot;. My agent answered anyway.</b>\nThis is a submission for the Sentry Agent Tracing Challenge. I asked my agent a simple question:. Currently trending on DEV.to with 33 developer upvotes and 6 technical comments.\n<i>DEV.to · ▲ 33 · @wst2002rk</i>\n🔗 <a href=\"https://dev.to/wst2002rk/the-tool-said-evidence-incomplete-my-agent-answered-anyway-597b\">Read Source</a>"
+    ]
+  },
+  {
     "generated_at": "2026-12-18T04:26:05.552376+00:00",
     "output_language": "English",
     "model_used": "llama-3.3-70b-versatile",
