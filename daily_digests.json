@@ -1,5 +1,166 @@
 [
   {
+    "generated_at": "2026-12-19T04:20:33.799757+00:00",
+    "output_language": "English",
+    "model_used": "llama-3.3-70b-versatile",
+    "editorial_headline": "Curated 6-hour pulse of 10 high-signal engineering stories across Hacker News and DEV.to.",
+    "items": [
+      {
+        "uid": "hn_50957517",
+        "source": "Hacker News",
+        "title": "Muse Glimmer 1.5",
+        "category_tag": "[System Design]",
+        "takeaway": "<a href=\"https:&#x2F;&#x2F;huggingface.co&#x2F;meta-models&#x2F;Muse-Glimmer-1.5-30B\" rel=\"nofollow\">https:&#x2F;&#x2F;huggingface.co&#x2F;meta-models&#x2F;Muse-Glimmer-1.5-30B</a>. Currently trending on Hacker News with 397 developer upvotes and 121 technical comments.",
+        "url": "https://dev.meta.ai/models/muse-glimmer",
+        "discussion_url": "https://news.ycombinator.com/item?id=50957517",
+        "author": "giancarlostoro",
+        "score": 397,
+        "comments_count": 121,
+        "published_at": "2026-12-18T21:24:54+00:00"
+      },
+      {
+        "uid": "hn_50958822",
+        "source": "Hacker News",
+        "title": "Three bugs in Anthropic's verified Rattle parser",
+        "category_tag": "[System Design]",
+        "takeaway": "Hacker News discussion (357 points, 84 comments). Currently trending on Hacker News with 357 developer upvotes and 84 technical comments.",
+        "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
+        "discussion_url": "https://news.ycombinator.com/item?id=50958822",
+        "author": "modulovalue",
+        "score": 357,
+        "comments_count": 84,
+        "published_at": "2026-12-18T23:17:24+00:00"
+      },
+      {
+        "uid": "hn_50957123",
+        "source": "Hacker News",
+        "title": "New versions of CockroachDB are going to be closed source",
+        "category_tag": "[System Design]",
+        "takeaway": "Hacker News discussion (263 points, 174 comments). Currently trending on Hacker News with 263 developer upvotes and 174 technical comments.",
+        "url": "https://www.cockroachlabs.com/blog/source-code-protection/",
+        "discussion_url": "https://news.ycombinator.com/item?id=50957123",
+        "author": "aghuang",
+        "score": 263,
+        "comments_count": 174,
+        "published_at": "2026-12-18T20:50:26+00:00"
+      },
+      {
+        "uid": "hn_50954980",
+        "source": "Hacker News",
+        "title": "Swarmholler: Search Anna's Archive and other book and paper catalogs offline",
+        "category_tag": "[System Design]",
+        "takeaway": "<i>&quot;Swarmholler is a local search engine for books and papers. It builds SQLite indexes from Anna’s Archive database dumps and other catalogs. You can search them offline from a browser or terminal.<p>When you pick a file, Swarmholler can look up which torrent contains it, fetch the pieces it n. Currently trending on Hacker News with 246 developer upvotes and 18 technical comments.",
+        "url": "https://github.com/emberian/swarmholler",
+        "discussion_url": "https://news.ycombinator.com/item?id=50954980",
+        "author": "rendx",
+        "score": 246,
+        "comments_count": 18,
+        "published_at": "2026-12-18T18:04:36+00:00"
+      },
+      {
+        "uid": "hn_50956530",
+        "source": "Hacker News",
+        "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
+        "category_tag": "[System Design]",
+        "takeaway": "Hacker News discussion (242 points, 79 comments). Currently trending on Hacker News with 242 developer upvotes and 79 technical comments.",
+        "url": "https://github.com/V3sr/chonk.cpp",
+        "discussion_url": "https://news.ycombinator.com/item?id=50956530",
+        "author": "V3sr",
+        "score": 242,
+        "comments_count": 79,
+        "published_at": "2026-12-18T19:57:18+00:00"
+      },
+      {
+        "uid": "devto_5178815",
+        "source": "DEV.to",
+        "title": "Postgres Is Healthy. Can My Agent Use Its Database Yet?",
+        "category_tag": "[AI/ML]",
+        "takeaway": "PostgreSQL said it was accepting connections. My first query immediately failed with relation. Currently trending on DEV.to with 18 developer upvotes and 5 technical comments.",
+        "url": "https://dev.to/gde/postgres-is-healthy-can-my-agent-use-its-database-yet-3133",
+        "discussion_url": "https://dev.to/gde/postgres-is-healthy-can-my-agent-use-its-database-yet-3133",
+        "author": "raju_dandigam",
+        "score": 18,
+        "comments_count": 5,
+        "published_at": "2026-12-18T14:55:00Z"
+      },
+      {
+        "uid": "devto_5296897",
+        "source": "DEV.to",
+        "title": "Open Source: The Fourteen Lines That Changed My Career",
+        "category_tag": "[Open Source]",
+        "takeaway": "Overview GitHub gave me a place to publish code. Open source gave me a reason to care. Currently trending on DEV.to with 29 developer upvotes and 6 technical comments.",
+        "url": "https://dev.to/startupcafe/open-source-the-fourteen-lines-that-changed-my-career-1fco",
+        "discussion_url": "https://dev.to/startupcafe/open-source-the-fourteen-lines-that-changed-my-career-1fco",
+        "author": "dvalin99",
+        "score": 29,
+        "comments_count": 6,
+        "published_at": "2026-12-18T08:00:00Z"
+      },
+      {
+        "uid": "devto_5300108",
+        "source": "DEV.to",
+        "title": "Perplexity Rebuilt Its Agent Harness Like a CPU. Here's the Architecture.",
+        "category_tag": "[AI/ML]",
+        "takeaway": "This is my explainer of Perplexity's research post The emerging computer architecture of intelligence. Currently trending on DEV.to with 20 developer upvotes and 4 technical comments.",
+        "url": "https://dev.to/amananandrai/perplexity-rebuilt-its-agent-harness-like-a-cpu-heres-the-architecture-3h8d",
+        "discussion_url": "https://dev.to/amananandrai/perplexity-rebuilt-its-agent-harness-like-a-cpu-heres-the-architecture-3h8d",
+        "author": "amananandrai",
+        "score": 20,
+        "comments_count": 4,
+        "published_at": "2026-12-18T07:08:15Z"
+      },
+      {
+        "uid": "devto_5300959",
+        "source": "DEV.to",
+        "title": "My agent's PR passed every test. A human still found the bug.",
+        "category_tag": "[AI/ML]",
+        "takeaway": "For the last month I've been contributing to open source with a coding agent doing most of the. Currently trending on DEV.to with 16 developer upvotes and 18 technical comments.",
+        "url": "https://dev.to/kidkender/my-agents-pr-passed-every-test-a-human-still-found-the-bug-2jom",
+        "discussion_url": "https://dev.to/kidkender/my-agents-pr-passed-every-test-a-human-still-found-the-bug-2jom",
+        "author": "kidkender",
+        "score": 16,
+        "comments_count": 18,
+        "published_at": "2026-12-18T07:56:41Z"
+      },
+      {
+        "uid": "devto_5303189",
+        "source": "DEV.to",
+        "title": "The Research Colony, Part II: Colony Won the Chart. It Lost the Argument.",
+        "category_tag": "[AI/ML]",
+        "takeaway": "👋 Hey folks!🐈 This is Part II of the HFM research notes. Part I was about the machinery: the ledger,. Currently trending on DEV.to with 30 developer upvotes and 2 technical comments.",
+        "url": "https://dev.to/necoz/the-research-colony-part-ii-colony-won-the-chart-it-lost-the-argument-3j3o",
+        "discussion_url": "https://dev.to/necoz/the-research-colony-part-ii-colony-won-the-chart-it-lost-the-argument-3j3o",
+        "author": "pavel_kkkkazantsev",
+        "score": 30,
+        "comments_count": 2,
+        "published_at": "2026-12-18T13:00:10Z"
+      }
+    ],
+    "telegram_delivery": {
+      "delivered": true,
+      "chunks_sent": 6,
+      "message_ids": [
+        544,
+        545,
+        546,
+        547,
+        548,
+        549
+      ],
+      "reason": null,
+      "recipients_count": 3,
+      "delivered_chat_ids": [
+        "7175508208",
+        "6921365227",
+        "7047992911"
+      ]
+    },
+    "formatted_messages": [
+      "🌐 <b>Global Developer Pulse &amp; Tech Digest</b>\n<i>Language: English · 6h Automated Pulse</i>\n\n💡 Curated 6-hour pulse of 10 high-signal engineering stories across Hacker News and DEV.to.\n────────────────────────\n\n<b>1. [System Design] Muse Glimmer 1.5</b>\n&lt;a href=&quot;https:&amp;#x2F;&amp;#x2F;huggingface.co&amp;#x2F;meta-models&amp;#x2F;Muse-Glimmer-1.5-30B&quot; rel=&quot;nofollow&quot;&gt;https:&amp;#x2F;&amp;#x2F;huggingface.co&amp;#x2F;meta-models&amp;#x2F;Muse-Glimmer-1.5-30B&lt;/a&gt;. Currently trending on Hacker News with 397 developer upvotes and 121 technical comments.\n<i>Hacker News · ▲ 397 · @giancarlostoro</i>\n🔗 <a href=\"https://dev.meta.ai/models/muse-glimmer\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50957517\">HN Discussion (121)</a>\n\n<b>2. [System Design] Three bugs in Anthropic&#x27;s verified Rattle parser</b>\nHacker News discussion (357 points, 84 comments). Currently trending on Hacker News with 357 developer upvotes and 84 technical comments.\n<i>Hacker News · ▲ 357 · @modulovalue</i>\n🔗 <a href=\"https://modulovalue.com/blog/bugs-in-a-verified-parser/\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50958822\">HN Discussion (84)</a>\n\n<b>3. [System Design] New versions of CockroachDB are going to be closed source</b>\nHacker News discussion (263 points, 174 comments). Currently trending on Hacker News with 263 developer upvotes and 174 technical comments.\n<i>Hacker News · ▲ 263 · @aghuang</i>\n🔗 <a href=\"https://www.cockroachlabs.com/blog/source-code-protection/\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50957123\">HN Discussion (174)</a>\n\n<b>4. [System Design] Swarmholler: Search Anna&#x27;s Archive and other book and paper catalogs offline</b>\n&lt;i&gt;&amp;quot;Swarmholler is a local search engine for books and papers. It builds SQLite indexes from Anna’s Archive database dumps and other catalogs. You can search them offline from a browser or terminal.&lt;p&gt;When you pick a file, Swarmholler can look up which torrent contains it, fetch the pieces it n. Currently trending on Hacker News with 246 developer upvotes and 18 technical comments.\n<i>Hacker News · ▲ 246 · @rendx</i>\n🔗 <a href=\"https://github.com/emberian/swarmholler\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50954980\">HN Discussion (18)</a>\n\n<b>5. [System Design] Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)</b>\nHacker News discussion (242 points, 79 comments). Currently trending on Hacker News with 242 developer upvotes and 79 technical comments.\n<i>Hacker News · ▲ 242 · @V3sr</i>\n🔗 <a href=\"https://github.com/V3sr/chonk.cpp\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50956530\">HN Discussion (79)</a>\n\n<b>6. [AI/ML] Postgres Is Healthy. Can My Agent Use Its Database Yet?</b>\nPostgreSQL said it was accepting connections. My first query immediately failed with relation. Currently trending on DEV.to with 18 developer upvotes and 5 technical comments.\n<i>DEV.to · ▲ 18 · @raju_dandigam</i>\n🔗 <a href=\"https://dev.to/gde/postgres-is-healthy-can-my-agent-use-its-database-yet-3133\">Read Source</a>\n\n<b>7. [Open Source] Open Source: The Fourteen Lines That Changed My Career</b>\nOverview GitHub gave me a place to publish code. Open source gave me a reason to care. Currently trending on DEV.to with 29 developer upvotes and 6 technical comments.\n<i>DEV.to · ▲ 29 · @dvalin99</i>\n🔗 <a href=\"https://dev.to/startupcafe/open-source-the-fourteen-lines-that-changed-my-career-1fco\">Read Source</a>\n\n<b>8. [AI/ML] Perplexity Rebuilt Its Agent Harness Like a CPU. Here&#x27;s the Architecture.</b>\nThis is my explainer of Perplexity&#x27;s research post The emerging computer architecture of intelligence. Currently trending on DEV.to with 20 developer upvotes and 4 technical comments.\n<i>DEV.to · ▲ 20 · @amananandrai</i>\n🔗 <a href=\"https://dev.to/amananandrai/perplexity-rebuilt-its-agent-harness-like-a-cpu-heres-the-architecture-3h8d\">Read Source</a>",
+      "🌐 <b>Global Developer Pulse (Part 2)</b>\n────────────────────────\n\n<b>9. [AI/ML] My agent&#x27;s PR passed every test. A human still found the bug.</b>\nFor the last month I&#x27;ve been contributing to open source with a coding agent doing most of the. Currently trending on DEV.to with 16 developer upvotes and 18 technical comments.\n<i>DEV.to · ▲ 16 · @kidkender</i>\n🔗 <a href=\"https://dev.to/kidkender/my-agents-pr-passed-every-test-a-human-still-found-the-bug-2jom\">Read Source</a>\n\n<b>10. [AI/ML] The Research Colony, Part II: Colony Won the Chart. It Lost the Argument.</b>\n👋 Hey folks!🐈 This is Part II of the HFM research notes. Part I was about the machinery: the ledger,. Currently trending on DEV.to with 30 developer upvotes and 2 technical comments.\n<i>DEV.to · ▲ 30 · @pavel_kkkkazantsev</i>\n🔗 <a href=\"https://dev.to/necoz/the-research-colony-part-ii-colony-won-the-chart-it-lost-the-argument-3j3o\">Read Source</a>"
+    ]
+  },
+  {
     "generated_at": "2026-12-18T21:41:13.617766+00:00",
     "output_language": "English",
     "model_used": "llama-3.3-70b-versatile",
