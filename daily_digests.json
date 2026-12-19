@@ -1,5 +1,166 @@
 [
   {
+    "generated_at": "2026-12-19T11:38:01.766990+00:00",
+    "output_language": "English",
+    "model_used": "llama-3.3-70b-versatile",
+    "editorial_headline": "Curated 6-hour pulse of 10 high-signal engineering stories across Hacker News and DEV.to.",
+    "items": [
+      {
+        "uid": "hn_50953345",
+        "source": "Hacker News",
+        "title": "Anthropic's Rattle Language",
+        "category_tag": "[System Design]",
+        "takeaway": "Hacker News discussion (686 points, 397 comments). Currently trending on Hacker News with 686 developer upvotes and 397 technical comments.",
+        "url": "https://github.com/anthropics/rattle",
+        "discussion_url": "https://news.ycombinator.com/item?id=50953345",
+        "author": "guybedo",
+        "score": 686,
+        "comments_count": 397,
+        "published_at": "2026-12-18T16:15:01+00:00"
+      },
+      {
+        "uid": "hn_50957790",
+        "source": "Hacker News",
+        "title": "GTA VI Now Playable at 30 FPS on Linux",
+        "category_tag": "[Systems]",
+        "takeaway": "Hacker News discussion (481 points, 421 comments). Currently trending on Hacker News with 481 developer upvotes and 421 technical comments.",
+        "url": "https://portwatch-vi.xyz/",
+        "discussion_url": "https://news.ycombinator.com/item?id=50957790",
+        "author": "notfried",
+        "score": 481,
+        "comments_count": 421,
+        "published_at": "2026-12-18T21:47:17+00:00"
+      },
+      {
+        "uid": "hn_50957204",
+        "source": "Hacker News",
+        "title": "Redis confirms GitHub breach: Hijacked accounts hit signing key",
+        "category_tag": "[System Design]",
+        "takeaway": "Hacker News discussion (286 points, 114 comments). Currently trending on Hacker News with 286 developer upvotes and 114 technical comments.",
+        "url": "https://knoxcall.com/blog/article/redis-github-breach-package-signing-key",
+        "discussion_url": "https://news.ycombinator.com/item?id=50957204",
+        "author": "MadrasThorn",
+        "score": 286,
+        "comments_count": 114,
+        "published_at": "2026-12-18T20:56:56+00:00"
+      },
+      {
+        "uid": "hn_50960937",
+        "source": "Hacker News",
+        "title": "Ask HN: How can one help improve open models?",
+        "category_tag": "[System Design]",
+        "takeaway": "in the wake of anthropic&#x27;s restrictions on pretraining research, i am curious, how can one help improve open models?. Currently trending on Hacker News with 272 developer upvotes and 89 technical comments.",
+        "url": "https://news.ycombinator.com/item?id=50960937",
+        "discussion_url": "https://news.ycombinator.com/item?id=50960937",
+        "author": "qwertyforce",
+        "score": 272,
+        "comments_count": 89,
+        "published_at": "2026-12-19T03:07:18+00:00"
+      },
+      {
+        "uid": "hn_50960211",
+        "source": "Hacker News",
+        "title": "Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook",
+        "category_tag": "[Systems]",
+        "takeaway": "Hacker News discussion (271 points, 146 comments). Currently trending on Hacker News with 271 developer upvotes and 146 technical comments.",
+        "url": "https://weirdware.io/aurora/cyberpunk-performance.html",
+        "discussion_url": "https://news.ycombinator.com/item?id=50960211",
+        "author": "cwaffles",
+        "score": 271,
+        "comments_count": 146,
+        "published_at": "2026-12-19T01:31:44+00:00"
+      },
+      {
+        "uid": "devto_5307166",
+        "source": "DEV.to",
+        "title": "Billy Debug: a game born from a typo",
+        "category_tag": "[Web Dev]",
+        "takeaway": "I wanted to write BeeLadybug and wrote billydebug instead. That mistake became a game, the child of BeeEngine and BeeLadybug. Currently trending on DEV.to with 23 developer upvotes and 12 technical comments.",
+        "url": "https://dev.to/necoz/billy-debug-a-game-born-from-a-typo-1dpc",
+        "discussion_url": "https://dev.to/necoz/billy-debug-a-game-born-from-a-typo-1dpc",
+        "author": "antonioprosperi2svg",
+        "score": 23,
+        "comments_count": 12,
+        "published_at": "2026-12-18T22:51:28Z"
+      },
+      {
+        "uid": "devto_5287768",
+        "source": "DEV.to",
+        "title": "Beyond the Code: Revisiting Problem-Solving Fundamentals in the Age of AI",
+        "category_tag": "[AI/ML]",
+        "takeaway": "In my previous Advent of Code post, I shared some of the Python concepts and lessons I encountered. Currently trending on DEV.to with 19 developer upvotes and 2 technical comments.",
+        "url": "https://dev.to/necoz/beyond-the-code-revisiting-problem-solving-fundamentals-in-the-age-of-ai-57o9",
+        "discussion_url": "https://dev.to/necoz/beyond-the-code-revisiting-problem-solving-fundamentals-in-the-age-of-ai-57o9",
+        "author": "neithergalax",
+        "score": 19,
+        "comments_count": 2,
+        "published_at": "2026-12-19T00:46:27Z"
+      },
+      {
+        "uid": "devto_5258015",
+        "source": "DEV.to",
+        "title": "The ADK Hello World on a Cloud TPU VM, Next to Gemma 4",
+        "category_tag": "[AI/ML]",
+        "takeaway": "The ADK 2.x hello world agent runs on the host CPU of a Cloud TPU v5e-1 and calls Gemma 4 E2B on vLLM at 127.0.0.1. Scored by code over 200 sessions, it answers right 200 times in 200, at 1.27 seconds per question. Currently trending on DEV.to with 13 developer upvotes and 0 technical comments.",
+        "url": "https://dev.to/gde/the-adk-hello-world-on-a-cloud-tpu-vm-next-to-gemma-4-5b9b",
+        "discussion_url": "https://dev.to/gde/the-adk-hello-world-on-a-cloud-tpu-vm-next-to-gemma-4-5b9b",
+        "author": "xbill",
+        "score": 13,
+        "comments_count": 0,
+        "published_at": "2026-12-18T17:38:30Z"
+      },
+      {
+        "uid": "devto_5303598",
+        "source": "DEV.to",
+        "title": "The Dashboard Was Green. The Data Was 47 Minutes Old.",
+        "category_tag": "[Cloud/DevOps]",
+        "takeaway": "At 06:47, the pump dashboard turned green. The field link had just come back. The first vibration. Currently trending on DEV.to with 21 developer upvotes and 7 technical comments.",
+        "url": "https://dev.to/le_beltagy/the-dashboard-was-green-the-data-was-47-minutes-old-30ej",
+        "discussion_url": "https://dev.to/le_beltagy/the-dashboard-was-green-the-data-was-47-minutes-old-30ej",
+        "author": "le_beltagy",
+        "score": 21,
+        "comments_count": 7,
+        "published_at": "2026-12-18T13:18:36Z"
+      },
+      {
+        "uid": "devto_5305033",
+        "source": "DEV.to",
+        "title": "MarkBase V2.1: The \"Already Built\" Menu, The Hard Truth About CM6, and What YOU Want Next",
+        "category_tag": "[Open Source]",
+        "takeaway": "We just shipped MarkBase V2, and the community feedback has been incredible. As we look toward V2.1,. Currently trending on DEV.to with 22 developer upvotes and 2 technical comments.",
+        "url": "https://dev.to/hynaweb/the-hard-engineering-truth-about-markbase-v21-and-what-we-ship-next-3l3f",
+        "discussion_url": "https://dev.to/hynaweb/the-hard-engineering-truth-about-markbase-v21-and-what-we-ship-next-3l3f",
+        "author": "harunmanikandan",
+        "score": 22,
+        "comments_count": 2,
+        "published_at": "2026-12-18T16:08:32Z"
+      }
+    ],
+    "telegram_delivery": {
+      "delivered": true,
+      "chunks_sent": 6,
+      "message_ids": [
+        550,
+        551,
+        552,
+        553,
+        554,
+        555
+      ],
+      "reason": null,
+      "recipients_count": 3,
+      "delivered_chat_ids": [
+        "7175508208",
+        "6921365227",
+        "7047992911"
+      ]
+    },
+    "formatted_messages": [
+      "🌐 <b>Global Developer Pulse &amp; Tech Digest</b>\n<i>Language: English · 6h Automated Pulse</i>\n\n💡 Curated 6-hour pulse of 10 high-signal engineering stories across Hacker News and DEV.to.\n────────────────────────\n\n<b>1. [System Design] Anthropic&#x27;s Rattle Language</b>\nHacker News discussion (686 points, 397 comments). Currently trending on Hacker News with 686 developer upvotes and 397 technical comments.\n<i>Hacker News · ▲ 686 · @guybedo</i>\n🔗 <a href=\"https://github.com/anthropics/rattle\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50953345\">HN Discussion (397)</a>\n\n<b>2. [Systems] GTA VI Now Playable at 30 FPS on Linux</b>\nHacker News discussion (481 points, 421 comments). Currently trending on Hacker News with 481 developer upvotes and 421 technical comments.\n<i>Hacker News · ▲ 481 · @notfried</i>\n🔗 <a href=\"https://portwatch-vi.xyz/\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50957790\">HN Discussion (421)</a>\n\n<b>3. [System Design] Redis confirms GitHub breach: Hijacked accounts hit signing key</b>\nHacker News discussion (286 points, 114 comments). Currently trending on Hacker News with 286 developer upvotes and 114 technical comments.\n<i>Hacker News · ▲ 286 · @MadrasThorn</i>\n🔗 <a href=\"https://knoxcall.com/blog/article/redis-github-breach-package-signing-key\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50957204\">HN Discussion (114)</a>\n\n<b>4. [System Design] Ask HN: How can one help improve open models?</b>\nin the wake of anthropic&amp;#x27;s restrictions on pretraining research, i am curious, how can one help improve open models?. Currently trending on Hacker News with 272 developer upvotes and 89 technical comments.\n<i>Hacker News · ▲ 272 · @qwertyforce</i>\n🔗 <a href=\"https://news.ycombinator.com/item?id=50960937\">Read Source</a>\n\n<b>5. [Systems] Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook</b>\nHacker News discussion (271 points, 146 comments). Currently trending on Hacker News with 271 developer upvotes and 146 technical comments.\n<i>Hacker News · ▲ 271 · @cwaffles</i>\n🔗 <a href=\"https://weirdware.io/aurora/cyberpunk-performance.html\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50960211\">HN Discussion (146)</a>\n\n<b>6. [Web Dev] Billy Debug: a game born from a typo</b>\nI wanted to write BeeLadybug and wrote billydebug instead. That mistake became a game, the child of BeeEngine and BeeLadybug. Currently trending on DEV.to with 23 developer upvotes and 12 technical comments.\n<i>DEV.to · ▲ 23 · @antonioprosperi2svg</i>\n🔗 <a href=\"https://dev.to/necoz/billy-debug-a-game-born-from-a-typo-1dpc\">Read Source</a>\n\n<b>7. [AI/ML] Beyond the Code: Revisiting Problem-Solving Fundamentals in the Age of AI</b>\nIn my previous Advent of Code post, I shared some of the Python concepts and lessons I encountered. Currently trending on DEV.to with 19 developer upvotes and 2 technical comments.\n<i>DEV.to · ▲ 19 · @neithergalax</i>\n🔗 <a href=\"https://dev.to/necoz/beyond-the-code-revisiting-problem-solving-fundamentals-in-the-age-of-ai-57o9\">Read Source</a>\n\n<b>8. [AI/ML] The ADK Hello World on a Cloud TPU VM, Next to Gemma 4</b>\nThe ADK 2.x hello world agent runs on the host CPU of a Cloud TPU v5e-1 and calls Gemma 4 E2B on vLLM at 127.0.0.1. Scored by code over 200 sessions, it answers right 200 times in 200, at 1.27 seconds per question. Currently trending on DEV.to with 13 developer upvotes and 0 technical comments.\n<i>DEV.to · ▲ 13 · @xbill</i>\n🔗 <a href=\"https://dev.to/gde/the-adk-hello-world-on-a-cloud-tpu-vm-next-to-gemma-4-5b9b\">Read Source</a>",
+      "🌐 <b>Global Developer Pulse (Part 2)</b>\n────────────────────────\n\n<b>9. [Cloud/DevOps] The Dashboard Was Green. The Data Was 47 Minutes Old.</b>\nAt 06:47, the pump dashboard turned green. The field link had just come back. The first vibration. Currently trending on DEV.to with 21 developer upvotes and 7 technical comments.\n<i>DEV.to · ▲ 21 · @le_beltagy</i>\n🔗 <a href=\"https://dev.to/le_beltagy/the-dashboard-was-green-the-data-was-47-minutes-old-30ej\">Read Source</a>\n\n<b>10. [Open Source] MarkBase V2.1: The &quot;Already Built&quot; Menu, The Hard Truth About CM6, and What YOU Want Next</b>\nWe just shipped MarkBase V2, and the community feedback has been incredible. As we look toward V2.1,. Currently trending on DEV.to with 22 developer upvotes and 2 technical comments.\n<i>DEV.to · ▲ 22 · @harunmanikandan</i>\n🔗 <a href=\"https://dev.to/hynaweb/the-hard-engineering-truth-about-markbase-v21-and-what-we-ship-next-3l3f\">Read Source</a>"
+    ]
+  },
+  {
     "generated_at": "2026-12-19T04:20:33.799757+00:00",
     "output_language": "English",
     "model_used": "llama-3.3-70b-versatile",
