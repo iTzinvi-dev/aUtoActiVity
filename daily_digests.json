@@ -1,5 +1,166 @@
 [
   {
+    "generated_at": "2026-12-19T16:40:07.971922+00:00",
+    "output_language": "English",
+    "model_used": "llama-3.3-70b-versatile",
+    "editorial_headline": "Curated 6-hour pulse of 10 high-signal engineering stories across Hacker News and DEV.to.",
+    "items": [
+      {
+        "uid": "hn_50962809",
+        "source": "Hacker News",
+        "title": "Wix refunded my com domain transfer, locked my account, and now claims ownership",
+        "category_tag": "[System Design]",
+        "takeaway": "I transferred a domain I have owned for many years from another registrar to Wix. After the transfer, Wix refunded the transaction and blocked my new and only account, with only activity on it - domain transfer. Wix then requested photos of my ID and bank card through an insecure email channel and r. Currently trending on Hacker News with 716 developer upvotes and 213 technical comments.",
+        "url": "https://news.ycombinator.com/item?id=50962809",
+        "discussion_url": "https://news.ycombinator.com/item?id=50962809",
+        "author": "0-day",
+        "score": 716,
+        "comments_count": 213,
+        "published_at": "2026-12-19T08:04:59+00:00"
+      },
+      {
+        "uid": "hn_50965083",
+        "source": "Hacker News",
+        "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
+        "category_tag": "[System Design]",
+        "takeaway": "Hacker News discussion (510 points, 178 comments). Currently trending on Hacker News with 510 developer upvotes and 178 technical comments.",
+        "url": "https://twitter.com/mark_k/status/2134189805395120497",
+        "discussion_url": "https://news.ycombinator.com/item?id=50965083",
+        "author": "fauigerzigerk",
+        "score": 510,
+        "comments_count": 178,
+        "published_at": "2026-12-19T14:06:24+00:00"
+      },
+      {
+        "uid": "hn_50964784",
+        "source": "Hacker News",
+        "title": "The Wastefulness of Tech",
+        "category_tag": "[System Design]",
+        "takeaway": "Hacker News discussion (258 points, 175 comments). Currently trending on Hacker News with 258 developer upvotes and 175 technical comments.",
+        "url": "https://tadaima.bearblog.dev/buy-buy-buy-consume-consume-consume/",
+        "discussion_url": "https://news.ycombinator.com/item?id=50964784",
+        "author": "ExMachina73",
+        "score": 258,
+        "comments_count": 175,
+        "published_at": "2026-12-19T13:30:02+00:00"
+      },
+      {
+        "uid": "hn_50964854",
+        "source": "Hacker News",
+        "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
+        "category_tag": "[System Design]",
+        "takeaway": "Hacker News discussion (157 points, 111 comments). Currently trending on Hacker News with 157 developer upvotes and 111 technical comments.",
+        "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
+        "discussion_url": "https://news.ycombinator.com/item?id=50964854",
+        "author": "pseudolus",
+        "score": 157,
+        "comments_count": 111,
+        "published_at": "2026-12-19T13:39:22+00:00"
+      },
+      {
+        "uid": "hn_50928555",
+        "source": "Hacker News",
+        "title": "UWS Woman Still Lives with 2 Turtles She Saved from Soup in 1975",
+        "category_tag": "[System Design]",
+        "takeaway": "Hacker News discussion (139 points, 61 comments). Currently trending on Hacker News with 139 developer upvotes and 61 technical comments.",
+        "url": "https://www.westsiderag.com/2026/12/07/uws-woman-saved-2-turtles-from-becoming-soup-at-citarella-in-1975-51-years-later-they-still-live-with-her",
+        "discussion_url": "https://news.ycombinator.com/item?id=50928555",
+        "author": "gnabgib",
+        "score": 139,
+        "comments_count": 61,
+        "published_at": "2026-12-17T00:35:08+00:00"
+      },
+      {
+        "uid": "devto_5311689",
+        "source": "DEV.to",
+        "title": "CPM - A Cargo Like Build Tool For C",
+        "category_tag": "[Systems]",
+        "takeaway": "CPM stands for C Projects Manager. Link to repo Link to Tutorial I tried my best to understand and. Currently trending on DEV.to with 32 developer upvotes and 3 technical comments.",
+        "url": "https://dev.to/csm18/cpm-a-cargo-like-build-tool-for-c-7ml",
+        "discussion_url": "https://dev.to/csm18/cpm-a-cargo-like-build-tool-for-c-7ml",
+        "author": "csm18",
+        "score": 32,
+        "comments_count": 3,
+        "published_at": "2026-12-19T11:58:14Z"
+      },
+      {
+        "uid": "devto_5250170",
+        "source": "DEV.to",
+        "title": "Leaving a \"Good Enough\" Job Is Weirdly Harder Than Leaving a Bad One",
+        "category_tag": "[System Design]",
+        "takeaway": "Everyone talks about getting out of your comfort zone, but nobody really talks about how weird that. Currently trending on DEV.to with 8 developer upvotes and 1 technical comments.",
+        "url": "https://dev.to/itsugo/leaving-a-good-enough-job-is-weirdly-harder-than-leaving-a-bad-one-4chg",
+        "discussion_url": "https://dev.to/itsugo/leaving-a-good-enough-job-is-weirdly-harder-than-leaving-a-bad-one-4chg",
+        "author": "itsugo",
+        "score": 8,
+        "comments_count": 1,
+        "published_at": "2026-12-19T13:53:46Z"
+      },
+      {
+        "uid": "devto_5294834",
+        "source": "DEV.to",
+        "title": "Red light, green light but it's a statue heist :)",
+        "category_tag": "[Web Dev]",
+        "takeaway": "This is a submission for the Presage SmartSpectra SDK Challenge: Round Two What I. Currently trending on DEV.to with 16 developer upvotes and 0 technical comments.",
+        "url": "https://dev.to/daniel_ng/red-light-green-light-but-its-a-statue-heist--31e8",
+        "discussion_url": "https://dev.to/daniel_ng/red-light-green-light-but-its-a-statue-heist--31e8",
+        "author": "daniel_ng",
+        "score": 16,
+        "comments_count": 0,
+        "published_at": "2026-12-19T10:43:47Z"
+      },
+      {
+        "uid": "devto_5306813",
+        "source": "DEV.to",
+        "title": "My OpenClaw agent quoted a ticket it hadn't opened yet. The gate caught it.",
+        "category_tag": "[AI/ML]",
+        "takeaway": "This is a submission for the OpenClaw Challenge: Round 2. In run 7 of 8, my OpenClaw agent loaded. Currently trending on DEV.to with 6 developer upvotes and 10 technical comments.",
+        "url": "https://dev.to/vinimabreu/my-openclaw-agent-quoted-a-ticket-it-hadnt-opened-yet-the-gate-caught-it-4j0d",
+        "discussion_url": "https://dev.to/vinimabreu/my-openclaw-agent-quoted-a-ticket-it-hadnt-opened-yet-the-gate-caught-it-4j0d",
+        "author": "vinimabreu",
+        "score": 6,
+        "comments_count": 10,
+        "published_at": "2026-12-18T21:08:41Z"
+      },
+      {
+        "uid": "devto_5312507",
+        "source": "DEV.to",
+        "title": "Show me your open-source project (Second Edition)",
+        "category_tag": "[System Design]",
+        "takeaway": "Hello Everyone! 👋 One year ago I wrote Show me your open-source project and you showed up: 26. Currently trending on DEV.to with 7 developer upvotes and 1 technical comments.",
+        "url": "https://dev.to/polliog/show-me-your-open-source-project-second-edition-4209",
+        "discussion_url": "https://dev.to/polliog/show-me-your-open-source-project-second-edition-4209",
+        "author": "polliog",
+        "score": 7,
+        "comments_count": 1,
+        "published_at": "2026-12-19T14:07:10Z"
+      }
+    ],
+    "telegram_delivery": {
+      "delivered": true,
+      "chunks_sent": 6,
+      "message_ids": [
+        556,
+        557,
+        558,
+        559,
+        560,
+        561
+      ],
+      "reason": null,
+      "recipients_count": 3,
+      "delivered_chat_ids": [
+        "7175508208",
+        "6921365227",
+        "7047992911"
+      ]
+    },
+    "formatted_messages": [
+      "🌐 <b>Global Developer Pulse &amp; Tech Digest</b>\n<i>Language: English · 6h Automated Pulse</i>\n\n💡 Curated 6-hour pulse of 10 high-signal engineering stories across Hacker News and DEV.to.\n────────────────────────\n\n<b>1. [System Design] Wix refunded my com domain transfer, locked my account, and now claims ownership</b>\nI transferred a domain I have owned for many years from another registrar to Wix. After the transfer, Wix refunded the transaction and blocked my new and only account, with only activity on it - domain transfer. Wix then requested photos of my ID and bank card through an insecure email channel and r. Currently trending on Hacker News with 716 developer upvotes and 213 technical comments.\n<i>Hacker News · ▲ 716 · @0-day</i>\n🔗 <a href=\"https://news.ycombinator.com/item?id=50962809\">Read Source</a>\n\n<b>2. [System Design] Anthropic is becoming one of the greatest threats to scientific freedom</b>\nHacker News discussion (510 points, 178 comments). Currently trending on Hacker News with 510 developer upvotes and 178 technical comments.\n<i>Hacker News · ▲ 510 · @fauigerzigerk</i>\n🔗 <a href=\"https://twitter.com/mark_k/status/2134189805395120497\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50965083\">HN Discussion (178)</a>\n\n<b>3. [System Design] The Wastefulness of Tech</b>\nHacker News discussion (258 points, 175 comments). Currently trending on Hacker News with 258 developer upvotes and 175 technical comments.\n<i>Hacker News · ▲ 258 · @ExMachina73</i>\n🔗 <a href=\"https://tadaima.bearblog.dev/buy-buy-buy-consume-consume-consume/\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50964784\">HN Discussion (175)</a>\n\n<b>4. [System Design] Former employees say OpenAI and Anthropic prioritized winning over safety</b>\nHacker News discussion (157 points, 111 comments). Currently trending on Hacker News with 157 developer upvotes and 111 technical comments.\n<i>Hacker News · ▲ 157 · @pseudolus</i>\n🔗 <a href=\"https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50964854\">HN Discussion (111)</a>\n\n<b>5. [System Design] UWS Woman Still Lives with 2 Turtles She Saved from Soup in 1975</b>\nHacker News discussion (139 points, 61 comments). Currently trending on Hacker News with 139 developer upvotes and 61 technical comments.\n<i>Hacker News · ▲ 139 · @gnabgib</i>\n🔗 <a href=\"https://www.westsiderag.com/2026/12/07/uws-woman-saved-2-turtles-from-becoming-soup-at-citarella-in-1975-51-years-later-they-still-live-with-her\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50928555\">HN Discussion (61)</a>\n\n<b>6. [Systems] CPM - A Cargo Like Build Tool For C</b>\nCPM stands for C Projects Manager. Link to repo Link to Tutorial I tried my best to understand and. Currently trending on DEV.to with 32 developer upvotes and 3 technical comments.\n<i>DEV.to · ▲ 32 · @csm18</i>\n🔗 <a href=\"https://dev.to/csm18/cpm-a-cargo-like-build-tool-for-c-7ml\">Read Source</a>\n\n<b>7. [System Design] Leaving a &quot;Good Enough&quot; Job Is Weirdly Harder Than Leaving a Bad One</b>\nEveryone talks about getting out of your comfort zone, but nobody really talks about how weird that. Currently trending on DEV.to with 8 developer upvotes and 1 technical comments.\n<i>DEV.to · ▲ 8 · @itsugo</i>\n🔗 <a href=\"https://dev.to/itsugo/leaving-a-good-enough-job-is-weirdly-harder-than-leaving-a-bad-one-4chg\">Read Source</a>\n\n<b>8. [Web Dev] Red light, green light but it&#x27;s a statue heist :)</b>\nThis is a submission for the Presage SmartSpectra SDK Challenge: Round Two What I. Currently trending on DEV.to with 16 developer upvotes and 0 technical comments.\n<i>DEV.to · ▲ 16 · @daniel_ng</i>\n🔗 <a href=\"https://dev.to/daniel_ng/red-light-green-light-but-its-a-statue-heist--31e8\">Read Source</a>",
+      "🌐 <b>Global Developer Pulse (Part 2)</b>\n────────────────────────\n\n<b>9. [AI/ML] My OpenClaw agent quoted a ticket it hadn&#x27;t opened yet. The gate caught it.</b>\nThis is a submission for the OpenClaw Challenge: Round 2. In run 7 of 8, my OpenClaw agent loaded. Currently trending on DEV.to with 6 developer upvotes and 10 technical comments.\n<i>DEV.to · ▲ 6 · @vinimabreu</i>\n🔗 <a href=\"https://dev.to/vinimabreu/my-openclaw-agent-quoted-a-ticket-it-hadnt-opened-yet-the-gate-caught-it-4j0d\">Read Source</a>\n\n<b>10. [System Design] Show me your open-source project (Second Edition)</b>\nHello Everyone! 👋 One year ago I wrote Show me your open-source project and you showed up: 26. Currently trending on DEV.to with 7 developer upvotes and 1 technical comments.\n<i>DEV.to · ▲ 7 · @polliog</i>\n🔗 <a href=\"https://dev.to/polliog/show-me-your-open-source-project-second-edition-4209\">Read Source</a>"
+    ]
+  },
+  {
     "generated_at": "2026-12-19T11:38:01.766990+00:00",
     "output_language": "English",
     "model_used": "llama-3.3-70b-versatile",
