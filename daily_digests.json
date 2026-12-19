@@ -1,5 +1,166 @@
 [
   {
+    "generated_at": "2026-12-19T20:58:05.994637+00:00",
+    "output_language": "English",
+    "model_used": "llama-3.3-70b-versatile",
+    "editorial_headline": "Curated 6-hour pulse of 10 high-signal engineering stories across Hacker News and DEV.to.",
+    "items": [
+      {
+        "uid": "hn_50966598",
+        "source": "Hacker News",
+        "title": "MIT + NO CLAUDE License (MITNC-1.0)",
+        "category_tag": "[System Design]",
+        "takeaway": "Hacker News discussion (1279 points, 348 comments). Currently trending on Hacker News with 1279 developer upvotes and 348 technical comments.",
+        "url": "https://github.com/the-shop/mitnc",
+        "discussion_url": "https://news.ycombinator.com/item?id=50966598",
+        "author": "grej",
+        "score": 1279,
+        "comments_count": 348,
+        "published_at": "2026-12-19T16:14:51+00:00"
+      },
+      {
+        "uid": "hn_50968353",
+        "source": "Hacker News",
+        "title": "Tell HN: Opus 5.5 refuses to work on any \"biology-adjacent\" code",
+        "category_tag": "[AI/ML]",
+        "takeaway": "I&#x27;m a postdoc and work in biomedical research. Our group focuses on computational analysis of human blood cells and we routinely train deep learning models on our data.<p>I&#x27;ve been using OpenAI and OpenCode for most of my code for some time now. Recently, we got a Claude For Science where. Currently trending on Hacker News with 493 developer upvotes and 193 technical comments.",
+        "url": "https://news.ycombinator.com/item?id=50968353",
+        "discussion_url": "https://news.ycombinator.com/item?id=50968353",
+        "author": "f6v",
+        "score": 493,
+        "comments_count": 193,
+        "published_at": "2026-12-19T18:29:30+00:00"
+      },
+      {
+        "uid": "hn_50965782",
+        "source": "Hacker News",
+        "title": "1Password to stop using Linux devices after fake job interview led to breach",
+        "category_tag": "[Systems]",
+        "takeaway": "Hacker News discussion (141 points, 137 comments). Currently trending on Hacker News with 141 developer upvotes and 137 technical comments.",
+        "url": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662",
+        "discussion_url": "https://news.ycombinator.com/item?id=50965782",
+        "author": "taubek",
+        "score": 141,
+        "comments_count": 137,
+        "published_at": "2026-12-19T15:15:45+00:00"
+      },
+      {
+        "uid": "hn_50968901",
+        "source": "Hacker News",
+        "title": "Tell HN: LinkedIn is resorting to fraud to sell premium",
+        "category_tag": "[System Design]",
+        "takeaway": "I offer &quot;services&quot; - a feature offered by LinkedIn to showcase the services on your profile that people can connect with you for, Eg. Consulting, Development, Designing. It&#x27;s arbitrary. You can have multiple service offerings. And for each of these, people can &quot;request&quot; serv. Currently trending on Hacker News with 119 developer upvotes and 17 technical comments.",
+        "url": "https://news.ycombinator.com/item?id=50968901",
+        "discussion_url": "https://news.ycombinator.com/item?id=50968901",
+        "author": "neya",
+        "score": 119,
+        "comments_count": 17,
+        "published_at": "2026-12-19T19:18:21+00:00"
+      },
+      {
+        "uid": "hn_50967977",
+        "source": "Hacker News",
+        "title": "Brilliant Computer Chip Diné Weaving",
+        "category_tag": "[System Design]",
+        "takeaway": "Hacker News discussion (81 points, 10 comments). Currently trending on Hacker News with 81 developer upvotes and 10 technical comments.",
+        "url": "http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html",
+        "discussion_url": "https://news.ycombinator.com/item?id=50967977",
+        "author": "todsacerdoti",
+        "score": 81,
+        "comments_count": 10,
+        "published_at": "2026-12-19T17:58:06+00:00"
+      },
+      {
+        "uid": "devto_5312511",
+        "source": "DEV.to",
+        "title": "QLoRA on an 8 GB GPU: Gemma 4 E2B Beats the 12B It Learned From as an ADK Agent",
+        "category_tag": "[AI/ML]",
+        "takeaway": "A QLoRA adapter trained on one 8 GB RTX 3050 takes Gemma 4 E2B from 177 to 480 of 500 agent tasks under Google ADK, ahead of the 12B whose runs it learned from (422). Trained on the QAT weights it beats the same adapter trained on the bf16 weights, 480 against 411. The same adapter on a 4 GB GTX 1650 Ti laptop scores 473 of 500. Currently trending on DEV.to with 9 developer upvotes and 1 technical comments.",
+        "url": "https://dev.to/gde/qlora-on-an-8-gb-gpu-gemma-4-e2b-beats-the-12b-it-learned-from-as-an-adk-agent-ja1",
+        "discussion_url": "https://dev.to/gde/qlora-on-an-8-gb-gpu-gemma-4-e2b-beats-the-12b-it-learned-from-as-an-adk-agent-ja1",
+        "author": "xbill",
+        "score": 9,
+        "comments_count": 1,
+        "published_at": "2026-12-19T14:08:46Z"
+      },
+      {
+        "uid": "devto_5314049",
+        "source": "DEV.to",
+        "title": "Can you prove why your AI declined a customer?",
+        "category_tag": "[AI/ML]",
+        "takeaway": "If your product uses AI to make a decision about a person, write down why it made that decision at. Currently trending on DEV.to with 15 developer upvotes and 5 technical comments.",
+        "url": "https://dev.to/startupcafe/can-you-prove-why-your-ai-declined-a-customer-2p00",
+        "discussion_url": "https://dev.to/startupcafe/can-you-prove-why-your-ai-declined-a-customer-2p00",
+        "author": "ndcodes",
+        "score": 15,
+        "comments_count": 5,
+        "published_at": "2026-12-19T18:19:54Z"
+      },
+      {
+        "uid": "devto_5255379",
+        "source": "DEV.to",
+        "title": "Offline SMS Buddy: Explaining Confusing SMS to Older Users, 100% On-Device",
+        "category_tag": "[AI/ML]",
+        "takeaway": "This is a submission for the Sentry Agent Tracing Challenge What I Built This project is. Currently trending on DEV.to with 7 developer upvotes and 1 technical comments.",
+        "url": "https://dev.to/abhisekroy169/offline-sms-buddy-explaining-confusing-sms-to-older-users-100-on-device-15ej",
+        "discussion_url": "https://dev.to/abhisekroy169/offline-sms-buddy-explaining-confusing-sms-to-older-users-100-on-device-15ej",
+        "author": "abhisekroy169",
+        "score": 7,
+        "comments_count": 1,
+        "published_at": "2026-12-19T16:13:11Z"
+      },
+      {
+        "uid": "devto_5178817",
+        "source": "DEV.to",
+        "title": "When Does an MLflow Span End for a Streamed Response?",
+        "category_tag": "[AI/ML]",
+        "takeaway": "My synthetic response iterator threw after its first text event. The caller caught the error. The. Currently trending on DEV.to with 14 developer upvotes and 5 technical comments.",
+        "url": "https://dev.to/gde/when-does-an-mlflow-span-end-for-a-streamed-response-24ee",
+        "discussion_url": "https://dev.to/gde/when-does-an-mlflow-span-end-for-a-streamed-response-24ee",
+        "author": "raju_dandigam",
+        "score": 14,
+        "comments_count": 5,
+        "published_at": "2026-12-19T14:56:00Z"
+      },
+      {
+        "uid": "devto_5312221",
+        "source": "DEV.to",
+        "title": "Just Tell Us Exactly How You Did It",
+        "category_tag": "[AI/ML]",
+        "takeaway": "Three requests this week assumed IP doesn't exist. Respect IP, respect the NDA, respect the work. Currently trending on DEV.to with 5 developer upvotes and 1 technical comments.",
+        "url": "https://dev.to/jon_at_backboardio/just-tell-us-exactly-how-you-did-it-5e8o",
+        "discussion_url": "https://dev.to/jon_at_backboardio/just-tell-us-exactly-how-you-did-it-5e8o",
+        "author": "jon_at_backboardio",
+        "score": 5,
+        "comments_count": 1,
+        "published_at": "2026-12-19T13:28:27Z"
+      }
+    ],
+    "telegram_delivery": {
+      "delivered": true,
+      "chunks_sent": 6,
+      "message_ids": [
+        562,
+        563,
+        564,
+        565,
+        566,
+        567
+      ],
+      "reason": null,
+      "recipients_count": 3,
+      "delivered_chat_ids": [
+        "7175508208",
+        "6921365227",
+        "7047992911"
+      ]
+    },
+    "formatted_messages": [
+      "🌐 <b>Global Developer Pulse &amp; Tech Digest</b>\n<i>Language: English · 6h Automated Pulse</i>\n\n💡 Curated 6-hour pulse of 10 high-signal engineering stories across Hacker News and DEV.to.\n────────────────────────\n\n<b>1. [System Design] MIT + NO CLAUDE License (MITNC-1.0)</b>\nHacker News discussion (1279 points, 348 comments). Currently trending on Hacker News with 1279 developer upvotes and 348 technical comments.\n<i>Hacker News · ▲ 1279 · @grej</i>\n🔗 <a href=\"https://github.com/the-shop/mitnc\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50966598\">HN Discussion (348)</a>\n\n<b>2. [AI/ML] Tell HN: Opus 5.5 refuses to work on any &quot;biology-adjacent&quot; code</b>\nI&amp;#x27;m a postdoc and work in biomedical research. Our group focuses on computational analysis of human blood cells and we routinely train deep learning models on our data.&lt;p&gt;I&amp;#x27;ve been using OpenAI and OpenCode for most of my code for some time now. Recently, we got a Claude For Science where. Currently trending on Hacker News with 493 developer upvotes and 193 technical comments.\n<i>Hacker News · ▲ 493 · @f6v</i>\n🔗 <a href=\"https://news.ycombinator.com/item?id=50968353\">Read Source</a>\n\n<b>3. [Systems] 1Password to stop using Linux devices after fake job interview led to breach</b>\nHacker News discussion (141 points, 137 comments). Currently trending on Hacker News with 141 developer upvotes and 137 technical comments.\n<i>Hacker News · ▲ 141 · @taubek</i>\n🔗 <a href=\"https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50965782\">HN Discussion (137)</a>\n\n<b>4. [System Design] Tell HN: LinkedIn is resorting to fraud to sell premium</b>\nI offer &amp;quot;services&amp;quot; - a feature offered by LinkedIn to showcase the services on your profile that people can connect with you for, Eg. Consulting, Development, Designing. It&amp;#x27;s arbitrary. You can have multiple service offerings. And for each of these, people can &amp;quot;request&amp;quot; serv. Currently trending on Hacker News with 119 developer upvotes and 17 technical comments.\n<i>Hacker News · ▲ 119 · @neya</i>\n🔗 <a href=\"https://news.ycombinator.com/item?id=50968901\">Read Source</a>\n\n<b>5. [System Design] Brilliant Computer Chip Diné Weaving</b>\nHacker News discussion (81 points, 10 comments). Currently trending on Hacker News with 81 developer upvotes and 10 technical comments.\n<i>Hacker News · ▲ 81 · @todsacerdoti</i>\n🔗 <a href=\"http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50967977\">HN Discussion (10)</a>\n\n<b>6. [AI/ML] QLoRA on an 8 GB GPU: Gemma 4 E2B Beats the 12B It Learned From as an ADK Agent</b>\nA QLoRA adapter trained on one 8 GB RTX 3050 takes Gemma 4 E2B from 177 to 480 of 500 agent tasks under Google ADK, ahead of the 12B whose runs it learned from (422). Trained on the QAT weights it beats the same adapter trained on the bf16 weights, 480 against 411. The same adapter on a 4 GB GTX 1650 Ti laptop scores 473 of 500. Currently trending on DEV.to with 9 developer upvotes and 1 technical comments.\n<i>DEV.to · ▲ 9 · @xbill</i>\n🔗 <a href=\"https://dev.to/gde/qlora-on-an-8-gb-gpu-gemma-4-e2b-beats-the-12b-it-learned-from-as-an-adk-agent-ja1\">Read Source</a>\n\n<b>7. [AI/ML] Can you prove why your AI declined a customer?</b>\nIf your product uses AI to make a decision about a person, write down why it made that decision at. Currently trending on DEV.to with 15 developer upvotes and 5 technical comments.\n<i>DEV.to · ▲ 15 · @ndcodes</i>\n🔗 <a href=\"https://dev.to/startupcafe/can-you-prove-why-your-ai-declined-a-customer-2p00\">Read Source</a>",
+      "🌐 <b>Global Developer Pulse (Part 2)</b>\n────────────────────────\n\n<b>8. [AI/ML] Offline SMS Buddy: Explaining Confusing SMS to Older Users, 100% On-Device</b>\nThis is a submission for the Sentry Agent Tracing Challenge What I Built This project is. Currently trending on DEV.to with 7 developer upvotes and 1 technical comments.\n<i>DEV.to · ▲ 7 · @abhisekroy169</i>\n🔗 <a href=\"https://dev.to/abhisekroy169/offline-sms-buddy-explaining-confusing-sms-to-older-users-100-on-device-15ej\">Read Source</a>\n\n<b>9. [AI/ML] When Does an MLflow Span End for a Streamed Response?</b>\nMy synthetic response iterator threw after its first text event. The caller caught the error. The. Currently trending on DEV.to with 14 developer upvotes and 5 technical comments.\n<i>DEV.to · ▲ 14 · @raju_dandigam</i>\n🔗 <a href=\"https://dev.to/gde/when-does-an-mlflow-span-end-for-a-streamed-response-24ee\">Read Source</a>\n\n<b>10. [AI/ML] Just Tell Us Exactly How You Did It</b>\nThree requests this week assumed IP doesn&#x27;t exist. Respect IP, respect the NDA, respect the work. Currently trending on DEV.to with 5 developer upvotes and 1 technical comments.\n<i>DEV.to · ▲ 5 · @jon_at_backboardio</i>\n🔗 <a href=\"https://dev.to/jon_at_backboardio/just-tell-us-exactly-how-you-did-it-5e8o\">Read Source</a>"
+    ]
+  },
+  {
     "generated_at": "2026-12-19T16:40:07.971922+00:00",
     "output_language": "English",
     "model_used": "llama-3.3-70b-versatile",
