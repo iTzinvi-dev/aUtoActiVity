@@ -1,5 +1,166 @@
 [
   {
+    "generated_at": "2026-12-20T04:00:35.843720+00:00",
+    "output_language": "English",
+    "model_used": "llama-3.3-70b-versatile",
+    "editorial_headline": "Curated 6-hour pulse of 10 high-signal engineering stories across Hacker News and DEV.to.",
+    "items": [
+      {
+        "uid": "hn_50971112",
+        "source": "Hacker News",
+        "title": "Don't pay Claude API rates",
+        "category_tag": "[Web Dev]",
+        "takeaway": "Hacker News discussion (544 points, 251 comments). Currently trending on Hacker News with 544 developer upvotes and 251 technical comments.",
+        "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+        "discussion_url": "https://news.ycombinator.com/item?id=50971112",
+        "author": "lukasschwab",
+        "score": 544,
+        "comments_count": 251,
+        "published_at": "2026-12-19T22:47:07+00:00"
+      },
+      {
+        "uid": "hn_50965110",
+        "source": "Hacker News",
+        "title": "What code looks like when you're blind",
+        "category_tag": "[System Design]",
+        "takeaway": "Hacker News discussion (257 points, 38 comments). Currently trending on Hacker News with 257 developer upvotes and 38 technical comments.",
+        "url": "https://quin.fyi/posts/what-code-looks-like.html",
+        "discussion_url": "https://news.ycombinator.com/item?id=50965110",
+        "author": "mwcampbell",
+        "score": 257,
+        "comments_count": 38,
+        "published_at": "2026-12-19T14:10:05+00:00"
+      },
+      {
+        "uid": "hn_50961166",
+        "source": "Hacker News",
+        "title": "Woman experienced 'hibernation-like' state in winter for more than 30 years",
+        "category_tag": "[System Design]",
+        "takeaway": "Hacker News discussion (235 points, 122 comments). Currently trending on Hacker News with 235 developer upvotes and 122 technical comments.",
+        "url": "https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter",
+        "discussion_url": "https://news.ycombinator.com/item?id=50961166",
+        "author": "thunderbong",
+        "score": 235,
+        "comments_count": 122,
+        "published_at": "2026-12-19T03:48:35+00:00"
+      },
+      {
+        "uid": "hn_50955613",
+        "source": "Hacker News",
+        "title": "City Wikis could make the internet kinda fun again",
+        "category_tag": "[System Design]",
+        "takeaway": "Hacker News discussion (218 points, 62 comments). Currently trending on Hacker News with 218 developer upvotes and 62 technical comments.",
+        "url": "https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again",
+        "discussion_url": "https://news.ycombinator.com/item?id=50955613",
+        "author": "cookmeplox",
+        "score": 218,
+        "comments_count": 62,
+        "published_at": "2026-12-18T18:47:10+00:00"
+      },
+      {
+        "uid": "hn_50951469",
+        "source": "Hacker News",
+        "title": "Notes from atop the A.I. summit",
+        "category_tag": "[System Design]",
+        "takeaway": "Hacker News discussion (190 points, 102 comments). Currently trending on Hacker News with 190 developer upvotes and 102 technical comments.",
+        "url": "https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm",
+        "discussion_url": "https://news.ycombinator.com/item?id=50951469",
+        "author": "jashkenas",
+        "score": 190,
+        "comments_count": 102,
+        "published_at": "2026-12-18T13:52:39+00:00"
+      },
+      {
+        "uid": "devto_5315636",
+        "source": "DEV.to",
+        "title": "To Ship or Not to Ship... Not Quite",
+        "category_tag": "[AI/ML]",
+        "takeaway": "A receipt and return tracker, built in one week. TL;DR: Not Quite is a free receipt and return. Currently trending on DEV.to with 17 developer upvotes and 2 technical comments.",
+        "url": "https://dev.to/earlgreyhot1701d/to-ship-or-not-to-ship-not-quite-g34",
+        "discussion_url": "https://dev.to/earlgreyhot1701d/to-ship-or-not-to-ship-not-quite-g34",
+        "author": "earlgreyhot1701d",
+        "score": 17,
+        "comments_count": 2,
+        "published_at": "2026-12-20T01:02:25Z"
+      },
+      {
+        "uid": "devto_4991435",
+        "source": "DEV.to",
+        "title": "My Tamper-Evident Log Wasn't. Release Day Caught It.",
+        "category_tag": "[AI/ML]",
+        "takeaway": "My Tamper-Evident Log Wasn't. Release Day Caught It. The entire point of a tamper-evident. Currently trending on DEV.to with 15 developer upvotes and 8 technical comments.",
+        "url": "https://dev.to/debashish_ghosal/my-tamper-evident-log-wasnt-release-day-caught-it-109f",
+        "discussion_url": "https://dev.to/debashish_ghosal/my-tamper-evident-log-wasnt-release-day-caught-it-109f",
+        "author": "debashish_ghosal",
+        "score": 15,
+        "comments_count": 8,
+        "published_at": "2026-12-19T16:00:00Z"
+      },
+      {
+        "uid": "devto_5310281",
+        "source": "DEV.to",
+        "title": "Stop Writing Rules for Coding Agents When Code Can Enforce Them",
+        "category_tag": "[AI/ML]",
+        "takeaway": "Markdown rules in AGENTS.md and CLAUDE.md drift after a few refactors. See how typed helpers, lint rules, and PostgreSQL keep coding agents safe. Currently trending on DEV.to with 3 developer upvotes and 5 technical comments.",
+        "url": "https://dev.to/tomerbendavid/stop-writing-rules-for-coding-agents-when-code-can-enforce-them-4g6i",
+        "discussion_url": "https://dev.to/tomerbendavid/stop-writing-rules-for-coding-agents-when-code-can-enforce-them-4g6i",
+        "author": "tomerbendavid",
+        "score": 3,
+        "comments_count": 5,
+        "published_at": "2026-12-19T08:15:16Z"
+      },
+      {
+        "uid": "devto_5313029",
+        "source": "DEV.to",
+        "title": "I Built An Immutable Hashmap That Outperforms Python 3.15 Native Frozendict",
+        "category_tag": "[Systems]",
+        "takeaway": "Hello 👋! So there I was, staring at Python 3.15's brand new native frozendict, feeling that. Currently trending on DEV.to with 23 developer upvotes and 17 technical comments.",
+        "url": "https://dev.to/wiseai/i-built-an-immutable-hashmap-that-outperforms-python-315-native-frozendict-355m",
+        "discussion_url": "https://dev.to/wiseai/i-built-an-immutable-hashmap-that-outperforms-python-315-native-frozendict-355m",
+        "author": "wiseai",
+        "score": 23,
+        "comments_count": 17,
+        "published_at": "2026-12-19T15:34:55Z"
+      },
+      {
+        "uid": "devto_5311672",
+        "source": "DEV.to",
+        "title": "I Think Programmers Are Selling the Wrong Part of Their Brain",
+        "category_tag": "[System Design]",
+        "takeaway": "On the economics of knowing exactly why somebody is about to make a very expensive mistake. NEON. Currently trending on DEV.to with 3 developer upvotes and 0 technical comments.",
+        "url": "https://dev.to/numbpill3d/i-think-programmers-are-selling-the-wrong-part-of-their-brain-541d",
+        "discussion_url": "https://dev.to/numbpill3d/i-think-programmers-are-selling-the-wrong-part-of-their-brain-541d",
+        "author": "numbpill3d",
+        "score": 3,
+        "comments_count": 0,
+        "published_at": "2026-12-19T11:45:09Z"
+      }
+    ],
+    "telegram_delivery": {
+      "delivered": true,
+      "chunks_sent": 6,
+      "message_ids": [
+        568,
+        569,
+        570,
+        571,
+        572,
+        573
+      ],
+      "reason": null,
+      "recipients_count": 3,
+      "delivered_chat_ids": [
+        "7175508208",
+        "6921365227",
+        "7047992911"
+      ]
+    },
+    "formatted_messages": [
+      "🌐 <b>Global Developer Pulse &amp; Tech Digest</b>\n<i>Language: English · 6h Automated Pulse</i>\n\n💡 Curated 6-hour pulse of 10 high-signal engineering stories across Hacker News and DEV.to.\n────────────────────────\n\n<b>1. [Web Dev] Don&#x27;t pay Claude API rates</b>\nHacker News discussion (544 points, 251 comments). Currently trending on Hacker News with 544 developer upvotes and 251 technical comments.\n<i>Hacker News · ▲ 544 · @lukasschwab</i>\n🔗 <a href=\"https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50971112\">HN Discussion (251)</a>\n\n<b>2. [System Design] What code looks like when you&#x27;re blind</b>\nHacker News discussion (257 points, 38 comments). Currently trending on Hacker News with 257 developer upvotes and 38 technical comments.\n<i>Hacker News · ▲ 257 · @mwcampbell</i>\n🔗 <a href=\"https://quin.fyi/posts/what-code-looks-like.html\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50965110\">HN Discussion (38)</a>\n\n<b>3. [System Design] Woman experienced &#x27;hibernation-like&#x27; state in winter for more than 30 years</b>\nHacker News discussion (235 points, 122 comments). Currently trending on Hacker News with 235 developer upvotes and 122 technical comments.\n<i>Hacker News · ▲ 235 · @thunderbong</i>\n🔗 <a href=\"https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50961166\">HN Discussion (122)</a>\n\n<b>4. [System Design] City Wikis could make the internet kinda fun again</b>\nHacker News discussion (218 points, 62 comments). Currently trending on Hacker News with 218 developer upvotes and 62 technical comments.\n<i>Hacker News · ▲ 218 · @cookmeplox</i>\n🔗 <a href=\"https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50955613\">HN Discussion (62)</a>\n\n<b>5. [System Design] Notes from atop the A.I. summit</b>\nHacker News discussion (190 points, 102 comments). Currently trending on Hacker News with 190 developer upvotes and 102 technical comments.\n<i>Hacker News · ▲ 190 · @jashkenas</i>\n🔗 <a href=\"https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50951469\">HN Discussion (102)</a>\n\n<b>6. [AI/ML] To Ship or Not to Ship... Not Quite</b>\nA receipt and return tracker, built in one week. TL;DR: Not Quite is a free receipt and return. Currently trending on DEV.to with 17 developer upvotes and 2 technical comments.\n<i>DEV.to · ▲ 17 · @earlgreyhot1701d</i>\n🔗 <a href=\"https://dev.to/earlgreyhot1701d/to-ship-or-not-to-ship-not-quite-g34\">Read Source</a>\n\n<b>7. [AI/ML] My Tamper-Evident Log Wasn&#x27;t. Release Day Caught It.</b>\nMy Tamper-Evident Log Wasn&#x27;t. Release Day Caught It. The entire point of a tamper-evident. Currently trending on DEV.to with 15 developer upvotes and 8 technical comments.\n<i>DEV.to · ▲ 15 · @debashish_ghosal</i>\n🔗 <a href=\"https://dev.to/debashish_ghosal/my-tamper-evident-log-wasnt-release-day-caught-it-109f\">Read Source</a>\n\n<b>8. [AI/ML] Stop Writing Rules for Coding Agents When Code Can Enforce Them</b>\nMarkdown rules in AGENTS.md and CLAUDE.md drift after a few refactors. See how typed helpers, lint rules, and PostgreSQL keep coding agents safe. Currently trending on DEV.to with 3 developer upvotes and 5 technical comments.\n<i>DEV.to · ▲ 3 · @tomerbendavid</i>\n🔗 <a href=\"https://dev.to/tomerbendavid/stop-writing-rules-for-coding-agents-when-code-can-enforce-them-4g6i\">Read Source</a>",
+      "🌐 <b>Global Developer Pulse (Part 2)</b>\n────────────────────────\n\n<b>9. [Systems] I Built An Immutable Hashmap That Outperforms Python 3.15 Native Frozendict</b>\nHello 👋! So there I was, staring at Python 3.15&#x27;s brand new native frozendict, feeling that. Currently trending on DEV.to with 23 developer upvotes and 17 technical comments.\n<i>DEV.to · ▲ 23 · @wiseai</i>\n🔗 <a href=\"https://dev.to/wiseai/i-built-an-immutable-hashmap-that-outperforms-python-315-native-frozendict-355m\">Read Source</a>\n\n<b>10. [System Design] I Think Programmers Are Selling the Wrong Part of Their Brain</b>\nOn the economics of knowing exactly why somebody is about to make a very expensive mistake. NEON. Currently trending on DEV.to with 3 developer upvotes and 0 technical comments.\n<i>DEV.to · ▲ 3 · @numbpill3d</i>\n🔗 <a href=\"https://dev.to/numbpill3d/i-think-programmers-are-selling-the-wrong-part-of-their-brain-541d\">Read Source</a>"
+    ]
+  },
+  {
     "generated_at": "2026-12-19T20:58:05.994637+00:00",
     "output_language": "English",
     "model_used": "llama-3.3-70b-versatile",
