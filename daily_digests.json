@@ -1,5 +1,166 @@
 [
   {
+    "generated_at": "2026-12-20T16:58:43.934893+00:00",
+    "output_language": "English",
+    "model_used": "llama-3.3-70b-versatile",
+    "editorial_headline": "Curated 6-hour pulse of 10 high-signal engineering stories across Hacker News and DEV.to.",
+    "items": [
+      {
+        "uid": "hn_50976255",
+        "source": "Hacker News",
+        "title": "Block Anthropic traffic from your websites",
+        "category_tag": "[System Design]",
+        "takeaway": "Hacker News discussion (915 points, 393 comments). Currently trending on Hacker News with 915 developer upvotes and 393 technical comments.",
+        "url": "https://github.com/LEXUGE/robotic",
+        "discussion_url": "https://news.ycombinator.com/item?id=50976255",
+        "author": "ashbreaker",
+        "score": 915,
+        "comments_count": 393,
+        "published_at": "2026-12-20T12:37:23+00:00"
+      },
+      {
+        "uid": "hn_50975131",
+        "source": "Hacker News",
+        "title": "Show HN: A web browser for going down rabbit holes",
+        "category_tag": "[Web Dev]",
+        "takeaway": "Hey HN! I&#x27;m John, the solo dev behind Canvas Browser.<p>I&#x27;ve been working with canvas like UIs for work and wondered: what if we could apply the same UX to browsing the internet?<p>After a few months of working on this, I&#x27;m sharing my little experiment: <a href=\"https:&#x2F;&#x2F;canv. Currently trending on Hacker News with 248 developer upvotes and 126 technical comments.",
+        "url": "https://news.ycombinator.com/item?id=50975131",
+        "discussion_url": "https://news.ycombinator.com/item?id=50975131",
+        "author": "johndamaia",
+        "score": 248,
+        "comments_count": 126,
+        "published_at": "2026-12-20T09:50:06+00:00"
+      },
+      {
+        "uid": "hn_50945257",
+        "source": "Hacker News",
+        "title": "We Still Need to Memorise",
+        "category_tag": "[System Design]",
+        "takeaway": "Hacker News discussion (186 points, 72 comments). Currently trending on Hacker News with 186 developer upvotes and 72 technical comments.",
+        "url": "https://www.dcaulfield.com/memorisation-chatgpt",
+        "discussion_url": "https://news.ycombinator.com/item?id=50945257",
+        "author": "cauliflower99",
+        "score": 186,
+        "comments_count": 72,
+        "published_at": "2026-12-18T00:31:00+00:00"
+      },
+      {
+        "uid": "hn_50975293",
+        "source": "Hacker News",
+        "title": "40C3 – Schedule Calendar",
+        "category_tag": "[System Design]",
+        "takeaway": "Hacker News discussion (127 points, 11 comments). Currently trending on Hacker News with 127 developer upvotes and 11 technical comments.",
+        "url": "https://fahrplan.events.ccc.de/congress/2026/fahrplan/",
+        "discussion_url": "https://news.ycombinator.com/item?id=50975293",
+        "author": "qwertox",
+        "score": 127,
+        "comments_count": 11,
+        "published_at": "2026-12-20T10:20:00+00:00"
+      },
+      {
+        "uid": "hn_50939404",
+        "source": "Hacker News",
+        "title": "Show HN: Tiny Camera with Lidar and SLAM for drones and robots",
+        "category_tag": "[System Design]",
+        "takeaway": "Hacker News discussion (126 points, 34 comments). Currently trending on Hacker News with 126 developer upvotes and 34 technical comments.",
+        "url": "https://mightycamera.com/pro",
+        "discussion_url": "https://news.ycombinator.com/item?id=50939404",
+        "author": "asadm",
+        "score": 126,
+        "comments_count": 34,
+        "published_at": "2026-12-17T17:41:40+00:00"
+      },
+      {
+        "uid": "devto_5310272",
+        "source": "DEV.to",
+        "title": "I got tired of my AI chatbot either knowing too much or too little about my project",
+        "category_tag": "[AI/ML]",
+        "takeaway": "So quick context if you've never heard of ReptClip: it's a VS Code extension I've been building that. Currently trending on DEV.to with 61 developer upvotes and 4 technical comments.",
+        "url": "https://dev.to/necoz/i-got-tired-of-my-ai-chatbot-either-knowing-too-much-or-too-little-about-my-project-5djf",
+        "discussion_url": "https://dev.to/necoz/i-got-tired-of-my-ai-chatbot-either-knowing-too-much-or-too-little-about-my-project-5djf",
+        "author": "effessdev",
+        "score": 61,
+        "comments_count": 4,
+        "published_at": "2026-12-20T13:51:21Z"
+      },
+      {
+        "uid": "devto_5318546",
+        "source": "DEV.to",
+        "title": "What's the biggest project you've ever built based on Lines of Code (LOC)?",
+        "category_tag": "[Web Dev]",
+        "takeaway": "Mine is sitting at 16,004 lines. 👀 And it's not a website, an API wrapper, or another basic CRUD. Currently trending on DEV.to with 44 developer upvotes and 59 technical comments.",
+        "url": "https://dev.to/akhourianmolkumar/whats-the-biggest-project-youve-ever-built-based-on-lines-of-code-loc-2mii",
+        "discussion_url": "https://dev.to/akhourianmolkumar/whats-the-biggest-project-youve-ever-built-based-on-lines-of-code-loc-2mii",
+        "author": "akhourianmolkumar",
+        "score": 44,
+        "comments_count": 59,
+        "published_at": "2026-12-20T10:39:02Z"
+      },
+      {
+        "uid": "devto_5319250",
+        "source": "DEV.to",
+        "title": "I Built a Zero-Knowledge MCP Bridge to Let Claude.ai Edit My Local Codebase Safely",
+        "category_tag": "[AI/ML]",
+        "takeaway": "If you use claude.ai in the browser for coding, you already know the workflow tax: ask Claude for a. Currently trending on DEV.to with 24 developer upvotes and 0 technical comments.",
+        "url": "https://dev.to/startupcafe/i-built-a-zero-knowledge-mcp-bridge-to-let-claudeai-edit-my-local-codebase-safely-1a45",
+        "discussion_url": "https://dev.to/startupcafe/i-built-a-zero-knowledge-mcp-bridge-to-let-claudeai-edit-my-local-codebase-safely-1a45",
+        "author": "quantumtechcoder",
+        "score": 24,
+        "comments_count": 0,
+        "published_at": "2026-12-20T12:41:41Z"
+      },
+      {
+        "uid": "devto_5315618",
+        "source": "DEV.to",
+        "title": "I paid 25x for an AI reviewer. One written range rule did better.",
+        "category_tag": "[AI/ML]",
+        "takeaway": "My QA agent's reviewer cost $0.133 a run against $0.005 and still said PASS 7 times in 10 on tests that should fail. One written range rule made it INVALID 10…. Currently trending on DEV.to with 16 developer upvotes and 31 technical comments.",
+        "url": "https://dev.to/shubham399/i-paid-25x-for-an-ai-reviewer-one-written-range-rule-did-better-7ci",
+        "discussion_url": "https://dev.to/shubham399/i-paid-25x-for-an-ai-reviewer-one-written-range-rule-did-better-7ci",
+        "author": "shubham399",
+        "score": 16,
+        "comments_count": 31,
+        "published_at": "2026-12-20T00:47:22Z"
+      },
+      {
+        "uid": "devto_5316799",
+        "source": "DEV.to",
+        "title": "I built audio stories you play with your body. Turn toward a sound, hold your breath, close your eyes and listen",
+        "category_tag": "[System Design]",
+        "takeaway": "This is a submission for the Presage SmartSpectra SDK Challenge: Round Two. What I. Currently trending on DEV.to with 1 developer upvotes and 0 technical comments.",
+        "url": "https://dev.to/malbolged/i-built-audio-stories-you-play-with-your-body-turn-toward-a-sound-hold-your-breath-close-your-3fl8",
+        "discussion_url": "https://dev.to/malbolged/i-built-audio-stories-you-play-with-your-body-turn-toward-a-sound-hold-your-breath-close-your-3fl8",
+        "author": "malbolged",
+        "score": 1,
+        "comments_count": 0,
+        "published_at": "2026-12-20T05:22:33Z"
+      }
+    ],
+    "telegram_delivery": {
+      "delivered": true,
+      "chunks_sent": 6,
+      "message_ids": [
+        580,
+        581,
+        582,
+        583,
+        584,
+        585
+      ],
+      "reason": null,
+      "recipients_count": 3,
+      "delivered_chat_ids": [
+        "7175508208",
+        "6921365227",
+        "7047992911"
+      ]
+    },
+    "formatted_messages": [
+      "🌐 <b>Global Developer Pulse &amp; Tech Digest</b>\n<i>Language: English · 6h Automated Pulse</i>\n\n💡 Curated 6-hour pulse of 10 high-signal engineering stories across Hacker News and DEV.to.\n────────────────────────\n\n<b>1. [System Design] Block Anthropic traffic from your websites</b>\nHacker News discussion (915 points, 393 comments). Currently trending on Hacker News with 915 developer upvotes and 393 technical comments.\n<i>Hacker News · ▲ 915 · @ashbreaker</i>\n🔗 <a href=\"https://github.com/LEXUGE/robotic\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50976255\">HN Discussion (393)</a>\n\n<b>2. [Web Dev] Show HN: A web browser for going down rabbit holes</b>\nHey HN! I&amp;#x27;m John, the solo dev behind Canvas Browser.&lt;p&gt;I&amp;#x27;ve been working with canvas like UIs for work and wondered: what if we could apply the same UX to browsing the internet?&lt;p&gt;After a few months of working on this, I&amp;#x27;m sharing my little experiment: &lt;a href=&quot;https:&amp;#x2F;&amp;#x2F;canv. Currently trending on Hacker News with 248 developer upvotes and 126 technical comments.\n<i>Hacker News · ▲ 248 · @johndamaia</i>\n🔗 <a href=\"https://news.ycombinator.com/item?id=50975131\">Read Source</a>\n\n<b>3. [System Design] We Still Need to Memorise</b>\nHacker News discussion (186 points, 72 comments). Currently trending on Hacker News with 186 developer upvotes and 72 technical comments.\n<i>Hacker News · ▲ 186 · @cauliflower99</i>\n🔗 <a href=\"https://www.dcaulfield.com/memorisation-chatgpt\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50945257\">HN Discussion (72)</a>\n\n<b>4. [System Design] 40C3 – Schedule Calendar</b>\nHacker News discussion (127 points, 11 comments). Currently trending on Hacker News with 127 developer upvotes and 11 technical comments.\n<i>Hacker News · ▲ 127 · @qwertox</i>\n🔗 <a href=\"https://fahrplan.events.ccc.de/congress/2026/fahrplan/\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50975293\">HN Discussion (11)</a>\n\n<b>5. [System Design] Show HN: Tiny Camera with Lidar and SLAM for drones and robots</b>\nHacker News discussion (126 points, 34 comments). Currently trending on Hacker News with 126 developer upvotes and 34 technical comments.\n<i>Hacker News · ▲ 126 · @asadm</i>\n🔗 <a href=\"https://mightycamera.com/pro\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50939404\">HN Discussion (34)</a>\n\n<b>6. [AI/ML] I got tired of my AI chatbot either knowing too much or too little about my project</b>\nSo quick context if you&#x27;ve never heard of ReptClip: it&#x27;s a VS Code extension I&#x27;ve been building that. Currently trending on DEV.to with 61 developer upvotes and 4 technical comments.\n<i>DEV.to · ▲ 61 · @effessdev</i>\n🔗 <a href=\"https://dev.to/necoz/i-got-tired-of-my-ai-chatbot-either-knowing-too-much-or-too-little-about-my-project-5djf\">Read Source</a>\n\n<b>7. [Web Dev] What&#x27;s the biggest project you&#x27;ve ever built based on Lines of Code (LOC)?</b>\nMine is sitting at 16,004 lines. 👀 And it&#x27;s not a website, an API wrapper, or another basic CRUD. Currently trending on DEV.to with 44 developer upvotes and 59 technical comments.\n<i>DEV.to · ▲ 44 · @akhourianmolkumar</i>\n🔗 <a href=\"https://dev.to/akhourianmolkumar/whats-the-biggest-project-youve-ever-built-based-on-lines-of-code-loc-2mii\">Read Source</a>\n\n<b>8. [AI/ML] I Built a Zero-Knowledge MCP Bridge to Let Claude.ai Edit My Local Codebase Safely</b>\nIf you use claude.ai in the browser for coding, you already know the workflow tax: ask Claude for a. Currently trending on DEV.to with 24 developer upvotes and 0 technical comments.\n<i>DEV.to · ▲ 24 · @quantumtechcoder</i>\n🔗 <a href=\"https://dev.to/startupcafe/i-built-a-zero-knowledge-mcp-bridge-to-let-claudeai-edit-my-local-codebase-safely-1a45\">Read Source</a>",
+      "🌐 <b>Global Developer Pulse (Part 2)</b>\n────────────────────────\n\n<b>9. [AI/ML] I paid 25x for an AI reviewer. One written range rule did better.</b>\nMy QA agent&#x27;s reviewer cost $0.133 a run against $0.005 and still said PASS 7 times in 10 on tests that should fail. One written range rule made it INVALID 10…. Currently trending on DEV.to with 16 developer upvotes and 31 technical comments.\n<i>DEV.to · ▲ 16 · @shubham399</i>\n🔗 <a href=\"https://dev.to/shubham399/i-paid-25x-for-an-ai-reviewer-one-written-range-rule-did-better-7ci\">Read Source</a>\n\n<b>10. [System Design] I built audio stories you play with your body. Turn toward a sound, hold your breath, close your eyes and listen</b>\nThis is a submission for the Presage SmartSpectra SDK Challenge: Round Two. What I. Currently trending on DEV.to with 1 developer upvotes and 0 technical comments.\n<i>DEV.to · ▲ 1 · @malbolged</i>\n🔗 <a href=\"https://dev.to/malbolged/i-built-audio-stories-you-play-with-your-body-turn-toward-a-sound-hold-your-breath-close-your-3fl8\">Read Source</a>"
+    ]
+  },
+  {
     "generated_at": "2026-12-20T11:46:04.680231+00:00",
     "output_language": "English",
     "model_used": "llama-3.3-70b-versatile",
