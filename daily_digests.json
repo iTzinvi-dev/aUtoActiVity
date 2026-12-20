@@ -1,5 +1,166 @@
 [
   {
+    "generated_at": "2026-12-20T21:13:03.759521+00:00",
+    "output_language": "English",
+    "model_used": "llama-3.3-70b-versatile",
+    "editorial_headline": "Curated 6-hour pulse of 10 high-signal engineering stories across Hacker News and DEV.to.",
+    "items": [
+      {
+        "uid": "hn_50952276",
+        "source": "Hacker News",
+        "title": "Mistral 5 Architecture Notes",
+        "category_tag": "[System Design]",
+        "takeaway": "Hacker News discussion (215 points, 22 comments). Currently trending on Hacker News with 215 developer upvotes and 22 technical comments.",
+        "url": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html",
+        "discussion_url": "https://news.ycombinator.com/item?id=50952276",
+        "author": "ModelForge",
+        "score": 215,
+        "comments_count": 22,
+        "published_at": "2026-12-18T14:51:24+00:00"
+      },
+      {
+        "uid": "hn_50977627",
+        "source": "Hacker News",
+        "title": "Ask HN: What are your predictions for 2027?",
+        "category_tag": "[System Design]",
+        "takeaway": "- Use lists instead of long paragraphs. - One prediction per list item. Historical:<p>2026: <a href=\"https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=46297348\">https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=46297348</a><p>2025: <a href=\"https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=424. Currently trending on Hacker News with 205 developer upvotes and 461 technical comments.",
+        "url": "https://news.ycombinator.com/item?id=50977627",
+        "discussion_url": "https://news.ycombinator.com/item?id=50977627",
+        "author": "csomar",
+        "score": 205,
+        "comments_count": 461,
+        "published_at": "2026-12-20T15:06:01+00:00"
+      },
+      {
+        "uid": "hn_50979897",
+        "source": "Hacker News",
+        "title": "3FS: High Performance Distributed Filesystem",
+        "category_tag": "[System Design]",
+        "takeaway": "Hacker News discussion (171 points, 36 comments). Currently trending on Hacker News with 171 developer upvotes and 36 technical comments.",
+        "url": "https://github.com/deepseek-ai/3fs",
+        "discussion_url": "https://news.ycombinator.com/item?id=50979897",
+        "author": "anigbrowl",
+        "score": 171,
+        "comments_count": 36,
+        "published_at": "2026-12-20T18:22:56+00:00"
+      },
+      {
+        "uid": "hn_50937697",
+        "source": "Hacker News",
+        "title": "Rome: Rise and Fall – A new C64 strategy game",
+        "category_tag": "[System Design]",
+        "takeaway": "Hacker News discussion (158 points, 48 comments). Currently trending on Hacker News with 158 developer upvotes and 48 technical comments.",
+        "url": "https://windigoproductions.itch.io/rome-rise-and-fall",
+        "discussion_url": "https://news.ycombinator.com/item?id=50937697",
+        "author": "ibobev",
+        "score": 158,
+        "comments_count": 48,
+        "published_at": "2026-12-17T15:51:17+00:00"
+      },
+      {
+        "uid": "hn_50979750",
+        "source": "Hacker News",
+        "title": "A 17 year old macOS bug",
+        "category_tag": "[System Design]",
+        "takeaway": "Hacker News discussion (84 points, 11 comments). Currently trending on Hacker News with 84 developer upvotes and 11 technical comments.",
+        "url": "https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug",
+        "discussion_url": "https://news.ycombinator.com/item?id=50979750",
+        "author": "todsacerdoti",
+        "score": 84,
+        "comments_count": 11,
+        "published_at": "2026-12-20T18:11:16+00:00"
+      },
+      {
+        "uid": "devto_5321137",
+        "source": "DEV.to",
+        "title": "🐾 DEV Pet Corner #11: Show Us Your Pets!",
+        "category_tag": "[Open Source]",
+        "takeaway": "TL;DR DEV Pet Corner is back for another Sunday! It's a weekly series where we take a little break. Currently trending on DEV.to with 33 developer upvotes and 7 technical comments.",
+        "url": "https://dev.to/hemapriya_kanagala/dev-pet-corner-11-show-us-your-pets-1mn5",
+        "discussion_url": "https://dev.to/hemapriya_kanagala/dev-pet-corner-11-show-us-your-pets-1mn5",
+        "author": "hemapriya_kanagala",
+        "score": 33,
+        "comments_count": 7,
+        "published_at": "2026-12-20T18:26:35Z"
+      },
+      {
+        "uid": "devto_5319061",
+        "source": "DEV.to",
+        "title": "I checked whether a QR code really flips a 422B model",
+        "category_tag": "[AI/ML]",
+        "takeaway": "Okay, I need to tell you about this QR code, because I spent about three hours chasing it and the. Currently trending on DEV.to with 4 developer upvotes and 3 technical comments.",
+        "url": "https://dev.to/asynchronope/i-checked-whether-a-qr-code-really-flips-a-422b-model-5bpb",
+        "discussion_url": "https://dev.to/asynchronope/i-checked-whether-a-qr-code-really-flips-a-422b-model-5bpb",
+        "author": "asynchronope",
+        "score": 4,
+        "comments_count": 3,
+        "published_at": "2026-12-20T12:35:37Z"
+      },
+      {
+        "uid": "devto_5321254",
+        "source": "DEV.to",
+        "title": "Hushkey: a hands-free breath and blink calm switch for limited hand mobility",
+        "category_tag": "[System Design]",
+        "takeaway": "This is a submission for the Presage SmartSpectra SDK Challenge: Round Two What I. Currently trending on DEV.to with 5 developer upvotes and 2 technical comments.",
+        "url": "https://dev.to/priyanshu_jha_eee132b17e5/hushkey-a-hands-free-breath-and-blink-calm-switch-for-limited-hand-mobility-gef",
+        "discussion_url": "https://dev.to/priyanshu_jha_eee132b17e5/hushkey-a-hands-free-breath-and-blink-calm-switch-for-limited-hand-mobility-gef",
+        "author": "priyanshu_jha_eee132b17e5",
+        "score": 5,
+        "comments_count": 2,
+        "published_at": "2026-12-20T19:12:00Z"
+      },
+      {
+        "uid": "devto_5039057",
+        "source": "DEV.to",
+        "title": "📊 The Results: Near-ADAPT Quality, ~40% Fewer Layers, 200x Faster (and Why the Smaller Model Won)",
+        "category_tag": "[AI/ML]",
+        "takeaway": "Months of generating data. Two GPUs turning my room into a sauna. One thesis defense. 🎓 Time for the. Currently trending on DEV.to with 5 developer upvotes and 0 technical comments.",
+        "url": "https://dev.to/mrzaizai2k/the-results-near-adapt-quality-40-fewer-layers-200x-faster-and-why-the-smaller-model-won-4cdg",
+        "discussion_url": "https://dev.to/mrzaizai2k/the-results-near-adapt-quality-40-fewer-layers-200x-faster-and-why-the-smaller-model-won-4cdg",
+        "author": "mrzaizai2k",
+        "score": 5,
+        "comments_count": 0,
+        "published_at": "2026-12-20T13:00:00Z"
+      },
+      {
+        "uid": "devto_5315091",
+        "source": "DEV.to",
+        "title": "Which Solana DEX Pool Actually Moves the Price?",
+        "category_tag": "[Web Dev]",
+        "takeaway": "Built for the Long Tail hackathon (CoinGecko API × Superteam). Live app: pool-leader.vercel.app ·. Currently trending on DEV.to with 1 developer upvotes and 0 technical comments.",
+        "url": "https://dev.to/mzee04/which-solana-dex-pool-actually-moves-the-price-2l7a",
+        "discussion_url": "https://dev.to/mzee04/which-solana-dex-pool-actually-moves-the-price-2l7a",
+        "author": "mzee04",
+        "score": 1,
+        "comments_count": 0,
+        "published_at": "2026-12-19T23:13:20Z"
+      }
+    ],
+    "telegram_delivery": {
+      "delivered": true,
+      "chunks_sent": 6,
+      "message_ids": [
+        586,
+        587,
+        588,
+        589,
+        590,
+        591
+      ],
+      "reason": null,
+      "recipients_count": 3,
+      "delivered_chat_ids": [
+        "7175508208",
+        "6921365227",
+        "7047992911"
+      ]
+    },
+    "formatted_messages": [
+      "🌐 <b>Global Developer Pulse &amp; Tech Digest</b>\n<i>Language: English · 6h Automated Pulse</i>\n\n💡 Curated 6-hour pulse of 10 high-signal engineering stories across Hacker News and DEV.to.\n────────────────────────\n\n<b>1. [System Design] Mistral 5 Architecture Notes</b>\nHacker News discussion (215 points, 22 comments). Currently trending on Hacker News with 215 developer upvotes and 22 technical comments.\n<i>Hacker News · ▲ 215 · @ModelForge</i>\n🔗 <a href=\"https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50952276\">HN Discussion (22)</a>\n\n<b>2. [System Design] Ask HN: What are your predictions for 2027?</b>\n- Use lists instead of long paragraphs. - One prediction per list item. Historical:&lt;p&gt;2026: &lt;a href=&quot;https:&amp;#x2F;&amp;#x2F;news.ycombinator.com&amp;#x2F;item?id=46297348&quot;&gt;https:&amp;#x2F;&amp;#x2F;news.ycombinator.com&amp;#x2F;item?id=46297348&lt;/a&gt;&lt;p&gt;2025: &lt;a href=&quot;https:&amp;#x2F;&amp;#x2F;news.ycombinator.com&amp;#x2F;item?id=424. Currently trending on Hacker News with 205 developer upvotes and 461 technical comments.\n<i>Hacker News · ▲ 205 · @csomar</i>\n🔗 <a href=\"https://news.ycombinator.com/item?id=50977627\">Read Source</a>\n\n<b>3. [System Design] 3FS: High Performance Distributed Filesystem</b>\nHacker News discussion (171 points, 36 comments). Currently trending on Hacker News with 171 developer upvotes and 36 technical comments.\n<i>Hacker News · ▲ 171 · @anigbrowl</i>\n🔗 <a href=\"https://github.com/deepseek-ai/3fs\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50979897\">HN Discussion (36)</a>\n\n<b>4. [System Design] Rome: Rise and Fall – A new C64 strategy game</b>\nHacker News discussion (158 points, 48 comments). Currently trending on Hacker News with 158 developer upvotes and 48 technical comments.\n<i>Hacker News · ▲ 158 · @ibobev</i>\n🔗 <a href=\"https://windigoproductions.itch.io/rome-rise-and-fall\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50937697\">HN Discussion (48)</a>\n\n<b>5. [System Design] A 17 year old macOS bug</b>\nHacker News discussion (84 points, 11 comments). Currently trending on Hacker News with 84 developer upvotes and 11 technical comments.\n<i>Hacker News · ▲ 84 · @todsacerdoti</i>\n🔗 <a href=\"https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50979750\">HN Discussion (11)</a>\n\n<b>6. [Open Source] 🐾 DEV Pet Corner #11: Show Us Your Pets!</b>\nTL;DR DEV Pet Corner is back for another Sunday! It&#x27;s a weekly series where we take a little break. Currently trending on DEV.to with 33 developer upvotes and 7 technical comments.\n<i>DEV.to · ▲ 33 · @hemapriya_kanagala</i>\n🔗 <a href=\"https://dev.to/hemapriya_kanagala/dev-pet-corner-11-show-us-your-pets-1mn5\">Read Source</a>\n\n<b>7. [AI/ML] I checked whether a QR code really flips a 422B model</b>\nOkay, I need to tell you about this QR code, because I spent about three hours chasing it and the. Currently trending on DEV.to with 4 developer upvotes and 3 technical comments.\n<i>DEV.to · ▲ 4 · @asynchronope</i>\n🔗 <a href=\"https://dev.to/asynchronope/i-checked-whether-a-qr-code-really-flips-a-422b-model-5bpb\">Read Source</a>\n\n<b>8. [System Design] Hushkey: a hands-free breath and blink calm switch for limited hand mobility</b>\nThis is a submission for the Presage SmartSpectra SDK Challenge: Round Two What I. Currently trending on DEV.to with 5 developer upvotes and 2 technical comments.\n<i>DEV.to · ▲ 5 · @priyanshu_jha_eee132b17e5</i>\n🔗 <a href=\"https://dev.to/priyanshu_jha_eee132b17e5/hushkey-a-hands-free-breath-and-blink-calm-switch-for-limited-hand-mobility-gef\">Read Source</a>",
+      "🌐 <b>Global Developer Pulse (Part 2)</b>\n────────────────────────\n\n<b>9. [AI/ML] 📊 The Results: Near-ADAPT Quality, ~40% Fewer Layers, 200x Faster (and Why the Smaller Model Won)</b>\nMonths of generating data. Two GPUs turning my room into a sauna. One thesis defense. 🎓 Time for the. Currently trending on DEV.to with 5 developer upvotes and 0 technical comments.\n<i>DEV.to · ▲ 5 · @mrzaizai2k</i>\n🔗 <a href=\"https://dev.to/mrzaizai2k/the-results-near-adapt-quality-40-fewer-layers-200x-faster-and-why-the-smaller-model-won-4cdg\">Read Source</a>\n\n<b>10. [Web Dev] Which Solana DEX Pool Actually Moves the Price?</b>\nBuilt for the Long Tail hackathon (CoinGecko API × Superteam). Live app: pool-leader.vercel.app ·. Currently trending on DEV.to with 1 developer upvotes and 0 technical comments.\n<i>DEV.to · ▲ 1 · @mzee04</i>\n🔗 <a href=\"https://dev.to/mzee04/which-solana-dex-pool-actually-moves-the-price-2l7a\">Read Source</a>"
+    ]
+  },
+  {
     "generated_at": "2026-12-20T16:58:43.934893+00:00",
     "output_language": "English",
     "model_used": "llama-3.3-70b-versatile",
