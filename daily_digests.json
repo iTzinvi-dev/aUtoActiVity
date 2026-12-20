@@ -1,5 +1,153 @@
 [
   {
+    "generated_at": "2026-12-20T11:46:04.680231+00:00",
+    "output_language": "English",
+    "model_used": "llama-3.3-70b-versatile",
+    "editorial_headline": "Curated 6-hour pulse of 9 high-signal engineering stories across Hacker News and DEV.to.",
+    "items": [
+      {
+        "uid": "hn_50972876",
+        "source": "Hacker News",
+        "title": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
+        "category_tag": "[System Design]",
+        "takeaway": "Hacker News discussion (444 points, 203 comments). Currently trending on Hacker News with 444 developer upvotes and 203 technical comments.",
+        "url": "https://compute.cheap/models/deepseek-v4-1-flash",
+        "discussion_url": "https://news.ycombinator.com/item?id=50972876",
+        "author": "ethicsNotFound",
+        "score": 444,
+        "comments_count": 203,
+        "published_at": "2026-12-20T02:44:21+00:00"
+      },
+      {
+        "uid": "hn_50972208",
+        "source": "Hacker News",
+        "title": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
+        "category_tag": "[Open Source]",
+        "takeaway": "<a href=\"https:&#x2F;&#x2F;github.com&#x2F;openai&#x2F;math&#x2F;tree&#x2F;82134501e62799757b9ca899d24403885c3dd1bf&#x2F;preprints&#x2F;The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;openai&#x2F;math&#x2F. Currently trending on Hacker News with 278 developer upvotes and 227 technical comments.",
+        "url": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture",
+        "discussion_url": "https://news.ycombinator.com/item?id=50972208",
+        "author": "aghuang",
+        "score": 278,
+        "comments_count": 227,
+        "published_at": "2026-12-20T00:59:15+00:00"
+      },
+      {
+        "uid": "hn_50974454",
+        "source": "Hacker News",
+        "title": "TypeScript's new Content Mapper API is a big deal",
+        "category_tag": "[Web Dev]",
+        "takeaway": "Hacker News discussion (205 points, 46 comments). Currently trending on Hacker News with 205 developer upvotes and 46 technical comments.",
+        "url": "https://colinhacks.com/essays/typescript-content-mappers",
+        "discussion_url": "https://news.ycombinator.com/item?id=50974454",
+        "author": "colinmcd",
+        "score": 205,
+        "comments_count": 46,
+        "published_at": "2026-12-20T07:48:49+00:00"
+      },
+      {
+        "uid": "hn_50972864",
+        "source": "Hacker News",
+        "title": "Show HN: ESP-DECT, a DECT base station on a $5 ESP32-S3, no DECT chip",
+        "category_tag": "[System Design]",
+        "takeaway": "Hacker News discussion (104 points, 31 comments). Currently trending on Hacker News with 104 developer upvotes and 31 technical comments.",
+        "url": "https://github.com/gianklug/esp-dect",
+        "discussion_url": "https://news.ycombinator.com/item?id=50972864",
+        "author": "coderion",
+        "score": 104,
+        "comments_count": 31,
+        "published_at": "2026-12-20T02:43:03+00:00"
+      },
+      {
+        "uid": "hn_50929628",
+        "source": "Hacker News",
+        "title": "The reconstructed Simula 1986 standard is now available",
+        "category_tag": "[System Design]",
+        "takeaway": "This year I gained access to the minutes of the Simula Standards Group. I&#x27;m doing a study on the evolution of the language.<p>As a side effect and to my surprise, the document assumed to be the 1986 standard so far turned out to actually be an incomplete draft. The 1986 SSG minutes not only con. Currently trending on Hacker News with 84 developer upvotes and 4 technical comments.",
+        "url": "https://news.ycombinator.com/item?id=50929628",
+        "discussion_url": "https://news.ycombinator.com/item?id=50929628",
+        "author": "Rochus",
+        "score": 84,
+        "comments_count": 4,
+        "published_at": "2026-12-17T02:15:52+00:00"
+      },
+      {
+        "uid": "devto_5315522",
+        "source": "DEV.to",
+        "title": "Don't Copy My CLAUDE.md — Install the Synthetic Scars Sourdough Starter Kit Instead",
+        "category_tag": "[AI/ML]",
+        "takeaway": "Why copying someone else's static AI rules file rots on contact, and how a 10-second install of the Synthetic Scars Sourdough Starter Kit gives Antigravity, Claude Code, Codex, Cursor, and Gemini CLI a declarative Makefile DAG, an onboarding interview, and your own domain scars. Currently trending on DEV.to with 14 developer upvotes and 19 technical comments.",
+        "url": "https://dev.to/gde/dont-copy-my-claudemd-install-the-synthetic-scars-sourdough-starter-kit-instead-4kdb",
+        "discussion_url": "https://dev.to/gde/dont-copy-my-claudemd-install-the-synthetic-scars-sourdough-starter-kit-instead-4kdb",
+        "author": "randalschwartz",
+        "score": 14,
+        "comments_count": 19,
+        "published_at": "2026-12-20T00:19:07Z"
+      },
+      {
+        "uid": "devto_5317537",
+        "source": "DEV.to",
+        "title": "Why 90% of Side Projects Die in localhost:3000 (And How to Actually Ship)",
+        "category_tag": "[System Design]",
+        "takeaway": "Every developer has a graveyard. Not a real one—a folder on your hard drive called projects or dev. Currently trending on DEV.to with 41 developer upvotes and 8 technical comments.",
+        "url": "https://dev.to/necoz/why-90-of-side-projects-die-in-localhost3000-and-how-to-actually-ship-5b4h",
+        "discussion_url": "https://dev.to/necoz/why-90-of-side-projects-die-in-localhost3000-and-how-to-actually-ship-5b4h",
+        "author": "pratyush_ranjan_roul",
+        "score": 41,
+        "comments_count": 8,
+        "published_at": "2026-12-20T07:36:25Z"
+      },
+      {
+        "uid": "devto_5318148",
+        "source": "DEV.to",
+        "title": "5 tools that helped me stop reaching for my phone between builds",
+        "category_tag": "[System Design]",
+        "takeaway": "You know the moment. You hit run, the build takes 40 seconds, and your hand is already on your phone. Currently trending on DEV.to with 17 developer upvotes and 4 technical comments.",
+        "url": "https://dev.to/james_anderson_h/5-tools-that-helped-me-stop-reaching-for-my-phone-between-builds-fal",
+        "discussion_url": "https://dev.to/james_anderson_h/5-tools-that-helped-me-stop-reaching-for-my-phone-between-builds-fal",
+        "author": "james_anderson_h",
+        "score": 17,
+        "comments_count": 4,
+        "published_at": "2026-12-20T09:22:29Z"
+      },
+      {
+        "uid": "devto_5317835",
+        "source": "DEV.to",
+        "title": "Reddit experts please help me!",
+        "category_tag": "[System Design]",
+        "takeaway": "I've been a software developer for decades, but I'm practically a beginner when it comes to. Currently trending on DEV.to with 27 developer upvotes and 3 technical comments.",
+        "url": "https://dev.to/startupcafe/reddit-experts-please-help-me-130i",
+        "discussion_url": "https://dev.to/startupcafe/reddit-experts-please-help-me-130i",
+        "author": "pengeszikra",
+        "score": 27,
+        "comments_count": 3,
+        "published_at": "2026-12-20T08:35:41Z"
+      }
+    ],
+    "telegram_delivery": {
+      "delivered": true,
+      "chunks_sent": 6,
+      "message_ids": [
+        574,
+        575,
+        576,
+        577,
+        578,
+        579
+      ],
+      "reason": null,
+      "recipients_count": 3,
+      "delivered_chat_ids": [
+        "7175508208",
+        "6921365227",
+        "7047992911"
+      ]
+    },
+    "formatted_messages": [
+      "🌐 <b>Global Developer Pulse &amp; Tech Digest</b>\n<i>Language: English · 6h Automated Pulse</i>\n\n💡 Curated 6-hour pulse of 9 high-signal engineering stories across Hacker News and DEV.to.\n────────────────────────\n\n<b>1. [System Design] Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s</b>\nHacker News discussion (444 points, 203 comments). Currently trending on Hacker News with 444 developer upvotes and 203 technical comments.\n<i>Hacker News · ▲ 444 · @ethicsNotFound</i>\n🔗 <a href=\"https://compute.cheap/models/deepseek-v4-1-flash\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50972876\">HN Discussion (203)</a>\n\n<b>2. [Open Source] The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q</b>\n&lt;a href=&quot;https:&amp;#x2F;&amp;#x2F;github.com&amp;#x2F;openai&amp;#x2F;math&amp;#x2F;tree&amp;#x2F;82134501e62799757b9ca899d24403885c3dd1bf&amp;#x2F;preprints&amp;#x2F;The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026&quot; rel=&quot;nofollow&quot;&gt;https:&amp;#x2F;&amp;#x2F;github.com&amp;#x2F;openai&amp;#x2F;math&amp;#x2F. Currently trending on Hacker News with 278 developer upvotes and 227 technical comments.\n<i>Hacker News · ▲ 278 · @aghuang</i>\n🔗 <a href=\"https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50972208\">HN Discussion (227)</a>\n\n<b>3. [Web Dev] TypeScript&#x27;s new Content Mapper API is a big deal</b>\nHacker News discussion (205 points, 46 comments). Currently trending on Hacker News with 205 developer upvotes and 46 technical comments.\n<i>Hacker News · ▲ 205 · @colinmcd</i>\n🔗 <a href=\"https://colinhacks.com/essays/typescript-content-mappers\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50974454\">HN Discussion (46)</a>\n\n<b>4. [System Design] Show HN: ESP-DECT, a DECT base station on a $5 ESP32-S3, no DECT chip</b>\nHacker News discussion (104 points, 31 comments). Currently trending on Hacker News with 104 developer upvotes and 31 technical comments.\n<i>Hacker News · ▲ 104 · @coderion</i>\n🔗 <a href=\"https://github.com/gianklug/esp-dect\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50972864\">HN Discussion (31)</a>\n\n<b>5. [System Design] The reconstructed Simula 1986 standard is now available</b>\nThis year I gained access to the minutes of the Simula Standards Group. I&amp;#x27;m doing a study on the evolution of the language.&lt;p&gt;As a side effect and to my surprise, the document assumed to be the 1986 standard so far turned out to actually be an incomplete draft. The 1986 SSG minutes not only con. Currently trending on Hacker News with 84 developer upvotes and 4 technical comments.\n<i>Hacker News · ▲ 84 · @Rochus</i>\n🔗 <a href=\"https://news.ycombinator.com/item?id=50929628\">Read Source</a>\n\n<b>6. [AI/ML] Don&#x27;t Copy My CLAUDE.md — Install the Synthetic Scars Sourdough Starter Kit Instead</b>\nWhy copying someone else&#x27;s static AI rules file rots on contact, and how a 10-second install of the Synthetic Scars Sourdough Starter Kit gives Antigravity, Claude Code, Codex, Cursor, and Gemini CLI a declarative Makefile DAG, an onboarding interview, and your own domain scars. Currently trending on DEV.to with 14 developer upvotes and 19 technical comments.\n<i>DEV.to · ▲ 14 · @randalschwartz</i>\n🔗 <a href=\"https://dev.to/gde/dont-copy-my-claudemd-install-the-synthetic-scars-sourdough-starter-kit-instead-4kdb\">Read Source</a>\n\n<b>7. [System Design] Why 90% of Side Projects Die in localhost:3000 (And How to Actually Ship)</b>\nEvery developer has a graveyard. Not a real one—a folder on your hard drive called projects or dev. Currently trending on DEV.to with 41 developer upvotes and 8 technical comments.\n<i>DEV.to · ▲ 41 · @pratyush_ranjan_roul</i>\n🔗 <a href=\"https://dev.to/necoz/why-90-of-side-projects-die-in-localhost3000-and-how-to-actually-ship-5b4h\">Read Source</a>",
+      "🌐 <b>Global Developer Pulse (Part 2)</b>\n────────────────────────\n\n<b>8. [System Design] 5 tools that helped me stop reaching for my phone between builds</b>\nYou know the moment. You hit run, the build takes 40 seconds, and your hand is already on your phone. Currently trending on DEV.to with 17 developer upvotes and 4 technical comments.\n<i>DEV.to · ▲ 17 · @james_anderson_h</i>\n🔗 <a href=\"https://dev.to/james_anderson_h/5-tools-that-helped-me-stop-reaching-for-my-phone-between-builds-fal\">Read Source</a>\n\n<b>9. [System Design] Reddit experts please help me!</b>\nI&#x27;ve been a software developer for decades, but I&#x27;m practically a beginner when it comes to. Currently trending on DEV.to with 27 developer upvotes and 3 technical comments.\n<i>DEV.to · ▲ 27 · @pengeszikra</i>\n🔗 <a href=\"https://dev.to/startupcafe/reddit-experts-please-help-me-130i\">Read Source</a>"
+    ]
+  },
+  {
     "generated_at": "2026-12-20T04:00:35.843720+00:00",
     "output_language": "English",
     "model_used": "llama-3.3-70b-versatile",
