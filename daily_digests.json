@@ -1,5 +1,166 @@
 [
   {
+    "generated_at": "2026-12-21T14:32:00.531815+00:00",
+    "output_language": "English",
+    "model_used": "llama-3.3-70b-versatile",
+    "editorial_headline": "Curated 6-hour pulse of 10 high-signal engineering stories across Hacker News and DEV.to.",
+    "items": [
+      {
+        "uid": "hn_50988103",
+        "source": "Hacker News",
+        "title": "To Anthropic: \"Not a great way for paying back what you learned from others\"",
+        "category_tag": "[System Design]",
+        "takeaway": "Hacker News discussion (758 points, 315 comments). Currently trending on Hacker News with 758 developer upvotes and 315 technical comments.",
+        "url": "https://twitter.com/arthurmensch/status/2134902728568774739",
+        "discussion_url": "https://news.ycombinator.com/item?id=50988103",
+        "author": "matthieu_bl",
+        "score": 758,
+        "comments_count": 315,
+        "published_at": "2026-12-21T09:32:34+00:00"
+      },
+      {
+        "uid": "hn_50983461",
+        "source": "Hacker News",
+        "title": "Japan's smartphone act at one year: app fees fall, 4% switched browser or search",
+        "category_tag": "[System Design]",
+        "takeaway": "Hacker News discussion (250 points, 102 comments). Currently trending on Hacker News with 250 developer upvotes and 102 technical comments.",
+        "url": "https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens",
+        "discussion_url": "https://news.ycombinator.com/item?id=50983461",
+        "author": "tomclancy",
+        "score": 250,
+        "comments_count": 102,
+        "published_at": "2026-12-21T00:22:16+00:00"
+      },
+      {
+        "uid": "hn_50988234",
+        "source": "Hacker News",
+        "title": "Working on Servo and improving the web platform for everyone",
+        "category_tag": "[Web Dev]",
+        "takeaway": "Hacker News discussion (238 points, 75 comments). Currently trending on Hacker News with 238 developer upvotes and 75 technical comments.",
+        "url": "https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/",
+        "discussion_url": "https://news.ycombinator.com/item?id=50988234",
+        "author": "robin_reala",
+        "score": 238,
+        "comments_count": 75,
+        "published_at": "2026-12-21T09:47:28+00:00"
+      },
+      {
+        "uid": "hn_50952351",
+        "source": "Hacker News",
+        "title": "Formal Methods Theater",
+        "category_tag": "[System Design]",
+        "takeaway": "Hacker News discussion (238 points, 91 comments). Currently trending on Hacker News with 238 developer upvotes and 91 technical comments.",
+        "url": "https://buttondown.com/hillelwayne/archive/formal-methods-theater/",
+        "discussion_url": "https://news.ycombinator.com/item?id=50952351",
+        "author": "jgrodziski",
+        "score": 238,
+        "comments_count": 91,
+        "published_at": "2026-12-18T14:58:17+00:00"
+      },
+      {
+        "uid": "hn_50989599",
+        "source": "Hacker News",
+        "title": "Meta Spies on Muse Conversations",
+        "category_tag": "[System Design]",
+        "takeaway": "Hacker News discussion (133 points, 57 comments). Currently trending on Hacker News with 133 developer upvotes and 57 technical comments.",
+        "url": "https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html",
+        "discussion_url": "https://news.ycombinator.com/item?id=50989599",
+        "author": "ndr",
+        "score": 133,
+        "comments_count": 57,
+        "published_at": "2026-12-21T12:23:01+00:00"
+      },
+      {
+        "uid": "devto_5321289",
+        "source": "DEV.to",
+        "title": "music monday",
+        "category_tag": "[System Design]",
+        "takeaway": "Let's make our mondays a little more magical with music! 🎶 Sometimes a song can brighten our day,. Currently trending on DEV.to with 51 developer upvotes and 6 technical comments.",
+        "url": "https://dev.to/necoz/music-monday-7be",
+        "discussion_url": "https://dev.to/necoz/music-monday-7be",
+        "author": "star123",
+        "score": 51,
+        "comments_count": 6,
+        "published_at": "2026-12-21T12:17:02Z"
+      },
+      {
+        "uid": "devto_5325494",
+        "source": "DEV.to",
+        "title": "12,000 Reactions to Deleting It: What Went Wrong With Anthropic's New Language",
+        "category_tag": "[AI/ML]",
+        "takeaway": "59,151 files. 13,271,239 lines. All deleted, zero added. That is pull request #27 on Anthropic's. Currently trending on DEV.to with 21 developer upvotes and 11 technical comments.",
+        "url": "https://dev.to/varshithvhegde/12000-reactions-to-deleting-it-what-went-wrong-with-anthropics-new-language-54h",
+        "discussion_url": "https://dev.to/varshithvhegde/12000-reactions-to-deleting-it-what-went-wrong-with-anthropics-new-language-54h",
+        "author": "varshithvhegde",
+        "score": 21,
+        "comments_count": 11,
+        "published_at": "2026-12-21T07:37:08Z"
+      },
+      {
+        "uid": "devto_5324573",
+        "source": "DEV.to",
+        "title": "How many more records a memory-tight Ruby container can hold now",
+        "category_tag": "[Cloud/DevOps]",
+        "takeaway": "Ruby 4.1's preview let a container with the same 450MB limit hold at least 100,000 more small records than Ruby 3.4 before the kernel killed it, though the saving cost back some of the speed Ruby 4.0 had already picked up. Currently trending on DEV.to with 9 developer upvotes and 2 technical comments.",
+        "url": "https://dev.to/alexgeorgiev17/how-many-more-records-a-memory-tight-ruby-container-can-hold-now-5djd",
+        "discussion_url": "https://dev.to/alexgeorgiev17/how-many-more-records-a-memory-tight-ruby-container-can-hold-now-5djd",
+        "author": "alexgeorgiev17",
+        "score": 9,
+        "comments_count": 2,
+        "published_at": "2026-12-21T11:00:00Z"
+      },
+      {
+        "uid": "devto_5329108",
+        "source": "DEV.to",
+        "title": "The Startup Café Weekly ☕ Edition 2, pull up a chair",
+        "category_tag": "[Open Source]",
+        "takeaway": "The best posts, people, tools, projects and news from 14 to 20 December 2026, explained in easy words. Currently trending on DEV.to with 32 developer upvotes and 12 technical comments.",
+        "url": "https://dev.to/startupcafe/the-startup-cafe-weekly-edition-2-pull-up-a-chair-306n",
+        "discussion_url": "https://dev.to/startupcafe/the-startup-cafe-weekly-edition-2-pull-up-a-chair-306n",
+        "author": "hanzla",
+        "score": 32,
+        "comments_count": 12,
+        "published_at": "2026-12-21T13:19:43Z"
+      },
+      {
+        "uid": "devto_5322543",
+        "source": "DEV.to",
+        "title": "The Model Had a Hunch. I Had an If Statement.",
+        "category_tag": "[AI/ML]",
+        "takeaway": "Why I built Hunch to test a new confidence threshold against the same recorded AI judgment, without calling the model again. Currently trending on DEV.to with 11 developer upvotes and 7 technical comments.",
+        "url": "https://dev.to/copyleftdev/the-model-had-a-hunch-i-had-an-if-statement-39a4",
+        "discussion_url": "https://dev.to/copyleftdev/the-model-had-a-hunch-i-had-an-if-statement-39a4",
+        "author": "copyleftdev",
+        "score": 11,
+        "comments_count": 7,
+        "published_at": "2026-12-20T23:50:54Z"
+      }
+    ],
+    "telegram_delivery": {
+      "delivered": true,
+      "chunks_sent": 6,
+      "message_ids": [
+        598,
+        599,
+        600,
+        601,
+        602,
+        603
+      ],
+      "reason": null,
+      "recipients_count": 3,
+      "delivered_chat_ids": [
+        "7175508208",
+        "6921365227",
+        "7047992911"
+      ]
+    },
+    "formatted_messages": [
+      "🌐 <b>Global Developer Pulse &amp; Tech Digest</b>\n<i>Language: English · 6h Automated Pulse</i>\n\n💡 Curated 6-hour pulse of 10 high-signal engineering stories across Hacker News and DEV.to.\n────────────────────────\n\n<b>1. [System Design] To Anthropic: &quot;Not a great way for paying back what you learned from others&quot;</b>\nHacker News discussion (758 points, 315 comments). Currently trending on Hacker News with 758 developer upvotes and 315 technical comments.\n<i>Hacker News · ▲ 758 · @matthieu_bl</i>\n🔗 <a href=\"https://twitter.com/arthurmensch/status/2134902728568774739\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50988103\">HN Discussion (315)</a>\n\n<b>2. [System Design] Japan&#x27;s smartphone act at one year: app fees fall, 4% switched browser or search</b>\nHacker News discussion (250 points, 102 comments). Currently trending on Hacker News with 250 developer upvotes and 102 technical comments.\n<i>Hacker News · ▲ 250 · @tomclancy</i>\n🔗 <a href=\"https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50983461\">HN Discussion (102)</a>\n\n<b>3. [Web Dev] Working on Servo and improving the web platform for everyone</b>\nHacker News discussion (238 points, 75 comments). Currently trending on Hacker News with 238 developer upvotes and 75 technical comments.\n<i>Hacker News · ▲ 238 · @robin_reala</i>\n🔗 <a href=\"https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50988234\">HN Discussion (75)</a>\n\n<b>4. [System Design] Formal Methods Theater</b>\nHacker News discussion (238 points, 91 comments). Currently trending on Hacker News with 238 developer upvotes and 91 technical comments.\n<i>Hacker News · ▲ 238 · @jgrodziski</i>\n🔗 <a href=\"https://buttondown.com/hillelwayne/archive/formal-methods-theater/\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50952351\">HN Discussion (91)</a>\n\n<b>5. [System Design] Meta Spies on Muse Conversations</b>\nHacker News discussion (133 points, 57 comments). Currently trending on Hacker News with 133 developer upvotes and 57 technical comments.\n<i>Hacker News · ▲ 133 · @ndr</i>\n🔗 <a href=\"https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50989599\">HN Discussion (57)</a>\n\n<b>6. [System Design] music monday</b>\nLet&#x27;s make our mondays a little more magical with music! 🎶 Sometimes a song can brighten our day,. Currently trending on DEV.to with 51 developer upvotes and 6 technical comments.\n<i>DEV.to · ▲ 51 · @star123</i>\n🔗 <a href=\"https://dev.to/necoz/music-monday-7be\">Read Source</a>\n\n<b>7. [AI/ML] 12,000 Reactions to Deleting It: What Went Wrong With Anthropic&#x27;s New Language</b>\n59,151 files. 13,271,239 lines. All deleted, zero added. That is pull request #27 on Anthropic&#x27;s. Currently trending on DEV.to with 21 developer upvotes and 11 technical comments.\n<i>DEV.to · ▲ 21 · @varshithvhegde</i>\n🔗 <a href=\"https://dev.to/varshithvhegde/12000-reactions-to-deleting-it-what-went-wrong-with-anthropics-new-language-54h\">Read Source</a>\n\n<b>8. [Cloud/DevOps] How many more records a memory-tight Ruby container can hold now</b>\nRuby 4.1&#x27;s preview let a container with the same 450MB limit hold at least 100,000 more small records than Ruby 3.4 before the kernel killed it, though the saving cost back some of the speed Ruby 4.0 had already picked up. Currently trending on DEV.to with 9 developer upvotes and 2 technical comments.\n<i>DEV.to · ▲ 9 · @alexgeorgiev17</i>\n🔗 <a href=\"https://dev.to/alexgeorgiev17/how-many-more-records-a-memory-tight-ruby-container-can-hold-now-5djd\">Read Source</a>",
+      "🌐 <b>Global Developer Pulse (Part 2)</b>\n────────────────────────\n\n<b>9. [Open Source] The Startup Café Weekly ☕ Edition 2, pull up a chair</b>\nThe best posts, people, tools, projects and news from 14 to 20 December 2026, explained in easy words. Currently trending on DEV.to with 32 developer upvotes and 12 technical comments.\n<i>DEV.to · ▲ 32 · @hanzla</i>\n🔗 <a href=\"https://dev.to/startupcafe/the-startup-cafe-weekly-edition-2-pull-up-a-chair-306n\">Read Source</a>\n\n<b>10. [AI/ML] The Model Had a Hunch. I Had an If Statement.</b>\nWhy I built Hunch to test a new confidence threshold against the same recorded AI judgment, without calling the model again. Currently trending on DEV.to with 11 developer upvotes and 7 technical comments.\n<i>DEV.to · ▲ 11 · @copyleftdev</i>\n🔗 <a href=\"https://dev.to/copyleftdev/the-model-had-a-hunch-i-had-an-if-statement-39a4\">Read Source</a>"
+    ]
+  },
+  {
     "generated_at": "2026-12-21T04:33:49.199558+00:00",
     "output_language": "English",
     "model_used": "llama-3.3-70b-versatile",
