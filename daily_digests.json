@@ -1,5 +1,153 @@
 [
   {
+    "generated_at": "2026-12-21T04:33:49.199558+00:00",
+    "output_language": "English",
+    "model_used": "llama-3.3-70b-versatile",
+    "editorial_headline": "Curated 6-hour pulse of 9 high-signal engineering stories across Hacker News and DEV.to.",
+    "items": [
+      {
+        "uid": "hn_50983207",
+        "source": "Hacker News",
+        "title": "Goodbye, Anthropic",
+        "category_tag": "[System Design]",
+        "takeaway": "Hacker News discussion (631 points, 295 comments). Currently trending on Hacker News with 631 developer upvotes and 295 technical comments.",
+        "url": "https://verne.sh/goodbye-anthropic/",
+        "discussion_url": "https://news.ycombinator.com/item?id=50983207",
+        "author": "v_e_r_n_e",
+        "score": 631,
+        "comments_count": 295,
+        "published_at": "2026-12-20T23:50:36+00:00"
+      },
+      {
+        "uid": "hn_50980867",
+        "source": "Hacker News",
+        "title": "I got a live feed of everyone's Gemini chat titles",
+        "category_tag": "[System Design]",
+        "takeaway": "Hacker News discussion (570 points, 171 comments). Currently trending on Hacker News with 570 developer upvotes and 171 technical comments.",
+        "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+        "discussion_url": "https://news.ycombinator.com/item?id=50980867",
+        "author": "sdko",
+        "score": 570,
+        "comments_count": 171,
+        "published_at": "2026-12-20T19:52:05+00:00"
+      },
+      {
+        "uid": "hn_50983657",
+        "source": "Hacker News",
+        "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
+        "category_tag": "[AI/ML]",
+        "takeaway": "Hacker News discussion (316 points, 89 comments). Currently trending on Hacker News with 316 developer upvotes and 89 technical comments.",
+        "url": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
+        "discussion_url": "https://news.ycombinator.com/item?id=50983657",
+        "author": "zanek",
+        "score": 316,
+        "comments_count": 89,
+        "published_at": "2026-12-21T00:41:17+00:00"
+      },
+      {
+        "uid": "hn_50983734",
+        "source": "Hacker News",
+        "title": "Anthropic's developer backlash has officially broken a GitHub record",
+        "category_tag": "[Open Source]",
+        "takeaway": "Hacker News discussion (306 points, 155 comments). Currently trending on Hacker News with 306 developer upvotes and 155 technical comments.",
+        "url": "https://twitter.com/hanoverr56/status/2134663585133412667",
+        "discussion_url": "https://news.ycombinator.com/item?id=50983734",
+        "author": "g42gregory",
+        "score": 306,
+        "comments_count": 155,
+        "published_at": "2026-12-21T00:50:08+00:00"
+      },
+      {
+        "uid": "hn_50984048",
+        "source": "Hacker News",
+        "title": "Anthropic to block Claude from being used to pretrain new AI models",
+        "category_tag": "[AI/ML]",
+        "takeaway": "Hacker News discussion (216 points, 45 comments). Currently trending on Hacker News with 216 developer upvotes and 45 technical comments.",
+        "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+        "discussion_url": "https://news.ycombinator.com/item?id=50984048",
+        "author": "pcvarmint",
+        "score": 216,
+        "comments_count": 45,
+        "published_at": "2026-12-21T01:30:52+00:00"
+      },
+      {
+        "uid": "devto_5318411",
+        "source": "DEV.to",
+        "title": "I fired a burst of requests at DigitalOcean's new quota endpoint",
+        "category_tag": "[Cloud/DevOps]",
+        "takeaway": "DigitalOcean's new resource-limits endpoint reports a 15-domain cap for my account, and creating them one at a time landed on exactly that number in three separate runs. Firing twenty requests at once didn't always agree - one burst left all 20 standing, independently confirmed with a separate listing call. Currently trending on DEV.to with 12 developer upvotes and 4 technical comments.",
+        "url": "https://dev.to/alexgeorgiev17/i-fired-a-burst-of-requests-at-digitaloceans-new-quota-endpoint-bbf",
+        "discussion_url": "https://dev.to/alexgeorgiev17/i-fired-a-burst-of-requests-at-digitaloceans-new-quota-endpoint-bbf",
+        "author": "alexgeorgiev17",
+        "score": 12,
+        "comments_count": 4,
+        "published_at": "2026-12-20T10:40:23Z"
+      },
+      {
+        "uid": "devto_5323612",
+        "source": "DEV.to",
+        "title": "Embeddings Explained: From LLM Internals to Vector Databases and RAG",
+        "category_tag": "[AI/ML]",
+        "takeaway": "If you have built anything with LLMs lately, you have run into three terms that always travel. Currently trending on DEV.to with 6 developer upvotes and 0 technical comments.",
+        "url": "https://dev.to/amananandrai/embeddings-explained-from-llm-internals-to-vector-databases-and-rag-31b",
+        "discussion_url": "https://dev.to/amananandrai/embeddings-explained-from-llm-internals-to-vector-databases-and-rag-31b",
+        "author": "amananandrai",
+        "score": 6,
+        "comments_count": 0,
+        "published_at": "2026-12-21T03:44:01Z"
+      },
+      {
+        "uid": "devto_5321761",
+        "source": "DEV.to",
+        "title": "7 ms, 0 tokens. Sentry showed me I’d sent the right orders to the wrong customer.",
+        "category_tag": "[AI/ML]",
+        "takeaway": "A semantic cache made my support agent 46% cheaper, and it leaked one customer's orders to another on 15% of turns. Here's how Sentry Agent Tracing found it. Currently trending on DEV.to with 6 developer upvotes and 0 technical comments.",
+        "url": "https://dev.to/c0demafia/7-ms-0-tokens-sentry-showed-me-id-sent-the-right-orders-to-the-wrong-customer-33lk",
+        "discussion_url": "https://dev.to/c0demafia/7-ms-0-tokens-sentry-showed-me-id-sent-the-right-orders-to-the-wrong-customer-33lk",
+        "author": "c0demafia",
+        "score": 6,
+        "comments_count": 0,
+        "published_at": "2026-12-20T21:25:02Z"
+      },
+      {
+        "uid": "devto_5321348",
+        "source": "DEV.to",
+        "title": "Rubric Room: Sentry Conversations caught a grading agent reusing the wrong rubric behind green tool calls",
+        "category_tag": "[AI/ML]",
+        "takeaway": "This is a submission for the Sentry Agent Tracing Challenge What I Built Rubric Room is a. Currently trending on DEV.to with 5 developer upvotes and 0 technical comments.",
+        "url": "https://dev.to/priyanshu_jha_eee132b17e5/rubric-room-sentry-conversations-caught-a-grading-agent-reusing-the-wrong-rubric-behind-green-tool-17o3",
+        "discussion_url": "https://dev.to/priyanshu_jha_eee132b17e5/rubric-room-sentry-conversations-caught-a-grading-agent-reusing-the-wrong-rubric-behind-green-tool-17o3",
+        "author": "priyanshu_jha_eee132b17e5",
+        "score": 5,
+        "comments_count": 0,
+        "published_at": "2026-12-20T19:06:43Z"
+      }
+    ],
+    "telegram_delivery": {
+      "delivered": true,
+      "chunks_sent": 6,
+      "message_ids": [
+        592,
+        593,
+        594,
+        595,
+        596,
+        597
+      ],
+      "reason": null,
+      "recipients_count": 3,
+      "delivered_chat_ids": [
+        "7175508208",
+        "6921365227",
+        "7047992911"
+      ]
+    },
+    "formatted_messages": [
+      "🌐 <b>Global Developer Pulse &amp; Tech Digest</b>\n<i>Language: English · 6h Automated Pulse</i>\n\n💡 Curated 6-hour pulse of 9 high-signal engineering stories across Hacker News and DEV.to.\n────────────────────────\n\n<b>1. [System Design] Goodbye, Anthropic</b>\nHacker News discussion (631 points, 295 comments). Currently trending on Hacker News with 631 developer upvotes and 295 technical comments.\n<i>Hacker News · ▲ 631 · @v_e_r_n_e</i>\n🔗 <a href=\"https://verne.sh/goodbye-anthropic/\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50983207\">HN Discussion (295)</a>\n\n<b>2. [System Design] I got a live feed of everyone&#x27;s Gemini chat titles</b>\nHacker News discussion (570 points, 171 comments). Currently trending on Hacker News with 570 developer upvotes and 171 technical comments.\n<i>Hacker News · ▲ 570 · @sdko</i>\n🔗 <a href=\"https://paul.koeck.dev/writeups/gemini-chat-titles\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50980867\">HN Discussion (171)</a>\n\n<b>3. [AI/ML] Anthropic&#x27;s Endgame: AI Guardrails Enforced by Law, Verified by Cryptography</b>\nHacker News discussion (316 points, 89 comments). Currently trending on Hacker News with 316 developer upvotes and 89 technical comments.\n<i>Hacker News · ▲ 316 · @zanek</i>\n🔗 <a href=\"https://danclark.org/blog/anthropic-verified-ai-guardrails\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50983657\">HN Discussion (89)</a>\n\n<b>4. [Open Source] Anthropic&#x27;s developer backlash has officially broken a GitHub record</b>\nHacker News discussion (306 points, 155 comments). Currently trending on Hacker News with 306 developer upvotes and 155 technical comments.\n<i>Hacker News · ▲ 306 · @g42gregory</i>\n🔗 <a href=\"https://twitter.com/hanoverr56/status/2134663585133412667\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50983734\">HN Discussion (155)</a>\n\n<b>5. [AI/ML] Anthropic to block Claude from being used to pretrain new AI models</b>\nHacker News discussion (216 points, 45 comments). Currently trending on Hacker News with 216 developer upvotes and 45 technical comments.\n<i>Hacker News · ▲ 216 · @pcvarmint</i>\n🔗 <a href=\"https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50984048\">HN Discussion (45)</a>\n\n<b>6. [Cloud/DevOps] I fired a burst of requests at DigitalOcean&#x27;s new quota endpoint</b>\nDigitalOcean&#x27;s new resource-limits endpoint reports a 15-domain cap for my account, and creating them one at a time landed on exactly that number in three separate runs. Firing twenty requests at once didn&#x27;t always agree - one burst left all 20 standing, independently confirmed with a separate listing call. Currently trending on DEV.to with 12 developer upvotes and 4 technical comments.\n<i>DEV.to · ▲ 12 · @alexgeorgiev17</i>\n🔗 <a href=\"https://dev.to/alexgeorgiev17/i-fired-a-burst-of-requests-at-digitaloceans-new-quota-endpoint-bbf\">Read Source</a>\n\n<b>7. [AI/ML] Embeddings Explained: From LLM Internals to Vector Databases and RAG</b>\nIf you have built anything with LLMs lately, you have run into three terms that always travel. Currently trending on DEV.to with 6 developer upvotes and 0 technical comments.\n<i>DEV.to · ▲ 6 · @amananandrai</i>\n🔗 <a href=\"https://dev.to/amananandrai/embeddings-explained-from-llm-internals-to-vector-databases-and-rag-31b\">Read Source</a>\n\n<b>8. [AI/ML] 7 ms, 0 tokens. Sentry showed me I’d sent the right orders to the wrong customer.</b>\nA semantic cache made my support agent 46% cheaper, and it leaked one customer&#x27;s orders to another on 15% of turns. Here&#x27;s how Sentry Agent Tracing found it. Currently trending on DEV.to with 6 developer upvotes and 0 technical comments.\n<i>DEV.to · ▲ 6 · @c0demafia</i>\n🔗 <a href=\"https://dev.to/c0demafia/7-ms-0-tokens-sentry-showed-me-id-sent-the-right-orders-to-the-wrong-customer-33lk\">Read Source</a>",
+      "🌐 <b>Global Developer Pulse (Part 2)</b>\n────────────────────────\n\n<b>9. [AI/ML] Rubric Room: Sentry Conversations caught a grading agent reusing the wrong rubric behind green tool calls</b>\nThis is a submission for the Sentry Agent Tracing Challenge What I Built Rubric Room is a. Currently trending on DEV.to with 5 developer upvotes and 0 technical comments.\n<i>DEV.to · ▲ 5 · @priyanshu_jha_eee132b17e5</i>\n🔗 <a href=\"https://dev.to/priyanshu_jha_eee132b17e5/rubric-room-sentry-conversations-caught-a-grading-agent-reusing-the-wrong-rubric-behind-green-tool-17o3\">Read Source</a>"
+    ]
+  },
+  {
     "generated_at": "2026-12-20T21:13:03.759521+00:00",
     "output_language": "English",
     "model_used": "llama-3.3-70b-versatile",
