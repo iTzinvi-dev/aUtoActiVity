@@ -1,5 +1,166 @@
 [
   {
+    "generated_at": "2026-12-22T13:39:39.484990+00:00",
+    "output_language": "English",
+    "model_used": "llama-3.3-70b-versatile",
+    "editorial_headline": "Curated 6-hour pulse of 10 high-signal engineering stories across Hacker News and DEV.to.",
+    "items": [
+      {
+        "uid": "hn_50999227",
+        "source": "Hacker News",
+        "title": "\"I can't give you that tokenizer\"",
+        "category_tag": "[System Design]",
+        "takeaway": "Hacker News discussion (2389 points, 673 comments). Currently trending on Hacker News with 2389 developer upvotes and 673 technical comments.",
+        "url": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
+        "discussion_url": "https://news.ycombinator.com/item?id=50999227",
+        "author": "ubutler",
+        "score": 2389,
+        "comments_count": 673,
+        "published_at": "2026-12-21T23:34:20+00:00"
+      },
+      {
+        "uid": "hn_51002442",
+        "source": "Hacker News",
+        "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
+        "category_tag": "[System Design]",
+        "takeaway": "Hacker News discussion (987 points, 262 comments). Currently trending on Hacker News with 987 developer upvotes and 262 technical comments.",
+        "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
+        "discussion_url": "https://news.ycombinator.com/item?id=51002442",
+        "author": "hoodied",
+        "score": 987,
+        "comments_count": 262,
+        "published_at": "2026-12-22T06:05:14+00:00"
+      },
+      {
+        "uid": "hn_51000839",
+        "source": "Hacker News",
+        "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
+        "category_tag": "[System Design]",
+        "takeaway": "Hacker News discussion (859 points, 430 comments). Currently trending on Hacker News with 859 developer upvotes and 430 technical comments.",
+        "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
+        "discussion_url": "https://news.ycombinator.com/item?id=51000839",
+        "author": "0xbadcafebee",
+        "score": 859,
+        "comments_count": 430,
+        "published_at": "2026-12-22T02:18:16+00:00"
+      },
+      {
+        "uid": "hn_51000756",
+        "source": "Hacker News",
+        "title": "Kimi K3.2 Flash",
+        "category_tag": "[System Design]",
+        "takeaway": "Hacker News discussion (730 points, 143 comments). Currently trending on Hacker News with 730 developer upvotes and 143 technical comments.",
+        "url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+        "discussion_url": "https://news.ycombinator.com/item?id=51000756",
+        "author": "tocariimaa",
+        "score": 730,
+        "comments_count": 143,
+        "published_at": "2026-12-22T02:10:43+00:00"
+      },
+      {
+        "uid": "hn_51002983",
+        "source": "Hacker News",
+        "title": "I'm canceling my Anthropic Max subscription",
+        "category_tag": "[Security]",
+        "takeaway": "In light of Anthropic’s recent restrictions on mathematics, research, biology, and security, I’ve decided I can no longer contribute to its revenue. Currently trending on Hacker News with 676 developer upvotes and 177 technical comments.",
+        "url": "https://news.ycombinator.com/item?id=51002983",
+        "discussion_url": "https://news.ycombinator.com/item?id=51002983",
+        "author": "Can_K",
+        "score": 676,
+        "comments_count": 177,
+        "published_at": "2026-12-22T07:34:38+00:00"
+      },
+      {
+        "uid": "devto_5335537",
+        "source": "DEV.to",
+        "title": "What's Your Chinese Zodiac Animal? Join The Third Cup's New Year Postcard Event",
+        "category_tag": "[Open Source]",
+        "takeaway": "Find your Chinese zodiac animal and make a bilingual Lunar New Year postcard at The Third Cup’s first. Currently trending on DEV.to with 110 developer upvotes and 81 technical comments.",
+        "url": "https://dev.to/thethirdcup/whats-your-chinese-zodiac-animal-join-the-third-cups-new-year-postcard-event-1o94",
+        "discussion_url": "https://dev.to/thethirdcup/whats-your-chinese-zodiac-animal-join-the-third-cups-new-year-postcard-event-1o94",
+        "author": "xulingfeng",
+        "score": 110,
+        "comments_count": 81,
+        "published_at": "2026-12-22T08:10:16Z"
+      },
+      {
+        "uid": "devto_5333449",
+        "source": "DEV.to",
+        "title": "The worst advice juniors get is \"just build something\"",
+        "category_tag": "[Open Source]",
+        "takeaway": "Every thread about getting into tech ends the same way. Build something. Put it on GitHub. Employers. Currently trending on DEV.to with 76 developer upvotes and 21 technical comments.",
+        "url": "https://dev.to/maame-codes/the-worst-advice-juniors-get-is-just-build-something-465m",
+        "discussion_url": "https://dev.to/maame-codes/the-worst-advice-juniors-get-is-just-build-something-465m",
+        "author": "maame-codes",
+        "score": 76,
+        "comments_count": 21,
+        "published_at": "2026-12-22T01:38:26Z"
+      },
+      {
+        "uid": "devto_5328794",
+        "source": "DEV.to",
+        "title": "Top 7 Featured DEV Posts of the Week",
+        "category_tag": "[System Design]",
+        "takeaway": "Welcome to this week's Top 7, where the DEV editorial team handpicks their favorite posts from the. Currently trending on DEV.to with 37 developer upvotes and 8 technical comments.",
+        "url": "https://dev.to/devteam/top-7-featured-dev-posts-of-the-week-g57",
+        "discussion_url": "https://dev.to/devteam/top-7-featured-dev-posts-of-the-week-g57",
+        "author": "heyitsjem",
+        "score": 37,
+        "comments_count": 8,
+        "published_at": "2026-12-22T13:00:00Z"
+      },
+      {
+        "uid": "devto_5233250",
+        "source": "DEV.to",
+        "title": "Why Are We Rewriting Everything in Rust?",
+        "category_tag": "[Systems]",
+        "takeaway": "Recently, I have noticed more discussions about companies moving parts of their applications to Rust. Currently trending on DEV.to with 45 developer upvotes and 11 technical comments.",
+        "url": "https://dev.to/necoz/why-are-we-rewriting-everything-in-rust-2g72",
+        "discussion_url": "https://dev.to/necoz/why-are-we-rewriting-everything-in-rust-2g72",
+        "author": "glnurltn",
+        "score": 45,
+        "comments_count": 11,
+        "published_at": "2026-12-22T06:00:00Z"
+      },
+      {
+        "uid": "devto_5319969",
+        "source": "DEV.to",
+        "title": "ReptClip got a browser extension. No more Ctrl+C & Ctrl+V. 🦎",
+        "category_tag": "[AI/ML]",
+        "takeaway": "So quick context if you've never heard of ReptClip: it's a VS Code extension I've been building that. Currently trending on DEV.to with 53 developer upvotes and 30 technical comments.",
+        "url": "https://dev.to/reptclip/reptclip-got-a-browser-extension-no-more-ctrlc-ctrlv-57ib",
+        "discussion_url": "https://dev.to/reptclip/reptclip-got-a-browser-extension-no-more-ctrlc-ctrlv-57ib",
+        "author": "effessdev",
+        "score": 53,
+        "comments_count": 30,
+        "published_at": "2026-12-22T12:01:28Z"
+      }
+    ],
+    "telegram_delivery": {
+      "delivered": true,
+      "chunks_sent": 6,
+      "message_ids": [
+        610,
+        611,
+        612,
+        613,
+        614,
+        615
+      ],
+      "reason": null,
+      "recipients_count": 3,
+      "delivered_chat_ids": [
+        "7175508208",
+        "6921365227",
+        "7047992911"
+      ]
+    },
+    "formatted_messages": [
+      "🌐 <b>Global Developer Pulse &amp; Tech Digest</b>\n<i>Language: English · 6h Automated Pulse</i>\n\n💡 Curated 6-hour pulse of 10 high-signal engineering stories across Hacker News and DEV.to.\n────────────────────────\n\n<b>1. [System Design] &quot;I can&#x27;t give you that tokenizer&quot;</b>\nHacker News discussion (2389 points, 673 comments). Currently trending on Hacker News with 2389 developer upvotes and 673 technical comments.\n<i>Hacker News · ▲ 2389 · @ubutler</i>\n🔗 <a href=\"https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50999227\">HN Discussion (673)</a>\n\n<b>2. [System Design] Claude won&#x27;t finish an XSS audit on my own website without “Defense Access”</b>\nHacker News discussion (987 points, 262 comments). Currently trending on Hacker News with 987 developer upvotes and 262 technical comments.\n<i>Hacker News · ▲ 987 · @hoodied</i>\n🔗 <a href=\"https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=51002442\">HN Discussion (262)</a>\n\n<b>3. [System Design] DeepSeek prices may be causing Anthropic to influence government regulations</b>\nHacker News discussion (859 points, 430 comments). Currently trending on Hacker News with 859 developer upvotes and 430 technical comments.\n<i>Hacker News · ▲ 859 · @0xbadcafebee</i>\n🔗 <a href=\"https://mutable.cc/blog/deepseek-is-crushing-anthropic/\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=51000839\">HN Discussion (430)</a>\n\n<b>4. [System Design] Kimi K3.2 Flash</b>\nHacker News discussion (730 points, 143 comments). Currently trending on Hacker News with 730 developer upvotes and 143 technical comments.\n<i>Hacker News · ▲ 730 · @tocariimaa</i>\n🔗 <a href=\"https://www.kimi.ai/blog/kimi-k3-2-flash\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=51000756\">HN Discussion (143)</a>\n\n<b>5. [Security] I&#x27;m canceling my Anthropic Max subscription</b>\nIn light of Anthropic’s recent restrictions on mathematics, research, biology, and security, I’ve decided I can no longer contribute to its revenue. Currently trending on Hacker News with 676 developer upvotes and 177 technical comments.\n<i>Hacker News · ▲ 676 · @Can_K</i>\n🔗 <a href=\"https://news.ycombinator.com/item?id=51002983\">Read Source</a>\n\n<b>6. [Open Source] What&#x27;s Your Chinese Zodiac Animal? Join The Third Cup&#x27;s New Year Postcard Event</b>\nFind your Chinese zodiac animal and make a bilingual Lunar New Year postcard at The Third Cup’s first. Currently trending on DEV.to with 110 developer upvotes and 81 technical comments.\n<i>DEV.to · ▲ 110 · @xulingfeng</i>\n🔗 <a href=\"https://dev.to/thethirdcup/whats-your-chinese-zodiac-animal-join-the-third-cups-new-year-postcard-event-1o94\">Read Source</a>\n\n<b>7. [Open Source] The worst advice juniors get is &quot;just build something&quot;</b>\nEvery thread about getting into tech ends the same way. Build something. Put it on GitHub. Employers. Currently trending on DEV.to with 76 developer upvotes and 21 technical comments.\n<i>DEV.to · ▲ 76 · @maame-codes</i>\n🔗 <a href=\"https://dev.to/maame-codes/the-worst-advice-juniors-get-is-just-build-something-465m\">Read Source</a>\n\n<b>8. [System Design] Top 7 Featured DEV Posts of the Week</b>\nWelcome to this week&#x27;s Top 7, where the DEV editorial team handpicks their favorite posts from the. Currently trending on DEV.to with 37 developer upvotes and 8 technical comments.\n<i>DEV.to · ▲ 37 · @heyitsjem</i>\n🔗 <a href=\"https://dev.to/devteam/top-7-featured-dev-posts-of-the-week-g57\">Read Source</a>\n\n<b>9. [Systems] Why Are We Rewriting Everything in Rust?</b>\nRecently, I have noticed more discussions about companies moving parts of their applications to Rust. Currently trending on DEV.to with 45 developer upvotes and 11 technical comments.\n<i>DEV.to · ▲ 45 · @glnurltn</i>\n🔗 <a href=\"https://dev.to/necoz/why-are-we-rewriting-everything-in-rust-2g72\">Read Source</a>",
+      "🌐 <b>Global Developer Pulse (Part 2)</b>\n────────────────────────\n\n<b>10. [AI/ML] ReptClip got a browser extension. No more Ctrl+C &amp; Ctrl+V. 🦎</b>\nSo quick context if you&#x27;ve never heard of ReptClip: it&#x27;s a VS Code extension I&#x27;ve been building that. Currently trending on DEV.to with 53 developer upvotes and 30 technical comments.\n<i>DEV.to · ▲ 53 · @effessdev</i>\n🔗 <a href=\"https://dev.to/reptclip/reptclip-got-a-browser-extension-no-more-ctrlc-ctrlv-57ib\">Read Source</a>"
+    ]
+  },
+  {
     "generated_at": "2026-12-22T00:10:20.691792+00:00",
     "output_language": "English",
     "model_used": "llama-3.3-70b-versatile",
