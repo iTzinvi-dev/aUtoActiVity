@@ -1,5 +1,166 @@
 [
   {
+    "generated_at": "2026-12-22T22:50:00.717798+00:00",
+    "output_language": "English",
+    "model_used": "llama-3.3-70b-versatile",
+    "editorial_headline": "Curated 6-hour pulse of 10 high-signal engineering stories across Hacker News and DEV.to.",
+    "items": [
+      {
+        "uid": "hn_51008586",
+        "source": "Hacker News",
+        "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+        "category_tag": "[AI/ML]",
+        "takeaway": "Hacker News discussion (1155 points, 234 comments). Currently trending on Hacker News with 1155 developer upvotes and 234 technical comments.",
+        "url": "https://mistral.ai/news/mistral-discovery/",
+        "discussion_url": "https://news.ycombinator.com/item?id=51008586",
+        "author": "notfried",
+        "score": 1155,
+        "comments_count": 234,
+        "published_at": "2026-12-22T15:58:09+00:00"
+      },
+      {
+        "uid": "hn_51012156",
+        "source": "Hacker News",
+        "title": "Starship Caught",
+        "category_tag": "[System Design]",
+        "takeaway": "<a href=\"https:&#x2F;&#x2F;www.bbc.com&#x2F;news&#x2F;live&#x2F;c6y9948vyq7xt\" rel=\"nofollow\">https:&#x2F;&#x2F;www.bbc.com&#x2F;news&#x2F;live&#x2F;c6y9948vyq7xt</a><p><a href=\"https:&#x2F;&#x2F;www.cnn.com&#x2F;2026&#x2F;12&#x2F;21&#x2F;science&#x2F;live-news&#x2F;spacex-starship-flight-16-double-. Currently trending on Hacker News with 702 developer upvotes and 383 technical comments.",
+        "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
+        "discussion_url": "https://news.ycombinator.com/item?id=51012156",
+        "author": "iamronaldo",
+        "score": 702,
+        "comments_count": 383,
+        "published_at": "2026-12-22T19:46:26+00:00"
+      },
+      {
+        "uid": "hn_51006486",
+        "source": "Hacker News",
+        "title": "Linux on Apple Silicon M1-M6",
+        "category_tag": "[Systems]",
+        "takeaway": "<a href=\"https:&#x2F;&#x2F;aurorasilicon.org&#x2F;blog&#x2F;aurora-beta&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;aurorasilicon.org&#x2F;blog&#x2F;aurora-beta&#x2F;</a>. Currently trending on Hacker News with 683 developer upvotes and 583 technical comments.",
+        "url": "https://aurorasilicon.org/",
+        "discussion_url": "https://news.ycombinator.com/item?id=51006486",
+        "author": "jgoyvaerts",
+        "score": 683,
+        "comments_count": 583,
+        "published_at": "2026-12-22T13:38:26+00:00"
+      },
+      {
+        "uid": "hn_51008888",
+        "source": "Hacker News",
+        "title": "Tell HN: Upvote interesting stories on /newest",
+        "category_tag": "[System Design]",
+        "takeaway": "Friendly reminder: You can influence what appears on the HN frontpage.<p>Use the &quot;upvote&quot; triangle button next to any story to boost its points. The &#x2F;newest page is the best place to catch stories early.<p>[0] <a href=\"https:&#x2F;&#x2F;news.ycombinator.com&#x2F;newest\">https:&#x2F;&#. Currently trending on Hacker News with 260 developer upvotes and 31 technical comments.",
+        "url": "https://news.ycombinator.com/item?id=51008888",
+        "discussion_url": "https://news.ycombinator.com/item?id=51008888",
+        "author": "surprisetalk",
+        "score": 260,
+        "comments_count": 31,
+        "published_at": "2026-12-22T16:16:01+00:00"
+      },
+      {
+        "uid": "hn_51012951",
+        "source": "Hacker News",
+        "title": "OpenRouter Introduces \"Verified ZDR\"",
+        "category_tag": "[System Design]",
+        "takeaway": "Hacker News discussion (232 points, 79 comments). Currently trending on Hacker News with 232 developer upvotes and 79 technical comments.",
+        "url": "https://openrouter.ai/blog/announcements/verified-zdr/",
+        "discussion_url": "https://news.ycombinator.com/item?id=51012951",
+        "author": "Seattle3503",
+        "score": 232,
+        "comments_count": 79,
+        "published_at": "2026-12-22T20:33:31+00:00"
+      },
+      {
+        "uid": "devto_5328394",
+        "source": "DEV.to",
+        "title": "DEVengers Weekly #2 | 6 Top 7 Wins, Early Access Pro Org & 200-Star Open Source",
+        "category_tag": "[Open Source]",
+        "takeaway": "DEVengers, Deploy! 🚀 Welcome to Issue #2 of DEVengers Weekly — our community-run digest spotlighting. Currently trending on DEV.to with 78 developer upvotes and 9 technical comments.",
+        "url": "https://dev.to/devengers/devengers-weekly-2-6-top-7-wins-early-access-pro-org-200-star-open-source-1md1",
+        "discussion_url": "https://dev.to/devengers/devengers-weekly-2-6-top-7-wins-early-access-pro-org-200-star-open-source-1md1",
+        "author": "dj29",
+        "score": 78,
+        "comments_count": 9,
+        "published_at": "2026-12-22T13:28:37Z"
+      },
+      {
+        "uid": "devto_5338148",
+        "source": "DEV.to",
+        "title": "c-bytes - Fail Fast On Allocation Failure",
+        "category_tag": "[Systems]",
+        "takeaway": "In C, we use malloc() function from stdlib.h header file, for heap memory allocation. #include. Currently trending on DEV.to with 46 developer upvotes and 6 technical comments.",
+        "url": "https://dev.to/necoz/c-bytes-fail-fast-on-allocation-failure-250n",
+        "discussion_url": "https://dev.to/necoz/c-bytes-fail-fast-on-allocation-failure-250n",
+        "author": "csm18",
+        "score": 46,
+        "comments_count": 6,
+        "published_at": "2026-12-22T12:10:35Z"
+      },
+      {
+        "uid": "devto_5325484",
+        "source": "DEV.to",
+        "title": "I gave an AI agent delete rights in my AWS account. It went for prod 6 times.",
+        "category_tag": "[AI/ML]",
+        "takeaway": "An AWS cleanup agent on Amazon Nova Pro and Strands, traced with Sentry from model call to EC2 API and checked against CloudTrail. Currently trending on DEV.to with 32 developer upvotes and 27 technical comments.",
+        "url": "https://dev.to/sarvar_04/i-gave-an-ai-agent-delete-rights-in-my-aws-account-it-went-for-prod-6-times-15d0",
+        "discussion_url": "https://dev.to/sarvar_04/i-gave-an-ai-agent-delete-rights-in-my-aws-account-it-went-for-prod-6-times-15d0",
+        "author": "sarvar_04",
+        "score": 32,
+        "comments_count": 27,
+        "published_at": "2026-12-22T13:28:59Z"
+      },
+      {
+        "uid": "devto_5262176",
+        "source": "DEV.to",
+        "title": "Has an API Key Ever Cost You?",
+        "category_tag": "[AI/ML]",
+        "takeaway": "Hi friends! 👋 Raise your hand if you've ever opened a bill from an AI tool or a cloud service and. Currently trending on DEV.to with 7 developer upvotes and 1 technical comments.",
+        "url": "https://dev.to/codenewbie/has-an-api-key-ever-cost-you-29bp",
+        "discussion_url": "https://dev.to/codenewbie/has-an-api-key-ever-cost-you-29bp",
+        "author": "lolocoding",
+        "score": 7,
+        "comments_count": 1,
+        "published_at": "2026-12-22T13:47:31Z"
+      },
+      {
+        "uid": "devto_5322017",
+        "source": "DEV.to",
+        "title": "Your AI Gift Agent Trusts the Product Page. That's the Vulnerability.",
+        "category_tag": "[AI/ML]",
+        "takeaway": "A hidden div, a 24-line test, and the trust boundary I forgot to build between product data and my agent's instructions. Currently trending on DEV.to with 16 developer upvotes and 13 technical comments.",
+        "url": "https://dev.to/johnnylemonny/your-ai-gift-agent-trusts-the-product-page-thats-the-vulnerability-5f0o",
+        "discussion_url": "https://dev.to/johnnylemonny/your-ai-gift-agent-trusts-the-product-page-thats-the-vulnerability-5f0o",
+        "author": "johnnylemonny",
+        "score": 16,
+        "comments_count": 13,
+        "published_at": "2026-12-22T17:30:00Z"
+      }
+    ],
+    "telegram_delivery": {
+      "delivered": true,
+      "chunks_sent": 6,
+      "message_ids": [
+        616,
+        617,
+        618,
+        619,
+        620,
+        621
+      ],
+      "reason": null,
+      "recipients_count": 3,
+      "delivered_chat_ids": [
+        "7175508208",
+        "6921365227",
+        "7047992911"
+      ]
+    },
+    "formatted_messages": [
+      "🌐 <b>Global Developer Pulse &amp; Tech Digest</b>\n<i>Language: English · 6h Automated Pulse</i>\n\n💡 Curated 6-hour pulse of 10 high-signal engineering stories across Hacker News and DEV.to.\n────────────────────────\n\n<b>1. [AI/ML] Mistral Discovery: Frontier AI in the hands of scientists</b>\nHacker News discussion (1155 points, 234 comments). Currently trending on Hacker News with 1155 developer upvotes and 234 technical comments.\n<i>Hacker News · ▲ 1155 · @notfried</i>\n🔗 <a href=\"https://mistral.ai/news/mistral-discovery/\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=51008586\">HN Discussion (234)</a>\n\n<b>2. [System Design] Starship Caught</b>\n&lt;a href=&quot;https:&amp;#x2F;&amp;#x2F;www.bbc.com&amp;#x2F;news&amp;#x2F;live&amp;#x2F;c6y9948vyq7xt&quot; rel=&quot;nofollow&quot;&gt;https:&amp;#x2F;&amp;#x2F;www.bbc.com&amp;#x2F;news&amp;#x2F;live&amp;#x2F;c6y9948vyq7xt&lt;/a&gt;&lt;p&gt;&lt;a href=&quot;https:&amp;#x2F;&amp;#x2F;www.cnn.com&amp;#x2F;2026&amp;#x2F;12&amp;#x2F;21&amp;#x2F;science&amp;#x2F;live-news&amp;#x2F;spacex-starship-flight-16-double-. Currently trending on Hacker News with 702 developer upvotes and 383 technical comments.\n<i>Hacker News · ▲ 702 · @iamronaldo</i>\n🔗 <a href=\"https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=51012156\">HN Discussion (383)</a>\n\n<b>3. [Systems] Linux on Apple Silicon M1-M6</b>\n&lt;a href=&quot;https:&amp;#x2F;&amp;#x2F;aurorasilicon.org&amp;#x2F;blog&amp;#x2F;aurora-beta&amp;#x2F;&quot; rel=&quot;nofollow&quot;&gt;https:&amp;#x2F;&amp;#x2F;aurorasilicon.org&amp;#x2F;blog&amp;#x2F;aurora-beta&amp;#x2F;&lt;/a&gt;. Currently trending on Hacker News with 683 developer upvotes and 583 technical comments.\n<i>Hacker News · ▲ 683 · @jgoyvaerts</i>\n🔗 <a href=\"https://aurorasilicon.org/\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=51006486\">HN Discussion (583)</a>\n\n<b>4. [System Design] Tell HN: Upvote interesting stories on /newest</b>\nFriendly reminder: You can influence what appears on the HN frontpage.&lt;p&gt;Use the &amp;quot;upvote&amp;quot; triangle button next to any story to boost its points. The &amp;#x2F;newest page is the best place to catch stories early.&lt;p&gt;[0] &lt;a href=&quot;https:&amp;#x2F;&amp;#x2F;news.ycombinator.com&amp;#x2F;newest&quot;&gt;https:&amp;#x2F;&amp;#. Currently trending on Hacker News with 260 developer upvotes and 31 technical comments.\n<i>Hacker News · ▲ 260 · @surprisetalk</i>\n🔗 <a href=\"https://news.ycombinator.com/item?id=51008888\">Read Source</a>\n\n<b>5. [System Design] OpenRouter Introduces &quot;Verified ZDR&quot;</b>\nHacker News discussion (232 points, 79 comments). Currently trending on Hacker News with 232 developer upvotes and 79 technical comments.\n<i>Hacker News · ▲ 232 · @Seattle3503</i>\n🔗 <a href=\"https://openrouter.ai/blog/announcements/verified-zdr/\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=51012951\">HN Discussion (79)</a>\n\n<b>6. [Open Source] DEVengers Weekly #2 | 6 Top 7 Wins, Early Access Pro Org &amp; 200-Star Open Source</b>\nDEVengers, Deploy! 🚀 Welcome to Issue #2 of DEVengers Weekly — our community-run digest spotlighting. Currently trending on DEV.to with 78 developer upvotes and 9 technical comments.\n<i>DEV.to · ▲ 78 · @dj29</i>\n🔗 <a href=\"https://dev.to/devengers/devengers-weekly-2-6-top-7-wins-early-access-pro-org-200-star-open-source-1md1\">Read Source</a>\n\n<b>7. [Systems] c-bytes - Fail Fast On Allocation Failure</b>\nIn C, we use malloc() function from stdlib.h header file, for heap memory allocation. #include. Currently trending on DEV.to with 46 developer upvotes and 6 technical comments.\n<i>DEV.to · ▲ 46 · @csm18</i>\n🔗 <a href=\"https://dev.to/necoz/c-bytes-fail-fast-on-allocation-failure-250n\">Read Source</a>",
+      "🌐 <b>Global Developer Pulse (Part 2)</b>\n────────────────────────\n\n<b>8. [AI/ML] I gave an AI agent delete rights in my AWS account. It went for prod 6 times.</b>\nAn AWS cleanup agent on Amazon Nova Pro and Strands, traced with Sentry from model call to EC2 API and checked against CloudTrail. Currently trending on DEV.to with 32 developer upvotes and 27 technical comments.\n<i>DEV.to · ▲ 32 · @sarvar_04</i>\n🔗 <a href=\"https://dev.to/sarvar_04/i-gave-an-ai-agent-delete-rights-in-my-aws-account-it-went-for-prod-6-times-15d0\">Read Source</a>\n\n<b>9. [AI/ML] Has an API Key Ever Cost You?</b>\nHi friends! 👋 Raise your hand if you&#x27;ve ever opened a bill from an AI tool or a cloud service and. Currently trending on DEV.to with 7 developer upvotes and 1 technical comments.\n<i>DEV.to · ▲ 7 · @lolocoding</i>\n🔗 <a href=\"https://dev.to/codenewbie/has-an-api-key-ever-cost-you-29bp\">Read Source</a>\n\n<b>10. [AI/ML] Your AI Gift Agent Trusts the Product Page. That&#x27;s the Vulnerability.</b>\nA hidden div, a 24-line test, and the trust boundary I forgot to build between product data and my agent&#x27;s instructions. Currently trending on DEV.to with 16 developer upvotes and 13 technical comments.\n<i>DEV.to · ▲ 16 · @johnnylemonny</i>\n🔗 <a href=\"https://dev.to/johnnylemonny/your-ai-gift-agent-trusts-the-product-page-thats-the-vulnerability-5f0o\">Read Source</a>"
+    ]
+  },
+  {
     "generated_at": "2026-12-22T13:39:39.484990+00:00",
     "output_language": "English",
     "model_used": "llama-3.3-70b-versatile",
