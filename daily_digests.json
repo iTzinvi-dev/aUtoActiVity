@@ -1,5 +1,166 @@
 [
   {
+    "generated_at": "2026-12-22T00:10:20.691792+00:00",
+    "output_language": "English",
+    "model_used": "llama-3.3-70b-versatile",
+    "editorial_headline": "Curated 6-hour pulse of 10 high-signal engineering stories across Hacker News and DEV.to.",
+    "items": [
+      {
+        "uid": "hn_50995718",
+        "source": "Hacker News",
+        "title": "Opus 5.6 and Sonnet 5.6",
+        "category_tag": "[System Design]",
+        "takeaway": "System card: <a href=\"https:&#x2F;&#x2F;assets.claude.com&#x2F;7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf\" rel=\"nofollow\">https:&#x2F;&#x2F;assets.claude.com&#x2F;7996e9381a207d0a7254bfc3aa6d8a39cb...</a>. Currently trending on Hacker News with 896 developer upvotes and 1046 technical comments.",
+        "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+        "discussion_url": "https://news.ycombinator.com/item?id=50995718",
+        "author": "_hmj",
+        "score": 896,
+        "comments_count": 1046,
+        "published_at": "2026-12-21T19:36:02+00:00"
+      },
+      {
+        "uid": "hn_50993391",
+        "source": "Hacker News",
+        "title": "Pi Roam",
+        "category_tag": "[System Design]",
+        "takeaway": "Hacker News discussion (648 points, 193 comments). Currently trending on Hacker News with 648 developer upvotes and 193 technical comments.",
+        "url": "https://pi.dev/roam",
+        "discussion_url": "https://news.ycombinator.com/item?id=50993391",
+        "author": "warthog",
+        "score": 648,
+        "comments_count": 193,
+        "published_at": "2026-12-21T17:05:56+00:00"
+      },
+      {
+        "uid": "hn_50997088",
+        "source": "Hacker News",
+        "title": "Don't cancel your subscriptions, open-source your traces",
+        "category_tag": "[System Design]",
+        "takeaway": "Hacker News discussion (482 points, 122 comments). Currently trending on Hacker News with 482 developer upvotes and 122 technical comments.",
+        "url": "https://www.jonat.li/writing/share-your-traces",
+        "discussion_url": "https://news.ycombinator.com/item?id=50997088",
+        "author": "davidyli",
+        "score": 482,
+        "comments_count": 122,
+        "published_at": "2026-12-21T20:45:25+00:00"
+      },
+      {
+        "uid": "hn_50994007",
+        "source": "Hacker News",
+        "title": "Google Antigravity on Android and iOS",
+        "category_tag": "[System Design]",
+        "takeaway": "Hacker News discussion (334 points, 118 comments). Currently trending on Hacker News with 334 developer upvotes and 118 technical comments.",
+        "url": "https://antigravity.google/blog/antigravity-mobile/",
+        "discussion_url": "https://news.ycombinator.com/item?id=50994007",
+        "author": "xnx",
+        "score": 334,
+        "comments_count": 118,
+        "published_at": "2026-12-21T17:48:14+00:00"
+      },
+      {
+        "uid": "hn_50996047",
+        "source": "Hacker News",
+        "title": "Upload your agent logs to accelerate open-source LLM research",
+        "category_tag": "[AI/ML]",
+        "takeaway": "Hacker News discussion (295 points, 37 comments). Currently trending on Hacker News with 295 developer upvotes and 37 technical comments.",
+        "url": "https://commontraces.org/",
+        "discussion_url": "https://news.ycombinator.com/item?id=50996047",
+        "author": "MonLiH",
+        "score": 295,
+        "comments_count": 37,
+        "published_at": "2026-12-21T19:52:37+00:00"
+      },
+      {
+        "uid": "devto_5331622",
+        "source": "DEV.to",
+        "title": "I'm going on parental leave",
+        "category_tag": "[System Design]",
+        "takeaway": "I'll be offline for a couple of months starting any day now. The rest of the team will be picking up. Currently trending on DEV.to with 94 developer upvotes and 19 technical comments.",
+        "url": "https://dev.to/ben/im-going-on-parental-leave-41kg",
+        "discussion_url": "https://dev.to/ben/im-going-on-parental-leave-41kg",
+        "author": "ben",
+        "score": 94,
+        "comments_count": 19,
+        "published_at": "2026-12-21T19:05:01Z"
+      },
+      {
+        "uid": "devto_5329643",
+        "source": "DEV.to",
+        "title": "The Third Cup: My Build Passed, My First Video Didn't",
+        "category_tag": "[AI/ML]",
+        "takeaway": "Sometimes the fastest way to make your work look finished is also the fastest way to make people. Currently trending on DEV.to with 52 developer upvotes and 29 technical comments.",
+        "url": "https://dev.to/thethirdcup/the-third-cup-my-build-passed-my-first-video-didnt-4fhc",
+        "discussion_url": "https://dev.to/thethirdcup/the-third-cup-my-build-passed-my-first-video-didnt-4fhc",
+        "author": "acatnigh",
+        "score": 52,
+        "comments_count": 29,
+        "published_at": "2026-12-21T14:22:56Z"
+      },
+      {
+        "uid": "devto_5320030",
+        "source": "DEV.to",
+        "title": "One llama.cpp Commit Makes Gemma 4 E2B Read Prompts 2.59x Faster on an Intel Iris Xe",
+        "category_tag": "[AI/ML]",
+        "takeaway": "Gemma 4 E2B on the Iris Xe GPU inside a Core i5-1340P laptop, on an October and a December build of llama.cpp. Prompt reading goes from 387 to 1,166 tokens a second, and one Gemma 4 commit accounts for most of it. Replies stay near 20 tokens a second on the GPU and the CPU, and a speculative drafter helps with code. Currently trending on DEV.to with 14 developer upvotes and 3 technical comments.",
+        "url": "https://dev.to/gde/one-llamacpp-commit-makes-gemma-4-e2b-read-prompts-259x-faster-on-an-intel-iris-xe-15g7",
+        "discussion_url": "https://dev.to/gde/one-llamacpp-commit-makes-gemma-4-e2b-read-prompts-259x-faster-on-an-intel-iris-xe-15g7",
+        "author": "xbill",
+        "score": 14,
+        "comments_count": 3,
+        "published_at": "2026-12-21T14:26:27Z"
+      },
+      {
+        "uid": "devto_5329681",
+        "source": "DEV.to",
+        "title": "My phone felt the microwave running. My agent read the numbers and said it didn't know.",
+        "category_tag": "[AI/ML]",
+        "takeaway": "This is a submission for the Sentry Agent Tracing Challenge I put my phone on the microwave's shelf,. Currently trending on DEV.to with 26 developer upvotes and 13 technical comments.",
+        "url": "https://dev.to/kakeroth/my-phone-felt-the-microwave-running-my-agent-read-the-numbers-and-said-it-didnt-know-4a1c",
+        "discussion_url": "https://dev.to/kakeroth/my-phone-felt-the-microwave-running-my-agent-read-the-numbers-and-said-it-didnt-know-4a1c",
+        "author": "kakeroth",
+        "score": 26,
+        "comments_count": 13,
+        "published_at": "2026-12-21T14:44:27Z"
+      },
+      {
+        "uid": "devto_5288084",
+        "source": "DEV.to",
+        "title": "Why AGENTS.md fails at Accessibility (and How to give your AI Persistent Memory)",
+        "category_tag": "[AI/ML]",
+        "takeaway": "AI coding agents like Claude Code, Cursor, or GitHub Copilot enable engineering teams to ship Vue and. Currently trending on DEV.to with 29 developer upvotes and 5 technical comments.",
+        "url": "https://dev.to/startupcafe/stop-letting-ai-agents-ship-inaccessible-ui-writing-an-agentsmd-for-accessibility-31nf",
+        "discussion_url": "https://dev.to/startupcafe/stop-letting-ai-agents-ship-inaccessible-ui-writing-an-agentsmd-for-accessibility-31nf",
+        "author": "codekorico",
+        "score": 29,
+        "comments_count": 5,
+        "published_at": "2026-12-21T13:49:52Z"
+      }
+    ],
+    "telegram_delivery": {
+      "delivered": true,
+      "chunks_sent": 6,
+      "message_ids": [
+        604,
+        605,
+        606,
+        607,
+        608,
+        609
+      ],
+      "reason": null,
+      "recipients_count": 3,
+      "delivered_chat_ids": [
+        "7175508208",
+        "6921365227",
+        "7047992911"
+      ]
+    },
+    "formatted_messages": [
+      "🌐 <b>Global Developer Pulse &amp; Tech Digest</b>\n<i>Language: English · 6h Automated Pulse</i>\n\n💡 Curated 6-hour pulse of 10 high-signal engineering stories across Hacker News and DEV.to.\n────────────────────────\n\n<b>1. [System Design] Opus 5.6 and Sonnet 5.6</b>\nSystem card: &lt;a href=&quot;https:&amp;#x2F;&amp;#x2F;assets.claude.com&amp;#x2F;7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf&quot; rel=&quot;nofollow&quot;&gt;https:&amp;#x2F;&amp;#x2F;assets.claude.com&amp;#x2F;7996e9381a207d0a7254bfc3aa6d8a39cb...&lt;/a&gt;. Currently trending on Hacker News with 896 developer upvotes and 1046 technical comments.\n<i>Hacker News · ▲ 896 · @_hmj</i>\n🔗 <a href=\"https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50995718\">HN Discussion (1046)</a>\n\n<b>2. [System Design] Pi Roam</b>\nHacker News discussion (648 points, 193 comments). Currently trending on Hacker News with 648 developer upvotes and 193 technical comments.\n<i>Hacker News · ▲ 648 · @warthog</i>\n🔗 <a href=\"https://pi.dev/roam\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50993391\">HN Discussion (193)</a>\n\n<b>3. [System Design] Don&#x27;t cancel your subscriptions, open-source your traces</b>\nHacker News discussion (482 points, 122 comments). Currently trending on Hacker News with 482 developer upvotes and 122 technical comments.\n<i>Hacker News · ▲ 482 · @davidyli</i>\n🔗 <a href=\"https://www.jonat.li/writing/share-your-traces\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50997088\">HN Discussion (122)</a>\n\n<b>4. [System Design] Google Antigravity on Android and iOS</b>\nHacker News discussion (334 points, 118 comments). Currently trending on Hacker News with 334 developer upvotes and 118 technical comments.\n<i>Hacker News · ▲ 334 · @xnx</i>\n🔗 <a href=\"https://antigravity.google/blog/antigravity-mobile/\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50994007\">HN Discussion (118)</a>\n\n<b>5. [AI/ML] Upload your agent logs to accelerate open-source LLM research</b>\nHacker News discussion (295 points, 37 comments). Currently trending on Hacker News with 295 developer upvotes and 37 technical comments.\n<i>Hacker News · ▲ 295 · @MonLiH</i>\n🔗 <a href=\"https://commontraces.org/\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50996047\">HN Discussion (37)</a>\n\n<b>6. [System Design] I&#x27;m going on parental leave</b>\nI&#x27;ll be offline for a couple of months starting any day now. The rest of the team will be picking up. Currently trending on DEV.to with 94 developer upvotes and 19 technical comments.\n<i>DEV.to · ▲ 94 · @ben</i>\n🔗 <a href=\"https://dev.to/ben/im-going-on-parental-leave-41kg\">Read Source</a>\n\n<b>7. [AI/ML] The Third Cup: My Build Passed, My First Video Didn&#x27;t</b>\nSometimes the fastest way to make your work look finished is also the fastest way to make people. Currently trending on DEV.to with 52 developer upvotes and 29 technical comments.\n<i>DEV.to · ▲ 52 · @acatnigh</i>\n🔗 <a href=\"https://dev.to/thethirdcup/the-third-cup-my-build-passed-my-first-video-didnt-4fhc\">Read Source</a>\n\n<b>8. [AI/ML] One llama.cpp Commit Makes Gemma 4 E2B Read Prompts 2.59x Faster on an Intel Iris Xe</b>\nGemma 4 E2B on the Iris Xe GPU inside a Core i5-1340P laptop, on an October and a December build of llama.cpp. Prompt reading goes from 387 to 1,166 tokens a second, and one Gemma 4 commit accounts for most of it. Replies stay near 20 tokens a second on the GPU and the CPU, and a speculative drafter helps with code. Currently trending on DEV.to with 14 developer upvotes and 3 technical comments.\n<i>DEV.to · ▲ 14 · @xbill</i>\n🔗 <a href=\"https://dev.to/gde/one-llamacpp-commit-makes-gemma-4-e2b-read-prompts-259x-faster-on-an-intel-iris-xe-15g7\">Read Source</a>",
+      "🌐 <b>Global Developer Pulse (Part 2)</b>\n────────────────────────\n\n<b>9. [AI/ML] My phone felt the microwave running. My agent read the numbers and said it didn&#x27;t know.</b>\nThis is a submission for the Sentry Agent Tracing Challenge I put my phone on the microwave&#x27;s shelf,. Currently trending on DEV.to with 26 developer upvotes and 13 technical comments.\n<i>DEV.to · ▲ 26 · @kakeroth</i>\n🔗 <a href=\"https://dev.to/kakeroth/my-phone-felt-the-microwave-running-my-agent-read-the-numbers-and-said-it-didnt-know-4a1c\">Read Source</a>\n\n<b>10. [AI/ML] Why AGENTS.md fails at Accessibility (and How to give your AI Persistent Memory)</b>\nAI coding agents like Claude Code, Cursor, or GitHub Copilot enable engineering teams to ship Vue and. Currently trending on DEV.to with 29 developer upvotes and 5 technical comments.\n<i>DEV.to · ▲ 29 · @codekorico</i>\n🔗 <a href=\"https://dev.to/startupcafe/stop-letting-ai-agents-ship-inaccessible-ui-writing-an-agentsmd-for-accessibility-31nf\">Read Source</a>"
+    ]
+  },
+  {
     "generated_at": "2026-12-21T14:32:00.531815+00:00",
     "output_language": "English",
     "model_used": "llama-3.3-70b-versatile",
