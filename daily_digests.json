@@ -1,5 +1,166 @@
 [
   {
+    "generated_at": "2026-12-23T05:11:35.106612+00:00",
+    "output_language": "English",
+    "model_used": "llama-3.3-70b-versatile",
+    "editorial_headline": "Curated 6-hour pulse of 10 high-signal engineering stories across Hacker News and DEV.to.",
+    "items": [
+      {
+        "uid": "hn_51013015",
+        "source": "Hacker News",
+        "title": "The Blood programming language",
+        "category_tag": "[System Design]",
+        "takeaway": "Hacker News discussion (398 points, 198 comments). Currently trending on Hacker News with 398 developer upvotes and 198 technical comments.",
+        "url": "https://github.com/anomalyco/blood",
+        "discussion_url": "https://news.ycombinator.com/item?id=51013015",
+        "author": "closetheloopdev",
+        "score": 398,
+        "comments_count": 198,
+        "published_at": "2026-12-22T20:37:35+00:00"
+      },
+      {
+        "uid": "hn_51017091",
+        "source": "Hacker News",
+        "title": "Clint Eastwood Dead at 96",
+        "category_tag": "[System Design]",
+        "takeaway": "Hacker News discussion (397 points, 98 comments). Currently trending on Hacker News with 397 developer upvotes and 98 technical comments.",
+        "url": "https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html",
+        "discussion_url": "https://news.ycombinator.com/item?id=51017091",
+        "author": "iamronaldo",
+        "score": 397,
+        "comments_count": 98,
+        "published_at": "2026-12-23T01:42:43+00:00"
+      },
+      {
+        "uid": "hn_50998293",
+        "source": "Hacker News",
+        "title": "New York governor vetoes threat to the open web",
+        "category_tag": "[Web Dev]",
+        "takeaway": "See also <a href=\"https:&#x2F;&#x2F;blog.archive.org&#x2F;2026&#x2F;12&#x2F;21&#x2F;internet-archive-welcomes-governor-hochuls-veto-of-stealth-crawler-legislation&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;blog.archive.org&#x2F;2026&#x2F;12&#x2F;21&#x2F;internet-archive-welcome...</a>. Currently trending on Hacker News with 377 developer upvotes and 97 technical comments.",
+        "url": "https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web",
+        "discussion_url": "https://news.ycombinator.com/item?id=50998293",
+        "author": "hn_acker",
+        "score": 377,
+        "comments_count": 97,
+        "published_at": "2026-12-21T22:11:36+00:00"
+      },
+      {
+        "uid": "hn_51012173",
+        "source": "Hacker News",
+        "title": "Google got Gemini back to the frontier",
+        "category_tag": "[System Design]",
+        "takeaway": "Hacker News discussion (330 points, 140 comments). Currently trending on Hacker News with 330 developer upvotes and 140 technical comments.",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
+        "discussion_url": "https://news.ycombinator.com/item?id=51012173",
+        "author": "xnx",
+        "score": 330,
+        "comments_count": 140,
+        "published_at": "2026-12-22T19:47:35+00:00"
+      },
+      {
+        "uid": "hn_51016411",
+        "source": "Hacker News",
+        "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+        "category_tag": "[AI/ML]",
+        "takeaway": "On December 8, the page said:<p>&gt; What sets us apart is we do not train large language models (LLMs) ourselves, so customers never need to worry that their data is used to train LLMs.<p><a href=\"https:&#x2F;&#x2F;web.archive.org&#x2F;web&#x2F;20261208220914&#x2F;https:&#x2F;&#x2F;www.cloudflare.c. Currently trending on Hacker News with 294 developer upvotes and 29 technical comments.",
+        "url": "https://news.ycombinator.com/item?id=51016411",
+        "discussion_url": "https://news.ycombinator.com/item?id=51016411",
+        "author": "brushfoot",
+        "score": 294,
+        "comments_count": 29,
+        "published_at": "2026-12-23T00:28:03+00:00"
+      },
+      {
+        "uid": "devto_5342342",
+        "source": "DEV.to",
+        "title": "Software Forged in Fire",
+        "category_tag": "[System Design]",
+        "takeaway": "I think there are very few developers as crazy as I am, developing their software by throwing it from. Currently trending on DEV.to with 35 developer upvotes and 3 technical comments.",
+        "url": "https://dev.to/startupcafe/software-forged-in-fire-3cdl",
+        "discussion_url": "https://dev.to/startupcafe/software-forged-in-fire-3cdl",
+        "author": "pengeszikra",
+        "score": 35,
+        "comments_count": 3,
+        "published_at": "2026-12-22T21:17:14Z"
+      },
+      {
+        "uid": "devto_5336007",
+        "source": "DEV.to",
+        "title": "Why AI Makes Solo Devs Faster but Teams Slower",
+        "category_tag": "[AI/ML]",
+        "takeaway": "If you build alone, AI has probably changed your life. You describe a feature, an agent writes most. Currently trending on DEV.to with 29 developer upvotes and 14 technical comments.",
+        "url": "https://dev.to/therealmrmumba/why-ai-makes-solo-devs-faster-but-teams-slower-17e7",
+        "discussion_url": "https://dev.to/therealmrmumba/why-ai-makes-solo-devs-faster-but-teams-slower-17e7",
+        "author": "therealmrmumba",
+        "score": 29,
+        "comments_count": 14,
+        "published_at": "2026-12-22T07:34:50Z"
+      },
+      {
+        "uid": "devto_5336371",
+        "source": "DEV.to",
+        "title": "Neon Branch per AI Agent Task: 20 Parallel Agents, Measured",
+        "category_tag": "[AI/ML]",
+        "takeaway": "Coding agents now run in parallel. You hand five or twenty tasks to Claude Code, Codex or a CI bot,. Currently trending on DEV.to with 10 developer upvotes and 1 technical comments.",
+        "url": "https://dev.to/devopsdaily/neon-branch-per-ai-agent-task-20-parallel-agents-measured-2h8i",
+        "discussion_url": "https://dev.to/devopsdaily/neon-branch-per-ai-agent-task-20-parallel-agents-measured-2h8i",
+        "author": "devopsdaily",
+        "score": 10,
+        "comments_count": 1,
+        "published_at": "2026-12-22T10:17:44Z"
+      },
+      {
+        "uid": "devto_5343489",
+        "source": "DEV.to",
+        "title": "I run four agents from four files. Here is every line of the setup.",
+        "category_tag": "[AI/ML]",
+        "takeaway": "The complete tech-lead, developer, qa and documenter files, the setup commands, and the first ticket to run. Currently trending on DEV.to with 5 developer upvotes and 4 technical comments.",
+        "url": "https://dev.to/shubham399/i-run-four-agents-from-four-files-here-is-every-line-of-the-setup-56og",
+        "discussion_url": "https://dev.to/shubham399/i-run-four-agents-from-four-files-here-is-every-line-of-the-setup-56og",
+        "author": "shubham399",
+        "score": 5,
+        "comments_count": 4,
+        "published_at": "2026-12-23T00:47:24Z"
+      },
+      {
+        "uid": "devto_5339023",
+        "source": "DEV.to",
+        "title": "5 ways to practice a tech talk (or your next standup) before it counts",
+        "category_tag": "[System Design]",
+        "takeaway": "Most developers can explain their code perfectly well to the person sitting next to them. Put the. Currently trending on DEV.to with 26 developer upvotes and 8 technical comments.",
+        "url": "https://dev.to/james_anderson_h/5-ways-to-practice-a-tech-talk-or-your-next-standup-before-it-counts-2l64",
+        "discussion_url": "https://dev.to/james_anderson_h/5-ways-to-practice-a-tech-talk-or-your-next-standup-before-it-counts-2l64",
+        "author": "james_anderson_h",
+        "score": 26,
+        "comments_count": 8,
+        "published_at": "2026-12-22T12:51:15Z"
+      }
+    ],
+    "telegram_delivery": {
+      "delivered": true,
+      "chunks_sent": 6,
+      "message_ids": [
+        622,
+        623,
+        624,
+        625,
+        626,
+        627
+      ],
+      "reason": null,
+      "recipients_count": 3,
+      "delivered_chat_ids": [
+        "7175508208",
+        "6921365227",
+        "7047992911"
+      ]
+    },
+    "formatted_messages": [
+      "🌐 <b>Global Developer Pulse &amp; Tech Digest</b>\n<i>Language: English · 6h Automated Pulse</i>\n\n💡 Curated 6-hour pulse of 10 high-signal engineering stories across Hacker News and DEV.to.\n────────────────────────\n\n<b>1. [System Design] The Blood programming language</b>\nHacker News discussion (398 points, 198 comments). Currently trending on Hacker News with 398 developer upvotes and 198 technical comments.\n<i>Hacker News · ▲ 398 · @closetheloopdev</i>\n🔗 <a href=\"https://github.com/anomalyco/blood\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=51013015\">HN Discussion (198)</a>\n\n<b>2. [System Design] Clint Eastwood Dead at 96</b>\nHacker News discussion (397 points, 98 comments). Currently trending on Hacker News with 397 developer upvotes and 98 technical comments.\n<i>Hacker News · ▲ 397 · @iamronaldo</i>\n🔗 <a href=\"https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=51017091\">HN Discussion (98)</a>\n\n<b>3. [Web Dev] New York governor vetoes threat to the open web</b>\nSee also &lt;a href=&quot;https:&amp;#x2F;&amp;#x2F;blog.archive.org&amp;#x2F;2026&amp;#x2F;12&amp;#x2F;21&amp;#x2F;internet-archive-welcomes-governor-hochuls-veto-of-stealth-crawler-legislation&amp;#x2F;&quot; rel=&quot;nofollow&quot;&gt;https:&amp;#x2F;&amp;#x2F;blog.archive.org&amp;#x2F;2026&amp;#x2F;12&amp;#x2F;21&amp;#x2F;internet-archive-welcome...&lt;/a&gt;. Currently trending on Hacker News with 377 developer upvotes and 97 technical comments.\n<i>Hacker News · ▲ 377 · @hn_acker</i>\n🔗 <a href=\"https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50998293\">HN Discussion (97)</a>\n\n<b>4. [System Design] Google got Gemini back to the frontier</b>\nHacker News discussion (330 points, 140 comments). Currently trending on Hacker News with 330 developer upvotes and 140 technical comments.\n<i>Hacker News · ▲ 330 · @xnx</i>\n🔗 <a href=\"https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=51012173\">HN Discussion (140)</a>\n\n<b>5. [AI/ML] Cloudflare&#x27;s Responsible AI page stops saying they don&#x27;t train LLMs on your data</b>\nOn December 8, the page said:&lt;p&gt;&amp;gt; What sets us apart is we do not train large language models (LLMs) ourselves, so customers never need to worry that their data is used to train LLMs.&lt;p&gt;&lt;a href=&quot;https:&amp;#x2F;&amp;#x2F;web.archive.org&amp;#x2F;web&amp;#x2F;20261208220914&amp;#x2F;https:&amp;#x2F;&amp;#x2F;www.cloudflare.c. Currently trending on Hacker News with 294 developer upvotes and 29 technical comments.\n<i>Hacker News · ▲ 294 · @brushfoot</i>\n🔗 <a href=\"https://news.ycombinator.com/item?id=51016411\">Read Source</a>\n\n<b>6. [System Design] Software Forged in Fire</b>\nI think there are very few developers as crazy as I am, developing their software by throwing it from. Currently trending on DEV.to with 35 developer upvotes and 3 technical comments.\n<i>DEV.to · ▲ 35 · @pengeszikra</i>\n🔗 <a href=\"https://dev.to/startupcafe/software-forged-in-fire-3cdl\">Read Source</a>\n\n<b>7. [AI/ML] Why AI Makes Solo Devs Faster but Teams Slower</b>\nIf you build alone, AI has probably changed your life. You describe a feature, an agent writes most. Currently trending on DEV.to with 29 developer upvotes and 14 technical comments.\n<i>DEV.to · ▲ 29 · @therealmrmumba</i>\n🔗 <a href=\"https://dev.to/therealmrmumba/why-ai-makes-solo-devs-faster-but-teams-slower-17e7\">Read Source</a>",
+      "🌐 <b>Global Developer Pulse (Part 2)</b>\n────────────────────────\n\n<b>8. [AI/ML] Neon Branch per AI Agent Task: 20 Parallel Agents, Measured</b>\nCoding agents now run in parallel. You hand five or twenty tasks to Claude Code, Codex or a CI bot,. Currently trending on DEV.to with 10 developer upvotes and 1 technical comments.\n<i>DEV.to · ▲ 10 · @devopsdaily</i>\n🔗 <a href=\"https://dev.to/devopsdaily/neon-branch-per-ai-agent-task-20-parallel-agents-measured-2h8i\">Read Source</a>\n\n<b>9. [AI/ML] I run four agents from four files. Here is every line of the setup.</b>\nThe complete tech-lead, developer, qa and documenter files, the setup commands, and the first ticket to run. Currently trending on DEV.to with 5 developer upvotes and 4 technical comments.\n<i>DEV.to · ▲ 5 · @shubham399</i>\n🔗 <a href=\"https://dev.to/shubham399/i-run-four-agents-from-four-files-here-is-every-line-of-the-setup-56og\">Read Source</a>\n\n<b>10. [System Design] 5 ways to practice a tech talk (or your next standup) before it counts</b>\nMost developers can explain their code perfectly well to the person sitting next to them. Put the. Currently trending on DEV.to with 26 developer upvotes and 8 technical comments.\n<i>DEV.to · ▲ 26 · @james_anderson_h</i>\n🔗 <a href=\"https://dev.to/james_anderson_h/5-ways-to-practice-a-tech-talk-or-your-next-standup-before-it-counts-2l64\">Read Source</a>"
+    ]
+  },
+  {
     "generated_at": "2026-12-22T22:50:00.717798+00:00",
     "output_language": "English",
     "model_used": "llama-3.3-70b-versatile",
