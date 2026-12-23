@@ -1,5 +1,166 @@
 [
   {
+    "generated_at": "2026-12-23T13:17:49.440773+00:00",
+    "output_language": "English",
+    "model_used": "llama-3.3-70b-versatile",
+    "editorial_headline": "Curated 6-hour pulse of 10 high-signal engineering stories across Hacker News and DEV.to.",
+    "items": [
+      {
+        "uid": "hn_51019938",
+        "source": "Hacker News",
+        "title": "Tell HN: Claude Is Stopping My Everything",
+        "category_tag": "[System Design]",
+        "takeaway": "Claude has gotten out of control. I too am quitting it. As a user, and past investor I&#x27;m kind of aggravated by the track. I&#x27;m annoyed enough to now explore open weight models, which I wasn&#x27;t doing earlier.<p>I have a protocol that I&#x27;ve developed. I have a board that I&#x27;ve dev. Currently trending on Hacker News with 658 developer upvotes and 239 technical comments.",
+        "url": "https://news.ycombinator.com/item?id=51019938",
+        "discussion_url": "https://news.ycombinator.com/item?id=51019938",
+        "author": "cik",
+        "score": 658,
+        "comments_count": 239,
+        "published_at": "2026-12-23T08:07:08+00:00"
+      },
+      {
+        "uid": "hn_51018472",
+        "source": "Hacker News",
+        "title": "UTM 5 brings snapshots and disposable VMs to Apple Virtualization",
+        "category_tag": "[System Design]",
+        "takeaway": "Hacker News discussion (250 points, 23 comments). Currently trending on Hacker News with 250 developer upvotes and 23 technical comments.",
+        "url": "https://github.com/utmapp/UTM/releases/tag/v5.0.8",
+        "discussion_url": "https://news.ycombinator.com/item?id=51018472",
+        "author": "BOOSTERHIDROGEN",
+        "score": 250,
+        "comments_count": 23,
+        "published_at": "2026-12-23T04:44:21+00:00"
+      },
+      {
+        "uid": "hn_51019176",
+        "source": "Hacker News",
+        "title": "Moonshot Kimi 3.2 Flash",
+        "category_tag": "[System Design]",
+        "takeaway": "Hacker News discussion (246 points, 67 comments). Currently trending on Hacker News with 246 developer upvotes and 67 technical comments.",
+        "url": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
+        "discussion_url": "https://news.ycombinator.com/item?id=51019176",
+        "author": "ma2kx",
+        "score": 246,
+        "comments_count": 67,
+        "published_at": "2026-12-23T06:27:34+00:00"
+      },
+      {
+        "uid": "hn_51020354",
+        "source": "Hacker News",
+        "title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
+        "category_tag": "[AI/ML]",
+        "takeaway": "I suspect that within a decade or two, AI could very well become the primary interface we have with technology. All desktop programs, mobile apps, and most of the web will be subsumed by the direct use of AI for everything.<p>AI will become the OS, and the OS will become an AI model that speaks mach. Currently trending on Hacker News with 203 developer upvotes and 122 technical comments.",
+        "url": "https://news.ycombinator.com/item?id=51020354",
+        "discussion_url": "https://news.ycombinator.com/item?id=51020354",
+        "author": "fouc",
+        "score": 203,
+        "comments_count": 122,
+        "published_at": "2026-12-23T08:57:45+00:00"
+      },
+      {
+        "uid": "hn_51019482",
+        "source": "Hacker News",
+        "title": "Baldur's Gate II",
+        "category_tag": "[System Design]",
+        "takeaway": "Hacker News discussion (149 points, 62 comments). Currently trending on Hacker News with 149 developer upvotes and 62 technical comments.",
+        "url": "https://www.filfre.net/2026/12/baldurs-gate-ii/",
+        "discussion_url": "https://news.ycombinator.com/item?id=51019482",
+        "author": "doppp",
+        "score": 149,
+        "comments_count": 62,
+        "published_at": "2026-12-23T07:10:24+00:00"
+      },
+      {
+        "uid": "devto_5288699",
+        "source": "DEV.to",
+        "title": "I gave OpenClaw a broken checkout and took away its shell",
+        "category_tag": "[AI/ML]",
+        "takeaway": "This is a submission for the OpenClaw Challenge: Round 2. What it does Checkout needs 86. Currently trending on DEV.to with 16 developer upvotes and 4 technical comments.",
+        "url": "https://dev.to/holasoymalva/i-gave-openclaw-a-broken-checkout-and-took-away-its-shell-eie",
+        "discussion_url": "https://dev.to/holasoymalva/i-gave-openclaw-a-broken-checkout-and-took-away-its-shell-eie",
+        "author": "holasoymalva",
+        "score": 16,
+        "comments_count": 4,
+        "published_at": "2026-12-23T02:07:10Z"
+      },
+      {
+        "uid": "devto_5264616",
+        "source": "DEV.to",
+        "title": "Revisiting MicroPython: Building a Journal Worth Trusting",
+        "category_tag": "[System Design]",
+        "takeaway": "Exploring engineering trade-offs, binary record formats, defensive persistence, and experimental. Currently trending on DEV.to with 12 developer upvotes and 3 technical comments.",
+        "url": "https://dev.to/kenwalger/revisiting-micropython-building-a-journal-worth-trusting-4kae",
+        "discussion_url": "https://dev.to/kenwalger/revisiting-micropython-building-a-journal-worth-trusting-4kae",
+        "author": "kenwalger",
+        "score": 12,
+        "comments_count": 3,
+        "published_at": "2026-12-22T14:07:00Z"
+      },
+      {
+        "uid": "devto_5345608",
+        "source": "DEV.to",
+        "title": "We Asked It to Lend a Book. It Lent Out the Kids' Presents: A Household Memory Built on OpenClaw",
+        "category_tag": "[AI/ML]",
+        "takeaway": "This is a submission for the OpenClaw Challenge: Round 2. TL;DR: Tell OpenClaw where you put. Currently trending on DEV.to with 2 developer upvotes and 2 technical comments.",
+        "url": "https://dev.to/soumyadeepdey/we-asked-it-to-lend-a-book-it-lent-out-the-kids-presents-a-household-memory-built-on-openclaw-5cf9",
+        "discussion_url": "https://dev.to/soumyadeepdey/we-asked-it-to-lend-a-book-it-lent-out-the-kids-presents-a-household-memory-built-on-openclaw-5cf9",
+        "author": "soumyadeepdey",
+        "score": 2,
+        "comments_count": 2,
+        "published_at": "2026-12-23T06:39:25Z"
+      },
+      {
+        "uid": "devto_5338845",
+        "source": "DEV.to",
+        "title": "The year my side projects met: 2026 in review",
+        "category_tag": "[AI/ML]",
+        "takeaway": "Fifteen years ago I wrote a Mario game for the browser. This November I played it again. The game was. Currently trending on DEV.to with 12 developer upvotes and 10 technical comments.",
+        "url": "https://dev.to/florianrappl/the-year-my-side-projects-met-2026-in-review-58f3",
+        "discussion_url": "https://dev.to/florianrappl/the-year-my-side-projects-met-2026-in-review-58f3",
+        "author": "florianrappl",
+        "score": 12,
+        "comments_count": 10,
+        "published_at": "2026-12-22T14:22:34Z"
+      },
+      {
+        "uid": "devto_5345231",
+        "source": "DEV.to",
+        "title": "The 30 seconds Compose made me wait for an already-fine container",
+        "category_tag": "[Cloud/DevOps]",
+        "takeaway": "Adding a healthcheck to gate a Compose depends_on added a flat 30 seconds to my app's startup, even though the dependency passed on its first try. Setting the interval to 1 second cut that to about 2.4 seconds. Currently trending on DEV.to with 14 developer upvotes and 2 technical comments.",
+        "url": "https://dev.to/alexgeorgiev17/the-30-seconds-compose-made-me-wait-for-an-already-fine-container-42e3",
+        "discussion_url": "https://dev.to/alexgeorgiev17/the-30-seconds-compose-made-me-wait-for-an-already-fine-container-42e3",
+        "author": "alexgeorgiev17",
+        "score": 14,
+        "comments_count": 2,
+        "published_at": "2026-12-23T11:00:00Z"
+      }
+    ],
+    "telegram_delivery": {
+      "delivered": true,
+      "chunks_sent": 6,
+      "message_ids": [
+        628,
+        629,
+        630,
+        631,
+        632,
+        633
+      ],
+      "reason": null,
+      "recipients_count": 3,
+      "delivered_chat_ids": [
+        "7175508208",
+        "6921365227",
+        "7047992911"
+      ]
+    },
+    "formatted_messages": [
+      "🌐 <b>Global Developer Pulse &amp; Tech Digest</b>\n<i>Language: English · 6h Automated Pulse</i>\n\n💡 Curated 6-hour pulse of 10 high-signal engineering stories across Hacker News and DEV.to.\n────────────────────────\n\n<b>1. [System Design] Tell HN: Claude Is Stopping My Everything</b>\nClaude has gotten out of control. I too am quitting it. As a user, and past investor I&amp;#x27;m kind of aggravated by the track. I&amp;#x27;m annoyed enough to now explore open weight models, which I wasn&amp;#x27;t doing earlier.&lt;p&gt;I have a protocol that I&amp;#x27;ve developed. I have a board that I&amp;#x27;ve dev. Currently trending on Hacker News with 658 developer upvotes and 239 technical comments.\n<i>Hacker News · ▲ 658 · @cik</i>\n🔗 <a href=\"https://news.ycombinator.com/item?id=51019938\">Read Source</a>\n\n<b>2. [System Design] UTM 5 brings snapshots and disposable VMs to Apple Virtualization</b>\nHacker News discussion (250 points, 23 comments). Currently trending on Hacker News with 250 developer upvotes and 23 technical comments.\n<i>Hacker News · ▲ 250 · @BOOSTERHIDROGEN</i>\n🔗 <a href=\"https://github.com/utmapp/UTM/releases/tag/v5.0.8\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=51018472\">HN Discussion (23)</a>\n\n<b>3. [System Design] Moonshot Kimi 3.2 Flash</b>\nHacker News discussion (246 points, 67 comments). Currently trending on Hacker News with 246 developer upvotes and 67 technical comments.\n<i>Hacker News · ▲ 246 · @ma2kx</i>\n🔗 <a href=\"https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=51019176\">HN Discussion (67)</a>\n\n<b>4. [AI/ML] Ask HN: Will &quot;AI Safety and Guardrails&quot; ultimately lead us to a dystopia?</b>\nI suspect that within a decade or two, AI could very well become the primary interface we have with technology. All desktop programs, mobile apps, and most of the web will be subsumed by the direct use of AI for everything.&lt;p&gt;AI will become the OS, and the OS will become an AI model that speaks mach. Currently trending on Hacker News with 203 developer upvotes and 122 technical comments.\n<i>Hacker News · ▲ 203 · @fouc</i>\n🔗 <a href=\"https://news.ycombinator.com/item?id=51020354\">Read Source</a>\n\n<b>5. [System Design] Baldur&#x27;s Gate II</b>\nHacker News discussion (149 points, 62 comments). Currently trending on Hacker News with 149 developer upvotes and 62 technical comments.\n<i>Hacker News · ▲ 149 · @doppp</i>\n🔗 <a href=\"https://www.filfre.net/2026/12/baldurs-gate-ii/\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=51019482\">HN Discussion (62)</a>\n\n<b>6. [AI/ML] I gave OpenClaw a broken checkout and took away its shell</b>\nThis is a submission for the OpenClaw Challenge: Round 2. What it does Checkout needs 86. Currently trending on DEV.to with 16 developer upvotes and 4 technical comments.\n<i>DEV.to · ▲ 16 · @holasoymalva</i>\n🔗 <a href=\"https://dev.to/holasoymalva/i-gave-openclaw-a-broken-checkout-and-took-away-its-shell-eie\">Read Source</a>\n\n<b>7. [System Design] Revisiting MicroPython: Building a Journal Worth Trusting</b>\nExploring engineering trade-offs, binary record formats, defensive persistence, and experimental. Currently trending on DEV.to with 12 developer upvotes and 3 technical comments.\n<i>DEV.to · ▲ 12 · @kenwalger</i>\n🔗 <a href=\"https://dev.to/kenwalger/revisiting-micropython-building-a-journal-worth-trusting-4kae\">Read Source</a>\n\n<b>8. [AI/ML] We Asked It to Lend a Book. It Lent Out the Kids&#x27; Presents: A Household Memory Built on OpenClaw</b>\nThis is a submission for the OpenClaw Challenge: Round 2. TL;DR: Tell OpenClaw where you put. Currently trending on DEV.to with 2 developer upvotes and 2 technical comments.\n<i>DEV.to · ▲ 2 · @soumyadeepdey</i>\n🔗 <a href=\"https://dev.to/soumyadeepdey/we-asked-it-to-lend-a-book-it-lent-out-the-kids-presents-a-household-memory-built-on-openclaw-5cf9\">Read Source</a>",
+      "🌐 <b>Global Developer Pulse (Part 2)</b>\n────────────────────────\n\n<b>9. [AI/ML] The year my side projects met: 2026 in review</b>\nFifteen years ago I wrote a Mario game for the browser. This November I played it again. The game was. Currently trending on DEV.to with 12 developer upvotes and 10 technical comments.\n<i>DEV.to · ▲ 12 · @florianrappl</i>\n🔗 <a href=\"https://dev.to/florianrappl/the-year-my-side-projects-met-2026-in-review-58f3\">Read Source</a>\n\n<b>10. [Cloud/DevOps] The 30 seconds Compose made me wait for an already-fine container</b>\nAdding a healthcheck to gate a Compose depends_on added a flat 30 seconds to my app&#x27;s startup, even though the dependency passed on its first try. Setting the interval to 1 second cut that to about 2.4 seconds. Currently trending on DEV.to with 14 developer upvotes and 2 technical comments.\n<i>DEV.to · ▲ 14 · @alexgeorgiev17</i>\n🔗 <a href=\"https://dev.to/alexgeorgiev17/the-30-seconds-compose-made-me-wait-for-an-already-fine-container-42e3\">Read Source</a>"
+    ]
+  },
+  {
     "generated_at": "2026-12-23T05:11:35.106612+00:00",
     "output_language": "English",
     "model_used": "llama-3.3-70b-versatile",
@@ -15892,214 +16053,6 @@
     "formatted_messages": [
       "🌐 <b>Global Developer Pulse &amp; Tech Digest</b>\n<i>Language: English · 6h Automated Pulse</i>\n\n💡 Engineering updates span terminal core libraries, LLM cascade optimizations, critical infrastructure migrations, and low-level OS hooks.\n────────────────────────\n\n<b>1. [Industry/Hardware] Tesla to wind down Cybertruck production</b>\nThis article discusses market demand realities, production overheads, and design compromises associated with the Cybertruck platform. It highlights how ambitious hardware and manufacturing tooling decisions can struggle against real-world consumer adoption and unit economics.\n<i>Hacker News · ▲ 1011 · @PLenz</i>\n🔗 <a href=\"https://www.nbcnews.com/tech/tech-news/tesla-wind-cybertruck-production-years-poor-sales-markets-rcna607817\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50391456\">HN Discussion (1865)</a>\n\n<b>2. [Open Source] Libghostty 1.0</b>\nLibghostty exposes the core rendering and terminal emulation capabilities of Mitchell Hashimoto's Ghostty as a standalone, embeddable C library. This allows systems programmers to integrate a performant, modern, GPU-accelerated terminal engine into custom native applications.\n<i>Hacker News · ▲ 647 · @mfiguiere</i>\n🔗 <a href=\"https://mitchellh.com/writing/libghostty-1-0\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50399933\">HN Discussion (100)</a>\n\n<b>3. [AI/ML] A Jev that can ask Opus for help gives Opus accuracy at 4x lower cost</b>\nThis case study outlines an LLM cascade architecture where a cheaper, smaller model routes ambiguous or high-uncertainty tasks to Claude Opus. The resulting system demonstrates how targeted model routing slashes production inference costs while preserving frontier-model accuracy.\n<i>Hacker News · ▲ 480 · @theanomaly</i>\n🔗 <a href=\"https://hightouch.com/blog/llm-judges-identity-resolution\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50397429\">HN Discussion (110)</a>\n\n<b>4. [AI/ML] AI is dramatically accelerating AI research</b>\nThe essay examines how automated experiment formulation, code generation, and paper synthesis are speeding up iterative machine learning research. It signals a shift where developer tooling and agentic workflows increasingly compress fundamental research-and-development cycles.\n<i>Hacker News · ▲ 306 · @yurivish</i>\n🔗 <a href=\"https://www.planned-obsolescence.org/p/ai-is-dramatically-accelerating-ai\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50397994\">HN Discussion (259)</a>\n\n<b>5. [System Design] US FAA says it will phase out floppy disks from air traffic control by 2028</b>\nThe FAA plans to decommission legacy 3.5-inch and 8-inch floppy disks used across national airspace radar and communication controllers over the next several years. It underscores the immense verification hurdles and risk management required when modernizing mission-critical legacy systems.\n<i>Hacker News · ▲ 339 · @ChrisArchitect</i>\n🔗 <a href=\"https://www.reuters.com/world/us/us-faa-says-it-will-phase-out-floppy-disks-air-traffic-control-by-2028-2026-11-05/\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50388001\">HN Discussion (274)</a>\n\n<b>6. [Career/DevLife] What was your win this week?</b>\nThis community retro post prompts developers to reflect on key engineering breakthroughs, resolved bugs, and shipped features. Engaging in deliberate retrospectives helps teams surface incremental technical achievements and combat burnout.\n<i>DEV.to · ▲ 80 · @jess</i>\n🔗 <a href=\"https://dev.to/devteam/what-was-your-win-this-week-28dh\">Read Source</a>",
       "🌐 <b>Global Developer Pulse (Part 2)</b>\n────────────────────────\n\n<b>7. [Open Source] An Update on the Hacktoberfest Open-Source AI Challenge: Ghost in the Machine Winners</b>\nThe post spotlights winning implementations from an open-source AI hackathon targeting community-driven machine learning tooling. It demonstrates emerging patterns in how developers build practical workflows on top of open weights and accessible LLM APIs.\n<i>DEV.to · ▲ 49 · @heyitsjem</i>\n🔗 <a href=\"https://dev.to/devteam/an-update-on-the-hacktoberfest-open-source-ai-challenge-ghost-in-the-machine-winners-44bp\">Read Source</a>\n\n<b>8. [Cloud/DevOps] [Part 3] Your first steps in Computer Vision on AWS: deploying models for an ASL recognition app</b>\nThis tutorial walks through deploying computer vision inference pipelines on AWS infrastructure for real-time American Sign Language detection. It provides hands-on patterns for packaging vision weights, configuring managed endpoints, and handling latency-sensitive media payloads.\n<i>DEV.to · ▲ 21 · @dashapetr</i>\n🔗 <a href=\"https://dev.to/aws-builders/part-3-your-first-steps-in-computer-vision-on-aws-deploying-models-for-an-asl-recognition-app-14hf\">Read Source</a>\n\n<b>9. [System Design] Windows won't let you own Win+Shift+S. So I hooked the keyboard in Python.</b>\nThe author demonstrates how to intercept OS-reserved keyboard combinations on Windows by establishing low-level Win32 keyboard hooks in Python. It provides practical insights into bypassing desktop environment keybind capture mechanisms for custom tooling.\n<i>DEV.to · ▲ 35 · @akhourianmolkumar</i>\n🔗 <a href=\"https://dev.to/akhourianmolkumar/windows-wont-let-you-own-winshifts-so-i-hooked-the-keyboard-in-python-248c\">Read Source</a>\n\n<b>10. [Web Dev] Retro :: Spider-Paint</b>\nThis project showcases a nostalgic, browser-based recreation of classic retro graphic design and digital painting tools. It serves as an exploration of canvas manipulation techniques and minimalist creative interfaces on the modern web stack.\n<i>DEV.to · ▲ 19 · @pengeszikra</i>\n🔗 <a href=\"https://dev.to/pengeszikra/retro-spider-paint-6lf\">Read Source</a>"
-    ]
-  },
-  {
-    "generated_at": "2026-11-07T09:21:18.027Z",
-    "output_language": "English",
-    "model_used": "gemini-3.8-flash",
-    "editorial_headline": "Today's developer pulse spotlights cost-efficient LLM routing, cross-GPU non-determinism, the modular release of Libghostty, and legacy infrastructure phase-outs.",
-    "items": [
-      {
-        "uid": "hn_50391456",
-        "source": "Hacker News",
-        "title": "Tesla to wind down Cybertruck production",
-        "url": "https://www.nbcnews.com/tech/tech-news/tesla-wind-cybertruck-production-years-poor-sales-markets-rcna607817",
-        "discussion_url": "https://news.ycombinator.com/item?id=50391456",
-        "author": "PLenz",
-        "score": 996,
-        "comments_count": 1852,
-        "tags": [
-          "hacker-news",
-          "engineering"
-        ],
-        "excerpt": "Hacker News top story with 996 points and 1852 developer comments.",
-        "published_at": "2026-11-06T12:13:51.000Z",
-        "category_tag": "[Industry News]",
-        "takeaway": "Tesla is winding down Cybertruck manufacturing after persistent manufacturing bottlenecks and weaker-than-anticipated real-world consumer demand. For hardware and systems engineers, it highlights the extreme operational risk of prioritizing aggressive bespoke industrial design over manufacturability and unit economics."
-      },
-      {
-        "uid": "hn_50399933",
-        "source": "Hacker News",
-        "title": "Libghostty 1.0",
-        "url": "https://mitchellh.com/writing/libghostty-1-0",
-        "discussion_url": "https://news.ycombinator.com/item?id=50399933",
-        "author": "mfiguiere",
-        "score": 599,
-        "comments_count": 96,
-        "tags": [
-          "hacker-news",
-          "engineering"
-        ],
-        "excerpt": "Hacker News top story with 599 points and 96 developer comments.",
-        "published_at": "2026-11-06T23:30:52.000Z",
-        "category_tag": "[Open Source]",
-        "takeaway": "Mitchell Hashimoto announced Libghostty 1.0, decoupling Ghostty's high-performance terminal emulation engine into a standalone, embeddable C library. This allows systems programmers and GUI developers to integrate a fast, standards-compliant virtual terminal emulator directly into custom cross-platform applications."
-      },
-      {
-        "uid": "hn_50397429",
-        "source": "Hacker News",
-        "title": "A Jev that can ask Opus for help gives Opus accuracy at 4x lower cost",
-        "url": "https://hightouch.com/blog/llm-judges-identity-resolution",
-        "discussion_url": "https://news.ycombinator.com/item?id=50397429",
-        "author": "theanomaly",
-        "score": 463,
-        "comments_count": 106,
-        "tags": [
-          "hacker-news",
-          "engineering"
-        ],
-        "excerpt": "Hacker News top story with 463 points and 106 developer comments.",
-        "published_at": "2026-11-06T19:48:51.000Z",
-        "category_tag": "[AI/ML]",
-        "takeaway": "Hightouch details a cascade routing architecture where smaller, fast models handle routine identity resolution classifications and selectively escalate ambiguous edge cases to Claude Opus. This tiered fallback strategy demonstrates how production systems can achieve frontier-model quality while cutting inference spend by 75%."
-      },
-      {
-        "uid": "hn_50388001",
-        "source": "Hacker News",
-        "title": "US FAA says it will phase out floppy disks from air traffic control by 2028",
-        "url": "https://www.reuters.com/world/us/us-faa-says-it-will-phase-out-floppy-disks-air-traffic-control-by-2028-2026-11-05/",
-        "discussion_url": "https://news.ycombinator.com/item?id=50388001",
-        "author": "ChrisArchitect",
-        "score": 335,
-        "comments_count": 273,
-        "tags": [
-          "hacker-news",
-          "engineering"
-        ],
-        "excerpt": "Hacker News top story with 335 points and 273 developer comments.",
-        "published_at": "2026-11-06T04:00:28.000Z",
-        "category_tag": "[System Design]",
-        "takeaway": "The FAA has outlined a multi-year road map to replace physical floppy disk media in legacy air traffic control equipment with modernized digital subsystems. The effort underscores the architectural challenges, rigorous validation, and migration safety margins required when updating mission-critical, decades-old embedded infrastructure."
-      },
-      {
-        "uid": "hn_50397994",
-        "source": "Hacker News",
-        "title": "AI is dramatically accelerating AI research",
-        "url": "https://www.planned-obsolescence.org/p/ai-is-dramatically-accelerating-ai",
-        "discussion_url": "https://news.ycombinator.com/item?id=50397994",
-        "author": "yurivish",
-        "score": 297,
-        "comments_count": 232,
-        "tags": [
-          "hacker-news",
-          "engineering"
-        ],
-        "excerpt": "Hacker News top story with 297 points and 232 developer comments.",
-        "published_at": "2026-11-06T20:27:23.000Z",
-        "category_tag": "[AI/ML]",
-        "takeaway": "The essay examines how automated literature synthesis, synthetic experiment generation, and coding assistants are compounding research velocity across ML labs. As the feedback loop between discovery and implementation tightens, software teams must adapt to rapidly shifting foundation model benchmarks and operational tooling."
-      },
-      {
-        "uid": "devto_4943084",
-        "source": "DEV.to",
-        "title": "What was your win this week?",
-        "url": "https://dev.to/devteam/what-was-your-win-this-week-28dh",
-        "discussion_url": "https://dev.to/devteam/what-was-your-win-this-week-28dh",
-        "author": "jess",
-        "score": 79,
-        "comments_count": 45,
-        "tags": [
-          "weeklyretro"
-        ],
-        "excerpt": "👋👋👋👋 Looking back on your week -- what was something you're proud of? All wins count -- big or small...",
-        "published_at": "2026-11-06T14:00:00Z",
-        "category_tag": "[Career]",
-        "takeaway": "A community retro encouraging developers to log small technical milestones and reflect on iterative shipping wins. Consistent retrospectives help engineering teams maintain momentum and counter burnout across prolonged sprint cycles."
-      },
-      {
-        "uid": "devto_4990855",
-        "source": "DEV.to",
-        "title": "An Update on the Hacktoberfest Open-Source AI Challenge: Ghost in the Machine Winners",
-        "url": "https://dev.to/devteam/an-update-on-the-hacktoberfest-open-source-ai-challenge-ghost-in-the-machine-winners-44bp",
-        "discussion_url": "https://dev.to/devteam/an-update-on-the-hacktoberfest-open-source-ai-challenge-ghost-in-the-machine-winners-44bp",
-        "author": "heyitsjem",
-        "score": 47,
-        "comments_count": 10,
-        "tags": [
-          "devchallenge",
-          "hf26challenge",
-          "hacktoberfest",
-          "ai"
-        ],
-        "excerpt": "Hey all, we have a quick update for everyone who participated in the Hacktoberfest Open-Source AI...",
-        "published_at": "2026-11-06T22:28:31Z",
-        "category_tag": "[Open Source]",
-        "takeaway": "DEV recaps project winners from the Hacktoberfest AI challenge who built accessible open-source generative tooling and agentic workflows. It offers developers practical reference architectures for shipping functional, community-driven AI prototypes."
-      },
-      {
-        "uid": "devto_4977952",
-        "source": "DEV.to",
-        "title": "One Word, Two GPUs: Why Gemma 4 Answers the Same Question Differently on a Laptop and a Tesla T4",
-        "url": "https://dev.to/gde/one-word-two-gpus-why-gemma-4-answers-the-same-question-differently-on-a-laptop-and-a-tesla-t4-1dj2",
-        "discussion_url": "https://dev.to/gde/one-word-two-gpus-why-gemma-4-answers-the-same-question-differently-on-a-laptop-and-a-tesla-t4-1dj2",
-        "author": "xbill",
-        "score": 17,
-        "comments_count": 1,
-        "tags": [
-          "gemma",
-          "llamacpp",
-          "cuda",
-          "nvidia"
-        ],
-        "excerpt": "Same GGUF file, same llama.cpp build, greedy decoding, and a GTX 1650 Ti answers $20 where a Tesla T4 answers 2000. One GSM8K question followed down to the word where the two cards part, the order in which each card adds its numbers, and the one stock setting that makes them agree.",
-        "published_at": "2026-11-06T16:31:06Z",
-        "category_tag": "[AI/ML]",
-        "takeaway": "The post breaks down floating-point non-determinism in llama.cpp, showing how microarchitecture differences between GTX and Tesla GPUs trigger divergent greedy decoding outputs due to summation ordering. Engineers working on reproducible LLM pipelines will benefit from the specific compile flags and runtime switches that enforce cross-hardware consistency."
-      },
-      {
-        "uid": "devto_4990849",
-        "source": "DEV.to",
-        "title": "Ad Pulse Lab",
-        "url": "https://dev.to/gracelee087/ad-pulse-lab-4867",
-        "discussion_url": "https://dev.to/gracelee087/ad-pulse-lab-4867",
-        "author": "gracelee087",
-        "score": 9,
-        "comments_count": 0,
-        "tags": [
-          "devchallenge",
-          "presagechallenge",
-          "electron"
-        ],
-        "excerpt": "title: Ad Pulse Lab: Webcam Pulse and Breathing Next to What Viewers Say   This is a...",
-        "published_at": "2026-11-06T22:26:35Z",
-        "category_tag": "[Web Dev]",
-        "takeaway": "Ad Pulse Lab is an Electron-based application that pairs computer vision webcam photoplethysmography (PPG) with sentiment analysis to capture real-time physiological response. It serves as a compelling proof-of-concept for integrating edge computer vision pipelines with desktop-centric analytics dashboards."
-      },
-      {
-        "uid": "devto_4992435",
-        "source": "DEV.to",
-        "title": "Building RailPulse AI: Deploying an Open-Source Railway Dispatch Agent with Gemma and Google Cloud Run",
-        "url": "https://dev.to/gde/building-railpulse-ai-deploying-an-open-source-railway-dispatch-agent-with-gemma-and-google-cloud-2b9g",
-        "discussion_url": "https://dev.to/gde/building-railpulse-ai-deploying-an-open-source-railway-dispatch-agent-with-gemma-and-google-cloud-2b9g",
-        "author": "robinamirbahar",
-        "score": 14,
-        "comments_count": 2,
-        "tags": [
-          "ai",
-          "googlecloud",
-          "opensource",
-          "python"
-        ],
-        "excerpt": "Author: Robina Mirbahar AI/ML Google Developer Expert (GDE) | Google Cloud Champion Innovator GitHub...",
-        "published_at": "2026-11-07T07:35:33Z",
-        "category_tag": "[Cloud/DevOps]",
-        "takeaway": "This tutorial walks through building and deploying a domain-specific railway dispatching agent powered by Gemma on Google Cloud Run. It highlights how serverless container runtimes with hardware acceleration make deploying self-hosted, domain-specific SLMs cost-effective and low-maintenance."
-      }
-    ],
-    "telegram_delivery": {
-      "delivered": true,
-      "chunks_sent": 2,
-      "message_ids": [
-        39,
-        40
-      ],
-      "chat_id": "6921365227",
-      "bot_username": "Kavyao_Bot"
-    },
-    "formatted_messages": [
-      "🌐 <b>Global Developer Pulse &amp; Tech Digest</b>\n<i>Language: English · 6h Automated Pulse</i>\n\n💡 Today's developer pulse spotlights cost-efficient LLM routing, cross-GPU non-determinism, the modular release of Libghostty, and legacy infrastructure phase-outs.\n────────────────────────\n\n<b>1. [Industry News] Tesla to wind down Cybertruck production</b>\nTesla is winding down Cybertruck manufacturing after persistent manufacturing bottlenecks and weaker-than-anticipated real-world consumer demand. For hardware and systems engineers, it highlights the extreme operational risk of prioritizing aggressive bespoke industrial design over manufacturability and unit economics.\n<i>Hacker News · ▲ 996 · @PLenz</i>\n🔗 <a href=\"https://www.nbcnews.com/tech/tech-news/tesla-wind-cybertruck-production-years-poor-sales-markets-rcna607817\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50391456\">HN Discussion (1852)</a>\n\n<b>2. [Open Source] Libghostty 1.0</b>\nMitchell Hashimoto announced Libghostty 1.0, decoupling Ghostty's high-performance terminal emulation engine into a standalone, embeddable C library. This allows systems programmers and GUI developers to integrate a fast, standards-compliant virtual terminal emulator directly into custom cross-platform applications.\n<i>Hacker News · ▲ 599 · @mfiguiere</i>\n🔗 <a href=\"https://mitchellh.com/writing/libghostty-1-0\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50399933\">HN Discussion (96)</a>\n\n<b>3. [AI/ML] A Jev that can ask Opus for help gives Opus accuracy at 4x lower cost</b>\nHightouch details a cascade routing architecture where smaller, fast models handle routine identity resolution classifications and selectively escalate ambiguous edge cases to Claude Opus. This tiered fallback strategy demonstrates how production systems can achieve frontier-model quality while cutting inference spend by 75%.\n<i>Hacker News · ▲ 463 · @theanomaly</i>\n🔗 <a href=\"https://hightouch.com/blog/llm-judges-identity-resolution\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50397429\">HN Discussion (106)</a>\n\n<b>4. [System Design] US FAA says it will phase out floppy disks from air traffic control by 2028</b>\nThe FAA has outlined a multi-year road map to replace physical floppy disk media in legacy air traffic control equipment with modernized digital subsystems. The effort underscores the architectural challenges, rigorous validation, and migration safety margins required when updating mission-critical, decades-old embedded infrastructure.\n<i>Hacker News · ▲ 335 · @ChrisArchitect</i>\n🔗 <a href=\"https://www.reuters.com/world/us/us-faa-says-it-will-phase-out-floppy-disks-air-traffic-control-by-2028-2026-11-05/\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50388001\">HN Discussion (273)</a>\n\n<b>5. [AI/ML] AI is dramatically accelerating AI research</b>\nThe essay examines how automated literature synthesis, synthetic experiment generation, and coding assistants are compounding research velocity across ML labs. As the feedback loop between discovery and implementation tightens, software teams must adapt to rapidly shifting foundation model benchmarks and operational tooling.\n<i>Hacker News · ▲ 297 · @yurivish</i>\n🔗 <a href=\"https://www.planned-obsolescence.org/p/ai-is-dramatically-accelerating-ai\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50397994\">HN Discussion (232)</a>\n\n<b>6. [Career] What was your win this week?</b>\nA community retro encouraging developers to log small technical milestones and reflect on iterative shipping wins. Consistent retrospectives help engineering teams maintain momentum and counter burnout across prolonged sprint cycles.\n<i>DEV.to · ▲ 79 · @jess</i>\n🔗 <a href=\"https://dev.to/devteam/what-was-your-win-this-week-28dh\">Read Source</a>",
-      "🌐 <b>Global Developer Pulse (Part 2)</b>\n────────────────────────\n\n<b>7. [Open Source] An Update on the Hacktoberfest Open-Source AI Challenge: Ghost in the Machine Winners</b>\nDEV recaps project winners from the Hacktoberfest AI challenge who built accessible open-source generative tooling and agentic workflows. It offers developers practical reference architectures for shipping functional, community-driven AI prototypes.\n<i>DEV.to · ▲ 47 · @heyitsjem</i>\n🔗 <a href=\"https://dev.to/devteam/an-update-on-the-hacktoberfest-open-source-ai-challenge-ghost-in-the-machine-winners-44bp\">Read Source</a>\n\n<b>8. [AI/ML] One Word, Two GPUs: Why Gemma 4 Answers the Same Question Differently on a Laptop and a Tesla T4</b>\nThe post breaks down floating-point non-determinism in llama.cpp, showing how microarchitecture differences between GTX and Tesla GPUs trigger divergent greedy decoding outputs due to summation ordering. Engineers working on reproducible LLM pipelines will benefit from the specific compile flags and runtime switches that enforce cross-hardware consistency.\n<i>DEV.to · ▲ 17 · @xbill</i>\n🔗 <a href=\"https://dev.to/gde/one-word-two-gpus-why-gemma-4-answers-the-same-question-differently-on-a-laptop-and-a-tesla-t4-1dj2\">Read Source</a>\n\n<b>9. [Web Dev] Ad Pulse Lab</b>\nAd Pulse Lab is an Electron-based application that pairs computer vision webcam photoplethysmography (PPG) with sentiment analysis to capture real-time physiological response. It serves as a compelling proof-of-concept for integrating edge computer vision pipelines with desktop-centric analytics dashboards.\n<i>DEV.to · ▲ 9 · @gracelee087</i>\n🔗 <a href=\"https://dev.to/gracelee087/ad-pulse-lab-4867\">Read Source</a>\n\n<b>10. [Cloud/DevOps] Building RailPulse AI: Deploying an Open-Source Railway Dispatch Agent with Gemma and Google Cloud Run</b>\nThis tutorial walks through building and deploying a domain-specific railway dispatching agent powered by Gemma on Google Cloud Run. It highlights how serverless container runtimes with hardware acceleration make deploying self-hosted, domain-specific SLMs cost-effective and low-maintenance.\n<i>DEV.to · ▲ 14 · @robinamirbahar</i>\n🔗 <a href=\"https://dev.to/gde/building-railpulse-ai-deploying-an-open-source-railway-dispatch-agent-with-gemma-and-google-cloud-2b9g\">Read Source</a>"
     ]
   }
 ]
