@@ -1,5 +1,166 @@
 [
   {
+    "generated_at": "2026-12-23T22:39:53.067121+00:00",
+    "output_language": "English",
+    "model_used": "llama-3.3-70b-versatile",
+    "editorial_headline": "Curated 6-hour pulse of 10 high-signal engineering stories across Hacker News and DEV.to.",
+    "items": [
+      {
+        "uid": "hn_51025885",
+        "source": "Hacker News",
+        "title": "Shellvetica",
+        "category_tag": "[System Design]",
+        "takeaway": "Hacker News discussion (782 points, 116 comments). Currently trending on Hacker News with 782 developer upvotes and 116 technical comments.",
+        "url": "https://eieio.games/shellvetica/",
+        "discussion_url": "https://news.ycombinator.com/item?id=51025885",
+        "author": "samwho",
+        "score": 782,
+        "comments_count": 116,
+        "published_at": "2026-12-23T17:13:48+00:00"
+      },
+      {
+        "uid": "hn_51026332",
+        "source": "Hacker News",
+        "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+        "category_tag": "[AI/ML]",
+        "takeaway": "Hacker News discussion (280 points, 138 comments). Currently trending on Hacker News with 280 developer upvotes and 138 technical comments.",
+        "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+        "discussion_url": "https://news.ycombinator.com/item?id=51026332",
+        "author": "hubraumhugo",
+        "score": 280,
+        "comments_count": 138,
+        "published_at": "2026-12-23T17:46:50+00:00"
+      },
+      {
+        "uid": "hn_51025260",
+        "source": "Hacker News",
+        "title": "Beating optimized CUDA with ordinary Rust",
+        "category_tag": "[Systems]",
+        "takeaway": "Hacker News discussion (255 points, 102 comments). Currently trending on Hacker News with 255 developer upvotes and 102 technical comments.",
+        "url": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/",
+        "discussion_url": "https://news.ycombinator.com/item?id=51025260",
+        "author": "solaarphunk",
+        "score": 255,
+        "comments_count": 102,
+        "published_at": "2026-12-23T16:29:20+00:00"
+      },
+      {
+        "uid": "hn_51027707",
+        "source": "Hacker News",
+        "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
+        "category_tag": "[System Design]",
+        "takeaway": "Today I have been doing a fun, Christmas-themed mini CTF: https:&#x2F;&#x2F;rootkit.zone&#x2F;challenges&#x2F;<p>Separately, I have Daybreak Blue access, and thought I&#x27;d test to see if the Anthropic enshittification is contagious. tl;dr it is.<p>Even with Daybreak enabled, 6.1-Sol refused to. Currently trending on Hacker News with 217 developer upvotes and 95 technical comments.",
+        "url": "https://news.ycombinator.com/item?id=51027707",
+        "discussion_url": "https://news.ycombinator.com/item?id=51027707",
+        "author": "stackghost",
+        "score": 217,
+        "comments_count": 95,
+        "published_at": "2026-12-23T19:26:21+00:00"
+      },
+      {
+        "uid": "hn_50999769",
+        "source": "Hacker News",
+        "title": "We are entering the software singularity",
+        "category_tag": "[System Design]",
+        "takeaway": "Hacker News discussion (133 points, 171 comments). Currently trending on Hacker News with 133 developer upvotes and 171 technical comments.",
+        "url": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
+        "discussion_url": "https://news.ycombinator.com/item?id=50999769",
+        "author": "carnevalem",
+        "score": 133,
+        "comments_count": 171,
+        "published_at": "2026-12-22T00:22:44+00:00"
+      },
+      {
+        "uid": "devto_5337664",
+        "source": "DEV.to",
+        "title": "is-kit Reached 300 Stars ⭐🎉 100+ Stars in Just One Month?!",
+        "category_tag": "[Open Source]",
+        "takeaway": "Hoi hoi! 👋 Marry Christmas in advance! 🎄🎅 YAY!!! 😸🎉🎉🎉 is-kit has reached 300 GitHub stars!!!. Currently trending on DEV.to with 43 developer upvotes and 7 technical comments.",
+        "url": "https://dev.to/necoz/is-kit-reached-300-stars-100-stars-in-just-one-month-31oe",
+        "discussion_url": "https://dev.to/necoz/is-kit-reached-300-stars-100-stars-in-just-one-month-31oe",
+        "author": "nyaomaru",
+        "score": 43,
+        "comments_count": 7,
+        "published_at": "2026-12-23T17:20:29Z"
+      },
+      {
+        "uid": "devto_5351267",
+        "source": "DEV.to",
+        "title": "I Built an Agentic Video Editor Without Reading the Code",
+        "category_tag": "[System Design]",
+        "takeaway": "This is a submission for the OpenClaw Challenge: Round 2. What it does Clawcut is an. Currently trending on DEV.to with 6 developer upvotes and 6 technical comments.",
+        "url": "https://dev.to/nickytonline/i-built-an-agentic-video-editor-without-reading-the-code-47l6",
+        "discussion_url": "https://dev.to/nickytonline/i-built-an-agentic-video-editor-without-reading-the-code-47l6",
+        "author": "nickytonline",
+        "score": 6,
+        "comments_count": 6,
+        "published_at": "2026-12-23T18:31:00Z"
+      },
+      {
+        "uid": "devto_5347877",
+        "source": "DEV.to",
+        "title": "How to Stop Proving the Wrong Bug Theory",
+        "category_tag": "[System Design]",
+        "takeaway": "Every team knows this bug. Something breaks on a quiet Tuesday, and before anyone has opened the. Currently trending on DEV.to with 9 developer upvotes and 10 technical comments.",
+        "url": "https://dev.to/kate_astrid/how-to-stop-proving-the-wrong-bug-theory-5ai0",
+        "discussion_url": "https://dev.to/kate_astrid/how-to-stop-proving-the-wrong-bug-theory-5ai0",
+        "author": "kate_astrid",
+        "score": 9,
+        "comments_count": 10,
+        "published_at": "2026-12-23T14:00:00Z"
+      },
+      {
+        "uid": "devto_5345541",
+        "source": "DEV.to",
+        "title": "React ref is null but the element is in the DOM?",
+        "category_tag": "[Web Dev]",
+        "takeaway": "I put an &lt;input&gt; inside &lt;Activity mode=\"hidden\"&gt; and opened DevTools. The input was right. Currently trending on DEV.to with 33 developer upvotes and 6 technical comments.",
+        "url": "https://dev.to/shubhradev/react-ref-is-null-but-the-element-is-in-the-dom-110p",
+        "discussion_url": "https://dev.to/shubhradev/react-ref-is-null-but-the-element-is-in-the-dom-110p",
+        "author": "shubhradev",
+        "score": 33,
+        "comments_count": 6,
+        "published_at": "2026-12-23T14:36:36Z"
+      },
+      {
+        "uid": "devto_5351138",
+        "source": "DEV.to",
+        "title": "Rust Saves You Memory. Speed Is Driven by the Underlying Model",
+        "category_tag": "[AI/ML]",
+        "takeaway": "A four-agent ADK app rewritten in Rust on the A2A SDK went from 1,953 MB of memory to 63.0 MB on the same laptop, and the courses took just as long. Moving the model to an RTX 3050 made them 7 times faster. Where the memory was, and how to port one agent at a time. Currently trending on DEV.to with 4 developer upvotes and 2 technical comments.",
+        "url": "https://dev.to/gde/rust-saves-you-memory-speed-is-driven-by-the-underlying-model-1o19",
+        "discussion_url": "https://dev.to/gde/rust-saves-you-memory-speed-is-driven-by-the-underlying-model-1o19",
+        "author": "xbill",
+        "score": 4,
+        "comments_count": 2,
+        "published_at": "2026-12-23T18:02:54Z"
+      }
+    ],
+    "telegram_delivery": {
+      "delivered": true,
+      "chunks_sent": 6,
+      "message_ids": [
+        634,
+        635,
+        636,
+        637,
+        638,
+        639
+      ],
+      "reason": null,
+      "recipients_count": 3,
+      "delivered_chat_ids": [
+        "7175508208",
+        "6921365227",
+        "7047992911"
+      ]
+    },
+    "formatted_messages": [
+      "🌐 <b>Global Developer Pulse &amp; Tech Digest</b>\n<i>Language: English · 6h Automated Pulse</i>\n\n💡 Curated 6-hour pulse of 10 high-signal engineering stories across Hacker News and DEV.to.\n────────────────────────\n\n<b>1. [System Design] Shellvetica</b>\nHacker News discussion (782 points, 116 comments). Currently trending on Hacker News with 782 developer upvotes and 116 technical comments.\n<i>Hacker News · ▲ 782 · @samwho</i>\n🔗 <a href=\"https://eieio.games/shellvetica/\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=51025885\">HN Discussion (116)</a>\n\n<b>2. [AI/ML] Show HN: Tracking HN sentiment on AI labs and their models</b>\nHacker News discussion (280 points, 138 comments). Currently trending on Hacker News with 280 developer upvotes and 138 technical comments.\n<i>Hacker News · ▲ 280 · @hubraumhugo</i>\n🔗 <a href=\"https://www.adriankrebs.ch/hn-lab-sentiment/\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=51026332\">HN Discussion (138)</a>\n\n<b>3. [Systems] Beating optimized CUDA with ordinary Rust</b>\nHacker News discussion (255 points, 102 comments). Currently trending on Hacker News with 255 developer upvotes and 102 technical comments.\n<i>Hacker News · ▲ 255 · @solaarphunk</i>\n🔗 <a href=\"https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=51025260\">HN Discussion (102)</a>\n\n<b>4. [System Design] Tell HN: OpenAI is nerfing their models too, even with Daybreak</b>\nToday I have been doing a fun, Christmas-themed mini CTF: https:&amp;#x2F;&amp;#x2F;rootkit.zone&amp;#x2F;challenges&amp;#x2F;&lt;p&gt;Separately, I have Daybreak Blue access, and thought I&amp;#x27;d test to see if the Anthropic enshittification is contagious. tl;dr it is.&lt;p&gt;Even with Daybreak enabled, 6.1-Sol refused to. Currently trending on Hacker News with 217 developer upvotes and 95 technical comments.\n<i>Hacker News · ▲ 217 · @stackghost</i>\n🔗 <a href=\"https://news.ycombinator.com/item?id=51027707\">Read Source</a>\n\n<b>5. [System Design] We are entering the software singularity</b>\nHacker News discussion (133 points, 171 comments). Currently trending on Hacker News with 133 developer upvotes and 171 technical comments.\n<i>Hacker News · ▲ 133 · @carnevalem</i>\n🔗 <a href=\"https://borischerny.com/ai/2026/12/21/software-singularity.html\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50999769\">HN Discussion (171)</a>\n\n<b>6. [Open Source] is-kit Reached 300 Stars ⭐🎉 100+ Stars in Just One Month?!</b>\nHoi hoi! 👋 Marry Christmas in advance! 🎄🎅 YAY!!! 😸🎉🎉🎉 is-kit has reached 300 GitHub stars!!!. Currently trending on DEV.to with 43 developer upvotes and 7 technical comments.\n<i>DEV.to · ▲ 43 · @nyaomaru</i>\n🔗 <a href=\"https://dev.to/necoz/is-kit-reached-300-stars-100-stars-in-just-one-month-31oe\">Read Source</a>\n\n<b>7. [System Design] I Built an Agentic Video Editor Without Reading the Code</b>\nThis is a submission for the OpenClaw Challenge: Round 2. What it does Clawcut is an. Currently trending on DEV.to with 6 developer upvotes and 6 technical comments.\n<i>DEV.to · ▲ 6 · @nickytonline</i>\n🔗 <a href=\"https://dev.to/nickytonline/i-built-an-agentic-video-editor-without-reading-the-code-47l6\">Read Source</a>\n\n<b>8. [System Design] How to Stop Proving the Wrong Bug Theory</b>\nEvery team knows this bug. Something breaks on a quiet Tuesday, and before anyone has opened the. Currently trending on DEV.to with 9 developer upvotes and 10 technical comments.\n<i>DEV.to · ▲ 9 · @kate_astrid</i>\n🔗 <a href=\"https://dev.to/kate_astrid/how-to-stop-proving-the-wrong-bug-theory-5ai0\">Read Source</a>",
+      "🌐 <b>Global Developer Pulse (Part 2)</b>\n────────────────────────\n\n<b>9. [Web Dev] React ref is null but the element is in the DOM?</b>\nI put an &amp;lt;input&amp;gt; inside &amp;lt;Activity mode=&quot;hidden&quot;&amp;gt; and opened DevTools. The input was right. Currently trending on DEV.to with 33 developer upvotes and 6 technical comments.\n<i>DEV.to · ▲ 33 · @shubhradev</i>\n🔗 <a href=\"https://dev.to/shubhradev/react-ref-is-null-but-the-element-is-in-the-dom-110p\">Read Source</a>\n\n<b>10. [AI/ML] Rust Saves You Memory. Speed Is Driven by the Underlying Model</b>\nA four-agent ADK app rewritten in Rust on the A2A SDK went from 1,953 MB of memory to 63.0 MB on the same laptop, and the courses took just as long. Moving the model to an RTX 3050 made them 7 times faster. Where the memory was, and how to port one agent at a time. Currently trending on DEV.to with 4 developer upvotes and 2 technical comments.\n<i>DEV.to · ▲ 4 · @xbill</i>\n🔗 <a href=\"https://dev.to/gde/rust-saves-you-memory-speed-is-driven-by-the-underlying-model-1o19\">Read Source</a>"
+    ]
+  },
+  {
     "generated_at": "2026-12-23T13:17:49.440773+00:00",
     "output_language": "English",
     "model_used": "llama-3.3-70b-versatile",
@@ -15835,224 +15996,6 @@
     "formatted_messages": [
       "🌐 <b>Global Developer Pulse &amp; Tech Digest</b>\n<i>Language: English · 6h Automated Pulse</i>\n\n💡 Curated 6-hour pulse of 10 high-signal engineering stories across Hacker News and DEV.to.\n────────────────────────\n\n<b>1. [System Design] Need for Speed Underground 2 online in the browser</b>\nHacker News discussion (688 points, 199 comments). Currently trending on Hacker News with 688 developer upvotes and 199 technical comments.\n<i>Hacker News · ▲ 688 · @fluxusars</i>\n🔗 <a href=\"https://nfsu2.xyz/\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50403052\">HN Discussion (199)</a>\n\n<b>2. [System Design] Every Mac comes with an (undocumented) family member classifier</b>\nHacker News discussion (513 points, 301 comments). Currently trending on Hacker News with 513 developer upvotes and 301 technical comments.\n<i>Hacker News · ▲ 513 · @infwhispers</i>\n🔗 <a href=\"https://8rank.ai/game/apple-intelligence-personal-knowledge-graph\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50403097\">HN Discussion (301)</a>\n\n<b>3. [AI/ML] The end of Microsoft Research&#x27;s AI Frontiers group</b>\n&lt;a href=&quot;https:&amp;#x2F;&amp;#x2F;archive.is&amp;#x2F;AaY5O&quot; rel=&quot;nofollow&quot;&gt;https:&amp;#x2F;&amp;#x2F;archive.is&amp;#x2F;AaY5O&lt;/a&gt;&lt;p&gt;&lt;a href=&quot;https:&amp;#x2F;&amp;#x2F;businessexaminer.ca&amp;#x2F;victoria-articles&amp;#x2F;item&amp;#x2F;microsoft-researcher-john-langford-exits-as-ai-frontiers-group-is-declared&amp;#x2F;&quot; rel=&quot;nofollow&quot;&gt;https:&amp;. Currently trending on Hacker News with 237 developer upvotes and 136 technical comments.\n<i>Hacker News · ▲ 237 · @srean</i>\n🔗 <a href=\"https://hunch.net/?p=13764006\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50406563\">HN Discussion (136)</a>\n\n<b>4. [System Design] Apple’s grey list: Words and phrases your iPhone won’t help you spell</b>\nHacker News discussion (220 points, 139 comments). Currently trending on Hacker News with 220 developer upvotes and 139 technical comments.\n<i>Hacker News · ▲ 220 · @user_7832</i>\n🔗 <a href=\"https://www.theguardian.com/technology/2026/nov/06/struggling-to-spell-male-chauvinist-pig-apple-grey-list-means-your-iphone-wont-help-you\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50406111\">HN Discussion (139)</a>\n\n<b>5. [Systems] The $8 Linux Computer (2022)</b>\nHacker News discussion (174 points, 79 comments). Currently trending on Hacker News with 174 developer upvotes and 79 technical comments.\n<i>Hacker News · ▲ 174 · @zenincognito</i>\n🔗 <a href=\"http://thelittleengineerthatcould.blogspot.com/2022/12/the-8-linux-computer.html\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50404599\">HN Discussion (79)</a>\n\n<b>6. [AI/ML] Being, Doing, Having: Why 50 Years of Senior Craft Lives in Context, Not Code</b>\nWhy does standard AI code generation try to jump straight to &#x27;Have&#x27; without the proper &#x27;Be&#x27;? How ladder rungs, the &#x27;Null-State&#x27; couch flash, and stand-up comedy explain what separates senior engineers from junior token streamers. Currently trending on DEV.to with 13 developer upvotes and 12 technical comments.\n<i>DEV.to · ▲ 13 · @randalschwartz</i>\n🔗 <a href=\"https://dev.to/gde/being-doing-having-why-50-years-of-senior-craft-lives-in-context-not-code-29dl\">Read Source</a>\n\n<b>7. [AI/ML] I ran 3 Claude Code architecture diagram tools on my repo. Here&#x27;s what each one got right</b>\nMy project, worklore, is a small app that grew in all directions: a Python backend on AWS Lambda, a. Currently trending on DEV.to with 6 developer upvotes and 8 technical comments.\n<i>DEV.to · ▲ 6 · @yahhi</i>\n🔗 <a href=\"https://dev.to/yahhi/i-ran-3-claude-code-architecture-diagram-tools-on-my-repo-heres-what-each-one-got-right-110n\">Read Source</a>",
       "🌐 <b>Global Developer Pulse (Part 2)</b>\n────────────────────────\n\n<b>8. [System Design] Windows won&#x27;t let you own Win+Shift+S. So I hooked the keyboard in Python.</b>\nI wanted one small thing: press Win+Shift+S and get my own screenshot tool instead of Snipping. Currently trending on DEV.to with 43 developer upvotes and 64 technical comments.\n<i>DEV.to · ▲ 43 · @akhourianmolkumar</i>\n🔗 <a href=\"https://dev.to/akhourianmolkumar/windows-wont-let-you-own-winshifts-so-i-hooked-the-keyboard-in-python-248c\">Read Source</a>\n\n<b>9. [AI/ML] You tried git-lrc. Meet LiveReview 👀</b>\nHello, I&#x27;m Maneshwar, and I&#x27;m building LiveReview — a blast-radius aware AI code review built for. Currently trending on DEV.to with 46 developer upvotes and 5 technical comments.\n<i>DEV.to · ▲ 46 · @lovestaco</i>\n🔗 <a href=\"https://dev.to/lovestaco/you-tried-git-lrc-meet-livereview-7od\">Read Source</a>\n\n<b>10. [AI/ML] There&#x27;s a Pattern Hidden in Qwen3.5-0.8B&#x27;s Neurons That Training Can&#x27;t Explain</b>\nQwen3.5-0.8B&#x27;s Neurons Are Secretly Ranked TL;DR. The MLP neurons of Qwen3.5-0.8B appear. Currently trending on DEV.to with 43 developer upvotes and 0 technical comments.\n<i>DEV.to · ▲ 43 · @advikdivekar</i>\n🔗 <a href=\"https://dev.to/advikdivekar/theres-a-pattern-hidden-in-qwen35-08bs-neurons-that-training-cant-explain-58od\">Read Source</a>"
-    ]
-  },
-  {
-    "generated_at": "2026-11-07T10:19:55.153Z",
-    "output_language": "English",
-    "model_used": "gemini-3.8-flash",
-    "editorial_headline": "Engineering updates span terminal core libraries, LLM cascade optimizations, critical infrastructure migrations, and low-level OS hooks.",
-    "items": [
-      {
-        "uid": "hn_50391456",
-        "source": "Hacker News",
-        "title": "Tesla to wind down Cybertruck production",
-        "url": "https://www.nbcnews.com/tech/tech-news/tesla-wind-cybertruck-production-years-poor-sales-markets-rcna607817",
-        "discussion_url": "https://news.ycombinator.com/item?id=50391456",
-        "author": "PLenz",
-        "score": 1011,
-        "comments_count": 1865,
-        "tags": [
-          "hacker-news",
-          "engineering"
-        ],
-        "excerpt": "Hacker News top story with 1011 points and 1865 developer comments.",
-        "published_at": "2026-11-06T12:13:51.000Z",
-        "category_tag": "[Industry/Hardware]",
-        "takeaway": "This article discusses market demand realities, production overheads, and design compromises associated with the Cybertruck platform. It highlights how ambitious hardware and manufacturing tooling decisions can struggle against real-world consumer adoption and unit economics."
-      },
-      {
-        "uid": "hn_50399933",
-        "source": "Hacker News",
-        "title": "Libghostty 1.0",
-        "url": "https://mitchellh.com/writing/libghostty-1-0",
-        "discussion_url": "https://news.ycombinator.com/item?id=50399933",
-        "author": "mfiguiere",
-        "score": 647,
-        "comments_count": 100,
-        "tags": [
-          "hacker-news",
-          "engineering"
-        ],
-        "excerpt": "Hacker News top story with 647 points and 100 developer comments.",
-        "published_at": "2026-11-06T23:30:52.000Z",
-        "category_tag": "[Open Source]",
-        "takeaway": "Libghostty exposes the core rendering and terminal emulation capabilities of Mitchell Hashimoto's Ghostty as a standalone, embeddable C library. This allows systems programmers to integrate a performant, modern, GPU-accelerated terminal engine into custom native applications."
-      },
-      {
-        "uid": "hn_50397429",
-        "source": "Hacker News",
-        "title": "A Jev that can ask Opus for help gives Opus accuracy at 4x lower cost",
-        "url": "https://hightouch.com/blog/llm-judges-identity-resolution",
-        "discussion_url": "https://news.ycombinator.com/item?id=50397429",
-        "author": "theanomaly",
-        "score": 480,
-        "comments_count": 110,
-        "tags": [
-          "hacker-news",
-          "engineering"
-        ],
-        "excerpt": "Hacker News top story with 480 points and 110 developer comments.",
-        "published_at": "2026-11-06T19:48:51.000Z",
-        "category_tag": "[AI/ML]",
-        "takeaway": "This case study outlines an LLM cascade architecture where a cheaper, smaller model routes ambiguous or high-uncertainty tasks to Claude Opus. The resulting system demonstrates how targeted model routing slashes production inference costs while preserving frontier-model accuracy."
-      },
-      {
-        "uid": "hn_50397994",
-        "source": "Hacker News",
-        "title": "AI is dramatically accelerating AI research",
-        "url": "https://www.planned-obsolescence.org/p/ai-is-dramatically-accelerating-ai",
-        "discussion_url": "https://news.ycombinator.com/item?id=50397994",
-        "author": "yurivish",
-        "score": 306,
-        "comments_count": 259,
-        "tags": [
-          "hacker-news",
-          "engineering"
-        ],
-        "excerpt": "Hacker News top story with 306 points and 259 developer comments.",
-        "published_at": "2026-11-06T20:27:23.000Z",
-        "category_tag": "[AI/ML]",
-        "takeaway": "The essay examines how automated experiment formulation, code generation, and paper synthesis are speeding up iterative machine learning research. It signals a shift where developer tooling and agentic workflows increasingly compress fundamental research-and-development cycles."
-      },
-      {
-        "uid": "hn_50388001",
-        "source": "Hacker News",
-        "title": "US FAA says it will phase out floppy disks from air traffic control by 2028",
-        "url": "https://www.reuters.com/world/us/us-faa-says-it-will-phase-out-floppy-disks-air-traffic-control-by-2028-2026-11-05/",
-        "discussion_url": "https://news.ycombinator.com/item?id=50388001",
-        "author": "ChrisArchitect",
-        "score": 339,
-        "comments_count": 274,
-        "tags": [
-          "hacker-news",
-          "engineering"
-        ],
-        "excerpt": "Hacker News top story with 339 points and 274 developer comments.",
-        "published_at": "2026-11-06T04:00:28.000Z",
-        "category_tag": "[System Design]",
-        "takeaway": "The FAA plans to decommission legacy 3.5-inch and 8-inch floppy disks used across national airspace radar and communication controllers over the next several years. It underscores the immense verification hurdles and risk management required when modernizing mission-critical legacy systems."
-      },
-      {
-        "uid": "devto_4943084",
-        "source": "DEV.to",
-        "title": "What was your win this week?",
-        "url": "https://dev.to/devteam/what-was-your-win-this-week-28dh",
-        "discussion_url": "https://dev.to/devteam/what-was-your-win-this-week-28dh",
-        "author": "jess",
-        "score": 80,
-        "comments_count": 45,
-        "tags": [
-          "weeklyretro"
-        ],
-        "excerpt": "👋👋👋👋 Looking back on your week -- what was something you're proud of? All wins count -- big or small...",
-        "published_at": "2026-11-06T14:00:00Z",
-        "category_tag": "[Career/DevLife]",
-        "takeaway": "This community retro post prompts developers to reflect on key engineering breakthroughs, resolved bugs, and shipped features. Engaging in deliberate retrospectives helps teams surface incremental technical achievements and combat burnout."
-      },
-      {
-        "uid": "devto_4990855",
-        "source": "DEV.to",
-        "title": "An Update on the Hacktoberfest Open-Source AI Challenge: Ghost in the Machine Winners",
-        "url": "https://dev.to/devteam/an-update-on-the-hacktoberfest-open-source-ai-challenge-ghost-in-the-machine-winners-44bp",
-        "discussion_url": "https://dev.to/devteam/an-update-on-the-hacktoberfest-open-source-ai-challenge-ghost-in-the-machine-winners-44bp",
-        "author": "heyitsjem",
-        "score": 49,
-        "comments_count": 10,
-        "tags": [
-          "devchallenge",
-          "hf26challenge",
-          "hacktoberfest",
-          "ai"
-        ],
-        "excerpt": "Hey all, we have a quick update for everyone who participated in the Hacktoberfest Open-Source AI...",
-        "published_at": "2026-11-06T22:28:31Z",
-        "category_tag": "[Open Source]",
-        "takeaway": "The post spotlights winning implementations from an open-source AI hackathon targeting community-driven machine learning tooling. It demonstrates emerging patterns in how developers build practical workflows on top of open weights and accessible LLM APIs."
-      },
-      {
-        "uid": "devto_4989291",
-        "source": "DEV.to",
-        "title": "[Part 3] Your first steps in Computer Vision on AWS: deploying models for an ASL recognition app",
-        "url": "https://dev.to/aws-builders/part-3-your-first-steps-in-computer-vision-on-aws-deploying-models-for-an-asl-recognition-app-14hf",
-        "discussion_url": "https://dev.to/aws-builders/part-3-your-first-steps-in-computer-vision-on-aws-deploying-models-for-an-asl-recognition-app-14hf",
-        "author": "dashapetr",
-        "score": 21,
-        "comments_count": 1,
-        "tags": [
-          "ai",
-          "computervision",
-          "asl",
-          "machinelearning"
-        ],
-        "excerpt": "This is the third and final part of the series \"Your first steps in Computer Vision on AWS\". If you...",
-        "published_at": "2026-11-06T15:54:57Z",
-        "category_tag": "[Cloud/DevOps]",
-        "takeaway": "This tutorial walks through deploying computer vision inference pipelines on AWS infrastructure for real-time American Sign Language detection. It provides hands-on patterns for packaging vision weights, configuring managed endpoints, and handling latency-sensitive media payloads."
-      },
-      {
-        "uid": "devto_4989630",
-        "source": "DEV.to",
-        "title": "Windows won't let you own Win+Shift+S. So I hooked the keyboard in Python.",
-        "url": "https://dev.to/akhourianmolkumar/windows-wont-let-you-own-winshifts-so-i-hooked-the-keyboard-in-python-248c",
-        "discussion_url": "https://dev.to/akhourianmolkumar/windows-wont-let-you-own-winshifts-so-i-hooked-the-keyboard-in-python-248c",
-        "author": "akhourianmolkumar",
-        "score": 35,
-        "comments_count": 22,
-        "tags": [
-          "python",
-          "pyqt",
-          "opensource",
-          "windows"
-        ],
-        "excerpt": "I wanted one small thing: press Win+Shift+S and get my own screenshot tool instead of Snipping...",
-        "published_at": "2026-11-07T04:51:12Z",
-        "category_tag": "[System Design]",
-        "takeaway": "The author demonstrates how to intercept OS-reserved keyboard combinations on Windows by establishing low-level Win32 keyboard hooks in Python. It provides practical insights into bypassing desktop environment keybind capture mechanisms for custom tooling."
-      },
-      {
-        "uid": "devto_4987022",
-        "source": "DEV.to",
-        "title": "Retro :: Spider-Paint",
-        "url": "https://dev.to/pengeszikra/retro-spider-paint-6lf",
-        "discussion_url": "https://dev.to/pengeszikra/retro-spider-paint-6lf",
-        "author": "pengeszikra",
-        "score": 19,
-        "comments_count": 1,
-        "tags": [
-          "showdev",
-          "tooling",
-          "weeklyretro",
-          "opensource"
-        ],
-        "excerpt": "The weeklyretro tag doesn’t come close to covering it. This is really another trip through time into...",
-        "published_at": "2026-11-06T10:41:08Z",
-        "category_tag": "[Web Dev]",
-        "takeaway": "This project showcases a nostalgic, browser-based recreation of classic retro graphic design and digital painting tools. It serves as an exploration of canvas manipulation techniques and minimalist creative interfaces on the modern web stack."
-      }
-    ],
-    "telegram_delivery": {
-      "delivered": true,
-      "chunks_sent": 6,
-      "message_ids": [
-        41,
-        42,
-        80,
-        81,
-        82,
-        83
-      ],
-      "chat_id": "2 subscribers",
-      "bot_username": "Kavyao_Bot",
-      "recipients_count": 2,
-      "delivered_chat_ids": [
-        "7175508208",
-        "6921365227"
-      ]
-    },
-    "formatted_messages": [
-      "🌐 <b>Global Developer Pulse &amp; Tech Digest</b>\n<i>Language: English · 6h Automated Pulse</i>\n\n💡 Engineering updates span terminal core libraries, LLM cascade optimizations, critical infrastructure migrations, and low-level OS hooks.\n────────────────────────\n\n<b>1. [Industry/Hardware] Tesla to wind down Cybertruck production</b>\nThis article discusses market demand realities, production overheads, and design compromises associated with the Cybertruck platform. It highlights how ambitious hardware and manufacturing tooling decisions can struggle against real-world consumer adoption and unit economics.\n<i>Hacker News · ▲ 1011 · @PLenz</i>\n🔗 <a href=\"https://www.nbcnews.com/tech/tech-news/tesla-wind-cybertruck-production-years-poor-sales-markets-rcna607817\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50391456\">HN Discussion (1865)</a>\n\n<b>2. [Open Source] Libghostty 1.0</b>\nLibghostty exposes the core rendering and terminal emulation capabilities of Mitchell Hashimoto's Ghostty as a standalone, embeddable C library. This allows systems programmers to integrate a performant, modern, GPU-accelerated terminal engine into custom native applications.\n<i>Hacker News · ▲ 647 · @mfiguiere</i>\n🔗 <a href=\"https://mitchellh.com/writing/libghostty-1-0\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50399933\">HN Discussion (100)</a>\n\n<b>3. [AI/ML] A Jev that can ask Opus for help gives Opus accuracy at 4x lower cost</b>\nThis case study outlines an LLM cascade architecture where a cheaper, smaller model routes ambiguous or high-uncertainty tasks to Claude Opus. The resulting system demonstrates how targeted model routing slashes production inference costs while preserving frontier-model accuracy.\n<i>Hacker News · ▲ 480 · @theanomaly</i>\n🔗 <a href=\"https://hightouch.com/blog/llm-judges-identity-resolution\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50397429\">HN Discussion (110)</a>\n\n<b>4. [AI/ML] AI is dramatically accelerating AI research</b>\nThe essay examines how automated experiment formulation, code generation, and paper synthesis are speeding up iterative machine learning research. It signals a shift where developer tooling and agentic workflows increasingly compress fundamental research-and-development cycles.\n<i>Hacker News · ▲ 306 · @yurivish</i>\n🔗 <a href=\"https://www.planned-obsolescence.org/p/ai-is-dramatically-accelerating-ai\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50397994\">HN Discussion (259)</a>\n\n<b>5. [System Design] US FAA says it will phase out floppy disks from air traffic control by 2028</b>\nThe FAA plans to decommission legacy 3.5-inch and 8-inch floppy disks used across national airspace radar and communication controllers over the next several years. It underscores the immense verification hurdles and risk management required when modernizing mission-critical legacy systems.\n<i>Hacker News · ▲ 339 · @ChrisArchitect</i>\n🔗 <a href=\"https://www.reuters.com/world/us/us-faa-says-it-will-phase-out-floppy-disks-air-traffic-control-by-2028-2026-11-05/\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50388001\">HN Discussion (274)</a>\n\n<b>6. [Career/DevLife] What was your win this week?</b>\nThis community retro post prompts developers to reflect on key engineering breakthroughs, resolved bugs, and shipped features. Engaging in deliberate retrospectives helps teams surface incremental technical achievements and combat burnout.\n<i>DEV.to · ▲ 80 · @jess</i>\n🔗 <a href=\"https://dev.to/devteam/what-was-your-win-this-week-28dh\">Read Source</a>",
-      "🌐 <b>Global Developer Pulse (Part 2)</b>\n────────────────────────\n\n<b>7. [Open Source] An Update on the Hacktoberfest Open-Source AI Challenge: Ghost in the Machine Winners</b>\nThe post spotlights winning implementations from an open-source AI hackathon targeting community-driven machine learning tooling. It demonstrates emerging patterns in how developers build practical workflows on top of open weights and accessible LLM APIs.\n<i>DEV.to · ▲ 49 · @heyitsjem</i>\n🔗 <a href=\"https://dev.to/devteam/an-update-on-the-hacktoberfest-open-source-ai-challenge-ghost-in-the-machine-winners-44bp\">Read Source</a>\n\n<b>8. [Cloud/DevOps] [Part 3] Your first steps in Computer Vision on AWS: deploying models for an ASL recognition app</b>\nThis tutorial walks through deploying computer vision inference pipelines on AWS infrastructure for real-time American Sign Language detection. It provides hands-on patterns for packaging vision weights, configuring managed endpoints, and handling latency-sensitive media payloads.\n<i>DEV.to · ▲ 21 · @dashapetr</i>\n🔗 <a href=\"https://dev.to/aws-builders/part-3-your-first-steps-in-computer-vision-on-aws-deploying-models-for-an-asl-recognition-app-14hf\">Read Source</a>\n\n<b>9. [System Design] Windows won't let you own Win+Shift+S. So I hooked the keyboard in Python.</b>\nThe author demonstrates how to intercept OS-reserved keyboard combinations on Windows by establishing low-level Win32 keyboard hooks in Python. It provides practical insights into bypassing desktop environment keybind capture mechanisms for custom tooling.\n<i>DEV.to · ▲ 35 · @akhourianmolkumar</i>\n🔗 <a href=\"https://dev.to/akhourianmolkumar/windows-wont-let-you-own-winshifts-so-i-hooked-the-keyboard-in-python-248c\">Read Source</a>\n\n<b>10. [Web Dev] Retro :: Spider-Paint</b>\nThis project showcases a nostalgic, browser-based recreation of classic retro graphic design and digital painting tools. It serves as an exploration of canvas manipulation techniques and minimalist creative interfaces on the modern web stack.\n<i>DEV.to · ▲ 19 · @pengeszikra</i>\n🔗 <a href=\"https://dev.to/pengeszikra/retro-spider-paint-6lf\">Read Source</a>"
     ]
   }
 ]
