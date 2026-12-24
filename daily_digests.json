@@ -1,5 +1,166 @@
 [
   {
+    "generated_at": "2026-12-24T22:34:45.242101+00:00",
+    "output_language": "English",
+    "model_used": "llama-3.3-70b-versatile",
+    "editorial_headline": "Curated 6-hour pulse of 10 high-signal engineering stories across Hacker News and DEV.to.",
+    "items": [
+      {
+        "uid": "hn_51027595",
+        "source": "Hacker News",
+        "title": "Open-source AI backers are organizing for a Washington fight",
+        "category_tag": "[AI/ML]",
+        "takeaway": "Hacker News discussion (696 points, 268 comments). Currently trending on Hacker News with 696 developer upvotes and 268 technical comments.",
+        "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+        "discussion_url": "https://news.ycombinator.com/item?id=51027595",
+        "author": "jorispeeters",
+        "score": 696,
+        "comments_count": 268,
+        "published_at": "2026-12-23T19:17:45+00:00"
+      },
+      {
+        "uid": "hn_51036098",
+        "source": "Hacker News",
+        "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
+        "category_tag": "[System Design]",
+        "takeaway": "<a href=\"https:&#x2F;&#x2F;www.thefirewall.eu&#x2F;en&#x2F;articles&#x2F;offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct\" rel=\"nofollow\">https:&#x2F;&#x2F;www.thefirewall.eu&#x2F;en&#x2F;articles&#x2F;offlimits-en-the-fire...</a>. Currently trending on Hacker News with 585 developer upvotes and 965 technical comments.",
+        "url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
+        "discussion_url": "https://news.ycombinator.com/item?id=51036098",
+        "author": "jacquesm",
+        "score": 585,
+        "comments_count": 965,
+        "published_at": "2026-12-24T11:23:22+00:00"
+      },
+      {
+        "uid": "hn_50991550",
+        "source": "Hacker News",
+        "title": "Getting Started with Open Models",
+        "category_tag": "[System Design]",
+        "takeaway": "Author here. This is a tidied-up GiST of a comment thread on another article: <a href=\"https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=50990354\">https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=50990354</a><p>I apologise for the appearance of self-promotion. I chose a GiST rather than to link. Currently trending on Hacker News with 418 developer upvotes and 50 technical comments.",
+        "url": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0",
+        "discussion_url": "https://news.ycombinator.com/item?id=50991550",
+        "author": "abalashov",
+        "score": 418,
+        "comments_count": 50,
+        "published_at": "2026-12-21T14:59:51+00:00"
+      },
+      {
+        "uid": "hn_51039008",
+        "source": "Hacker News",
+        "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
+        "category_tag": "[System Design]",
+        "takeaway": "Hacker News discussion (364 points, 173 comments). Currently trending on Hacker News with 364 developer upvotes and 173 technical comments.",
+        "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
+        "discussion_url": "https://news.ycombinator.com/item?id=51039008",
+        "author": "trollied",
+        "score": 364,
+        "comments_count": 173,
+        "published_at": "2026-12-24T15:42:51+00:00"
+      },
+      {
+        "uid": "hn_51042083",
+        "source": "Hacker News",
+        "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
+        "category_tag": "[System Design]",
+        "takeaway": "Hacker News discussion (344 points, 129 comments). Currently trending on Hacker News with 344 developer upvotes and 129 technical comments.",
+        "url": "https://github.com/openai/codex/issues/70477",
+        "discussion_url": "https://news.ycombinator.com/item?id=51042083",
+        "author": "zacalot",
+        "score": 344,
+        "comments_count": 129,
+        "published_at": "2026-12-24T20:02:13+00:00"
+      },
+      {
+        "uid": "devto_5356216",
+        "source": "DEV.to",
+        "title": "My account got suspended, because of my own tool 😢",
+        "category_tag": "[AI/ML]",
+        "takeaway": "I wasn't serious yesterday. But it happened again today. I had built a small VS Code extension. Currently trending on DEV.to with 54 developer upvotes and 53 technical comments.",
+        "url": "https://dev.to/thethirdcup/my-account-got-suspended-because-of-my-own-tool-18j7",
+        "discussion_url": "https://dev.to/thethirdcup/my-account-got-suspended-because-of-my-own-tool-18j7",
+        "author": "effessdev",
+        "score": 54,
+        "comments_count": 53,
+        "published_at": "2026-12-24T15:38:57Z"
+      },
+      {
+        "uid": "devto_5360209",
+        "source": "DEV.to",
+        "title": "AI Dev: Specs Don't Work",
+        "category_tag": "[AI/ML]",
+        "takeaway": "TL;DR — My agents inhabit a fairly structured development process. I mostly interact with its. Currently trending on DEV.to with 15 developer upvotes and 8 technical comments.",
+        "url": "https://dev.to/maximsaplin/ai-dev-specs-dont-work-4n5d",
+        "discussion_url": "https://dev.to/maximsaplin/ai-dev-specs-dont-work-4n5d",
+        "author": "maximsaplin",
+        "score": 15,
+        "comments_count": 8,
+        "published_at": "2026-12-24T16:12:22Z"
+      },
+      {
+        "uid": "devto_5356065",
+        "source": "DEV.to",
+        "title": "I'm Exhausted.",
+        "category_tag": "[AI/ML]",
+        "takeaway": "My head has been a bit foggy and busy this week. I haven't been able to focus enough to write. So I want to just write whatever comes to mind. Currently trending on DEV.to with 14 developer upvotes and 8 technical comments.",
+        "url": "https://dev.to/eayurt/im-exhausted-1gj6",
+        "discussion_url": "https://dev.to/eayurt/im-exhausted-1gj6",
+        "author": "eayurt",
+        "score": 14,
+        "comments_count": 8,
+        "published_at": "2026-12-24T07:45:56Z"
+      },
+      {
+        "uid": "devto_5220640",
+        "source": "DEV.to",
+        "title": "Revision 0 Is Not an Address: A React Race in Browser Tools",
+        "category_tag": "[Web Dev]",
+        "takeaway": "A user opens a swatch named Ochre. A browser tool starts preparing a new label. Before it finishes,. Currently trending on DEV.to with 6 developer upvotes and 5 technical comments.",
+        "url": "https://dev.to/gde/revision-0-is-not-an-address-a-react-race-in-browser-tools-33f",
+        "discussion_url": "https://dev.to/gde/revision-0-is-not-an-address-a-react-race-in-browser-tools-33f",
+        "author": "raju_dandigam",
+        "score": 6,
+        "comments_count": 5,
+        "published_at": "2026-12-24T14:56:00Z"
+      },
+      {
+        "uid": "devto_5357603",
+        "source": "DEV.to",
+        "title": "Bench & Whiskers #02 - How Circuits Remember (Latches, Flip-Flops & That Fuzzy Middle Zone) 🐾",
+        "category_tag": "[System Design]",
+        "takeaway": "Hello again, curious minds! ☕🐾 In our last post, we watched what happens on a wire before an if. Currently trending on DEV.to with 18 developer upvotes and 3 technical comments.",
+        "url": "https://dev.to/necoz/bench-whiskers-02-how-circuits-remember-latches-flip-flops-that-fuzzy-middle-zone-1600",
+        "discussion_url": "https://dev.to/necoz/bench-whiskers-02-how-circuits-remember-latches-flip-flops-that-fuzzy-middle-zone-1600",
+        "author": "wathsalaggg",
+        "score": 18,
+        "comments_count": 3,
+        "published_at": "2026-12-24T10:47:07Z"
+      }
+    ],
+    "telegram_delivery": {
+      "delivered": true,
+      "chunks_sent": 6,
+      "message_ids": [
+        652,
+        653,
+        654,
+        655,
+        656,
+        657
+      ],
+      "reason": null,
+      "recipients_count": 3,
+      "delivered_chat_ids": [
+        "7175508208",
+        "6921365227",
+        "7047992911"
+      ]
+    },
+    "formatted_messages": [
+      "🌐 <b>Global Developer Pulse &amp; Tech Digest</b>\n<i>Language: English · 6h Automated Pulse</i>\n\n💡 Curated 6-hour pulse of 10 high-signal engineering stories across Hacker News and DEV.to.\n────────────────────────\n\n<b>1. [AI/ML] Open-source AI backers are organizing for a Washington fight</b>\nHacker News discussion (696 points, 268 comments). Currently trending on Hacker News with 696 developer upvotes and 268 technical comments.\n<i>Hacker News · ▲ 696 · @jorispeeters</i>\n🔗 <a href=\"https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=51027595\">HN Discussion (268)</a>\n\n<b>2. [System Design] Dutch court orders Meta to halt sales of smart glasses in the Netherlands</b>\n&lt;a href=&quot;https:&amp;#x2F;&amp;#x2F;www.thefirewall.eu&amp;#x2F;en&amp;#x2F;articles&amp;#x2F;offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct&quot; rel=&quot;nofollow&quot;&gt;https:&amp;#x2F;&amp;#x2F;www.thefirewall.eu&amp;#x2F;en&amp;#x2F;articles&amp;#x2F;offlimits-en-the-fire...&lt;/a&gt;. Currently trending on Hacker News with 585 developer upvotes and 965 technical comments.\n<i>Hacker News · ▲ 585 · @jacquesm</i>\n🔗 <a href=\"https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=51036098\">HN Discussion (965)</a>\n\n<b>3. [System Design] Getting Started with Open Models</b>\nAuthor here. This is a tidied-up GiST of a comment thread on another article: &lt;a href=&quot;https:&amp;#x2F;&amp;#x2F;news.ycombinator.com&amp;#x2F;item?id=50990354&quot;&gt;https:&amp;#x2F;&amp;#x2F;news.ycombinator.com&amp;#x2F;item?id=50990354&lt;/a&gt;&lt;p&gt;I apologise for the appearance of self-promotion. I chose a GiST rather than to link. Currently trending on Hacker News with 418 developer upvotes and 50 technical comments.\n<i>Hacker News · ▲ 418 · @abalashov</i>\n🔗 <a href=\"https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50991550\">HN Discussion (50)</a>\n\n<b>4. [System Design] An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs</b>\nHacker News discussion (364 points, 173 comments). Currently trending on Hacker News with 364 developer upvotes and 173 technical comments.\n<i>Hacker News · ▲ 364 · @trollied</i>\n🔗 <a href=\"https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=51039008\">HN Discussion (173)</a>\n\n<b>5. [System Design] OpenAI Codex now refuses to compose original music via MIDI, notation, and code</b>\nHacker News discussion (344 points, 129 comments). Currently trending on Hacker News with 344 developer upvotes and 129 technical comments.\n<i>Hacker News · ▲ 344 · @zacalot</i>\n🔗 <a href=\"https://github.com/openai/codex/issues/70477\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=51042083\">HN Discussion (129)</a>\n\n<b>6. [AI/ML] My account got suspended, because of my own tool 😢</b>\nI wasn&#x27;t serious yesterday. But it happened again today. I had built a small VS Code extension. Currently trending on DEV.to with 54 developer upvotes and 53 technical comments.\n<i>DEV.to · ▲ 54 · @effessdev</i>\n🔗 <a href=\"https://dev.to/thethirdcup/my-account-got-suspended-because-of-my-own-tool-18j7\">Read Source</a>\n\n<b>7. [AI/ML] AI Dev: Specs Don&#x27;t Work</b>\nTL;DR — My agents inhabit a fairly structured development process. I mostly interact with its. Currently trending on DEV.to with 15 developer upvotes and 8 technical comments.\n<i>DEV.to · ▲ 15 · @maximsaplin</i>\n🔗 <a href=\"https://dev.to/maximsaplin/ai-dev-specs-dont-work-4n5d\">Read Source</a>",
+      "🌐 <b>Global Developer Pulse (Part 2)</b>\n────────────────────────\n\n<b>8. [AI/ML] I&#x27;m Exhausted.</b>\nMy head has been a bit foggy and busy this week. I haven&#x27;t been able to focus enough to write. So I want to just write whatever comes to mind. Currently trending on DEV.to with 14 developer upvotes and 8 technical comments.\n<i>DEV.to · ▲ 14 · @eayurt</i>\n🔗 <a href=\"https://dev.to/eayurt/im-exhausted-1gj6\">Read Source</a>\n\n<b>9. [Web Dev] Revision 0 Is Not an Address: A React Race in Browser Tools</b>\nA user opens a swatch named Ochre. A browser tool starts preparing a new label. Before it finishes,. Currently trending on DEV.to with 6 developer upvotes and 5 technical comments.\n<i>DEV.to · ▲ 6 · @raju_dandigam</i>\n🔗 <a href=\"https://dev.to/gde/revision-0-is-not-an-address-a-react-race-in-browser-tools-33f\">Read Source</a>\n\n<b>10. [System Design] Bench &amp; Whiskers #02 - How Circuits Remember (Latches, Flip-Flops &amp; That Fuzzy Middle Zone) 🐾</b>\nHello again, curious minds! ☕🐾 In our last post, we watched what happens on a wire before an if. Currently trending on DEV.to with 18 developer upvotes and 3 technical comments.\n<i>DEV.to · ▲ 18 · @wathsalaggg</i>\n🔗 <a href=\"https://dev.to/necoz/bench-whiskers-02-how-circuits-remember-latches-flip-flops-that-fuzzy-middle-zone-1600\">Read Source</a>"
+    ]
+  },
+  {
     "generated_at": "2026-12-24T13:27:27.284538+00:00",
     "output_language": "English",
     "model_used": "llama-3.3-70b-versatile",
@@ -15844,164 +16005,6 @@
     "formatted_messages": [
       "🌐 <b>Global Developer Pulse &amp; Tech Digest</b>\n<i>Language: English · 6h Automated Pulse</i>\n\n💡 Curated 6-hour pulse of 10 high-signal engineering stories across Hacker News and DEV.to.\n────────────────────────\n\n<b>1. [System Design] Goldman Sachs Is Pulling Claude Code from Its Bankers and Traders</b>\nHacker News discussion (429 points, 265 comments). Currently trending on Hacker News with 429 developer upvotes and 265 technical comments.\n<i>Hacker News · ▲ 429 · @TheWiggles</i>\n🔗 <a href=\"https://www.thestateofai.com/news/goldman-sachs-claude-code-traders-bankers\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50415628\">HN Discussion (265)</a>\n\n<b>2. [AI/ML] Llama-modchip: 284B DeepSeek on 64GB RAM, no GPU</b>\nHacker News discussion (313 points, 118 comments). Currently trending on Hacker News with 313 developer upvotes and 118 technical comments.\n<i>Hacker News · ▲ 313 · @joshcsimmons</i>\n🔗 <a href=\"https://github.com/synchopate/llama-modchip\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50411961\">HN Discussion (118)</a>\n\n<b>3. [System Design] Writing as a thinking tool</b>\nHacker News discussion (230 points, 72 comments). Currently trending on Hacker News with 230 developer upvotes and 72 technical comments.\n<i>Hacker News · ▲ 230 · @jruohonen</i>\n🔗 <a href=\"http://muratbuffalo.blogspot.com/2026/11/writing-as-thinking-tool.html\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50412067\">HN Discussion (72)</a>\n\n<b>4. [System Design] Declarative Dragging</b>\nHacker News discussion (168 points, 14 comments). Currently trending on Hacker News with 168 developer upvotes and 14 technical comments.\n<i>Hacker News · ▲ 168 · @smusamashah</i>\n🔗 <a href=\"https://declarative-dragging.github.io/\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50368481\">HN Discussion (14)</a>\n\n<b>5. [Systems] RAM Altman: Linux Script Emails Sam Altman Daily How Much Unused RAM in Your PC</b>\nHacker News discussion (163 points, 56 comments). Currently trending on Hacker News with 163 developer upvotes and 56 technical comments.\n<i>Hacker News · ▲ 163 · @randycupertino</i>\n🔗 <a href=\"https://respawnfirst.com/linux-script-emails-sam-altman-unused-ram-ram-altman/\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50415172\">HN Discussion (56)</a>\n\n<b>6. [Open Source] Necoz Has a New Home on DEV! 🐈🎉</b>\nHoi hoi! 👋 A little update from Necoz! 😸 We&#x27;ve created our own organization here on DEV! . Currently trending on DEV.to with 46 developer upvotes and 33 technical comments.\n<i>DEV.to · ▲ 46 · @nyaomaru</i>\n🔗 <a href=\"https://dev.to/necoz/necoz-has-a-new-home-on-dev-3454\">Read Source</a>\n\n<b>7. [Open Source] Engine Off: My 2026 Hackathon Run Is Over</b>\nThere&#x27;s a moment after a race when you turn the engine off and everything goes quiet. That&#x27;s where I. Currently trending on DEV.to with 9 developer upvotes and 0 technical comments.\n<i>DEV.to · ▲ 9 · @georgekobaidze</i>\n🔗 <a href=\"https://dev.to/georgekobaidze/engines-off-my-2026-hackathon-run-is-over-2ho8\">Read Source</a>\n\n<b>8. [Open Source] 🐾 DEV Pet Corner #5: Show Us Your Pets!</b>\nTL;DR DEV Pet Corner is back for another Sunday! It&#x27;s a weekly series where we take a little break. Currently trending on DEV.to with 32 developer upvotes and 1 technical comments.\n<i>DEV.to · ▲ 32 · @hemapriya_kanagala</i>\n🔗 <a href=\"https://dev.to/hemapriya_kanagala/dev-pet-corner-5-show-us-your-pets-dao\">Read Source</a>",
       "🌐 <b>Global Developer Pulse (Part 2)</b>\n────────────────────────\n\n<b>9. [Web Dev] I&#x27;m 13 and Built a Private, On-Device Photo Editor: APIC vs Canva, Adobe Express, Photopea &amp; remove.bg</b>\nI&#x27;m 13, I built APIC, and I tried hard to keep this comparison honest, so you will see where APIC. Currently trending on DEV.to with 20 developer upvotes and 55 technical comments.\n<i>DEV.to · ▲ 20 · @akhourianmolkumar</i>\n🔗 <a href=\"https://dev.to/akhourianmolkumar/im-13-and-built-a-private-on-device-photo-editor-apic-vs-canva-adobe-express-photopea--5h89\">Read Source</a>\n\n<b>10. [Web Dev] Your Swing and JavaFX Code on iPhone, Android and the Web</b>\nCodename One now builds a large share of Swing, SwingX and JavaFX application code for iOS, Android, the web and native desktop. It can&#x27;t run everything, and this post says exactly what it can&#x27;t. What you get in return is a native build 4 to 6 times. Currently trending on DEV.to with 0 developer upvotes and 0 technical comments.\n<i>DEV.to · ▲ 0 · @codenameone</i>\n🔗 <a href=\"https://dev.to/codenameone/your-swing-and-javafx-code-on-iphone-android-and-the-web-24c8\">Read Source</a>"
-    ]
-  },
-  {
-    "generated_at": "2026-11-08T12:55:34.667214+00:00",
-    "output_language": "English",
-    "model_used": "llama-3.3-70b-versatile",
-    "editorial_headline": "Curated 6-hour pulse of 10 high-signal engineering stories across Hacker News and DEV.to.",
-    "items": [
-      {
-        "uid": "hn_50410107",
-        "source": "Hacker News",
-        "title": "Goodbye Claude, Hello Pi",
-        "category_tag": "[System Design]",
-        "takeaway": "Hacker News discussion (396 points, 251 comments). Currently trending on Hacker News with 396 developer upvotes and 251 technical comments.",
-        "url": "https://caleb.software/posts/claude-to-pi.html",
-        "discussion_url": "https://news.ycombinator.com/item?id=50410107",
-        "author": "karagenit",
-        "score": 396,
-        "comments_count": 251,
-        "published_at": "2026-11-08T03:11:48+00:00"
-      },
-      {
-        "uid": "hn_50412318",
-        "source": "Hacker News",
-        "title": "Person of Interest",
-        "category_tag": "[System Design]",
-        "takeaway": "Hacker News discussion (83 points, 44 comments). Currently trending on Hacker News with 83 developer upvotes and 44 technical comments.",
-        "url": "https://krthr.co/person-of-interest/",
-        "discussion_url": "https://news.ycombinator.com/item?id=50412318",
-        "author": "krthr",
-        "score": 83,
-        "comments_count": 44,
-        "published_at": "2026-11-08T11:23:28+00:00"
-      },
-      {
-        "uid": "hn_50366902",
-        "source": "Hacker News",
-        "title": "Clj.rs – a Clojure dialect implemented in Rust",
-        "category_tag": "[Systems]",
-        "takeaway": "Hacker News discussion (83 points, 18 comments). Currently trending on Hacker News with 83 developer upvotes and 18 technical comments.",
-        "url": "https://clj.rs/",
-        "discussion_url": "https://news.ycombinator.com/item?id=50366902",
-        "author": "simonpure",
-        "score": 83,
-        "comments_count": 18,
-        "published_at": "2026-11-04T15:23:16+00:00"
-      },
-      {
-        "uid": "hn_50411467",
-        "source": "Hacker News",
-        "title": "Agent memory needs its OpenTelemetry moment",
-        "category_tag": "[AI/ML]",
-        "takeaway": "Hacker News discussion (69 points, 65 comments). Currently trending on Hacker News with 69 developer upvotes and 65 technical comments.",
-        "url": "https://www.lorekit.io/blog/open-agent-memory-format",
-        "discussion_url": "https://news.ycombinator.com/item?id=50411467",
-        "author": "mthines",
-        "score": 69,
-        "comments_count": 65,
-        "published_at": "2026-11-08T08:40:23+00:00"
-      },
-      {
-        "uid": "hn_50412152",
-        "source": "Hacker News",
-        "title": "Petered (what happens after the Peter Principle)",
-        "category_tag": "[System Design]",
-        "takeaway": "Hacker News discussion (46 points, 20 comments). Currently trending on Hacker News with 46 developer upvotes and 20 technical comments.",
-        "url": "https://aworkinglibrary.com/writing/petered",
-        "discussion_url": "https://news.ycombinator.com/item?id=50412152",
-        "author": "adrianhoward",
-        "score": 46,
-        "comments_count": 20,
-        "published_at": "2026-11-08T10:56:43+00:00"
-      },
-      {
-        "uid": "devto_4997451",
-        "source": "DEV.to",
-        "title": "Don't Write More Prompts. Install These 10 Trending 'Skills' Instead",
-        "category_tag": "[AI/ML]",
-        "takeaway": "I found 10 trending skills on GitHub that can boost your agent power a lot, and I had to test them. Currently trending on DEV.to with 16 developer upvotes and 2 technical comments.",
-        "url": "https://dev.to/taqui/dont-write-more-prompts-install-these-10-trending-skills-instead-3lpc",
-        "discussion_url": "https://dev.to/taqui/dont-write-more-prompts-install-these-10-trending-skills-instead-3lpc",
-        "author": "taqui",
-        "score": 16,
-        "comments_count": 2,
-        "published_at": "2026-11-08T07:41:18Z"
-      },
-      {
-        "uid": "devto_4997085",
-        "source": "DEV.to",
-        "title": "Redis 8.12-rc1's roaring bitmap type shrinks a sparse bitmap from 24MB to 239KB",
-        "category_tag": "[Cloud/DevOps]",
-        "takeaway": "I measured Redis 8.12-rc1's new roaring bitmap type: a 200-million-bit sparse bitmap dropped from 24MB to 239KB and BITCOUNT got about 14 times faster, but a dense bitmap came out slightly bigger than before. Currently trending on DEV.to with 6 developer upvotes and 0 technical comments.",
-        "url": "https://dev.to/alexgeorgiev17/redis-812-rc1s-roaring-bitmap-type-shrinks-a-sparse-bitmap-from-24mb-to-239kb-5bll",
-        "discussion_url": "https://dev.to/alexgeorgiev17/redis-812-rc1s-roaring-bitmap-type-shrinks-a-sparse-bitmap-from-24mb-to-239kb-5bll",
-        "author": "alexgeorgiev17",
-        "score": 6,
-        "comments_count": 0,
-        "published_at": "2026-11-08T11:00:00Z"
-      },
-      {
-        "uid": "devto_4996399",
-        "source": "DEV.to",
-        "title": "A Builder in CDMX: Flu Edition",
-        "category_tag": "[AI/ML]",
-        "takeaway": "I built my sick wife a digital bell. She pressed the one button I left blank. TL;DR: I caught the. Currently trending on DEV.to with 9 developer upvotes and 3 technical comments.",
-        "url": "https://dev.to/earlgreyhot1701d/a-builder-in-cdmx-flu-edition-167",
-        "discussion_url": "https://dev.to/earlgreyhot1701d/a-builder-in-cdmx-flu-edition-167",
-        "author": "earlgreyhot1701d",
-        "score": 9,
-        "comments_count": 3,
-        "published_at": "2026-11-08T01:45:07Z"
-      },
-      {
-        "uid": "devto_4993644",
-        "source": "DEV.to",
-        "title": "Your “Private” Search Engine Might Run on Bing. This One Builds Its Own Index",
-        "category_tag": "[Security]",
-        "takeaway": "A careful read of LYNX by Anoneurx: an independent, open-source search engine with explainable ranking, plus who is behind it and what is still unproven. Currently trending on DEV.to with 59 developer upvotes and 1 technical comments.",
-        "url": "https://dev.to/startupcafe/your-private-search-engine-might-run-on-bing-this-one-builds-its-own-index-4all",
-        "discussion_url": "https://dev.to/startupcafe/your-private-search-engine-might-run-on-bing-this-one-builds-its-own-index-4all",
-        "author": "hanzla",
-        "score": 59,
-        "comments_count": 1,
-        "published_at": "2026-11-07T13:07:03Z"
-      },
-      {
-        "uid": "devto_4994384",
-        "source": "DEV.to",
-        "title": "The Correct Timestamp Was in My Agent's Prompt. It Still Said We Were Talking.",
-        "category_tag": "[AI/ML]",
-        "takeaway": "At 05:57 Eastern on November 6 my agent ran a scheduled self-audit. The audit handed it the correct. Currently trending on DEV.to with 22 developer upvotes and 6 technical comments.",
-        "url": "https://dev.to/kenielzep97/the-correct-timestamp-was-in-my-agents-prompt-it-still-said-we-were-talking-eh7",
-        "discussion_url": "https://dev.to/kenielzep97/the-correct-timestamp-was-in-my-agents-prompt-it-still-said-we-were-talking-eh7",
-        "author": "kenielzep97",
-        "score": 22,
-        "comments_count": 6,
-        "published_at": "2026-11-07T16:05:07Z"
-      }
-    ],
-    "telegram_delivery": {
-      "delivered": true,
-      "chunks_sent": 4,
-      "message_ids": [
-        92,
-        93,
-        94,
-        95
-      ],
-      "reason": null,
-      "recipients_count": 2,
-      "delivered_chat_ids": [
-        "7175508208",
-        "6921365227"
-      ]
-    },
-    "formatted_messages": [
-      "🌐 <b>Global Developer Pulse &amp; Tech Digest</b>\n<i>Language: English · 6h Automated Pulse</i>\n\n💡 Curated 6-hour pulse of 10 high-signal engineering stories across Hacker News and DEV.to.\n────────────────────────\n\n<b>1. [System Design] Goodbye Claude, Hello Pi</b>\nHacker News discussion (396 points, 251 comments). Currently trending on Hacker News with 396 developer upvotes and 251 technical comments.\n<i>Hacker News · ▲ 396 · @karagenit</i>\n🔗 <a href=\"https://caleb.software/posts/claude-to-pi.html\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50410107\">HN Discussion (251)</a>\n\n<b>2. [System Design] Person of Interest</b>\nHacker News discussion (83 points, 44 comments). Currently trending on Hacker News with 83 developer upvotes and 44 technical comments.\n<i>Hacker News · ▲ 83 · @krthr</i>\n🔗 <a href=\"https://krthr.co/person-of-interest/\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50412318\">HN Discussion (44)</a>\n\n<b>3. [Systems] Clj.rs – a Clojure dialect implemented in Rust</b>\nHacker News discussion (83 points, 18 comments). Currently trending on Hacker News with 83 developer upvotes and 18 technical comments.\n<i>Hacker News · ▲ 83 · @simonpure</i>\n🔗 <a href=\"https://clj.rs/\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50366902\">HN Discussion (18)</a>\n\n<b>4. [AI/ML] Agent memory needs its OpenTelemetry moment</b>\nHacker News discussion (69 points, 65 comments). Currently trending on Hacker News with 69 developer upvotes and 65 technical comments.\n<i>Hacker News · ▲ 69 · @mthines</i>\n🔗 <a href=\"https://www.lorekit.io/blog/open-agent-memory-format\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50411467\">HN Discussion (65)</a>\n\n<b>5. [System Design] Petered (what happens after the Peter Principle)</b>\nHacker News discussion (46 points, 20 comments). Currently trending on Hacker News with 46 developer upvotes and 20 technical comments.\n<i>Hacker News · ▲ 46 · @adrianhoward</i>\n🔗 <a href=\"https://aworkinglibrary.com/writing/petered\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50412152\">HN Discussion (20)</a>\n\n<b>6. [AI/ML] Don&#x27;t Write More Prompts. Install These 10 Trending &#x27;Skills&#x27; Instead</b>\nI found 10 trending skills on GitHub that can boost your agent power a lot, and I had to test them. Currently trending on DEV.to with 16 developer upvotes and 2 technical comments.\n<i>DEV.to · ▲ 16 · @taqui</i>\n🔗 <a href=\"https://dev.to/taqui/dont-write-more-prompts-install-these-10-trending-skills-instead-3lpc\">Read Source</a>\n\n<b>7. [Cloud/DevOps] Redis 8.12-rc1&#x27;s roaring bitmap type shrinks a sparse bitmap from 24MB to 239KB</b>\nI measured Redis 8.12-rc1&#x27;s new roaring bitmap type: a 200-million-bit sparse bitmap dropped from 24MB to 239KB and BITCOUNT got about 14 times faster, but a dense bitmap came out slightly bigger than before. Currently trending on DEV.to with 6 developer upvotes and 0 technical comments.\n<i>DEV.to · ▲ 6 · @alexgeorgiev17</i>\n🔗 <a href=\"https://dev.to/alexgeorgiev17/redis-812-rc1s-roaring-bitmap-type-shrinks-a-sparse-bitmap-from-24mb-to-239kb-5bll\">Read Source</a>\n\n<b>8. [AI/ML] A Builder in CDMX: Flu Edition</b>\nI built my sick wife a digital bell. She pressed the one button I left blank. TL;DR: I caught the. Currently trending on DEV.to with 9 developer upvotes and 3 technical comments.\n<i>DEV.to · ▲ 9 · @earlgreyhot1701d</i>\n🔗 <a href=\"https://dev.to/earlgreyhot1701d/a-builder-in-cdmx-flu-edition-167\">Read Source</a>",
-      "🌐 <b>Global Developer Pulse (Part 2)</b>\n────────────────────────\n\n<b>9. [Security] Your “Private” Search Engine Might Run on Bing. This One Builds Its Own Index</b>\nA careful read of LYNX by Anoneurx: an independent, open-source search engine with explainable ranking, plus who is behind it and what is still unproven. Currently trending on DEV.to with 59 developer upvotes and 1 technical comments.\n<i>DEV.to · ▲ 59 · @hanzla</i>\n🔗 <a href=\"https://dev.to/startupcafe/your-private-search-engine-might-run-on-bing-this-one-builds-its-own-index-4all\">Read Source</a>\n\n<b>10. [AI/ML] The Correct Timestamp Was in My Agent&#x27;s Prompt. It Still Said We Were Talking.</b>\nAt 05:57 Eastern on November 6 my agent ran a scheduled self-audit. The audit handed it the correct. Currently trending on DEV.to with 22 developer upvotes and 6 technical comments.\n<i>DEV.to · ▲ 22 · @kenielzep97</i>\n🔗 <a href=\"https://dev.to/kenielzep97/the-correct-timestamp-was-in-my-agents-prompt-it-still-said-we-were-talking-eh7\">Read Source</a>"
     ]
   }
 ]
