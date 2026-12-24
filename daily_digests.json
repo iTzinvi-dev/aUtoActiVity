@@ -1,5 +1,166 @@
 [
   {
+    "generated_at": "2026-12-24T13:27:27.284538+00:00",
+    "output_language": "English",
+    "model_used": "llama-3.3-70b-versatile",
+    "editorial_headline": "Curated 6-hour pulse of 10 high-signal engineering stories across Hacker News and DEV.to.",
+    "items": [
+      {
+        "uid": "hn_51033885",
+        "source": "Hacker News",
+        "title": "Neutrino-2: Frontier 26B Reasoning in 4.8 GB",
+        "category_tag": "[System Design]",
+        "takeaway": "Hacker News discussion (471 points, 213 comments). Currently trending on Hacker News with 471 developer upvotes and 213 technical comments.",
+        "url": "https://www.fermionresearch.com/research/neutrino-2/",
+        "discussion_url": "https://news.ycombinator.com/item?id=51033885",
+        "author": "thrtythreeforty",
+        "score": 471,
+        "comments_count": 213,
+        "published_at": "2026-12-24T06:01:58+00:00"
+      },
+      {
+        "uid": "hn_51036197",
+        "source": "Hacker News",
+        "title": "Judge Bans Meta Glasses Effective Immediately in the Netherlands",
+        "category_tag": "[System Design]",
+        "takeaway": "Hacker News discussion (344 points, 127 comments). Currently trending on Hacker News with 344 developer upvotes and 127 technical comments.",
+        "url": "https://www.thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct",
+        "discussion_url": "https://news.ycombinator.com/item?id=51036197",
+        "author": "Vinnl",
+        "score": 344,
+        "comments_count": 127,
+        "published_at": "2026-12-24T11:35:41+00:00"
+      },
+      {
+        "uid": "hn_51036170",
+        "source": "Hacker News",
+        "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+        "category_tag": "[AI/ML]",
+        "takeaway": "Hacker News discussion (263 points, 169 comments). Currently trending on Hacker News with 263 developer upvotes and 169 technical comments.",
+        "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+        "discussion_url": "https://news.ycombinator.com/item?id=51036170",
+        "author": "theanonymousone",
+        "score": 263,
+        "comments_count": 169,
+        "published_at": "2026-12-24T11:33:09+00:00"
+      },
+      {
+        "uid": "hn_51036267",
+        "source": "Hacker News",
+        "title": "Meta Glasses Banned in the Netherlands",
+        "category_tag": "[System Design]",
+        "takeaway": "Hacker News discussion (227 points, 40 comments). Currently trending on Hacker News with 227 developer upvotes and 40 technical comments.",
+        "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2026:12602",
+        "discussion_url": "https://news.ycombinator.com/item?id=51036267",
+        "author": "dkams",
+        "score": 227,
+        "comments_count": 40,
+        "published_at": "2026-12-24T11:45:46+00:00"
+      },
+      {
+        "uid": "hn_51010247",
+        "source": "Hacker News",
+        "title": "The PalmPilot was a software wonderland–no app store required",
+        "category_tag": "[System Design]",
+        "takeaway": "Hacker News discussion (200 points, 143 comments). Currently trending on Hacker News with 200 developer upvotes and 143 technical comments.",
+        "url": "https://www.fastcompany.com/91648185/palmpilot-apps",
+        "discussion_url": "https://news.ycombinator.com/item?id=51010247",
+        "author": "rbanffy",
+        "score": 200,
+        "comments_count": 143,
+        "published_at": "2026-12-22T17:40:08+00:00"
+      },
+      {
+        "uid": "devto_5349853",
+        "source": "DEV.to",
+        "title": "I Asked My C# Agent How Many Customers Live in Dubai. It Tried to Send 67,000 Tokens.",
+        "category_tag": "[AI/ML]",
+        "takeaway": "This is a submission for the Sentry Agent Tracing Challenge I asked my C# agent a simple question:. Currently trending on DEV.to with 12 developer upvotes and 17 technical comments.",
+        "url": "https://dev.to/umerfarooqofficial/i-asked-my-c-agent-how-many-customers-live-in-dubai-it-tried-to-send-67000-tokens-212m",
+        "discussion_url": "https://dev.to/umerfarooqofficial/i-asked-my-c-agent-how-many-customers-live-in-dubai-it-tried-to-send-67000-tokens-212m",
+        "author": "umerfarooqofficial",
+        "score": 12,
+        "comments_count": 17,
+        "published_at": "2026-12-23T14:41:08Z"
+      },
+      {
+        "uid": "devto_5303126",
+        "source": "DEV.to",
+        "title": "AWS Data Services I'd Stop Paying For in 2027",
+        "category_tag": "[Cloud/DevOps]",
+        "takeaway": "An AWS data bill rarely has one big mistake in it. It usually has a handful of small defaults that. Currently trending on DEV.to with 12 developer upvotes and 1 technical comments.",
+        "url": "https://dev.to/aws-builders/aws-data-services-id-stop-paying-for-in-2027-2h2",
+        "discussion_url": "https://dev.to/aws-builders/aws-data-services-id-stop-paying-for-in-2027-2h2",
+        "author": "polliog",
+        "score": 12,
+        "comments_count": 1,
+        "published_at": "2026-12-23T14:00:00Z"
+      },
+      {
+        "uid": "devto_5356933",
+        "source": "DEV.to",
+        "title": "Close Your Eyes to Take a Photo With Your Eyes Open",
+        "category_tag": "[System Design]",
+        "takeaway": "This is a submission for the Presage SmartSpectra SDK Challenge: Round Two What I. Currently trending on DEV.to with 1 developer upvotes and 1 technical comments.",
+        "url": "https://dev.to/soumyadeepdey/close-your-eyes-to-take-a-photo-with-your-eyes-open-3536",
+        "discussion_url": "https://dev.to/soumyadeepdey/close-your-eyes-to-take-a-photo-with-your-eyes-open-3536",
+        "author": "soumyadeepdey",
+        "score": 1,
+        "comments_count": 1,
+        "published_at": "2026-12-24T10:21:39Z"
+      },
+      {
+        "uid": "devto_5358290",
+        "source": "DEV.to",
+        "title": "How I made a Python file locker that fights back",
+        "category_tag": "[Security]",
+        "takeaway": "☕ Pull up a chair. This is a build story: one app, a few stubborn problems and the code that solved. Currently trending on DEV.to with 31 developer upvotes and 2 technical comments.",
+        "url": "https://dev.to/startupcafe/how-i-made-a-python-file-locker-that-fights-back-3gd8",
+        "discussion_url": "https://dev.to/startupcafe/how-i-made-a-python-file-locker-that-fights-back-3gd8",
+        "author": "akhourianmolkumar",
+        "score": 31,
+        "comments_count": 2,
+        "published_at": "2026-12-24T11:49:05Z"
+      },
+      {
+        "uid": "devto_5353697",
+        "source": "DEV.to",
+        "title": "No Docker CLI, No Curl: I Talked to dockerd Over a Unix Socket",
+        "category_tag": "[Cloud/DevOps]",
+        "takeaway": "At 02:00 my status script printed STOPPED for a container I had watched answer a request a minute. Currently trending on DEV.to with 8 developer upvotes and 2 technical comments.",
+        "url": "https://dev.to/dafili/no-docker-cli-no-curl-i-talked-to-dockerd-over-a-unix-socket-1kjo",
+        "discussion_url": "https://dev.to/dafili/no-docker-cli-no-curl-i-talked-to-dockerd-over-a-unix-socket-1kjo",
+        "author": "dafili",
+        "score": 8,
+        "comments_count": 2,
+        "published_at": "2026-12-24T02:03:39Z"
+      }
+    ],
+    "telegram_delivery": {
+      "delivered": true,
+      "chunks_sent": 6,
+      "message_ids": [
+        646,
+        647,
+        648,
+        649,
+        650,
+        651
+      ],
+      "reason": null,
+      "recipients_count": 3,
+      "delivered_chat_ids": [
+        "7175508208",
+        "6921365227",
+        "7047992911"
+      ]
+    },
+    "formatted_messages": [
+      "🌐 <b>Global Developer Pulse &amp; Tech Digest</b>\n<i>Language: English · 6h Automated Pulse</i>\n\n💡 Curated 6-hour pulse of 10 high-signal engineering stories across Hacker News and DEV.to.\n────────────────────────\n\n<b>1. [System Design] Neutrino-2: Frontier 26B Reasoning in 4.8 GB</b>\nHacker News discussion (471 points, 213 comments). Currently trending on Hacker News with 471 developer upvotes and 213 technical comments.\n<i>Hacker News · ▲ 471 · @thrtythreeforty</i>\n🔗 <a href=\"https://www.fermionresearch.com/research/neutrino-2/\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=51033885\">HN Discussion (213)</a>\n\n<b>2. [System Design] Judge Bans Meta Glasses Effective Immediately in the Netherlands</b>\nHacker News discussion (344 points, 127 comments). Currently trending on Hacker News with 344 developer upvotes and 127 technical comments.\n<i>Hacker News · ▲ 344 · @Vinnl</i>\n🔗 <a href=\"https://www.thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=51036197\">HN Discussion (127)</a>\n\n<b>3. [AI/ML] Jensen Huang says Nvidia will now be a frontier AI model company</b>\nHacker News discussion (263 points, 169 comments). Currently trending on Hacker News with 263 developer upvotes and 169 technical comments.\n<i>Hacker News · ▲ 263 · @theanonymousone</i>\n🔗 <a href=\"https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=51036170\">HN Discussion (169)</a>\n\n<b>4. [System Design] Meta Glasses Banned in the Netherlands</b>\nHacker News discussion (227 points, 40 comments). Currently trending on Hacker News with 227 developer upvotes and 40 technical comments.\n<i>Hacker News · ▲ 227 · @dkams</i>\n🔗 <a href=\"https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2026:12602\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=51036267\">HN Discussion (40)</a>\n\n<b>5. [System Design] The PalmPilot was a software wonderland–no app store required</b>\nHacker News discussion (200 points, 143 comments). Currently trending on Hacker News with 200 developer upvotes and 143 technical comments.\n<i>Hacker News · ▲ 200 · @rbanffy</i>\n🔗 <a href=\"https://www.fastcompany.com/91648185/palmpilot-apps\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=51010247\">HN Discussion (143)</a>\n\n<b>6. [AI/ML] I Asked My C# Agent How Many Customers Live in Dubai. It Tried to Send 67,000 Tokens.</b>\nThis is a submission for the Sentry Agent Tracing Challenge I asked my C# agent a simple question:. Currently trending on DEV.to with 12 developer upvotes and 17 technical comments.\n<i>DEV.to · ▲ 12 · @umerfarooqofficial</i>\n🔗 <a href=\"https://dev.to/umerfarooqofficial/i-asked-my-c-agent-how-many-customers-live-in-dubai-it-tried-to-send-67000-tokens-212m\">Read Source</a>\n\n<b>7. [Cloud/DevOps] AWS Data Services I&#x27;d Stop Paying For in 2027</b>\nAn AWS data bill rarely has one big mistake in it. It usually has a handful of small defaults that. Currently trending on DEV.to with 12 developer upvotes and 1 technical comments.\n<i>DEV.to · ▲ 12 · @polliog</i>\n🔗 <a href=\"https://dev.to/aws-builders/aws-data-services-id-stop-paying-for-in-2027-2h2\">Read Source</a>\n\n<b>8. [System Design] Close Your Eyes to Take a Photo With Your Eyes Open</b>\nThis is a submission for the Presage SmartSpectra SDK Challenge: Round Two What I. Currently trending on DEV.to with 1 developer upvotes and 1 technical comments.\n<i>DEV.to · ▲ 1 · @soumyadeepdey</i>\n🔗 <a href=\"https://dev.to/soumyadeepdey/close-your-eyes-to-take-a-photo-with-your-eyes-open-3536\">Read Source</a>",
+      "🌐 <b>Global Developer Pulse (Part 2)</b>\n────────────────────────\n\n<b>9. [Security] How I made a Python file locker that fights back</b>\n☕ Pull up a chair. This is a build story: one app, a few stubborn problems and the code that solved. Currently trending on DEV.to with 31 developer upvotes and 2 technical comments.\n<i>DEV.to · ▲ 31 · @akhourianmolkumar</i>\n🔗 <a href=\"https://dev.to/startupcafe/how-i-made-a-python-file-locker-that-fights-back-3gd8\">Read Source</a>\n\n<b>10. [Cloud/DevOps] No Docker CLI, No Curl: I Talked to dockerd Over a Unix Socket</b>\nAt 02:00 my status script printed STOPPED for a container I had watched answer a request a minute. Currently trending on DEV.to with 8 developer upvotes and 2 technical comments.\n<i>DEV.to · ▲ 8 · @dafili</i>\n🔗 <a href=\"https://dev.to/dafili/no-docker-cli-no-curl-i-talked-to-dockerd-over-a-unix-socket-1kjo\">Read Source</a>"
+    ]
+  },
+  {
     "generated_at": "2026-12-24T05:17:51.261617+00:00",
     "output_language": "English",
     "model_used": "llama-3.3-70b-versatile",
@@ -15841,164 +16002,6 @@
     "formatted_messages": [
       "🌐 <b>Global Developer Pulse &amp; Tech Digest</b>\n<i>Language: English · 6h Automated Pulse</i>\n\n💡 Curated 6-hour pulse of 10 high-signal engineering stories across Hacker News and DEV.to.\n────────────────────────\n\n<b>1. [System Design] Goodbye Claude, Hello Pi</b>\nHacker News discussion (396 points, 251 comments). Currently trending on Hacker News with 396 developer upvotes and 251 technical comments.\n<i>Hacker News · ▲ 396 · @karagenit</i>\n🔗 <a href=\"https://caleb.software/posts/claude-to-pi.html\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50410107\">HN Discussion (251)</a>\n\n<b>2. [System Design] Person of Interest</b>\nHacker News discussion (83 points, 44 comments). Currently trending on Hacker News with 83 developer upvotes and 44 technical comments.\n<i>Hacker News · ▲ 83 · @krthr</i>\n🔗 <a href=\"https://krthr.co/person-of-interest/\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50412318\">HN Discussion (44)</a>\n\n<b>3. [Systems] Clj.rs – a Clojure dialect implemented in Rust</b>\nHacker News discussion (83 points, 18 comments). Currently trending on Hacker News with 83 developer upvotes and 18 technical comments.\n<i>Hacker News · ▲ 83 · @simonpure</i>\n🔗 <a href=\"https://clj.rs/\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50366902\">HN Discussion (18)</a>\n\n<b>4. [AI/ML] Agent memory needs its OpenTelemetry moment</b>\nHacker News discussion (69 points, 65 comments). Currently trending on Hacker News with 69 developer upvotes and 65 technical comments.\n<i>Hacker News · ▲ 69 · @mthines</i>\n🔗 <a href=\"https://www.lorekit.io/blog/open-agent-memory-format\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50411467\">HN Discussion (65)</a>\n\n<b>5. [System Design] Petered (what happens after the Peter Principle)</b>\nHacker News discussion (46 points, 20 comments). Currently trending on Hacker News with 46 developer upvotes and 20 technical comments.\n<i>Hacker News · ▲ 46 · @adrianhoward</i>\n🔗 <a href=\"https://aworkinglibrary.com/writing/petered\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50412152\">HN Discussion (20)</a>\n\n<b>6. [AI/ML] Don&#x27;t Write More Prompts. Install These 10 Trending &#x27;Skills&#x27; Instead</b>\nI found 10 trending skills on GitHub that can boost your agent power a lot, and I had to test them. Currently trending on DEV.to with 16 developer upvotes and 2 technical comments.\n<i>DEV.to · ▲ 16 · @taqui</i>\n🔗 <a href=\"https://dev.to/taqui/dont-write-more-prompts-install-these-10-trending-skills-instead-3lpc\">Read Source</a>\n\n<b>7. [Cloud/DevOps] Redis 8.12-rc1&#x27;s roaring bitmap type shrinks a sparse bitmap from 24MB to 239KB</b>\nI measured Redis 8.12-rc1&#x27;s new roaring bitmap type: a 200-million-bit sparse bitmap dropped from 24MB to 239KB and BITCOUNT got about 14 times faster, but a dense bitmap came out slightly bigger than before. Currently trending on DEV.to with 6 developer upvotes and 0 technical comments.\n<i>DEV.to · ▲ 6 · @alexgeorgiev17</i>\n🔗 <a href=\"https://dev.to/alexgeorgiev17/redis-812-rc1s-roaring-bitmap-type-shrinks-a-sparse-bitmap-from-24mb-to-239kb-5bll\">Read Source</a>\n\n<b>8. [AI/ML] A Builder in CDMX: Flu Edition</b>\nI built my sick wife a digital bell. She pressed the one button I left blank. TL;DR: I caught the. Currently trending on DEV.to with 9 developer upvotes and 3 technical comments.\n<i>DEV.to · ▲ 9 · @earlgreyhot1701d</i>\n🔗 <a href=\"https://dev.to/earlgreyhot1701d/a-builder-in-cdmx-flu-edition-167\">Read Source</a>",
       "🌐 <b>Global Developer Pulse (Part 2)</b>\n────────────────────────\n\n<b>9. [Security] Your “Private” Search Engine Might Run on Bing. This One Builds Its Own Index</b>\nA careful read of LYNX by Anoneurx: an independent, open-source search engine with explainable ranking, plus who is behind it and what is still unproven. Currently trending on DEV.to with 59 developer upvotes and 1 technical comments.\n<i>DEV.to · ▲ 59 · @hanzla</i>\n🔗 <a href=\"https://dev.to/startupcafe/your-private-search-engine-might-run-on-bing-this-one-builds-its-own-index-4all\">Read Source</a>\n\n<b>10. [AI/ML] The Correct Timestamp Was in My Agent&#x27;s Prompt. It Still Said We Were Talking.</b>\nAt 05:57 Eastern on November 6 my agent ran a scheduled self-audit. The audit handed it the correct. Currently trending on DEV.to with 22 developer upvotes and 6 technical comments.\n<i>DEV.to · ▲ 22 · @kenielzep97</i>\n🔗 <a href=\"https://dev.to/kenielzep97/the-correct-timestamp-was-in-my-agents-prompt-it-still-said-we-were-talking-eh7\">Read Source</a>"
-    ]
-  },
-  {
-    "generated_at": "2026-11-08T04:59:46.362667+00:00",
-    "output_language": "English",
-    "model_used": "llama-3.3-70b-versatile",
-    "editorial_headline": "Curated 6-hour pulse of 10 high-signal engineering stories across Hacker News and DEV.to.",
-    "items": [
-      {
-        "uid": "hn_50406670",
-        "source": "Hacker News",
-        "title": "What I run on my $10 USD OpenStick homelab",
-        "category_tag": "[System Design]",
-        "takeaway": "Hacker News discussion (450 points, 96 comments). Currently trending on Hacker News with 450 developer upvotes and 96 technical comments.",
-        "url": "https://blog.bosscher.ch/posts/openstick/",
-        "discussion_url": "https://news.ycombinator.com/item?id=50406670",
-        "author": "LaurensBER",
-        "score": 450,
-        "comments_count": 96,
-        "published_at": "2026-11-07T18:12:12+00:00"
-      },
-      {
-        "uid": "hn_50407882",
-        "source": "Hacker News",
-        "title": "Claude Code's \"Don't Ask Again\" exposes passwords in 1,122 public GitHub files",
-        "category_tag": "[Open Source]",
-        "takeaway": "Hacker News discussion (268 points, 177 comments). Currently trending on Hacker News with 268 developer upvotes and 177 technical comments.",
-        "url": "https://apiiro.com/blog/coding-agents-leaking-secrets-github-dont-ask-again",
-        "discussion_url": "https://news.ycombinator.com/item?id=50407882",
-        "author": "shmulc",
-        "score": 268,
-        "comments_count": 177,
-        "published_at": "2026-11-07T20:45:32+00:00"
-      },
-      {
-        "uid": "hn_50406222",
-        "source": "Hacker News",
-        "title": "MaxxBench – \"Nice DeepSWE score. But is it true?\"",
-        "category_tag": "[System Design]",
-        "takeaway": "Hacker News discussion (241 points, 67 comments). Currently trending on Hacker News with 241 developer upvotes and 67 technical comments.",
-        "url": "https://maxxbench.unlap.ai/research/why-maxxbench/",
-        "discussion_url": "https://news.ycombinator.com/item?id=50406222",
-        "author": "antiuniverse",
-        "score": 241,
-        "comments_count": 67,
-        "published_at": "2026-11-07T17:19:00+00:00"
-      },
-      {
-        "uid": "hn_50406292",
-        "source": "Hacker News",
-        "title": "Show HN: Coldframe, a honeypot that poses as a supermarket fridge controller",
-        "category_tag": "[System Design]",
-        "takeaway": "I built Coldframe, a honeypot that pretends to be a supermarket refrigeration controller. Inspired by the events on industrial fridge installations in the past weeks, I wanted to see what people would try against a convincing fake.<p>To learn more about this I built a honeypot that resembled perfect. Currently trending on Hacker News with 207 developer upvotes and 44 technical comments.",
-        "url": "https://github.com/hedgerow-dev/coldframe",
-        "discussion_url": "https://news.ycombinator.com/item?id=50406292",
-        "author": "hedgerow-dev",
-        "score": 207,
-        "comments_count": 44,
-        "published_at": "2026-11-07T17:27:30+00:00"
-      },
-      {
-        "uid": "hn_50408931",
-        "source": "Hacker News",
-        "title": "GitHub New pull request overview page in public preview",
-        "category_tag": "[Open Source]",
-        "takeaway": "Hacker News discussion (100 points, 68 comments). Currently trending on Hacker News with 100 developer upvotes and 68 technical comments.",
-        "url": "https://github.blog/changelog/2026-11-05-new-pull-request-overview-page-in-public-preview/",
-        "discussion_url": "https://news.ycombinator.com/item?id=50408931",
-        "author": "xiaoyu2006",
-        "score": 100,
-        "comments_count": 68,
-        "published_at": "2026-11-07T23:09:40+00:00"
-      },
-      {
-        "uid": "devto_4993971",
-        "source": "DEV.to",
-        "title": "Ubuntu Core Desktop Is Coming in 27.04 - And It Kills sudo apt (But Maybe That Is the Point?)",
-        "category_tag": "[AI/ML]",
-        "takeaway": "I can't believe I'm saying this, but Ubuntu might be about to change for good. Not a new wallpaper. Currently trending on DEV.to with 18 developer upvotes and 0 technical comments.",
-        "url": "https://dev.to/taqui/ubuntu-core-desktop-is-coming-in-2704-and-it-kills-sudo-apt-but-maybe-that-is-the-point-3dp1",
-        "discussion_url": "https://dev.to/taqui/ubuntu-core-desktop-is-coming-in-2704-and-it-kills-sudo-apt-but-maybe-that-is-the-point-3dp1",
-        "author": "taqui",
-        "score": 18,
-        "comments_count": 0,
-        "published_at": "2026-11-07T15:18:14Z"
-      },
-      {
-        "uid": "devto_4944139",
-        "source": "DEV.to",
-        "title": "I Never Thought I'd Be a Programmer. Yet Here I Am.",
-        "category_tag": "[AI/ML]",
-        "takeaway": "Here I am sitting at home on a rainy Saturday, so I thought I'd share my story. It's nothing special,. Currently trending on DEV.to with 15 developer upvotes and 5 technical comments.",
-        "url": "https://dev.to/sizzlebop/i-never-thought-id-be-a-programmer-yet-here-i-am-21in",
-        "discussion_url": "https://dev.to/sizzlebop/i-never-thought-id-be-a-programmer-yet-here-i-am-21in",
-        "author": "sizzlebop",
-        "score": 15,
-        "comments_count": 5,
-        "published_at": "2026-11-07T20:41:58Z"
-      },
-      {
-        "uid": "devto_4993366",
-        "source": "DEV.to",
-        "title": "How to Master AWS for AI?",
-        "category_tag": "[AI/ML]",
-        "takeaway": "Ciao Amici 👋 Every hiking trail in the Alps has a map at the trailhead. A good one shows you the. Currently trending on DEV.to with 17 developer upvotes and 3 technical comments.",
-        "url": "https://dev.to/aws-builders/how-to-master-aws-for-ai-3la4",
-        "discussion_url": "https://dev.to/aws-builders/how-to-master-aws-for-ai-3la4",
-        "author": "mursalfk",
-        "score": 17,
-        "comments_count": 3,
-        "published_at": "2026-11-07T11:48:28Z"
-      },
-      {
-        "uid": "devto_4995789",
-        "source": "DEV.to",
-        "title": "Stop Asking LLMs to Do Math: Client-Side Functions in Flutter GenUI with bloc_signals",
-        "category_tag": "[AI/ML]",
-        "takeaway": "Why Andrew 'Red' Brogdon's insight on client-side functions is critical for Generative UI—and how bloc_signals_genui turns catalog functions into 0ms synchronous reactive signals. Currently trending on DEV.to with 6 developer upvotes and 0 technical comments.",
-        "url": "https://dev.to/gde/stop-asking-llms-to-do-math-client-side-functions-in-flutter-genui-with-blocsignals-23bh",
-        "discussion_url": "https://dev.to/gde/stop-asking-llms-to-do-math-client-side-functions-in-flutter-genui-with-blocsignals-23bh",
-        "author": "randalschwartz",
-        "score": 6,
-        "comments_count": 0,
-        "published_at": "2026-11-07T21:34:26Z"
-      },
-      {
-        "uid": "devto_4991977",
-        "source": "DEV.to",
-        "title": "Containerd 2.4's switch to klauspost's gzip decoder speeds up real image layers by 18%",
-        "category_tag": "[Cloud/DevOps]",
-        "takeaway": "I benchmarked containerd 2.4's swap from Go's stdlib gzip to klauspost/compress on real container layers: 18% faster decompression against the 40-50% the upstream PR reported, but allocations dropped by over 300x. Currently trending on DEV.to with 7 developer upvotes and 0 technical comments.",
-        "url": "https://dev.to/alexgeorgiev17/containerd-24s-switch-to-klausposts-gzip-decoder-speeds-up-real-image-layers-by-18-2jne",
-        "discussion_url": "https://dev.to/alexgeorgiev17/containerd-24s-switch-to-klausposts-gzip-decoder-speeds-up-real-image-layers-by-18-2jne",
-        "author": "alexgeorgiev17",
-        "score": 7,
-        "comments_count": 0,
-        "published_at": "2026-11-07T11:00:00Z"
-      }
-    ],
-    "telegram_delivery": {
-      "delivered": true,
-      "chunks_sent": 4,
-      "message_ids": [
-        88,
-        89,
-        90,
-        91
-      ],
-      "reason": null,
-      "recipients_count": 2,
-      "delivered_chat_ids": [
-        "7175508208",
-        "6921365227"
-      ]
-    },
-    "formatted_messages": [
-      "🌐 <b>Global Developer Pulse &amp; Tech Digest</b>\n<i>Language: English · 6h Automated Pulse</i>\n\n💡 Curated 6-hour pulse of 10 high-signal engineering stories across Hacker News and DEV.to.\n────────────────────────\n\n<b>1. [System Design] What I run on my $10 USD OpenStick homelab</b>\nHacker News discussion (450 points, 96 comments). Currently trending on Hacker News with 450 developer upvotes and 96 technical comments.\n<i>Hacker News · ▲ 450 · @LaurensBER</i>\n🔗 <a href=\"https://blog.bosscher.ch/posts/openstick/\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50406670\">HN Discussion (96)</a>\n\n<b>2. [Open Source] Claude Code&#x27;s &quot;Don&#x27;t Ask Again&quot; exposes passwords in 1,122 public GitHub files</b>\nHacker News discussion (268 points, 177 comments). Currently trending on Hacker News with 268 developer upvotes and 177 technical comments.\n<i>Hacker News · ▲ 268 · @shmulc</i>\n🔗 <a href=\"https://apiiro.com/blog/coding-agents-leaking-secrets-github-dont-ask-again\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50407882\">HN Discussion (177)</a>\n\n<b>3. [System Design] MaxxBench – &quot;Nice DeepSWE score. But is it true?&quot;</b>\nHacker News discussion (241 points, 67 comments). Currently trending on Hacker News with 241 developer upvotes and 67 technical comments.\n<i>Hacker News · ▲ 241 · @antiuniverse</i>\n🔗 <a href=\"https://maxxbench.unlap.ai/research/why-maxxbench/\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50406222\">HN Discussion (67)</a>\n\n<b>4. [System Design] Show HN: Coldframe, a honeypot that poses as a supermarket fridge controller</b>\nI built Coldframe, a honeypot that pretends to be a supermarket refrigeration controller. Inspired by the events on industrial fridge installations in the past weeks, I wanted to see what people would try against a convincing fake.&lt;p&gt;To learn more about this I built a honeypot that resembled perfect. Currently trending on Hacker News with 207 developer upvotes and 44 technical comments.\n<i>Hacker News · ▲ 207 · @hedgerow-dev</i>\n🔗 <a href=\"https://github.com/hedgerow-dev/coldframe\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50406292\">HN Discussion (44)</a>\n\n<b>5. [Open Source] GitHub New pull request overview page in public preview</b>\nHacker News discussion (100 points, 68 comments). Currently trending on Hacker News with 100 developer upvotes and 68 technical comments.\n<i>Hacker News · ▲ 100 · @xiaoyu2006</i>\n🔗 <a href=\"https://github.blog/changelog/2026-11-05-new-pull-request-overview-page-in-public-preview/\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50408931\">HN Discussion (68)</a>\n\n<b>6. [AI/ML] Ubuntu Core Desktop Is Coming in 27.04 - And It Kills sudo apt (But Maybe That Is the Point?)</b>\nI can&#x27;t believe I&#x27;m saying this, but Ubuntu might be about to change for good. Not a new wallpaper. Currently trending on DEV.to with 18 developer upvotes and 0 technical comments.\n<i>DEV.to · ▲ 18 · @taqui</i>\n🔗 <a href=\"https://dev.to/taqui/ubuntu-core-desktop-is-coming-in-2704-and-it-kills-sudo-apt-but-maybe-that-is-the-point-3dp1\">Read Source</a>\n\n<b>7. [AI/ML] I Never Thought I&#x27;d Be a Programmer. Yet Here I Am.</b>\nHere I am sitting at home on a rainy Saturday, so I thought I&#x27;d share my story. It&#x27;s nothing special,. Currently trending on DEV.to with 15 developer upvotes and 5 technical comments.\n<i>DEV.to · ▲ 15 · @sizzlebop</i>\n🔗 <a href=\"https://dev.to/sizzlebop/i-never-thought-id-be-a-programmer-yet-here-i-am-21in\">Read Source</a>\n\n<b>8. [AI/ML] How to Master AWS for AI?</b>\nCiao Amici 👋 Every hiking trail in the Alps has a map at the trailhead. A good one shows you the. Currently trending on DEV.to with 17 developer upvotes and 3 technical comments.\n<i>DEV.to · ▲ 17 · @mursalfk</i>\n🔗 <a href=\"https://dev.to/aws-builders/how-to-master-aws-for-ai-3la4\">Read Source</a>",
-      "🌐 <b>Global Developer Pulse (Part 2)</b>\n────────────────────────\n\n<b>9. [AI/ML] Stop Asking LLMs to Do Math: Client-Side Functions in Flutter GenUI with bloc_signals</b>\nWhy Andrew &#x27;Red&#x27; Brogdon&#x27;s insight on client-side functions is critical for Generative UI—and how bloc_signals_genui turns catalog functions into 0ms synchronous reactive signals. Currently trending on DEV.to with 6 developer upvotes and 0 technical comments.\n<i>DEV.to · ▲ 6 · @randalschwartz</i>\n🔗 <a href=\"https://dev.to/gde/stop-asking-llms-to-do-math-client-side-functions-in-flutter-genui-with-blocsignals-23bh\">Read Source</a>\n\n<b>10. [Cloud/DevOps] Containerd 2.4&#x27;s switch to klauspost&#x27;s gzip decoder speeds up real image layers by 18%</b>\nI benchmarked containerd 2.4&#x27;s swap from Go&#x27;s stdlib gzip to klauspost/compress on real container layers: 18% faster decompression against the 40-50% the upstream PR reported, but allocations dropped by over 300x. Currently trending on DEV.to with 7 developer upvotes and 0 technical comments.\n<i>DEV.to · ▲ 7 · @alexgeorgiev17</i>\n🔗 <a href=\"https://dev.to/alexgeorgiev17/containerd-24s-switch-to-klausposts-gzip-decoder-speeds-up-real-image-layers-by-18-2jne\">Read Source</a>"
     ]
   }
 ]
