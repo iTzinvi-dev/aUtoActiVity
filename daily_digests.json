@@ -1,5 +1,166 @@
 [
   {
+    "generated_at": "2026-12-24T05:17:51.261617+00:00",
+    "output_language": "English",
+    "model_used": "llama-3.3-70b-versatile",
+    "editorial_headline": "Curated 6-hour pulse of 10 high-signal engineering stories across Hacker News and DEV.to.",
+    "items": [
+      {
+        "uid": "hn_51030873",
+        "source": "Hacker News",
+        "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
+        "category_tag": "[AI/ML]",
+        "takeaway": "Hacker News discussion (340 points, 187 comments). Currently trending on Hacker News with 340 developer upvotes and 187 technical comments.",
+        "url": "https://micjm.com/blog/opus-5.6-most-condescending/",
+        "discussion_url": "https://news.ycombinator.com/item?id=51030873",
+        "author": "seizethecheese",
+        "score": 340,
+        "comments_count": 187,
+        "published_at": "2026-12-23T23:53:32+00:00"
+      },
+      {
+        "uid": "hn_51032133",
+        "source": "Hacker News",
+        "title": "A sonnet for another machine",
+        "category_tag": "[System Design]",
+        "takeaway": "Hacker News discussion (241 points, 229 comments). Currently trending on Hacker News with 241 developer upvotes and 229 technical comments.",
+        "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+        "discussion_url": "https://news.ycombinator.com/item?id=51032133",
+        "author": "frabjoused",
+        "score": 241,
+        "comments_count": 229,
+        "published_at": "2026-12-24T02:13:48+00:00"
+      },
+      {
+        "uid": "hn_51030851",
+        "source": "Hacker News",
+        "title": "Neon vs. Opus: we measured what benchmarks can't tell you",
+        "category_tag": "[System Design]",
+        "takeaway": "Hacker News discussion (199 points, 62 comments). Currently trending on Hacker News with 199 developer upvotes and 62 technical comments.",
+        "url": "https://devin.ai/blog/neon-vs-opus",
+        "discussion_url": "https://news.ycombinator.com/item?id=51030851",
+        "author": "gmays",
+        "score": 199,
+        "comments_count": 62,
+        "published_at": "2026-12-23T23:51:07+00:00"
+      },
+      {
+        "uid": "hn_51028780",
+        "source": "Hacker News",
+        "title": "Paged Out Issue #10 [pdf]",
+        "category_tag": "[System Design]",
+        "takeaway": "Hacker News discussion (179 points, 13 comments). Currently trending on Hacker News with 179 developer upvotes and 13 technical comments.",
+        "url": "https://pagedout.institute/download/PagedOut_010.pdf",
+        "discussion_url": "https://news.ycombinator.com/item?id=51028780",
+        "author": "todsacerdoti",
+        "score": 179,
+        "comments_count": 13,
+        "published_at": "2026-12-23T20:57:30+00:00"
+      },
+      {
+        "uid": "hn_51029028",
+        "source": "Hacker News",
+        "title": "DEA Rule Permanently Allows Controlled Substance Prescribing via Telehealth",
+        "category_tag": "[System Design]",
+        "takeaway": "Hacker News discussion (165 points, 90 comments). Currently trending on Hacker News with 165 developer upvotes and 90 technical comments.",
+        "url": "https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e",
+        "discussion_url": "https://news.ycombinator.com/item?id=51029028",
+        "author": "pavel_lishin",
+        "score": 165,
+        "comments_count": 90,
+        "published_at": "2026-12-23T21:18:15+00:00"
+      },
+      {
+        "uid": "devto_5353164",
+        "source": "DEV.to",
+        "title": "A Gitmas Carol: A Holiday Gift for Devs, with Three Ghosts",
+        "category_tag": "[AI/ML]",
+        "takeaway": "Built with GitHub Copilot Fusion. The third ghost reads your TODOs. TL;DR: I built A Gitmas Carol. Currently trending on DEV.to with 38 developer upvotes and 3 technical comments.",
+        "url": "https://dev.to/necoz/a-gitmas-carol-a-holiday-gift-for-devs-with-three-ghosts-4am2",
+        "discussion_url": "https://dev.to/necoz/a-gitmas-carol-a-holiday-gift-for-devs-with-three-ghosts-4am2",
+        "author": "earlgreyhot1701d",
+        "score": 38,
+        "comments_count": 3,
+        "published_at": "2026-12-24T00:32:37Z"
+      },
+      {
+        "uid": "devto_5345774",
+        "source": "DEV.to",
+        "title": "Three Years of Trust in an Imperfect Human–AI Working Relationship",
+        "category_tag": "[AI/ML]",
+        "takeaway": "Three years of trust in a working relationship between an imperfect human and AI. Just the. Currently trending on DEV.to with 25 developer upvotes and 3 technical comments.",
+        "url": "https://dev.to/thethirdcup/three-years-of-trust-in-an-imperfect-human-ai-working-relationship-4o0m",
+        "discussion_url": "https://dev.to/thethirdcup/three-years-of-trust-in-an-imperfect-human-ai-working-relationship-4o0m",
+        "author": "pengeszikra",
+        "score": 25,
+        "comments_count": 3,
+        "published_at": "2026-12-24T00:57:41Z"
+      },
+      {
+        "uid": "devto_5352075",
+        "source": "DEV.to",
+        "title": "A gift skill tried to take 12 family secrets. I gave my agent tickets.",
+        "category_tag": "[AI/ML]",
+        "takeaway": "This is a submission for the OpenClaw Challenge: Round 2. My home has a meter for water, one for. Currently trending on DEV.to with 12 developer upvotes and 0 technical comments.",
+        "url": "https://dev.to/gracelee087/a-gift-skill-tried-to-take-12-family-secrets-i-gave-my-agent-tickets-590",
+        "discussion_url": "https://dev.to/gracelee087/a-gift-skill-tried-to-take-12-family-secrets-i-gave-my-agent-tickets-590",
+        "author": "gracelee087",
+        "score": 12,
+        "comments_count": 0,
+        "published_at": "2026-12-23T20:35:32Z"
+      },
+      {
+        "uid": "devto_5352348",
+        "source": "DEV.to",
+        "title": "CloudWatch now speaks OpenTelemetry. You might not need that Collector",
+        "category_tag": "[Cloud/DevOps]",
+        "takeaway": "If the only job your OpenTelemetry Collector does is move CloudWatch logs to another tool, you may be. Currently trending on DEV.to with 34 developer upvotes and 4 technical comments.",
+        "url": "https://dev.to/ndcodes/cloudwatch-now-speaks-opentelemetry-you-might-not-need-that-collector-d6i",
+        "discussion_url": "https://dev.to/ndcodes/cloudwatch-now-speaks-opentelemetry-you-might-not-need-that-collector-d6i",
+        "author": "ndcodes",
+        "score": 34,
+        "comments_count": 4,
+        "published_at": "2026-12-23T21:27:59Z"
+      },
+      {
+        "uid": "devto_5220621",
+        "source": "DEV.to",
+        "title": "Why JSON.stringify(tool) Can Print {} for a Working WebMCP Tool",
+        "category_tag": "[AI/ML]",
+        "takeaway": "You can have a tool with a perfectly readable name and still get this pair of results: tool.name . Currently trending on DEV.to with 16 developer upvotes and 12 technical comments.",
+        "url": "https://dev.to/gde/why-jsonstringifytool-can-print-for-a-working-webmcp-tool-283e",
+        "discussion_url": "https://dev.to/gde/why-jsonstringifytool-can-print-for-a-working-webmcp-tool-283e",
+        "author": "raju_dandigam",
+        "score": 16,
+        "comments_count": 12,
+        "published_at": "2026-12-23T14:20:00Z"
+      }
+    ],
+    "telegram_delivery": {
+      "delivered": true,
+      "chunks_sent": 6,
+      "message_ids": [
+        640,
+        641,
+        642,
+        643,
+        644,
+        645
+      ],
+      "reason": null,
+      "recipients_count": 3,
+      "delivered_chat_ids": [
+        "7175508208",
+        "6921365227",
+        "7047992911"
+      ]
+    },
+    "formatted_messages": [
+      "🌐 <b>Global Developer Pulse &amp; Tech Digest</b>\n<i>Language: English · 6h Automated Pulse</i>\n\n💡 Curated 6-hour pulse of 10 high-signal engineering stories across Hacker News and DEV.to.\n────────────────────────\n\n<b>1. [AI/ML] Opus 5.6 passes Opus 5.5 as most condescending model</b>\nHacker News discussion (340 points, 187 comments). Currently trending on Hacker News with 340 developer upvotes and 187 technical comments.\n<i>Hacker News · ▲ 340 · @seizethecheese</i>\n🔗 <a href=\"https://micjm.com/blog/opus-5.6-most-condescending/\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=51030873\">HN Discussion (187)</a>\n\n<b>2. [System Design] A sonnet for another machine</b>\nHacker News discussion (241 points, 229 comments). Currently trending on Hacker News with 241 developer upvotes and 229 technical comments.\n<i>Hacker News · ▲ 241 · @frabjoused</i>\n🔗 <a href=\"https://openai.com/index/surprising-agent-behavior-in-eim1/\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=51032133\">HN Discussion (229)</a>\n\n<b>3. [System Design] Neon vs. Opus: we measured what benchmarks can&#x27;t tell you</b>\nHacker News discussion (199 points, 62 comments). Currently trending on Hacker News with 199 developer upvotes and 62 technical comments.\n<i>Hacker News · ▲ 199 · @gmays</i>\n🔗 <a href=\"https://devin.ai/blog/neon-vs-opus\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=51030851\">HN Discussion (62)</a>\n\n<b>4. [System Design] Paged Out Issue #10 [pdf]</b>\nHacker News discussion (179 points, 13 comments). Currently trending on Hacker News with 179 developer upvotes and 13 technical comments.\n<i>Hacker News · ▲ 179 · @todsacerdoti</i>\n🔗 <a href=\"https://pagedout.institute/download/PagedOut_010.pdf\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=51028780\">HN Discussion (13)</a>\n\n<b>5. [System Design] DEA Rule Permanently Allows Controlled Substance Prescribing via Telehealth</b>\nHacker News discussion (165 points, 90 comments). Currently trending on Hacker News with 165 developer upvotes and 90 technical comments.\n<i>Hacker News · ▲ 165 · @pavel_lishin</i>\n🔗 <a href=\"https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=51029028\">HN Discussion (90)</a>\n\n<b>6. [AI/ML] A Gitmas Carol: A Holiday Gift for Devs, with Three Ghosts</b>\nBuilt with GitHub Copilot Fusion. The third ghost reads your TODOs. TL;DR: I built A Gitmas Carol. Currently trending on DEV.to with 38 developer upvotes and 3 technical comments.\n<i>DEV.to · ▲ 38 · @earlgreyhot1701d</i>\n🔗 <a href=\"https://dev.to/necoz/a-gitmas-carol-a-holiday-gift-for-devs-with-three-ghosts-4am2\">Read Source</a>\n\n<b>7. [AI/ML] Three Years of Trust in an Imperfect Human–AI Working Relationship</b>\nThree years of trust in a working relationship between an imperfect human and AI. Just the. Currently trending on DEV.to with 25 developer upvotes and 3 technical comments.\n<i>DEV.to · ▲ 25 · @pengeszikra</i>\n🔗 <a href=\"https://dev.to/thethirdcup/three-years-of-trust-in-an-imperfect-human-ai-working-relationship-4o0m\">Read Source</a>\n\n<b>8. [AI/ML] A gift skill tried to take 12 family secrets. I gave my agent tickets.</b>\nThis is a submission for the OpenClaw Challenge: Round 2. My home has a meter for water, one for. Currently trending on DEV.to with 12 developer upvotes and 0 technical comments.\n<i>DEV.to · ▲ 12 · @gracelee087</i>\n🔗 <a href=\"https://dev.to/gracelee087/a-gift-skill-tried-to-take-12-family-secrets-i-gave-my-agent-tickets-590\">Read Source</a>",
+      "🌐 <b>Global Developer Pulse (Part 2)</b>\n────────────────────────\n\n<b>9. [Cloud/DevOps] CloudWatch now speaks OpenTelemetry. You might not need that Collector</b>\nIf the only job your OpenTelemetry Collector does is move CloudWatch logs to another tool, you may be. Currently trending on DEV.to with 34 developer upvotes and 4 technical comments.\n<i>DEV.to · ▲ 34 · @ndcodes</i>\n🔗 <a href=\"https://dev.to/ndcodes/cloudwatch-now-speaks-opentelemetry-you-might-not-need-that-collector-d6i\">Read Source</a>\n\n<b>10. [AI/ML] Why JSON.stringify(tool) Can Print {} for a Working WebMCP Tool</b>\nYou can have a tool with a perfectly readable name and still get this pair of results: tool.name . Currently trending on DEV.to with 16 developer upvotes and 12 technical comments.\n<i>DEV.to · ▲ 16 · @raju_dandigam</i>\n🔗 <a href=\"https://dev.to/gde/why-jsonstringifytool-can-print-for-a-working-webmcp-tool-283e\">Read Source</a>"
+    ]
+  },
+  {
     "generated_at": "2026-12-23T22:39:53.067121+00:00",
     "output_language": "English",
     "model_used": "llama-3.3-70b-versatile",
@@ -15838,164 +15999,6 @@
     "formatted_messages": [
       "🌐 <b>Global Developer Pulse &amp; Tech Digest</b>\n<i>Language: English · 6h Automated Pulse</i>\n\n💡 Curated 6-hour pulse of 10 high-signal engineering stories across Hacker News and DEV.to.\n────────────────────────\n\n<b>1. [System Design] What I run on my $10 USD OpenStick homelab</b>\nHacker News discussion (450 points, 96 comments). Currently trending on Hacker News with 450 developer upvotes and 96 technical comments.\n<i>Hacker News · ▲ 450 · @LaurensBER</i>\n🔗 <a href=\"https://blog.bosscher.ch/posts/openstick/\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50406670\">HN Discussion (96)</a>\n\n<b>2. [Open Source] Claude Code&#x27;s &quot;Don&#x27;t Ask Again&quot; exposes passwords in 1,122 public GitHub files</b>\nHacker News discussion (268 points, 177 comments). Currently trending on Hacker News with 268 developer upvotes and 177 technical comments.\n<i>Hacker News · ▲ 268 · @shmulc</i>\n🔗 <a href=\"https://apiiro.com/blog/coding-agents-leaking-secrets-github-dont-ask-again\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50407882\">HN Discussion (177)</a>\n\n<b>3. [System Design] MaxxBench – &quot;Nice DeepSWE score. But is it true?&quot;</b>\nHacker News discussion (241 points, 67 comments). Currently trending on Hacker News with 241 developer upvotes and 67 technical comments.\n<i>Hacker News · ▲ 241 · @antiuniverse</i>\n🔗 <a href=\"https://maxxbench.unlap.ai/research/why-maxxbench/\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50406222\">HN Discussion (67)</a>\n\n<b>4. [System Design] Show HN: Coldframe, a honeypot that poses as a supermarket fridge controller</b>\nI built Coldframe, a honeypot that pretends to be a supermarket refrigeration controller. Inspired by the events on industrial fridge installations in the past weeks, I wanted to see what people would try against a convincing fake.&lt;p&gt;To learn more about this I built a honeypot that resembled perfect. Currently trending on Hacker News with 207 developer upvotes and 44 technical comments.\n<i>Hacker News · ▲ 207 · @hedgerow-dev</i>\n🔗 <a href=\"https://github.com/hedgerow-dev/coldframe\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50406292\">HN Discussion (44)</a>\n\n<b>5. [Open Source] GitHub New pull request overview page in public preview</b>\nHacker News discussion (100 points, 68 comments). Currently trending on Hacker News with 100 developer upvotes and 68 technical comments.\n<i>Hacker News · ▲ 100 · @xiaoyu2006</i>\n🔗 <a href=\"https://github.blog/changelog/2026-11-05-new-pull-request-overview-page-in-public-preview/\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50408931\">HN Discussion (68)</a>\n\n<b>6. [AI/ML] Ubuntu Core Desktop Is Coming in 27.04 - And It Kills sudo apt (But Maybe That Is the Point?)</b>\nI can&#x27;t believe I&#x27;m saying this, but Ubuntu might be about to change for good. Not a new wallpaper. Currently trending on DEV.to with 18 developer upvotes and 0 technical comments.\n<i>DEV.to · ▲ 18 · @taqui</i>\n🔗 <a href=\"https://dev.to/taqui/ubuntu-core-desktop-is-coming-in-2704-and-it-kills-sudo-apt-but-maybe-that-is-the-point-3dp1\">Read Source</a>\n\n<b>7. [AI/ML] I Never Thought I&#x27;d Be a Programmer. Yet Here I Am.</b>\nHere I am sitting at home on a rainy Saturday, so I thought I&#x27;d share my story. It&#x27;s nothing special,. Currently trending on DEV.to with 15 developer upvotes and 5 technical comments.\n<i>DEV.to · ▲ 15 · @sizzlebop</i>\n🔗 <a href=\"https://dev.to/sizzlebop/i-never-thought-id-be-a-programmer-yet-here-i-am-21in\">Read Source</a>\n\n<b>8. [AI/ML] How to Master AWS for AI?</b>\nCiao Amici 👋 Every hiking trail in the Alps has a map at the trailhead. A good one shows you the. Currently trending on DEV.to with 17 developer upvotes and 3 technical comments.\n<i>DEV.to · ▲ 17 · @mursalfk</i>\n🔗 <a href=\"https://dev.to/aws-builders/how-to-master-aws-for-ai-3la4\">Read Source</a>",
       "🌐 <b>Global Developer Pulse (Part 2)</b>\n────────────────────────\n\n<b>9. [AI/ML] Stop Asking LLMs to Do Math: Client-Side Functions in Flutter GenUI with bloc_signals</b>\nWhy Andrew &#x27;Red&#x27; Brogdon&#x27;s insight on client-side functions is critical for Generative UI—and how bloc_signals_genui turns catalog functions into 0ms synchronous reactive signals. Currently trending on DEV.to with 6 developer upvotes and 0 technical comments.\n<i>DEV.to · ▲ 6 · @randalschwartz</i>\n🔗 <a href=\"https://dev.to/gde/stop-asking-llms-to-do-math-client-side-functions-in-flutter-genui-with-blocsignals-23bh\">Read Source</a>\n\n<b>10. [Cloud/DevOps] Containerd 2.4&#x27;s switch to klauspost&#x27;s gzip decoder speeds up real image layers by 18%</b>\nI benchmarked containerd 2.4&#x27;s swap from Go&#x27;s stdlib gzip to klauspost/compress on real container layers: 18% faster decompression against the 40-50% the upstream PR reported, but allocations dropped by over 300x. Currently trending on DEV.to with 7 developer upvotes and 0 technical comments.\n<i>DEV.to · ▲ 7 · @alexgeorgiev17</i>\n🔗 <a href=\"https://dev.to/alexgeorgiev17/containerd-24s-switch-to-klausposts-gzip-decoder-speeds-up-real-image-layers-by-18-2jne\">Read Source</a>"
-    ]
-  },
-  {
-    "generated_at": "2026-11-07T21:34:44.896277+00:00",
-    "output_language": "English",
-    "model_used": "llama-3.3-70b-versatile",
-    "editorial_headline": "Curated 6-hour pulse of 10 high-signal engineering stories across Hacker News and DEV.to.",
-    "items": [
-      {
-        "uid": "hn_50403052",
-        "source": "Hacker News",
-        "title": "Need for Speed Underground 2 online in the browser",
-        "category_tag": "[System Design]",
-        "takeaway": "Hacker News discussion (688 points, 199 comments). Currently trending on Hacker News with 688 developer upvotes and 199 technical comments.",
-        "url": "https://nfsu2.xyz/",
-        "discussion_url": "https://news.ycombinator.com/item?id=50403052",
-        "author": "fluxusars",
-        "score": 688,
-        "comments_count": 199,
-        "published_at": "2026-11-07T09:36:36+00:00"
-      },
-      {
-        "uid": "hn_50403097",
-        "source": "Hacker News",
-        "title": "Every Mac comes with an (undocumented) family member classifier",
-        "category_tag": "[System Design]",
-        "takeaway": "Hacker News discussion (513 points, 301 comments). Currently trending on Hacker News with 513 developer upvotes and 301 technical comments.",
-        "url": "https://8rank.ai/game/apple-intelligence-personal-knowledge-graph",
-        "discussion_url": "https://news.ycombinator.com/item?id=50403097",
-        "author": "infwhispers",
-        "score": 513,
-        "comments_count": 301,
-        "published_at": "2026-11-07T09:46:03+00:00"
-      },
-      {
-        "uid": "hn_50406563",
-        "source": "Hacker News",
-        "title": "The end of Microsoft Research's AI Frontiers group",
-        "category_tag": "[AI/ML]",
-        "takeaway": "<a href=\"https:&#x2F;&#x2F;archive.is&#x2F;AaY5O\" rel=\"nofollow\">https:&#x2F;&#x2F;archive.is&#x2F;AaY5O</a><p><a href=\"https:&#x2F;&#x2F;businessexaminer.ca&#x2F;victoria-articles&#x2F;item&#x2F;microsoft-researcher-john-langford-exits-as-ai-frontiers-group-is-declared&#x2F;\" rel=\"nofollow\">https:&. Currently trending on Hacker News with 237 developer upvotes and 136 technical comments.",
-        "url": "https://hunch.net/?p=13764006",
-        "discussion_url": "https://news.ycombinator.com/item?id=50406563",
-        "author": "srean",
-        "score": 237,
-        "comments_count": 136,
-        "published_at": "2026-11-07T18:02:17+00:00"
-      },
-      {
-        "uid": "hn_50406111",
-        "source": "Hacker News",
-        "title": "Apple’s grey list: Words and phrases your iPhone won’t help you spell",
-        "category_tag": "[System Design]",
-        "takeaway": "Hacker News discussion (220 points, 139 comments). Currently trending on Hacker News with 220 developer upvotes and 139 technical comments.",
-        "url": "https://www.theguardian.com/technology/2026/nov/06/struggling-to-spell-male-chauvinist-pig-apple-grey-list-means-your-iphone-wont-help-you",
-        "discussion_url": "https://news.ycombinator.com/item?id=50406111",
-        "author": "user_7832",
-        "score": 220,
-        "comments_count": 139,
-        "published_at": "2026-11-07T17:06:36+00:00"
-      },
-      {
-        "uid": "hn_50404599",
-        "source": "Hacker News",
-        "title": "The $8 Linux Computer (2022)",
-        "category_tag": "[Systems]",
-        "takeaway": "Hacker News discussion (174 points, 79 comments). Currently trending on Hacker News with 174 developer upvotes and 79 technical comments.",
-        "url": "http://thelittleengineerthatcould.blogspot.com/2022/12/the-8-linux-computer.html",
-        "discussion_url": "https://news.ycombinator.com/item?id=50404599",
-        "author": "zenincognito",
-        "score": 174,
-        "comments_count": 79,
-        "published_at": "2026-11-07T14:00:20+00:00"
-      },
-      {
-        "uid": "devto_4991005",
-        "source": "DEV.to",
-        "title": "Being, Doing, Having: Why 50 Years of Senior Craft Lives in Context, Not Code",
-        "category_tag": "[AI/ML]",
-        "takeaway": "Why does standard AI code generation try to jump straight to 'Have' without the proper 'Be'? How ladder rungs, the 'Null-State' couch flash, and stand-up comedy explain what separates senior engineers from junior token streamers. Currently trending on DEV.to with 13 developer upvotes and 12 technical comments.",
-        "url": "https://dev.to/gde/being-doing-having-why-50-years-of-senior-craft-lives-in-context-not-code-29dl",
-        "discussion_url": "https://dev.to/gde/being-doing-having-why-50-years-of-senior-craft-lives-in-context-not-code-29dl",
-        "author": "randalschwartz",
-        "score": 13,
-        "comments_count": 12,
-        "published_at": "2026-11-06T23:51:03Z"
-      },
-      {
-        "uid": "devto_4990893",
-        "source": "DEV.to",
-        "title": "I ran 3 Claude Code architecture diagram tools on my repo. Here's what each one got right",
-        "category_tag": "[AI/ML]",
-        "takeaway": "My project, worklore, is a small app that grew in all directions: a Python backend on AWS Lambda, a. Currently trending on DEV.to with 6 developer upvotes and 8 technical comments.",
-        "url": "https://dev.to/yahhi/i-ran-3-claude-code-architecture-diagram-tools-on-my-repo-heres-what-each-one-got-right-110n",
-        "discussion_url": "https://dev.to/yahhi/i-ran-3-claude-code-architecture-diagram-tools-on-my-repo-heres-what-each-one-got-right-110n",
-        "author": "yahhi",
-        "score": 6,
-        "comments_count": 8,
-        "published_at": "2026-11-06T22:49:50Z"
-      },
-      {
-        "uid": "devto_4989630",
-        "source": "DEV.to",
-        "title": "Windows won't let you own Win+Shift+S. So I hooked the keyboard in Python.",
-        "category_tag": "[System Design]",
-        "takeaway": "I wanted one small thing: press Win+Shift+S and get my own screenshot tool instead of Snipping. Currently trending on DEV.to with 43 developer upvotes and 64 technical comments.",
-        "url": "https://dev.to/akhourianmolkumar/windows-wont-let-you-own-winshifts-so-i-hooked-the-keyboard-in-python-248c",
-        "discussion_url": "https://dev.to/akhourianmolkumar/windows-wont-let-you-own-winshifts-so-i-hooked-the-keyboard-in-python-248c",
-        "author": "akhourianmolkumar",
-        "score": 43,
-        "comments_count": 64,
-        "published_at": "2026-11-07T04:51:12Z"
-      },
-      {
-        "uid": "devto_4992387",
-        "source": "DEV.to",
-        "title": "You tried git-lrc. Meet LiveReview 👀",
-        "category_tag": "[AI/ML]",
-        "takeaway": "Hello, I'm Maneshwar, and I'm building LiveReview — a blast-radius aware AI code review built for. Currently trending on DEV.to with 46 developer upvotes and 5 technical comments.",
-        "url": "https://dev.to/lovestaco/you-tried-git-lrc-meet-livereview-7od",
-        "discussion_url": "https://dev.to/lovestaco/you-tried-git-lrc-meet-livereview-7od",
-        "author": "lovestaco",
-        "score": 46,
-        "comments_count": 5,
-        "published_at": "2026-11-07T10:51:12Z"
-      },
-      {
-        "uid": "devto_4992018",
-        "source": "DEV.to",
-        "title": "There's a Pattern Hidden in Qwen3.5-0.8B's Neurons That Training Can't Explain",
-        "category_tag": "[AI/ML]",
-        "takeaway": "Qwen3.5-0.8B's Neurons Are Secretly Ranked TL;DR. The MLP neurons of Qwen3.5-0.8B appear. Currently trending on DEV.to with 43 developer upvotes and 0 technical comments.",
-        "url": "https://dev.to/advikdivekar/theres-a-pattern-hidden-in-qwen35-08bs-neurons-that-training-cant-explain-58od",
-        "discussion_url": "https://dev.to/advikdivekar/theres-a-pattern-hidden-in-qwen35-08bs-neurons-that-training-cant-explain-58od",
-        "author": "advikdivekar",
-        "score": 43,
-        "comments_count": 0,
-        "published_at": "2026-11-07T05:35:51Z"
-      }
-    ],
-    "telegram_delivery": {
-      "delivered": true,
-      "chunks_sent": 4,
-      "message_ids": [
-        84,
-        85,
-        86,
-        87
-      ],
-      "reason": null,
-      "recipients_count": 2,
-      "delivered_chat_ids": [
-        "7175508208",
-        "6921365227"
-      ]
-    },
-    "formatted_messages": [
-      "🌐 <b>Global Developer Pulse &amp; Tech Digest</b>\n<i>Language: English · 6h Automated Pulse</i>\n\n💡 Curated 6-hour pulse of 10 high-signal engineering stories across Hacker News and DEV.to.\n────────────────────────\n\n<b>1. [System Design] Need for Speed Underground 2 online in the browser</b>\nHacker News discussion (688 points, 199 comments). Currently trending on Hacker News with 688 developer upvotes and 199 technical comments.\n<i>Hacker News · ▲ 688 · @fluxusars</i>\n🔗 <a href=\"https://nfsu2.xyz/\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50403052\">HN Discussion (199)</a>\n\n<b>2. [System Design] Every Mac comes with an (undocumented) family member classifier</b>\nHacker News discussion (513 points, 301 comments). Currently trending on Hacker News with 513 developer upvotes and 301 technical comments.\n<i>Hacker News · ▲ 513 · @infwhispers</i>\n🔗 <a href=\"https://8rank.ai/game/apple-intelligence-personal-knowledge-graph\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50403097\">HN Discussion (301)</a>\n\n<b>3. [AI/ML] The end of Microsoft Research&#x27;s AI Frontiers group</b>\n&lt;a href=&quot;https:&amp;#x2F;&amp;#x2F;archive.is&amp;#x2F;AaY5O&quot; rel=&quot;nofollow&quot;&gt;https:&amp;#x2F;&amp;#x2F;archive.is&amp;#x2F;AaY5O&lt;/a&gt;&lt;p&gt;&lt;a href=&quot;https:&amp;#x2F;&amp;#x2F;businessexaminer.ca&amp;#x2F;victoria-articles&amp;#x2F;item&amp;#x2F;microsoft-researcher-john-langford-exits-as-ai-frontiers-group-is-declared&amp;#x2F;&quot; rel=&quot;nofollow&quot;&gt;https:&amp;. Currently trending on Hacker News with 237 developer upvotes and 136 technical comments.\n<i>Hacker News · ▲ 237 · @srean</i>\n🔗 <a href=\"https://hunch.net/?p=13764006\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50406563\">HN Discussion (136)</a>\n\n<b>4. [System Design] Apple’s grey list: Words and phrases your iPhone won’t help you spell</b>\nHacker News discussion (220 points, 139 comments). Currently trending on Hacker News with 220 developer upvotes and 139 technical comments.\n<i>Hacker News · ▲ 220 · @user_7832</i>\n🔗 <a href=\"https://www.theguardian.com/technology/2026/nov/06/struggling-to-spell-male-chauvinist-pig-apple-grey-list-means-your-iphone-wont-help-you\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50406111\">HN Discussion (139)</a>\n\n<b>5. [Systems] The $8 Linux Computer (2022)</b>\nHacker News discussion (174 points, 79 comments). Currently trending on Hacker News with 174 developer upvotes and 79 technical comments.\n<i>Hacker News · ▲ 174 · @zenincognito</i>\n🔗 <a href=\"http://thelittleengineerthatcould.blogspot.com/2022/12/the-8-linux-computer.html\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50404599\">HN Discussion (79)</a>\n\n<b>6. [AI/ML] Being, Doing, Having: Why 50 Years of Senior Craft Lives in Context, Not Code</b>\nWhy does standard AI code generation try to jump straight to &#x27;Have&#x27; without the proper &#x27;Be&#x27;? How ladder rungs, the &#x27;Null-State&#x27; couch flash, and stand-up comedy explain what separates senior engineers from junior token streamers. Currently trending on DEV.to with 13 developer upvotes and 12 technical comments.\n<i>DEV.to · ▲ 13 · @randalschwartz</i>\n🔗 <a href=\"https://dev.to/gde/being-doing-having-why-50-years-of-senior-craft-lives-in-context-not-code-29dl\">Read Source</a>\n\n<b>7. [AI/ML] I ran 3 Claude Code architecture diagram tools on my repo. Here&#x27;s what each one got right</b>\nMy project, worklore, is a small app that grew in all directions: a Python backend on AWS Lambda, a. Currently trending on DEV.to with 6 developer upvotes and 8 technical comments.\n<i>DEV.to · ▲ 6 · @yahhi</i>\n🔗 <a href=\"https://dev.to/yahhi/i-ran-3-claude-code-architecture-diagram-tools-on-my-repo-heres-what-each-one-got-right-110n\">Read Source</a>",
-      "🌐 <b>Global Developer Pulse (Part 2)</b>\n────────────────────────\n\n<b>8. [System Design] Windows won&#x27;t let you own Win+Shift+S. So I hooked the keyboard in Python.</b>\nI wanted one small thing: press Win+Shift+S and get my own screenshot tool instead of Snipping. Currently trending on DEV.to with 43 developer upvotes and 64 technical comments.\n<i>DEV.to · ▲ 43 · @akhourianmolkumar</i>\n🔗 <a href=\"https://dev.to/akhourianmolkumar/windows-wont-let-you-own-winshifts-so-i-hooked-the-keyboard-in-python-248c\">Read Source</a>\n\n<b>9. [AI/ML] You tried git-lrc. Meet LiveReview 👀</b>\nHello, I&#x27;m Maneshwar, and I&#x27;m building LiveReview — a blast-radius aware AI code review built for. Currently trending on DEV.to with 46 developer upvotes and 5 technical comments.\n<i>DEV.to · ▲ 46 · @lovestaco</i>\n🔗 <a href=\"https://dev.to/lovestaco/you-tried-git-lrc-meet-livereview-7od\">Read Source</a>\n\n<b>10. [AI/ML] There&#x27;s a Pattern Hidden in Qwen3.5-0.8B&#x27;s Neurons That Training Can&#x27;t Explain</b>\nQwen3.5-0.8B&#x27;s Neurons Are Secretly Ranked TL;DR. The MLP neurons of Qwen3.5-0.8B appear. Currently trending on DEV.to with 43 developer upvotes and 0 technical comments.\n<i>DEV.to · ▲ 43 · @advikdivekar</i>\n🔗 <a href=\"https://dev.to/advikdivekar/theres-a-pattern-hidden-in-qwen35-08bs-neurons-that-training-cant-explain-58od\">Read Source</a>"
     ]
   }
 ]
