@@ -1,5 +1,166 @@
 [
   {
+    "generated_at": "2026-12-25T05:00:02.664363+00:00",
+    "output_language": "English",
+    "model_used": "llama-3.3-70b-versatile",
+    "editorial_headline": "Curated 6-hour pulse of 10 high-signal engineering stories across Hacker News and DEV.to.",
+    "items": [
+      {
+        "uid": "hn_51039205",
+        "source": "Hacker News",
+        "title": "Tell HN: Merry Christmas",
+        "category_tag": "[System Design]",
+        "takeaway": "<p><pre><code> Virtual UM66T -- melody ROM dump (reconstruction) Source: Ken Shirriff, &#x27;Reverse-engineering a tiny 1980s chip that plays Christmas tunes&#x27; Word = 6 bits: 4-bit pitch code + 2-bit duration (00=8th, 01=quarter, 10=half) w00: 000100 START&#x2F;loop code. Currently trending on Hacker News with 1071 developer upvotes and 339 technical comments.",
+        "url": "https://news.ycombinator.com/item?id=51039205",
+        "discussion_url": "https://news.ycombinator.com/item?id=51039205",
+        "author": "Bluestein",
+        "score": 1071,
+        "comments_count": 339,
+        "published_at": "2026-12-24T15:58:26+00:00"
+      },
+      {
+        "uid": "hn_51041924",
+        "source": "Hacker News",
+        "title": "Backdoor in upstream anacron since Dec 2025",
+        "category_tag": "[System Design]",
+        "takeaway": "Hacker News discussion (415 points, 113 comments). Currently trending on Hacker News with 415 developer upvotes and 113 technical comments.",
+        "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
+        "discussion_url": "https://news.ycombinator.com/item?id=51041924",
+        "author": "amlweems",
+        "score": 415,
+        "comments_count": 113,
+        "published_at": "2026-12-24T19:48:05+00:00"
+      },
+      {
+        "uid": "hn_51040075",
+        "source": "Hacker News",
+        "title": "The CIA Station in Mexico: The Last JFK Assassination Records Secrets",
+        "category_tag": "[System Design]",
+        "takeaway": "Hacker News discussion (223 points, 100 comments). Currently trending on Hacker News with 223 developer upvotes and 100 technical comments.",
+        "url": "https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records",
+        "discussion_url": "https://news.ycombinator.com/item?id=51040075",
+        "author": "Jimmc414",
+        "score": 223,
+        "comments_count": 100,
+        "published_at": "2026-12-24T17:05:01+00:00"
+      },
+      {
+        "uid": "hn_51030842",
+        "source": "Hacker News",
+        "title": "The hard problem of consciousness doesn't correlate with anything",
+        "category_tag": "[System Design]",
+        "takeaway": "Hacker News discussion (217 points, 389 comments). Currently trending on Hacker News with 217 developer upvotes and 389 technical comments.",
+        "url": "https://www.astralcodexten.com/p/the-hard-problem-of-consciousness",
+        "discussion_url": "https://news.ycombinator.com/item?id=51030842",
+        "author": "paulpauper",
+        "score": 217,
+        "comments_count": 389,
+        "published_at": "2026-12-23T23:50:16+00:00"
+      },
+      {
+        "uid": "hn_51043148",
+        "source": "Hacker News",
+        "title": "A full 0-click AirDrop chain from a TLS bug",
+        "category_tag": "[Security]",
+        "takeaway": "Hacker News discussion (208 points, 67 comments). Currently trending on Hacker News with 208 developer upvotes and 67 technical comments.",
+        "url": "https://calif.io/research/airdrop",
+        "discussion_url": "https://news.ycombinator.com/item?id=51043148",
+        "author": "tech234a",
+        "score": 208,
+        "comments_count": 67,
+        "published_at": "2026-12-24T21:42:31+00:00"
+      },
+      {
+        "uid": "devto_5354271",
+        "source": "DEV.to",
+        "title": "LocalWriteAgent-MCP Part 2: Anti-Tool-Poisoning, Docker Self-Hosting, and Isolated OpenCode Tasks",
+        "category_tag": "[AI/ML]",
+        "takeaway": "In Part 1, I shared LocalWriteAgent-MCP — a zero-knowledge bridge that lets claude.ai inspect and. Currently trending on DEV.to with 34 developer upvotes and 17 technical comments.",
+        "url": "https://dev.to/necoz/localwriteagent-mcp-part-2-anti-tool-poisoning-docker-self-hosting-and-isolated-opencode-tasks-4co1",
+        "discussion_url": "https://dev.to/necoz/localwriteagent-mcp-part-2-anti-tool-poisoning-docker-self-hosting-and-isolated-opencode-tasks-4co1",
+        "author": "quantumtechcoder",
+        "score": 34,
+        "comments_count": 17,
+        "published_at": "2026-12-24T05:16:55Z"
+      },
+      {
+        "uid": "devto_5321138",
+        "source": "DEV.to",
+        "title": "Property-based testing (vs. mutation testing)",
+        "category_tag": "[System Design]",
+        "takeaway": "I have been a huge proponent of mutation testing for more than a decade. Yet, I have recently been. Currently trending on DEV.to with 9 developer upvotes and 4 technical comments.",
+        "url": "https://dev.to/nfrankel/property-based-testing-vs-mutation-testing-3fcp",
+        "discussion_url": "https://dev.to/nfrankel/property-based-testing-vs-mutation-testing-3fcp",
+        "author": "nfrankel",
+        "score": 9,
+        "comments_count": 4,
+        "published_at": "2026-12-24T09:02:00Z"
+      },
+      {
+        "uid": "devto_5361017",
+        "source": "DEV.to",
+        "title": "Santa's route through eleven DigitalOcean regions",
+        "category_tag": "[System Design]",
+        "takeaway": "Santa has one night to visit every house, and the order he visits them in matters more than his. Currently trending on DEV.to with 12 developer upvotes and 3 technical comments.",
+        "url": "https://dev.to/remdore/santas-route-through-eleven-digitalocean-regions-1bj8",
+        "discussion_url": "https://dev.to/remdore/santas-route-through-eleven-digitalocean-regions-1bj8",
+        "author": "remdore",
+        "score": 12,
+        "comments_count": 3,
+        "published_at": "2026-12-24T18:19:49Z"
+      },
+      {
+        "uid": "devto_4995663",
+        "source": "DEV.to",
+        "title": "The Model Worked. The Shell Pretending to Be a Human Didn't.",
+        "category_tag": "[AI/ML]",
+        "takeaway": "The Model Worked. The Shell Pretending to Be a Human Didn't. From the agentinbox v0.1.0. Currently trending on DEV.to with 25 developer upvotes and 6 technical comments.",
+        "url": "https://dev.to/debashish_ghosal/the-model-worked-the-shell-pretending-to-be-a-human-didnt-1c4g",
+        "discussion_url": "https://dev.to/debashish_ghosal/the-model-worked-the-shell-pretending-to-be-a-human-didnt-1c4g",
+        "author": "debashish_ghosal",
+        "score": 25,
+        "comments_count": 6,
+        "published_at": "2026-12-24T16:00:00Z"
+      },
+      {
+        "uid": "devto_5358495",
+        "source": "DEV.to",
+        "title": "\"Hey! Listen!\" Five Notes, Twelve Songs and a Nintendo 64 Controller",
+        "category_tag": "[System Design]",
+        "takeaway": "Every ocarina song in Ocarina of Time is built from the same five notes, one per button, and that. Currently trending on DEV.to with 0 developer upvotes and 2 technical comments.",
+        "url": "https://dev.to/yuridevat/hey-listen-five-notes-twelve-songs-and-a-nintendo-64-controller-2242",
+        "discussion_url": "https://dev.to/yuridevat/hey-listen-five-notes-twelve-songs-and-a-nintendo-64-controller-2242",
+        "author": "yuridevat",
+        "score": 0,
+        "comments_count": 2,
+        "published_at": "2026-12-24T12:48:40Z"
+      }
+    ],
+    "telegram_delivery": {
+      "delivered": true,
+      "chunks_sent": 6,
+      "message_ids": [
+        658,
+        659,
+        660,
+        661,
+        662,
+        663
+      ],
+      "reason": null,
+      "recipients_count": 3,
+      "delivered_chat_ids": [
+        "7175508208",
+        "6921365227",
+        "7047992911"
+      ]
+    },
+    "formatted_messages": [
+      "🌐 <b>Global Developer Pulse &amp; Tech Digest</b>\n<i>Language: English · 6h Automated Pulse</i>\n\n💡 Curated 6-hour pulse of 10 high-signal engineering stories across Hacker News and DEV.to.\n────────────────────────\n\n<b>1. [System Design] Tell HN: Merry Christmas</b>\n&lt;p&gt;&lt;pre&gt;&lt;code&gt; Virtual UM66T -- melody ROM dump (reconstruction) Source: Ken Shirriff, &amp;#x27;Reverse-engineering a tiny 1980s chip that plays Christmas tunes&amp;#x27; Word = 6 bits: 4-bit pitch code + 2-bit duration (00=8th, 01=quarter, 10=half) w00: 000100 START&amp;#x2F;loop code. Currently trending on Hacker News with 1071 developer upvotes and 339 technical comments.\n<i>Hacker News · ▲ 1071 · @Bluestein</i>\n🔗 <a href=\"https://news.ycombinator.com/item?id=51039205\">Read Source</a>\n\n<b>2. [System Design] Backdoor in upstream anacron since Dec 2025</b>\nHacker News discussion (415 points, 113 comments). Currently trending on Hacker News with 415 developer upvotes and 113 technical comments.\n<i>Hacker News · ▲ 415 · @amlweems</i>\n🔗 <a href=\"https://www.openwall.com/lists/oss-security/2026/12/24/12\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=51041924\">HN Discussion (113)</a>\n\n<b>3. [System Design] The CIA Station in Mexico: The Last JFK Assassination Records Secrets</b>\nHacker News discussion (223 points, 100 comments). Currently trending on Hacker News with 223 developer upvotes and 100 technical comments.\n<i>Hacker News · ▲ 223 · @Jimmc414</i>\n🔗 <a href=\"https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=51040075\">HN Discussion (100)</a>\n\n<b>4. [System Design] The hard problem of consciousness doesn&#x27;t correlate with anything</b>\nHacker News discussion (217 points, 389 comments). Currently trending on Hacker News with 217 developer upvotes and 389 technical comments.\n<i>Hacker News · ▲ 217 · @paulpauper</i>\n🔗 <a href=\"https://www.astralcodexten.com/p/the-hard-problem-of-consciousness\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=51030842\">HN Discussion (389)</a>\n\n<b>5. [Security] A full 0-click AirDrop chain from a TLS bug</b>\nHacker News discussion (208 points, 67 comments). Currently trending on Hacker News with 208 developer upvotes and 67 technical comments.\n<i>Hacker News · ▲ 208 · @tech234a</i>\n🔗 <a href=\"https://calif.io/research/airdrop\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=51043148\">HN Discussion (67)</a>\n\n<b>6. [AI/ML] LocalWriteAgent-MCP Part 2: Anti-Tool-Poisoning, Docker Self-Hosting, and Isolated OpenCode Tasks</b>\nIn Part 1, I shared LocalWriteAgent-MCP — a zero-knowledge bridge that lets claude.ai inspect and. Currently trending on DEV.to with 34 developer upvotes and 17 technical comments.\n<i>DEV.to · ▲ 34 · @quantumtechcoder</i>\n🔗 <a href=\"https://dev.to/necoz/localwriteagent-mcp-part-2-anti-tool-poisoning-docker-self-hosting-and-isolated-opencode-tasks-4co1\">Read Source</a>\n\n<b>7. [System Design] Property-based testing (vs. mutation testing)</b>\nI have been a huge proponent of mutation testing for more than a decade. Yet, I have recently been. Currently trending on DEV.to with 9 developer upvotes and 4 technical comments.\n<i>DEV.to · ▲ 9 · @nfrankel</i>\n🔗 <a href=\"https://dev.to/nfrankel/property-based-testing-vs-mutation-testing-3fcp\">Read Source</a>\n\n<b>8. [System Design] Santa&#x27;s route through eleven DigitalOcean regions</b>\nSanta has one night to visit every house, and the order he visits them in matters more than his. Currently trending on DEV.to with 12 developer upvotes and 3 technical comments.\n<i>DEV.to · ▲ 12 · @remdore</i>\n🔗 <a href=\"https://dev.to/remdore/santas-route-through-eleven-digitalocean-regions-1bj8\">Read Source</a>",
+      "🌐 <b>Global Developer Pulse (Part 2)</b>\n────────────────────────\n\n<b>9. [AI/ML] The Model Worked. The Shell Pretending to Be a Human Didn&#x27;t.</b>\nThe Model Worked. The Shell Pretending to Be a Human Didn&#x27;t. From the agentinbox v0.1.0. Currently trending on DEV.to with 25 developer upvotes and 6 technical comments.\n<i>DEV.to · ▲ 25 · @debashish_ghosal</i>\n🔗 <a href=\"https://dev.to/debashish_ghosal/the-model-worked-the-shell-pretending-to-be-a-human-didnt-1c4g\">Read Source</a>\n\n<b>10. [System Design] &quot;Hey! Listen!&quot; Five Notes, Twelve Songs and a Nintendo 64 Controller</b>\nEvery ocarina song in Ocarina of Time is built from the same five notes, one per button, and that. Currently trending on DEV.to with 0 developer upvotes and 2 technical comments.\n<i>DEV.to · ▲ 0 · @yuridevat</i>\n🔗 <a href=\"https://dev.to/yuridevat/hey-listen-five-notes-twelve-songs-and-a-nintendo-64-controller-2242\">Read Source</a>"
+    ]
+  },
+  {
     "generated_at": "2026-12-24T22:34:45.242101+00:00",
     "output_language": "English",
     "model_used": "llama-3.3-70b-versatile",
@@ -15847,164 +16008,6 @@
     "formatted_messages": [
       "🌐 <b>Global Developer Pulse &amp; Tech Digest</b>\n<i>Language: English · 6h Automated Pulse</i>\n\n💡 Curated 6-hour pulse of 10 high-signal engineering stories across Hacker News and DEV.to.\n────────────────────────\n\n<b>1. [System Design] Nvidia CEO Jensen Huang&#x27;s letter to staff about affair</b>\n&lt;a href=&quot;https:&amp;#x2F;&amp;#x2F;www.axios.com&amp;#x2F;2026&amp;#x2F;11&amp;#x2F;08&amp;#x2F;nvidia-ceo-jensen-huang-affair-email-to-company&quot; rel=&quot;nofollow&quot;&gt;https:&amp;#x2F;&amp;#x2F;www.axios.com&amp;#x2F;2026&amp;#x2F;11&amp;#x2F;08&amp;#x2F;nvidia-ceo-jensen-huang-aff...&lt;/a&gt;, &lt;a href=&quot;https:&amp;#x2F;&amp;#x2F;archive.ph&amp;#x2F;Hxn5h&quot; rel=&quot;nofollow&quot;&gt;. Currently trending on Hacker News with 447 developer upvotes and 488 technical comments.\n<i>Hacker News · ▲ 447 · @karimf</i>\n🔗 <a href=\"https://nvidianews.nvidia.com/news/a-message-to-our-company\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50418016\">HN Discussion (488)</a>\n\n<b>2. [Systems] KetchUp – Open-source SketchUp alternative built with Rust and WebGPU</b>\nHacker News discussion (329 points, 89 comments). Currently trending on Hacker News with 329 developer upvotes and 89 technical comments.\n<i>Hacker News · ▲ 329 · @dcoulmbe</i>\n🔗 <a href=\"https://ketchup3d.github.io/app/\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50418176\">HN Discussion (89)</a>\n\n<b>3. [System Design] Outlook.com is rejecting email from domains without DMARC</b>\nHacker News discussion (317 points, 225 comments). Currently trending on Hacker News with 317 developer upvotes and 225 technical comments.\n<i>Hacker News · ▲ 317 · @xmddmx</i>\n🔗 <a href=\"https://mailroute.net/blog/outlook-rejecting-email-without-dmarc\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50416158\">HN Discussion (225)</a>\n\n<b>4. [System Design] Dux: Free, open-source Wayland desktop shell with file manager and theming</b>\nHacker News discussion (230 points, 72 comments). Currently trending on Hacker News with 230 developer upvotes and 72 technical comments.\n<i>Hacker News · ▲ 230 · @indigodaddy</i>\n🔗 <a href=\"https://duxlabs.dev/\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50416053\">HN Discussion (72)</a>\n\n<b>5. [System Design] Ask HN: What are you working on? (November 2026)</b>\nWhat are you working on? What have you been curious about lately?. Currently trending on Hacker News with 173 developer upvotes and 578 technical comments.\n<i>Hacker News · ▲ 173 · @david927</i>\n🔗 <a href=\"https://news.ycombinator.com/item?id=50417407\">Read Source</a>\n\n<b>6. [Systems] Mobile Data on Android 17 and a 4.9 Kernel: Google Fi on the Pixel 3a</b>\nLineageOS 24.0 on the Pixel 3a gets mobile data from a Google Fi data-only SIM after four fixes: mobile data on by default, a Fi APN, VoLTE in the carrier settings and a close_range() backport for IPv4. Each one traced from the radio log. Currently trending on DEV.to with 11 developer upvotes and 0 technical comments.\n<i>DEV.to · ▲ 11 · @xbill</i>\n🔗 <a href=\"https://dev.to/gde/mobile-data-on-android-17-and-a-49-kernel-google-fi-on-the-pixel-3a-4cdc\">Read Source</a>\n\n<b>7. [AI/ML] Six Serving Engines, One 8 GB GPU: Gemma 4 E2B on an RTX 3050</b>\nllama.cpp, vLLM, SGLang, mistral.rs, a plain PyTorch engine and LiteRT-LM serve the same 4-bit Gemma 4 E2B on one 8 GB RTX 3050, measured with the same prompts, the same load sweep and the same GSM8K and BFCL questions. GSM8K is level on every engine; vLLM is the fastest up to 16 requests and within 3% of SGLang beyond. Currently trending on DEV.to with 10 developer upvotes and 1 technical comments.\n<i>DEV.to · ▲ 10 · @xbill</i>\n🔗 <a href=\"https://dev.to/gde/six-serving-engines-one-8-gb-gpu-gemma-4-e2b-on-an-rtx-3050-ad7\">Read Source</a>",
       "🌐 <b>Global Developer Pulse (Part 2)</b>\n────────────────────────\n\n<b>8. [AI/ML] How much does it cost to run a text game with LLMs</b>\nAI costs are confusing. Providers give you a lot of numbers and nothing to actually know how much you are going to pay in the long run. There is no point in these input/cached/output token prices if you have no idea how many reasoning tokens you&#x27;ll spend on your tasks. How much will be cached. We are going to review the real-world usage of 27 frontier models. Currently trending on DEV.to with 7 developer upvotes and 8 technical comments.\n<i>DEV.to · ▲ 7 · @hiper2d</i>\n🔗 <a href=\"https://dev.to/hiper2d/how-much-does-it-cost-to-run-a-text-game-with-llms-57o7\">Read Source</a>\n\n<b>9. [AI/ML] I&#x27;d stopped reviewing the basics, so I built a small site to practice them</b>\nHi Devs 👋 This is my first post here! I use AI tools every day for coding (as the workplace keeps. Currently trending on DEV.to with 3 developer upvotes and 1 technical comments.\n<i>DEV.to · ▲ 3 · @babylonace</i>\n🔗 <a href=\"https://dev.to/babylonace/id-stopped-reviewing-the-basics-so-i-built-a-small-site-to-practice-them-2kdi\">Read Source</a>\n\n<b>10. [Web Dev] Microserver Updated with Mini Catbot! ✨😻 mew!</b>\nView mini Catbot Live: mew! Sunday Funday... Updated my server hub which had been snoozing for a. Currently trending on DEV.to with 2 developer upvotes and 0 technical comments.\n<i>DEV.to · ▲ 2 · @annavi11arrea1</i>\n🔗 <a href=\"https://dev.to/annavi11arrea1/microserver-updated-with-mini-catbot-mew-3aa0\">Read Source</a>"
-    ]
-  },
-  {
-    "generated_at": "2026-11-08T21:49:25.426907+00:00",
-    "output_language": "English",
-    "model_used": "llama-3.3-70b-versatile",
-    "editorial_headline": "Curated 6-hour pulse of 10 high-signal engineering stories across Hacker News and DEV.to.",
-    "items": [
-      {
-        "uid": "hn_50415628",
-        "source": "Hacker News",
-        "title": "Goldman Sachs Is Pulling Claude Code from Its Bankers and Traders",
-        "category_tag": "[System Design]",
-        "takeaway": "Hacker News discussion (429 points, 265 comments). Currently trending on Hacker News with 429 developer upvotes and 265 technical comments.",
-        "url": "https://www.thestateofai.com/news/goldman-sachs-claude-code-traders-bankers",
-        "discussion_url": "https://news.ycombinator.com/item?id=50415628",
-        "author": "TheWiggles",
-        "score": 429,
-        "comments_count": 265,
-        "published_at": "2026-11-08T18:16:07+00:00"
-      },
-      {
-        "uid": "hn_50411961",
-        "source": "Hacker News",
-        "title": "Llama-modchip: 284B DeepSeek on 64GB RAM, no GPU",
-        "category_tag": "[AI/ML]",
-        "takeaway": "Hacker News discussion (313 points, 118 comments). Currently trending on Hacker News with 313 developer upvotes and 118 technical comments.",
-        "url": "https://github.com/synchopate/llama-modchip",
-        "discussion_url": "https://news.ycombinator.com/item?id=50411961",
-        "author": "joshcsimmons",
-        "score": 313,
-        "comments_count": 118,
-        "published_at": "2026-11-08T10:22:04+00:00"
-      },
-      {
-        "uid": "hn_50412067",
-        "source": "Hacker News",
-        "title": "Writing as a thinking tool",
-        "category_tag": "[System Design]",
-        "takeaway": "Hacker News discussion (230 points, 72 comments). Currently trending on Hacker News with 230 developer upvotes and 72 technical comments.",
-        "url": "http://muratbuffalo.blogspot.com/2026/11/writing-as-thinking-tool.html",
-        "discussion_url": "https://news.ycombinator.com/item?id=50412067",
-        "author": "jruohonen",
-        "score": 230,
-        "comments_count": 72,
-        "published_at": "2026-11-08T10:41:52+00:00"
-      },
-      {
-        "uid": "hn_50368481",
-        "source": "Hacker News",
-        "title": "Declarative Dragging",
-        "category_tag": "[System Design]",
-        "takeaway": "Hacker News discussion (168 points, 14 comments). Currently trending on Hacker News with 168 developer upvotes and 14 technical comments.",
-        "url": "https://declarative-dragging.github.io/",
-        "discussion_url": "https://news.ycombinator.com/item?id=50368481",
-        "author": "smusamashah",
-        "score": 168,
-        "comments_count": 14,
-        "published_at": "2026-11-04T17:05:07+00:00"
-      },
-      {
-        "uid": "hn_50415172",
-        "source": "Hacker News",
-        "title": "RAM Altman: Linux Script Emails Sam Altman Daily How Much Unused RAM in Your PC",
-        "category_tag": "[Systems]",
-        "takeaway": "Hacker News discussion (163 points, 56 comments). Currently trending on Hacker News with 163 developer upvotes and 56 technical comments.",
-        "url": "https://respawnfirst.com/linux-script-emails-sam-altman-unused-ram-ram-altman/",
-        "discussion_url": "https://news.ycombinator.com/item?id=50415172",
-        "author": "randycupertino",
-        "score": 163,
-        "comments_count": 56,
-        "published_at": "2026-11-08T17:20:29+00:00"
-      },
-      {
-        "uid": "devto_4989886",
-        "source": "DEV.to",
-        "title": "Necoz Has a New Home on DEV! 🐈🎉",
-        "category_tag": "[Open Source]",
-        "takeaway": "Hoi hoi! 👋 A little update from Necoz! 😸 We've created our own organization here on DEV! . Currently trending on DEV.to with 46 developer upvotes and 33 technical comments.",
-        "url": "https://dev.to/necoz/necoz-has-a-new-home-on-dev-3454",
-        "discussion_url": "https://dev.to/necoz/necoz-has-a-new-home-on-dev-3454",
-        "author": "nyaomaru",
-        "score": 46,
-        "comments_count": 33,
-        "published_at": "2026-11-08T11:50:29Z"
-      },
-      {
-        "uid": "devto_4999747",
-        "source": "DEV.to",
-        "title": "Engine Off: My 2026 Hackathon Run Is Over",
-        "category_tag": "[Open Source]",
-        "takeaway": "There's a moment after a race when you turn the engine off and everything goes quiet. That's where I. Currently trending on DEV.to with 9 developer upvotes and 0 technical comments.",
-        "url": "https://dev.to/georgekobaidze/engines-off-my-2026-hackathon-run-is-over-2ho8",
-        "discussion_url": "https://dev.to/georgekobaidze/engines-off-my-2026-hackathon-run-is-over-2ho8",
-        "author": "georgekobaidze",
-        "score": 9,
-        "comments_count": 0,
-        "published_at": "2026-11-08T18:41:00Z"
-      },
-      {
-        "uid": "devto_4999516",
-        "source": "DEV.to",
-        "title": "🐾 DEV Pet Corner #5: Show Us Your Pets!",
-        "category_tag": "[Open Source]",
-        "takeaway": "TL;DR DEV Pet Corner is back for another Sunday! It's a weekly series where we take a little break. Currently trending on DEV.to with 32 developer upvotes and 1 technical comments.",
-        "url": "https://dev.to/hemapriya_kanagala/dev-pet-corner-5-show-us-your-pets-dao",
-        "discussion_url": "https://dev.to/hemapriya_kanagala/dev-pet-corner-5-show-us-your-pets-dao",
-        "author": "hemapriya_kanagala",
-        "score": 32,
-        "comments_count": 1,
-        "published_at": "2026-11-08T16:41:51Z"
-      },
-      {
-        "uid": "devto_4994262",
-        "source": "DEV.to",
-        "title": "I'm 13 and Built a Private, On-Device Photo Editor: APIC vs Canva, Adobe Express, Photopea & remove.bg",
-        "category_tag": "[Web Dev]",
-        "takeaway": "I'm 13, I built APIC, and I tried hard to keep this comparison honest, so you will see where APIC. Currently trending on DEV.to with 20 developer upvotes and 55 technical comments.",
-        "url": "https://dev.to/akhourianmolkumar/im-13-and-built-a-private-on-device-photo-editor-apic-vs-canva-adobe-express-photopea--5h89",
-        "discussion_url": "https://dev.to/akhourianmolkumar/im-13-and-built-a-private-on-device-photo-editor-apic-vs-canva-adobe-express-photopea--5h89",
-        "author": "akhourianmolkumar",
-        "score": 20,
-        "comments_count": 55,
-        "published_at": "2026-11-08T11:57:11Z"
-      },
-      {
-        "uid": "devto_4998870",
-        "source": "DEV.to",
-        "title": "Your Swing and JavaFX Code on iPhone, Android and the Web",
-        "category_tag": "[Web Dev]",
-        "takeaway": "Codename One now builds a large share of Swing, SwingX and JavaFX application code for iOS, Android, the web and native desktop. It can't run everything, and this post says exactly what it can't. What you get in return is a native build 4 to 6 times. Currently trending on DEV.to with 0 developer upvotes and 0 technical comments.",
-        "url": "https://dev.to/codenameone/your-swing-and-javafx-code-on-iphone-android-and-the-web-24c8",
-        "discussion_url": "https://dev.to/codenameone/your-swing-and-javafx-code-on-iphone-android-and-the-web-24c8",
-        "author": "codenameone",
-        "score": 0,
-        "comments_count": 0,
-        "published_at": "2026-11-08T14:01:01Z"
-      }
-    ],
-    "telegram_delivery": {
-      "delivered": true,
-      "chunks_sent": 4,
-      "message_ids": [
-        96,
-        97,
-        98,
-        99
-      ],
-      "reason": null,
-      "recipients_count": 2,
-      "delivered_chat_ids": [
-        "7175508208",
-        "6921365227"
-      ]
-    },
-    "formatted_messages": [
-      "🌐 <b>Global Developer Pulse &amp; Tech Digest</b>\n<i>Language: English · 6h Automated Pulse</i>\n\n💡 Curated 6-hour pulse of 10 high-signal engineering stories across Hacker News and DEV.to.\n────────────────────────\n\n<b>1. [System Design] Goldman Sachs Is Pulling Claude Code from Its Bankers and Traders</b>\nHacker News discussion (429 points, 265 comments). Currently trending on Hacker News with 429 developer upvotes and 265 technical comments.\n<i>Hacker News · ▲ 429 · @TheWiggles</i>\n🔗 <a href=\"https://www.thestateofai.com/news/goldman-sachs-claude-code-traders-bankers\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50415628\">HN Discussion (265)</a>\n\n<b>2. [AI/ML] Llama-modchip: 284B DeepSeek on 64GB RAM, no GPU</b>\nHacker News discussion (313 points, 118 comments). Currently trending on Hacker News with 313 developer upvotes and 118 technical comments.\n<i>Hacker News · ▲ 313 · @joshcsimmons</i>\n🔗 <a href=\"https://github.com/synchopate/llama-modchip\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50411961\">HN Discussion (118)</a>\n\n<b>3. [System Design] Writing as a thinking tool</b>\nHacker News discussion (230 points, 72 comments). Currently trending on Hacker News with 230 developer upvotes and 72 technical comments.\n<i>Hacker News · ▲ 230 · @jruohonen</i>\n🔗 <a href=\"http://muratbuffalo.blogspot.com/2026/11/writing-as-thinking-tool.html\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50412067\">HN Discussion (72)</a>\n\n<b>4. [System Design] Declarative Dragging</b>\nHacker News discussion (168 points, 14 comments). Currently trending on Hacker News with 168 developer upvotes and 14 technical comments.\n<i>Hacker News · ▲ 168 · @smusamashah</i>\n🔗 <a href=\"https://declarative-dragging.github.io/\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50368481\">HN Discussion (14)</a>\n\n<b>5. [Systems] RAM Altman: Linux Script Emails Sam Altman Daily How Much Unused RAM in Your PC</b>\nHacker News discussion (163 points, 56 comments). Currently trending on Hacker News with 163 developer upvotes and 56 technical comments.\n<i>Hacker News · ▲ 163 · @randycupertino</i>\n🔗 <a href=\"https://respawnfirst.com/linux-script-emails-sam-altman-unused-ram-ram-altman/\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50415172\">HN Discussion (56)</a>\n\n<b>6. [Open Source] Necoz Has a New Home on DEV! 🐈🎉</b>\nHoi hoi! 👋 A little update from Necoz! 😸 We&#x27;ve created our own organization here on DEV! . Currently trending on DEV.to with 46 developer upvotes and 33 technical comments.\n<i>DEV.to · ▲ 46 · @nyaomaru</i>\n🔗 <a href=\"https://dev.to/necoz/necoz-has-a-new-home-on-dev-3454\">Read Source</a>\n\n<b>7. [Open Source] Engine Off: My 2026 Hackathon Run Is Over</b>\nThere&#x27;s a moment after a race when you turn the engine off and everything goes quiet. That&#x27;s where I. Currently trending on DEV.to with 9 developer upvotes and 0 technical comments.\n<i>DEV.to · ▲ 9 · @georgekobaidze</i>\n🔗 <a href=\"https://dev.to/georgekobaidze/engines-off-my-2026-hackathon-run-is-over-2ho8\">Read Source</a>\n\n<b>8. [Open Source] 🐾 DEV Pet Corner #5: Show Us Your Pets!</b>\nTL;DR DEV Pet Corner is back for another Sunday! It&#x27;s a weekly series where we take a little break. Currently trending on DEV.to with 32 developer upvotes and 1 technical comments.\n<i>DEV.to · ▲ 32 · @hemapriya_kanagala</i>\n🔗 <a href=\"https://dev.to/hemapriya_kanagala/dev-pet-corner-5-show-us-your-pets-dao\">Read Source</a>",
-      "🌐 <b>Global Developer Pulse (Part 2)</b>\n────────────────────────\n\n<b>9. [Web Dev] I&#x27;m 13 and Built a Private, On-Device Photo Editor: APIC vs Canva, Adobe Express, Photopea &amp; remove.bg</b>\nI&#x27;m 13, I built APIC, and I tried hard to keep this comparison honest, so you will see where APIC. Currently trending on DEV.to with 20 developer upvotes and 55 technical comments.\n<i>DEV.to · ▲ 20 · @akhourianmolkumar</i>\n🔗 <a href=\"https://dev.to/akhourianmolkumar/im-13-and-built-a-private-on-device-photo-editor-apic-vs-canva-adobe-express-photopea--5h89\">Read Source</a>\n\n<b>10. [Web Dev] Your Swing and JavaFX Code on iPhone, Android and the Web</b>\nCodename One now builds a large share of Swing, SwingX and JavaFX application code for iOS, Android, the web and native desktop. It can&#x27;t run everything, and this post says exactly what it can&#x27;t. What you get in return is a native build 4 to 6 times. Currently trending on DEV.to with 0 developer upvotes and 0 technical comments.\n<i>DEV.to · ▲ 0 · @codenameone</i>\n🔗 <a href=\"https://dev.to/codenameone/your-swing-and-javafx-code-on-iphone-android-and-the-web-24c8\">Read Source</a>"
     ]
   }
 ]
