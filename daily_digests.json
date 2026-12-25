@@ -1,5 +1,166 @@
 [
   {
+    "generated_at": "2026-12-25T22:34:13.900898+00:00",
+    "output_language": "English",
+    "model_used": "llama-3.3-70b-versatile",
+    "editorial_headline": "Curated 6-hour pulse of 10 high-signal engineering stories across Hacker News and DEV.to.",
+    "items": [
+      {
+        "uid": "hn_51052051",
+        "source": "Hacker News",
+        "title": "Freenet 1.0",
+        "category_tag": "[System Design]",
+        "takeaway": "Hacker News discussion (485 points, 163 comments). Currently trending on Hacker News with 485 developer upvotes and 163 technical comments.",
+        "url": "https://freenet.org/about/news/freenet-1-0/",
+        "discussion_url": "https://news.ycombinator.com/item?id=51052051",
+        "author": "theanonymousone",
+        "score": 485,
+        "comments_count": 163,
+        "published_at": "2026-12-25T18:01:56+00:00"
+      },
+      {
+        "uid": "hn_51050669",
+        "source": "Hacker News",
+        "title": "Inference Cooperative",
+        "category_tag": "[AI/ML]",
+        "takeaway": "Hacker News discussion (238 points, 92 comments). Currently trending on Hacker News with 238 developer upvotes and 92 technical comments.",
+        "url": "https://docs.inference.coop/",
+        "discussion_url": "https://news.ycombinator.com/item?id=51050669",
+        "author": "ntnsndr",
+        "score": 238,
+        "comments_count": 92,
+        "published_at": "2026-12-25T15:49:54+00:00"
+      },
+      {
+        "uid": "hn_51052301",
+        "source": "Hacker News",
+        "title": "Challenging projects every programmer should try (2019)",
+        "category_tag": "[System Design]",
+        "takeaway": "Hacker News discussion (95 points, 38 comments). Currently trending on Hacker News with 95 developer upvotes and 38 technical comments.",
+        "url": "https://austinhenley.com/blog/challengingprojects.html",
+        "discussion_url": "https://news.ycombinator.com/item?id=51052301",
+        "author": "azhenley",
+        "score": 95,
+        "comments_count": 38,
+        "published_at": "2026-12-25T18:26:27+00:00"
+      },
+      {
+        "uid": "hn_51052363",
+        "source": "Hacker News",
+        "title": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
+        "category_tag": "[System Design]",
+        "takeaway": "<a href=\"https:&#x2F;&#x2F;www.space.com&#x2F;space-exploration&#x2F;international-space-station&#x2F;astronauts-on-christmas-eve-spacewalk-begin-iss-cooling-system-fix-but-are-thwarted-by-stuck-fluid-line\" rel=\"nofollow\">https:&#x2F;&#x2F;www.space.com&#x2F;space-exploration&#x2F;international-spac. Currently trending on Hacker News with 66 developer upvotes and 0 technical comments.",
+        "url": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/",
+        "discussion_url": "https://news.ycombinator.com/item?id=51052363",
+        "author": "tosh",
+        "score": 66,
+        "comments_count": 0,
+        "published_at": "2026-12-25T18:32:19+00:00"
+      },
+      {
+        "uid": "hn_51049767",
+        "source": "Hacker News",
+        "title": "Post-Millennium Problem 1",
+        "category_tag": "[System Design]",
+        "takeaway": "Hacker News discussion (58 points, 8 comments). Currently trending on Hacker News with 58 developer upvotes and 8 technical comments.",
+        "url": "https://johncarlosbaez.wordpress.com/2026/12/25/post-millennium-problem-1/",
+        "discussion_url": "https://news.ycombinator.com/item?id=51049767",
+        "author": "lokicik",
+        "score": 58,
+        "comments_count": 8,
+        "published_at": "2026-12-25T14:11:51+00:00"
+      },
+      {
+        "uid": "devto_5370577",
+        "source": "DEV.to",
+        "title": "Dev Opportunity Radar #31: $50K Nebius AI Hackathon, Hack-Nation Global AI Hackathon, and Entrepreneurs First Residency",
+        "category_tag": "[AI/ML]",
+        "takeaway": "TL;DR Welcome back to Dev Opportunity Radar 💙 Before we get into this week's edition, Merry. Currently trending on DEV.to with 27 developer upvotes and 2 technical comments.",
+        "url": "https://dev.to/devengers/dev-opportunity-radar-31-50k-nebius-ai-hackathon-hack-nation-global-ai-hackathon-and-4eab",
+        "discussion_url": "https://dev.to/devengers/dev-opportunity-radar-31-50k-nebius-ai-hackathon-hack-nation-global-ai-hackathon-and-4eab",
+        "author": "hemapriya_kanagala",
+        "score": 27,
+        "comments_count": 2,
+        "published_at": "2026-12-25T18:28:46Z"
+      },
+      {
+        "uid": "devto_5077196",
+        "source": "DEV.to",
+        "title": "What was your win this week!?",
+        "category_tag": "[System Design]",
+        "takeaway": "👋👋👋👋 For some of you this is a holiday week, and for plenty of others it's a regular work week. Currently trending on DEV.to with 40 developer upvotes and 27 technical comments.",
+        "url": "https://dev.to/devteam/what-was-your-win-this-week-550e",
+        "discussion_url": "https://dev.to/devteam/what-was-your-win-this-week-550e",
+        "author": "jess",
+        "score": 40,
+        "comments_count": 27,
+        "published_at": "2026-12-25T14:00:00Z"
+      },
+      {
+        "uid": "devto_5367613",
+        "source": "DEV.to",
+        "title": "It Looks Like a Game, But It's an Experiment: Interviewing My Playing Cards",
+        "category_tag": "[AI/ML]",
+        "takeaway": "Wishing you all a blessed Christmas! 🎄 I went to the trouble of over-explaining Singularity News. Currently trending on DEV.to with 43 developer upvotes and 11 technical comments.",
+        "url": "https://dev.to/thethirdcup/it-looks-like-a-game-but-its-an-experiment-interviewing-my-playing-cards-26ff",
+        "discussion_url": "https://dev.to/thethirdcup/it-looks-like-a-game-but-its-an-experiment-interviewing-my-playing-cards-26ff",
+        "author": "pengeszikra",
+        "score": 43,
+        "comments_count": 11,
+        "published_at": "2026-12-25T11:38:04Z"
+      },
+      {
+        "uid": "devto_5368516",
+        "source": "DEV.to",
+        "title": "Elon Musk's Advice on Learning Finally Made Sense to Me.",
+        "category_tag": "[AI/ML]",
+        "takeaway": "A few days back, while learning networking, I had a very basic doubt. If DNS already gave me the IP. Currently trending on DEV.to with 21 developer upvotes and 1 technical comments.",
+        "url": "https://dev.to/taqui/elon-musks-advice-on-learning-finally-made-sense-to-me-2hhh",
+        "discussion_url": "https://dev.to/taqui/elon-musks-advice-on-learning-finally-made-sense-to-me-2hhh",
+        "author": "taqui",
+        "score": 21,
+        "comments_count": 1,
+        "published_at": "2026-12-25T13:44:20Z"
+      },
+      {
+        "uid": "devto_5368741",
+        "source": "DEV.to",
+        "title": "The Third Cup: Stop-Motion All-Nighters vs. Chapter 3",
+        "category_tag": "[System Design]",
+        "takeaway": "In one tab, I'm pulling all-nighters tuning a 2.5D stop-motion forest animation frame by frame. In. Currently trending on DEV.to with 36 developer upvotes and 8 technical comments.",
+        "url": "https://dev.to/thethirdcup/the-third-cup-stop-motion-all-nighters-vs-chapter-3-2okj",
+        "discussion_url": "https://dev.to/thethirdcup/the-third-cup-stop-motion-all-nighters-vs-chapter-3-2okj",
+        "author": "acatnigh",
+        "score": 36,
+        "comments_count": 8,
+        "published_at": "2026-12-25T14:17:06Z"
+      }
+    ],
+    "telegram_delivery": {
+      "delivered": true,
+      "chunks_sent": 6,
+      "message_ids": [
+        670,
+        671,
+        672,
+        673,
+        674,
+        675
+      ],
+      "reason": null,
+      "recipients_count": 3,
+      "delivered_chat_ids": [
+        "7175508208",
+        "6921365227",
+        "7047992911"
+      ]
+    },
+    "formatted_messages": [
+      "🌐 <b>Global Developer Pulse &amp; Tech Digest</b>\n<i>Language: English · 6h Automated Pulse</i>\n\n💡 Curated 6-hour pulse of 10 high-signal engineering stories across Hacker News and DEV.to.\n────────────────────────\n\n<b>1. [System Design] Freenet 1.0</b>\nHacker News discussion (485 points, 163 comments). Currently trending on Hacker News with 485 developer upvotes and 163 technical comments.\n<i>Hacker News · ▲ 485 · @theanonymousone</i>\n🔗 <a href=\"https://freenet.org/about/news/freenet-1-0/\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=51052051\">HN Discussion (163)</a>\n\n<b>2. [AI/ML] Inference Cooperative</b>\nHacker News discussion (238 points, 92 comments). Currently trending on Hacker News with 238 developer upvotes and 92 technical comments.\n<i>Hacker News · ▲ 238 · @ntnsndr</i>\n🔗 <a href=\"https://docs.inference.coop/\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=51050669\">HN Discussion (92)</a>\n\n<b>3. [System Design] Challenging projects every programmer should try (2019)</b>\nHacker News discussion (95 points, 38 comments). Currently trending on Hacker News with 95 developer upvotes and 38 technical comments.\n<i>Hacker News · ▲ 95 · @azhenley</i>\n🔗 <a href=\"https://austinhenley.com/blog/challengingprojects.html\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=51052301\">HN Discussion (38)</a>\n\n<b>4. [System Design] Astronauts conduct Christmas Eve spacewalk to repair ISS</b>\n&lt;a href=&quot;https:&amp;#x2F;&amp;#x2F;www.space.com&amp;#x2F;space-exploration&amp;#x2F;international-space-station&amp;#x2F;astronauts-on-christmas-eve-spacewalk-begin-iss-cooling-system-fix-but-are-thwarted-by-stuck-fluid-line&quot; rel=&quot;nofollow&quot;&gt;https:&amp;#x2F;&amp;#x2F;www.space.com&amp;#x2F;space-exploration&amp;#x2F;international-spac. Currently trending on Hacker News with 66 developer upvotes and 0 technical comments.\n<i>Hacker News · ▲ 66 · @tosh</i>\n🔗 <a href=\"https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=51052363\">HN Discussion (0)</a>\n\n<b>5. [System Design] Post-Millennium Problem 1</b>\nHacker News discussion (58 points, 8 comments). Currently trending on Hacker News with 58 developer upvotes and 8 technical comments.\n<i>Hacker News · ▲ 58 · @lokicik</i>\n🔗 <a href=\"https://johncarlosbaez.wordpress.com/2026/12/25/post-millennium-problem-1/\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=51049767\">HN Discussion (8)</a>\n\n<b>6. [AI/ML] Dev Opportunity Radar #31: $50K Nebius AI Hackathon, Hack-Nation Global AI Hackathon, and Entrepreneurs First Residency</b>\nTL;DR Welcome back to Dev Opportunity Radar 💙 Before we get into this week&#x27;s edition, Merry. Currently trending on DEV.to with 27 developer upvotes and 2 technical comments.\n<i>DEV.to · ▲ 27 · @hemapriya_kanagala</i>\n🔗 <a href=\"https://dev.to/devengers/dev-opportunity-radar-31-50k-nebius-ai-hackathon-hack-nation-global-ai-hackathon-and-4eab\">Read Source</a>\n\n<b>7. [System Design] What was your win this week!?</b>\n👋👋👋👋 For some of you this is a holiday week, and for plenty of others it&#x27;s a regular work week. Currently trending on DEV.to with 40 developer upvotes and 27 technical comments.\n<i>DEV.to · ▲ 40 · @jess</i>\n🔗 <a href=\"https://dev.to/devteam/what-was-your-win-this-week-550e\">Read Source</a>\n\n<b>8. [AI/ML] It Looks Like a Game, But It&#x27;s an Experiment: Interviewing My Playing Cards</b>\nWishing you all a blessed Christmas! 🎄 I went to the trouble of over-explaining Singularity News. Currently trending on DEV.to with 43 developer upvotes and 11 technical comments.\n<i>DEV.to · ▲ 43 · @pengeszikra</i>\n🔗 <a href=\"https://dev.to/thethirdcup/it-looks-like-a-game-but-its-an-experiment-interviewing-my-playing-cards-26ff\">Read Source</a>",
+      "🌐 <b>Global Developer Pulse (Part 2)</b>\n────────────────────────\n\n<b>9. [AI/ML] Elon Musk&#x27;s Advice on Learning Finally Made Sense to Me.</b>\nA few days back, while learning networking, I had a very basic doubt. If DNS already gave me the IP. Currently trending on DEV.to with 21 developer upvotes and 1 technical comments.\n<i>DEV.to · ▲ 21 · @taqui</i>\n🔗 <a href=\"https://dev.to/taqui/elon-musks-advice-on-learning-finally-made-sense-to-me-2hhh\">Read Source</a>\n\n<b>10. [System Design] The Third Cup: Stop-Motion All-Nighters vs. Chapter 3</b>\nIn one tab, I&#x27;m pulling all-nighters tuning a 2.5D stop-motion forest animation frame by frame. In. Currently trending on DEV.to with 36 developer upvotes and 8 technical comments.\n<i>DEV.to · ▲ 36 · @acatnigh</i>\n🔗 <a href=\"https://dev.to/thethirdcup/the-third-cup-stop-motion-all-nighters-vs-chapter-3-2okj\">Read Source</a>"
+    ]
+  },
+  {
     "generated_at": "2026-12-25T13:16:09.319676+00:00",
     "output_language": "English",
     "model_used": "llama-3.3-70b-versatile",
@@ -15853,164 +16014,6 @@
     "formatted_messages": [
       "🌐 <b>Global Developer Pulse &amp; Tech Digest</b>\n<i>Language: English · 6h Automated Pulse</i>\n\n💡 Curated 6-hour pulse of 10 high-signal engineering stories across Hacker News and DEV.to.\n────────────────────────\n\n<b>1. [System Design] Claude Fable 5.2 and Mythos 5.2</b>\nHacker News discussion (929 points, 556 comments). Currently trending on Hacker News with 929 developer upvotes and 556 technical comments.\n<i>Hacker News · ▲ 929 · @meetpateltech</i>\n🔗 <a href=\"https://www.anthropic.com/claude-fable-and-mythos-5-2\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50429906\">HN Discussion (556)</a>\n\n<b>2. [System Design] Payments Canada announces launch of Canada&#x27;s Real-Time Rail (RTR) payment system</b>\nHacker News discussion (454 points, 256 comments). Currently trending on Hacker News with 454 developer upvotes and 256 technical comments.\n<i>Hacker News · ▲ 454 · @ocd</i>\n🔗 <a href=\"https://www.payments.ca/canada-launches-real-time-rail-bringing-247-payment-infrastructure-national-economy\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50427362\">HN Discussion (256)</a>\n\n<b>3. [System Design] USPS now offers official ZIP Code boundary polygons</b>\nHacker News discussion (448 points, 220 comments). Currently trending on Hacker News with 448 developer upvotes and 220 technical comments.\n<i>Hacker News · ▲ 448 · @munro</i>\n🔗 <a href=\"https://postalpro.usps.com/zcb\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50431058\">HN Discussion (220)</a>\n\n<b>4. [System Design] Google Gemini routes personal Drive files and emails to human annotators</b>\nHacker News discussion (380 points, 98 comments). Currently trending on Hacker News with 380 developer upvotes and 98 technical comments.\n<i>Hacker News · ▲ 380 · @gf74918</i>\n🔗 <a href=\"https://github.com/thisisme6598/gemini_files/\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50429426\">HN Discussion (98)</a>\n\n<b>5. [System Design] Claude Fable 5.2 Scores 65 on Artificial Analysis, Highest So Far</b>\nHacker News discussion (274 points, 195 comments). Currently trending on Hacker News with 274 developer upvotes and 195 technical comments.\n<i>Hacker News · ▲ 274 · @theanonymousone</i>\n🔗 <a href=\"https://artificialanalysis.ai/models/claude-fable-5-2\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50431144\">HN Discussion (195)</a>\n\n<b>6. [AI/ML] Our Looping Factory Cut DEV Page Load Time by 75% and Counting</b>\nA month ago, an average web request on DEV took about 70 milliseconds inside Rails, with P99 response. Currently trending on DEV.to with 71 developer upvotes and 11 technical comments.\n<i>DEV.to · ▲ 71 · @ben</i>\n🔗 <a href=\"https://dev.to/dailycontext/our-looping-factory-cut-dev-page-load-time-by-75-and-counting-1hnf\">Read Source</a>\n\n<b>7. [System Design] The C Trilogy: How Dennis Ritchie, Bjarne Stroustrup, and Anders Hejlsberg Built the Modern World 🏛️</b>\nAlmost every piece of software running on Earth today traces back to three people trying to solve the. Currently trending on DEV.to with 60 developer upvotes and 19 technical comments.\n<i>DEV.to · ▲ 60 · @dj29</i>\n🔗 <a href=\"https://dev.to/devengers/the-c-trilogy-how-dennis-ritchie-bjarne-stroustrup-and-anders-hejlsberg-built-the-modern-world-1onp\">Read Source</a>\n\n<b>8. [System Design] How did you end up in tech, and are you staying?</b>\nLast week you showed me where you code. This week I want to know how you ended up there in the first. Currently trending on DEV.to with 30 developer upvotes and 10 technical comments.\n<i>DEV.to · ▲ 30 · @maame-codes</i>\n🔗 <a href=\"https://dev.to/maame-codes/how-did-you-end-up-in-tech-and-are-you-staying-4l9b\">Read Source</a>",
       "🌐 <b>Global Developer Pulse (Part 2)</b>\n────────────────────────\n\n<b>9. [System Design] A Day In The Life of A Random Coder: A Save Button And a Forward Slash Almost Ruined It</b>\nAfter 3 months of work, today was the day to test a brand-new invoicing module for a hardware. Currently trending on DEV.to with 14 developer upvotes and 2 technical comments.\n<i>DEV.to · ▲ 14 · @canro91</i>\n🔗 <a href=\"https://dev.to/canro91/a-day-in-the-life-of-a-random-coder-a-save-button-and-a-forward-slash-almost-ruined-it-22oo\">Read Source</a>\n\n<b>10. [AI/ML] Take Claude Code Above Average: Let Antigravity Review It</b>\nIn November 2026, I spent a day building a small tool with Claude Code: a bridge that lets a second. Currently trending on DEV.to with 14 developer upvotes and 8 technical comments.\n<i>DEV.to · ▲ 14 · @kulaone</i>\n🔗 <a href=\"https://dev.to/gde/take-claude-code-above-average-let-antigravity-review-it-1f3g\">Read Source</a>"
-    ]
-  },
-  {
-    "generated_at": "2026-11-09T15:30:51.195803+00:00",
-    "output_language": "English",
-    "model_used": "llama-3.3-70b-versatile",
-    "editorial_headline": "Curated 6-hour pulse of 10 high-signal engineering stories across Hacker News and DEV.to.",
-    "items": [
-      {
-        "uid": "hn_50419215",
-        "source": "Hacker News",
-        "title": "Unlocking any car from X brand in most of the world",
-        "category_tag": "[System Design]",
-        "takeaway": "Hacker News discussion (507 points, 271 comments). Currently trending on Hacker News with 507 developer upvotes and 271 technical comments.",
-        "url": "https://shubs.io/unlocking-any-car-from-x-brand-in-most-of-the-world/",
-        "discussion_url": "https://news.ycombinator.com/item?id=50419215",
-        "author": "infosecau",
-        "score": 507,
-        "comments_count": 271,
-        "published_at": "2026-11-09T00:10:50+00:00"
-      },
-      {
-        "uid": "hn_50418975",
-        "source": "Hacker News",
-        "title": "I'm not convinced the AI bubble exists",
-        "category_tag": "[AI/ML]",
-        "takeaway": "Hacker News discussion (442 points, 765 comments). Currently trending on Hacker News with 442 developer upvotes and 765 technical comments.",
-        "url": "https://matteoraso.github.io/im-not-convinced-the-ai-bubble-exists.html#im-not-convinced-the-ai-bubble-exists",
-        "discussion_url": "https://news.ycombinator.com/item?id=50418975",
-        "author": "matteoraso",
-        "score": 442,
-        "comments_count": 765,
-        "published_at": "2026-11-08T23:44:36+00:00"
-      },
-      {
-        "uid": "hn_50424581",
-        "source": "Hacker News",
-        "title": "Fold Epic Paper Airplanes",
-        "category_tag": "[System Design]",
-        "takeaway": "Hacker News discussion (309 points, 60 comments). Currently trending on Hacker News with 309 developer upvotes and 60 technical comments.",
-        "url": "https://www.foldableflight.com",
-        "discussion_url": "https://news.ycombinator.com/item?id=50424581",
-        "author": "vismit2000",
-        "score": 309,
-        "comments_count": 60,
-        "published_at": "2026-11-09T12:19:22+00:00"
-      },
-      {
-        "uid": "hn_50424704",
-        "source": "Hacker News",
-        "title": "Humans will never again create a project like Wikipedia",
-        "category_tag": "[System Design]",
-        "takeaway": "Hacker News discussion (306 points, 232 comments). Currently trending on Hacker News with 306 developer upvotes and 232 technical comments.",
-        "url": "https://www.economist.com/culture/2026/10/29/humans-will-never-again-create-a-project-quite-like-wikipedia",
-        "discussion_url": "https://news.ycombinator.com/item?id=50424704",
-        "author": "edward",
-        "score": 306,
-        "comments_count": 232,
-        "published_at": "2026-11-09T12:30:20+00:00"
-      },
-      {
-        "uid": "hn_50422168",
-        "source": "Hacker News",
-        "title": "Next-Concept Modeling: Fast, Parallel Coarse-to-Fine Text Generation",
-        "category_tag": "[System Design]",
-        "takeaway": "Hacker News discussion (146 points, 33 comments). Currently trending on Hacker News with 146 developer upvotes and 33 technical comments.",
-        "url": "https://arxiv.org/abs/2610.14162",
-        "discussion_url": "https://news.ycombinator.com/item?id=50422168",
-        "author": "theanonymousone",
-        "score": 146,
-        "comments_count": 33,
-        "published_at": "2026-11-09T07:20:37+00:00"
-      },
-      {
-        "uid": "devto_4825978",
-        "source": "DEV.to",
-        "title": "PHP Dies After Every Request. How the Zend Engine Actually Runs Your Code.",
-        "category_tag": "[AI/ML]",
-        "takeaway": "A visual, 10-minute architectural deep dive into how PHP actually executes under the hood. From the Shared-Nothing process model and OPcache bytecode caching to 16-byte zvals, Copy-on-Write, and the Tracing JIT. Currently trending on DEV.to with 13 developer upvotes and 2 technical comments.",
-        "url": "https://dev.to/smtahosin/php-dies-after-every-request-how-the-zend-engine-actually-runs-your-code-2843",
-        "discussion_url": "https://dev.to/smtahosin/php-dies-after-every-request-how-the-zend-engine-actually-runs-your-code-2843",
-        "author": "smtahosin",
-        "score": 13,
-        "comments_count": 2,
-        "published_at": "2026-11-09T05:56:52Z"
-      },
-      {
-        "uid": "devto_4990845",
-        "source": "DEV.to",
-        "title": "How do you truly stand out in Tech?",
-        "category_tag": "[Open Source]",
-        "takeaway": "I am not going to lie to you, the market has been rough out there. There are layoffs across different. Currently trending on DEV.to with 16 developer upvotes and 2 technical comments.",
-        "url": "https://dev.to/francistrdev/how-do-you-truly-stand-out-in-tech-478a",
-        "discussion_url": "https://dev.to/francistrdev/how-do-you-truly-stand-out-in-tech-478a",
-        "author": "francistrdev",
-        "score": 16,
-        "comments_count": 2,
-        "published_at": "2026-11-09T15:11:22Z"
-      },
-      {
-        "uid": "devto_4999918",
-        "source": "DEV.to",
-        "title": "Small Contributions Matter Too 🐈",
-        "category_tag": "[Open Source]",
-        "takeaway": "I think one thing that keeps people from contributing to open source is the idea that you have to be. Currently trending on DEV.to with 65 developer upvotes and 11 technical comments.",
-        "url": "https://dev.to/necoz/small-contributions-matter-too-2j4",
-        "discussion_url": "https://dev.to/necoz/small-contributions-matter-too-2j4",
-        "author": "hanzla",
-        "score": 65,
-        "comments_count": 11,
-        "published_at": "2026-11-08T18:57:44Z"
-      },
-      {
-        "uid": "devto_5003822",
-        "source": "DEV.to",
-        "title": "We Built Opsville, a Free Pixel-Art Town Where You Fix DevOps Incidents",
-        "category_tag": "[Cloud/DevOps]",
-        "takeaway": "Opsville is a small pixel-art town where every district is broken, and you are the one on call. 🏘️. Currently trending on DEV.to with 19 developer upvotes and 0 technical comments.",
-        "url": "https://dev.to/devopsdaily/we-built-opsville-a-free-pixel-art-town-where-you-fix-devops-incidents-5892",
-        "discussion_url": "https://dev.to/devopsdaily/we-built-opsville-a-free-pixel-art-town-where-you-fix-devops-incidents-5892",
-        "author": "devopsdaily",
-        "score": 19,
-        "comments_count": 0,
-        "published_at": "2026-11-09T10:42:36Z"
-      },
-      {
-        "uid": "devto_5000930",
-        "source": "DEV.to",
-        "title": "What unshare -n leaves behind: building a boundary for an AI recon agent",
-        "category_tag": "[AI/ML]",
-        "takeaway": "Why the boundary has to hold My AI agent's sandbox passed all 13 of its isolation tests on. Currently trending on DEV.to with 5 developer upvotes and 10 technical comments.",
-        "url": "https://dev.to/gnomeman4201/what-unshare-n-leaves-behind-building-a-boundary-for-an-ai-recon-agent-75b",
-        "discussion_url": "https://dev.to/gnomeman4201/what-unshare-n-leaves-behind-building-a-boundary-for-an-ai-recon-agent-75b",
-        "author": "gnomeman4201",
-        "score": 5,
-        "comments_count": 10,
-        "published_at": "2026-11-09T00:45:44Z"
-      }
-    ],
-    "telegram_delivery": {
-      "delivered": true,
-      "chunks_sent": 4,
-      "message_ids": [
-        104,
-        105,
-        106,
-        107
-      ],
-      "reason": null,
-      "recipients_count": 2,
-      "delivered_chat_ids": [
-        "7175508208",
-        "6921365227"
-      ]
-    },
-    "formatted_messages": [
-      "🌐 <b>Global Developer Pulse &amp; Tech Digest</b>\n<i>Language: English · 6h Automated Pulse</i>\n\n💡 Curated 6-hour pulse of 10 high-signal engineering stories across Hacker News and DEV.to.\n────────────────────────\n\n<b>1. [System Design] Unlocking any car from X brand in most of the world</b>\nHacker News discussion (507 points, 271 comments). Currently trending on Hacker News with 507 developer upvotes and 271 technical comments.\n<i>Hacker News · ▲ 507 · @infosecau</i>\n🔗 <a href=\"https://shubs.io/unlocking-any-car-from-x-brand-in-most-of-the-world/\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50419215\">HN Discussion (271)</a>\n\n<b>2. [AI/ML] I&#x27;m not convinced the AI bubble exists</b>\nHacker News discussion (442 points, 765 comments). Currently trending on Hacker News with 442 developer upvotes and 765 technical comments.\n<i>Hacker News · ▲ 442 · @matteoraso</i>\n🔗 <a href=\"https://matteoraso.github.io/im-not-convinced-the-ai-bubble-exists.html#im-not-convinced-the-ai-bubble-exists\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50418975\">HN Discussion (765)</a>\n\n<b>3. [System Design] Fold Epic Paper Airplanes</b>\nHacker News discussion (309 points, 60 comments). Currently trending on Hacker News with 309 developer upvotes and 60 technical comments.\n<i>Hacker News · ▲ 309 · @vismit2000</i>\n🔗 <a href=\"https://www.foldableflight.com\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50424581\">HN Discussion (60)</a>\n\n<b>4. [System Design] Humans will never again create a project like Wikipedia</b>\nHacker News discussion (306 points, 232 comments). Currently trending on Hacker News with 306 developer upvotes and 232 technical comments.\n<i>Hacker News · ▲ 306 · @edward</i>\n🔗 <a href=\"https://www.economist.com/culture/2026/10/29/humans-will-never-again-create-a-project-quite-like-wikipedia\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50424704\">HN Discussion (232)</a>\n\n<b>5. [System Design] Next-Concept Modeling: Fast, Parallel Coarse-to-Fine Text Generation</b>\nHacker News discussion (146 points, 33 comments). Currently trending on Hacker News with 146 developer upvotes and 33 technical comments.\n<i>Hacker News · ▲ 146 · @theanonymousone</i>\n🔗 <a href=\"https://arxiv.org/abs/2610.14162\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50422168\">HN Discussion (33)</a>\n\n<b>6. [AI/ML] PHP Dies After Every Request. How the Zend Engine Actually Runs Your Code.</b>\nA visual, 10-minute architectural deep dive into how PHP actually executes under the hood. From the Shared-Nothing process model and OPcache bytecode caching to 16-byte zvals, Copy-on-Write, and the Tracing JIT. Currently trending on DEV.to with 13 developer upvotes and 2 technical comments.\n<i>DEV.to · ▲ 13 · @smtahosin</i>\n🔗 <a href=\"https://dev.to/smtahosin/php-dies-after-every-request-how-the-zend-engine-actually-runs-your-code-2843\">Read Source</a>\n\n<b>7. [Open Source] How do you truly stand out in Tech?</b>\nI am not going to lie to you, the market has been rough out there. There are layoffs across different. Currently trending on DEV.to with 16 developer upvotes and 2 technical comments.\n<i>DEV.to · ▲ 16 · @francistrdev</i>\n🔗 <a href=\"https://dev.to/francistrdev/how-do-you-truly-stand-out-in-tech-478a\">Read Source</a>\n\n<b>8. [Open Source] Small Contributions Matter Too 🐈</b>\nI think one thing that keeps people from contributing to open source is the idea that you have to be. Currently trending on DEV.to with 65 developer upvotes and 11 technical comments.\n<i>DEV.to · ▲ 65 · @hanzla</i>\n🔗 <a href=\"https://dev.to/necoz/small-contributions-matter-too-2j4\">Read Source</a>",
-      "🌐 <b>Global Developer Pulse (Part 2)</b>\n────────────────────────\n\n<b>9. [Cloud/DevOps] We Built Opsville, a Free Pixel-Art Town Where You Fix DevOps Incidents</b>\nOpsville is a small pixel-art town where every district is broken, and you are the one on call. 🏘️. Currently trending on DEV.to with 19 developer upvotes and 0 technical comments.\n<i>DEV.to · ▲ 19 · @devopsdaily</i>\n🔗 <a href=\"https://dev.to/devopsdaily/we-built-opsville-a-free-pixel-art-town-where-you-fix-devops-incidents-5892\">Read Source</a>\n\n<b>10. [AI/ML] What unshare -n leaves behind: building a boundary for an AI recon agent</b>\nWhy the boundary has to hold My AI agent&#x27;s sandbox passed all 13 of its isolation tests on. Currently trending on DEV.to with 5 developer upvotes and 10 technical comments.\n<i>DEV.to · ▲ 5 · @gnomeman4201</i>\n🔗 <a href=\"https://dev.to/gnomeman4201/what-unshare-n-leaves-behind-building-a-boundary-for-an-ai-recon-agent-75b\">Read Source</a>"
     ]
   }
 ]
