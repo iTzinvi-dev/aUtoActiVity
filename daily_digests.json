@@ -1,5 +1,166 @@
 [
   {
+    "generated_at": "2026-12-26T12:37:04.145689+00:00",
+    "output_language": "English",
+    "model_used": "llama-3.3-70b-versatile",
+    "editorial_headline": "Curated 6-hour pulse of 10 high-signal engineering stories across Hacker News and DEV.to.",
+    "items": [
+      {
+        "uid": "hn_51054158",
+        "source": "Hacker News",
+        "title": "End of an Era",
+        "category_tag": "[System Design]",
+        "takeaway": "Hacker News discussion (536 points, 475 comments). Currently trending on Hacker News with 536 developer upvotes and 475 technical comments.",
+        "url": "https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era",
+        "discussion_url": "https://news.ycombinator.com/item?id=51054158",
+        "author": "czottmann",
+        "score": 536,
+        "comments_count": 475,
+        "published_at": "2026-12-25T21:29:57+00:00"
+      },
+      {
+        "uid": "hn_51046184",
+        "source": "Hacker News",
+        "title": "A proposal for a new KDE design system",
+        "category_tag": "[System Design]",
+        "takeaway": "Hacker News discussion (258 points, 127 comments). Currently trending on Hacker News with 258 developer upvotes and 127 technical comments.",
+        "url": "https://thelibre.news/a-proposal-for-a-new-kde-styling-system/",
+        "discussion_url": "https://news.ycombinator.com/item?id=51046184",
+        "author": "luyu_wu",
+        "score": 258,
+        "comments_count": 127,
+        "published_at": "2026-12-25T04:38:21+00:00"
+      },
+      {
+        "uid": "hn_51047663",
+        "source": "Hacker News",
+        "title": "C-Portify: USB-B to USB-C conversion kit",
+        "category_tag": "[System Design]",
+        "takeaway": "Hacker News discussion (232 points, 74 comments). Currently trending on Hacker News with 232 developer upvotes and 74 technical comments.",
+        "url": "https://github.com/1c3d1v3r/C-Portify",
+        "discussion_url": "https://news.ycombinator.com/item?id=51047663",
+        "author": "CTOSian",
+        "score": 232,
+        "comments_count": 74,
+        "published_at": "2026-12-25T09:12:35+00:00"
+      },
+      {
+        "uid": "hn_51054657",
+        "source": "Hacker News",
+        "title": "150 Years of the Telephone",
+        "category_tag": "[System Design]",
+        "takeaway": "Hacker News discussion (112 points, 35 comments). Currently trending on Hacker News with 112 developer upvotes and 35 technical comments.",
+        "url": "https://spectrum.ieee.org/ieee-150-years-telephone",
+        "discussion_url": "https://news.ycombinator.com/item?id=51054657",
+        "author": "sohkamyung",
+        "score": 112,
+        "comments_count": 35,
+        "published_at": "2026-12-25T22:34:07+00:00"
+      },
+      {
+        "uid": "hn_51055742",
+        "source": "Hacker News",
+        "title": "Thin NbP wires outperform copper in computer chips",
+        "category_tag": "[System Design]",
+        "takeaway": "Hacker News discussion (99 points, 62 comments). Currently trending on Hacker News with 99 developer upvotes and 62 technical comments.",
+        "url": "https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/",
+        "discussion_url": "https://news.ycombinator.com/item?id=51055742",
+        "author": "rbanffy",
+        "score": 99,
+        "comments_count": 62,
+        "published_at": "2026-12-26T00:39:14+00:00"
+      },
+      {
+        "uid": "devto_5278047",
+        "source": "DEV.to",
+        "title": "My SEO agent got 23 out of 24 title counts wrong. Sentry revealed it. Code fixed it.",
+        "category_tag": "[AI/ML]",
+        "takeaway": "This is a submission for the Sentry Agent Tracing Challenge. Notes for the. Currently trending on DEV.to with 23 developer upvotes and 18 technical comments.",
+        "url": "https://dev.to/dannwaneri/my-seo-agent-got-23-out-of-24-title-counts-wrong-sentry-revealed-it-code-fixed-it-1h27",
+        "discussion_url": "https://dev.to/dannwaneri/my-seo-agent-got-23-out-of-24-title-counts-wrong-sentry-revealed-it-code-fixed-it-1h27",
+        "author": "dannwaneri",
+        "score": 23,
+        "comments_count": 18,
+        "published_at": "2026-12-26T06:40:48Z"
+      },
+      {
+        "uid": "devto_5369986",
+        "source": "DEV.to",
+        "title": "The Pillars of Cryptographic Security",
+        "category_tag": "[Security]",
+        "takeaway": "Hi!!!👋 First post on DEV and Necoz!🤗 Wasn't sure on what to post so I thought I'll do it on. Currently trending on DEV.to with 15 developer upvotes and 3 technical comments.",
+        "url": "https://dev.to/necoz/the-pillars-of-cryptographic-security-cm6",
+        "discussion_url": "https://dev.to/necoz/the-pillars-of-cryptographic-security-cm6",
+        "author": "madamherta",
+        "score": 15,
+        "comments_count": 3,
+        "published_at": "2026-12-26T09:18:04Z"
+      },
+      {
+        "uid": "devto_5374400",
+        "source": "DEV.to",
+        "title": "The Underrated Luxury of Having Time to Think.",
+        "category_tag": "[System Design]",
+        "takeaway": "Hi, I'm Adam. For the better part of six years, I've worked in startup environments where moving. Currently trending on DEV.to with 22 developer upvotes and 5 technical comments.",
+        "url": "https://dev.to/adamthedeveloper/the-underrated-luxury-of-having-time-to-think-23b1",
+        "discussion_url": "https://dev.to/adamthedeveloper/the-underrated-luxury-of-having-time-to-think-23b1",
+        "author": "adamthedeveloper",
+        "score": 22,
+        "comments_count": 5,
+        "published_at": "2026-12-26T07:10:16Z"
+      },
+      {
+        "uid": "devto_5376264",
+        "source": "DEV.to",
+        "title": "Nobody Talks About How Lonely It Feels to Build Something From Nothing",
+        "category_tag": "[System Design]",
+        "takeaway": "There's a strange feeling that comes with building something of your own. At the beginning, you're. Currently trending on DEV.to with 20 developer upvotes and 4 technical comments.",
+        "url": "https://dev.to/thethirdcup/nobody-talks-about-how-lonely-it-feels-to-build-something-from-nothing-3kp5",
+        "discussion_url": "https://dev.to/thethirdcup/nobody-talks-about-how-lonely-it-feels-to-build-something-from-nothing-3kp5",
+        "author": "pratyush_ranjan_roul",
+        "score": 20,
+        "comments_count": 4,
+        "published_at": "2026-12-26T11:27:15Z"
+      },
+      {
+        "uid": "devto_5373681",
+        "source": "DEV.to",
+        "title": "2026 in Review: Oatopia, Rev6, Two Agencies, and the Things I Built in Between",
+        "category_tag": "[System Design]",
+        "takeaway": "In July I posted my job search numbers publicly. 40+ applications, 6 interviews, 0 offers. By. Currently trending on DEV.to with 2 developer upvotes and 1 technical comments.",
+        "url": "https://dev.to/highcenburg/2026-in-review-oatopia-rev6-two-agencies-and-the-things-i-built-in-between-4cin",
+        "discussion_url": "https://dev.to/highcenburg/2026-in-review-oatopia-rev6-two-agencies-and-the-things-i-built-in-between-4cin",
+        "author": "highcenburg",
+        "score": 2,
+        "comments_count": 1,
+        "published_at": "2026-12-26T05:00:36Z"
+      }
+    ],
+    "telegram_delivery": {
+      "delivered": true,
+      "chunks_sent": 6,
+      "message_ids": [
+        682,
+        683,
+        684,
+        685,
+        686,
+        687
+      ],
+      "reason": null,
+      "recipients_count": 3,
+      "delivered_chat_ids": [
+        "7175508208",
+        "6921365227",
+        "7047992911"
+      ]
+    },
+    "formatted_messages": [
+      "🌐 <b>Global Developer Pulse &amp; Tech Digest</b>\n<i>Language: English · 6h Automated Pulse</i>\n\n💡 Curated 6-hour pulse of 10 high-signal engineering stories across Hacker News and DEV.to.\n────────────────────────\n\n<b>1. [System Design] End of an Era</b>\nHacker News discussion (536 points, 475 comments). Currently trending on Hacker News with 536 developer upvotes and 475 technical comments.\n<i>Hacker News · ▲ 536 · @czottmann</i>\n🔗 <a href=\"https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=51054158\">HN Discussion (475)</a>\n\n<b>2. [System Design] A proposal for a new KDE design system</b>\nHacker News discussion (258 points, 127 comments). Currently trending on Hacker News with 258 developer upvotes and 127 technical comments.\n<i>Hacker News · ▲ 258 · @luyu_wu</i>\n🔗 <a href=\"https://thelibre.news/a-proposal-for-a-new-kde-styling-system/\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=51046184\">HN Discussion (127)</a>\n\n<b>3. [System Design] C-Portify: USB-B to USB-C conversion kit</b>\nHacker News discussion (232 points, 74 comments). Currently trending on Hacker News with 232 developer upvotes and 74 technical comments.\n<i>Hacker News · ▲ 232 · @CTOSian</i>\n🔗 <a href=\"https://github.com/1c3d1v3r/C-Portify\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=51047663\">HN Discussion (74)</a>\n\n<b>4. [System Design] 150 Years of the Telephone</b>\nHacker News discussion (112 points, 35 comments). Currently trending on Hacker News with 112 developer upvotes and 35 technical comments.\n<i>Hacker News · ▲ 112 · @sohkamyung</i>\n🔗 <a href=\"https://spectrum.ieee.org/ieee-150-years-telephone\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=51054657\">HN Discussion (35)</a>\n\n<b>5. [System Design] Thin NbP wires outperform copper in computer chips</b>\nHacker News discussion (99 points, 62 comments). Currently trending on Hacker News with 99 developer upvotes and 62 technical comments.\n<i>Hacker News · ▲ 99 · @rbanffy</i>\n🔗 <a href=\"https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=51055742\">HN Discussion (62)</a>\n\n<b>6. [AI/ML] My SEO agent got 23 out of 24 title counts wrong. Sentry revealed it. Code fixed it.</b>\nThis is a submission for the Sentry Agent Tracing Challenge. Notes for the. Currently trending on DEV.to with 23 developer upvotes and 18 technical comments.\n<i>DEV.to · ▲ 23 · @dannwaneri</i>\n🔗 <a href=\"https://dev.to/dannwaneri/my-seo-agent-got-23-out-of-24-title-counts-wrong-sentry-revealed-it-code-fixed-it-1h27\">Read Source</a>\n\n<b>7. [Security] The Pillars of Cryptographic Security</b>\nHi!!!👋 First post on DEV and Necoz!🤗 Wasn&#x27;t sure on what to post so I thought I&#x27;ll do it on. Currently trending on DEV.to with 15 developer upvotes and 3 technical comments.\n<i>DEV.to · ▲ 15 · @madamherta</i>\n🔗 <a href=\"https://dev.to/necoz/the-pillars-of-cryptographic-security-cm6\">Read Source</a>\n\n<b>8. [System Design] The Underrated Luxury of Having Time to Think.</b>\nHi, I&#x27;m Adam. For the better part of six years, I&#x27;ve worked in startup environments where moving. Currently trending on DEV.to with 22 developer upvotes and 5 technical comments.\n<i>DEV.to · ▲ 22 · @adamthedeveloper</i>\n🔗 <a href=\"https://dev.to/adamthedeveloper/the-underrated-luxury-of-having-time-to-think-23b1\">Read Source</a>\n\n<b>9. [System Design] Nobody Talks About How Lonely It Feels to Build Something From Nothing</b>\nThere&#x27;s a strange feeling that comes with building something of your own. At the beginning, you&#x27;re. Currently trending on DEV.to with 20 developer upvotes and 4 technical comments.\n<i>DEV.to · ▲ 20 · @pratyush_ranjan_roul</i>\n🔗 <a href=\"https://dev.to/thethirdcup/nobody-talks-about-how-lonely-it-feels-to-build-something-from-nothing-3kp5\">Read Source</a>",
+      "🌐 <b>Global Developer Pulse (Part 2)</b>\n────────────────────────\n\n<b>10. [System Design] 2026 in Review: Oatopia, Rev6, Two Agencies, and the Things I Built in Between</b>\nIn July I posted my job search numbers publicly. 40+ applications, 6 interviews, 0 offers. By. Currently trending on DEV.to with 2 developer upvotes and 1 technical comments.\n<i>DEV.to · ▲ 2 · @highcenburg</i>\n🔗 <a href=\"https://dev.to/highcenburg/2026-in-review-oatopia-rev6-two-agencies-and-the-things-i-built-in-between-4cin\">Read Source</a>"
+    ]
+  },
+  {
     "generated_at": "2026-12-26T04:59:13.770750+00:00",
     "output_language": "English",
     "model_used": "llama-3.3-70b-versatile",
@@ -15859,164 +16020,6 @@
     "formatted_messages": [
       "🌐 <b>Global Developer Pulse &amp; Tech Digest</b>\n<i>Language: English · 6h Automated Pulse</i>\n\n💡 Curated 6-hour pulse of 10 high-signal engineering stories across Hacker News and DEV.to.\n────────────────────────\n\n<b>1. [System Design] Smart home devices should work without the internet</b>\nHacker News discussion (610 points, 215 comments). Currently trending on Hacker News with 610 developer upvotes and 215 technical comments.\n<i>Hacker News · ▲ 610 · @skittleson</i>\n🔗 <a href=\"https://docodethatmatters.com/home-automation-overnight-success/\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50441707\">HN Discussion (215)</a>\n\n<b>2. [System Design] .name Grandfathered</b>\nHacker News discussion (603 points, 134 comments). Currently trending on Hacker News with 603 developer upvotes and 134 technical comments.\n<i>Hacker News · ▲ 603 · @p4bl0</i>\n🔗 <a href=\"https://neil.fraser.name/news/2026/11/10/\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50442736\">HN Discussion (134)</a>\n\n<b>3. [System Design] Val Town is winding down</b>\nHacker News discussion (260 points, 66 comments). Currently trending on Hacker News with 260 developer upvotes and 66 technical comments.\n<i>Hacker News · ▲ 260 · @tosh</i>\n🔗 <a href=\"https://blog.val.town/winding-down\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50443427\">HN Discussion (66)</a>\n\n<b>4. [System Design] Synaptics patent claims stop work on DisplayLink drivers</b>\nHacker News discussion (244 points, 105 comments). Currently trending on Hacker News with 244 developer upvotes and 105 technical comments.\n<i>Hacker News · ▲ 244 · @speckx</i>\n🔗 <a href=\"https://lwn.net/SubscriberLink/1102549/acbc92e00cee3a3f/\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50443824\">HN Discussion (105)</a>\n\n<b>5. [AI/ML] Show HN: Get your coding agent off ~2019 JavaScript, onto modern web primitives</b>\nBrowsers natively handle a lot of what used to take 50 lines of JS (or a dependency): `CSS.highlights` for text range highlighting without &amp;lt;span&amp;gt;s everywhere, `&amp;lt;dialog&amp;gt;` and showModal() give you backdrops and ideal focus management, `field-sizing` to auto-grow textareas as the user types. Currently trending on Hacker News with 209 developer upvotes and 58 technical comments.\n<i>Hacker News · ▲ 209 · @paulirish</i>\n🔗 <a href=\"https://github.com/GoogleChrome/modern-web-guidance\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50443812\">HN Discussion (58)</a>\n\n<b>6. [Open Source] 💎 15 Beautiful GitHub Profile READMEs You Need to See!</b>\nLet&#x27;s explore them! 🚀 Beautiful &amp;amp; Creative Profiles 01. Anna Villarreal . Currently trending on DEV.to with 15 developer upvotes and 9 technical comments.\n<i>DEV.to · ▲ 15 · @star123</i>\n🔗 <a href=\"https://dev.to/star123/15-beautiful-github-profile-readmes-you-need-to-see-5436\">Read Source</a>\n\n<b>7. [System Design] I built a macOS app that makes your screen feel like paper!</b>\nA few weeks ago I was reading &quot;Attention Is All You Need&quot; for probably the fifth time. It was. Currently trending on DEV.to with 1 developer upvotes and 0 technical comments.\n<i>DEV.to · ▲ 1 · @asheeshh</i>\n🔗 <a href=\"https://dev.to/asheeshh/i-built-a-macos-app-that-makes-your-screen-feel-like-paper-4kg7\">Read Source</a>\n\n<b>8. [System Design] Dev Log # 28 A Quiet Week on the OSS Front</b>\nI attended Devcon 8 in Mumbai as an exhibitor for the Resilient Networking Hub, organized by folks. Currently trending on DEV.to with 6 developer upvotes and 0 technical comments.\n<i>DEV.to · ▲ 6 · @yashksaini</i>\n🔗 <a href=\"https://dev.to/yashksaini/attending-devcon-8-mumbai-a-quiet-week-on-the-oss-front-3kai\">Read Source</a>",
       "🌐 <b>Global Developer Pulse (Part 2)</b>\n────────────────────────\n\n<b>9. [AI/ML] Behind the scenes, two months later: How we ship Google Agent Skills like products</b>\nIn my previous post, I took you behind the scenes of Google Agent Skills, covering how the project. Currently trending on DEV.to with 0 developer upvotes and 0 technical comments.\n<i>DEV.to · ▲ 0 · @rsamborski</i>\n🔗 <a href=\"https://dev.to/googleai/behind-the-scenes-two-months-later-how-we-ship-google-agent-skills-like-products-b1l\">Read Source</a>\n\n<b>10. [AI/ML] Cheapest AI API: 6 Options Compared for Real Workloads</b>\nWhen an application relies on a language model, the token bill looks straightforward at first glance. Currently trending on DEV.to with 10 developer upvotes and 2 technical comments.\n<i>DEV.to · ▲ 10 · @hadil</i>\n🔗 <a href=\"https://dev.to/bearerclub/cheapest-ai-api-6-options-compared-for-real-workloads-18ol\">Read Source</a>"
-    ]
-  },
-  {
-    "generated_at": "2026-11-10T14:30:06.216173+00:00",
-    "output_language": "English",
-    "model_used": "llama-3.3-70b-versatile",
-    "editorial_headline": "Curated 6-hour pulse of 10 high-signal engineering stories across Hacker News and DEV.to.",
-    "items": [
-      {
-        "uid": "hn_50429068",
-        "source": "Hacker News",
-        "title": "Claude Fable 5.2 and Mythos 5.2",
-        "category_tag": "[System Design]",
-        "takeaway": "Hacker News discussion (719 points, 883 comments). Currently trending on Hacker News with 719 developer upvotes and 883 technical comments.",
-        "url": "https://www.anthropic.com/claude-fable-and-mythos-5-2",
-        "discussion_url": "https://news.ycombinator.com/item?id=50429068",
-        "author": "lairv",
-        "score": 719,
-        "comments_count": 883,
-        "published_at": "2026-11-09T18:01:10+00:00"
-      },
-      {
-        "uid": "hn_50436640",
-        "source": "Hacker News",
-        "title": "Amazon saves millions by replacing Sonnet 4.6 with Strands Decider",
-        "category_tag": "[System Design]",
-        "takeaway": "Hacker News discussion (460 points, 170 comments). Currently trending on Hacker News with 460 developer upvotes and 170 technical comments.",
-        "url": "https://strandsagents.com/blog/amazon-saves-millions-replacing-sonnet-with-strands-decider/",
-        "discussion_url": "https://news.ycombinator.com/item?id=50436640",
-        "author": "aloukissas",
-        "score": 460,
-        "comments_count": 170,
-        "published_at": "2026-11-10T06:01:08+00:00"
-      },
-      {
-        "uid": "hn_50439193",
-        "source": "Hacker News",
-        "title": "AlphaProof Code",
-        "category_tag": "[System Design]",
-        "takeaway": "Hacker News discussion (228 points, 90 comments). Currently trending on Hacker News with 228 developer upvotes and 90 technical comments.",
-        "url": "https://deepmind.google/blog/introducing-alphaproof-code/",
-        "discussion_url": "https://news.ycombinator.com/item?id=50439193",
-        "author": "ilreb",
-        "score": 228,
-        "comments_count": 90,
-        "published_at": "2026-11-10T12:11:12+00:00"
-      },
-      {
-        "uid": "hn_50436410",
-        "source": "Hacker News",
-        "title": "Your TV can see through walls",
-        "category_tag": "[System Design]",
-        "takeaway": "Hacker News discussion (200 points, 83 comments). Currently trending on Hacker News with 200 developer upvotes and 83 technical comments.",
-        "url": "https://maurycyz.com/projects/fading/",
-        "discussion_url": "https://news.ycombinator.com/item?id=50436410",
-        "author": "Curiositry",
-        "score": 200,
-        "comments_count": 83,
-        "published_at": "2026-11-10T05:24:45+00:00"
-      },
-      {
-        "uid": "hn_50437790",
-        "source": "Hacker News",
-        "title": "Queens Public library under ransomware attack e-borrowing suspended",
-        "category_tag": "[System Design]",
-        "takeaway": "Hacker News discussion (89 points, 66 comments). Currently trending on Hacker News with 89 developer upvotes and 66 technical comments.",
-        "url": "https://connect.queenslibrary.org/",
-        "discussion_url": "https://news.ycombinator.com/item?id=50437790",
-        "author": "rustyhancock",
-        "score": 89,
-        "comments_count": 66,
-        "published_at": "2026-11-10T09:04:39+00:00"
-      },
-      {
-        "uid": "devto_4990015",
-        "source": "DEV.to",
-        "title": "I Gave My Startup 6 AI Employees. They Talked More Than They Worked.",
-        "category_tag": "[AI/ML]",
-        "takeaway": "330 chat messages, 75 finished tasks, and one analyst who announced work she never did. Currently trending on DEV.to with 12 developer upvotes and 9 technical comments.",
-        "url": "https://dev.to/elliot_brenya/i-gave-my-startup-6-ai-employees-they-talked-more-than-they-worked-480p",
-        "discussion_url": "https://dev.to/elliot_brenya/i-gave-my-startup-6-ai-employees-they-talked-more-than-they-worked-480p",
-        "author": "elliot_brenya",
-        "score": 12,
-        "comments_count": 9,
-        "published_at": "2026-11-09T15:36:37Z"
-      },
-      {
-        "uid": "devto_5006147",
-        "source": "DEV.to",
-        "title": "Day 82: A Password Removed and a Copy That Stayed Put",
-        "category_tag": "[Cloud/DevOps]",
-        "takeaway": "Day 82 of DevOps, Day 32 of Azure. Both tasks today returned a cheerful single word that meant less. Currently trending on DEV.to with 15 developer upvotes and 2 technical comments.",
-        "url": "https://dev.to/ndcodes/day-82-a-password-removed-and-a-copy-that-stayed-put-35jd",
-        "discussion_url": "https://dev.to/ndcodes/day-82-a-password-removed-and-a-copy-that-stayed-put-35jd",
-        "author": "ndcodes",
-        "score": 15,
-        "comments_count": 2,
-        "published_at": "2026-11-09T18:20:21Z"
-      },
-      {
-        "uid": "devto_5006280",
-        "source": "DEV.to",
-        "title": "Top 7 Featured DEV Posts of the Week",
-        "category_tag": "[System Design]",
-        "takeaway": "Welcome to this week's Top 7, where the DEV editorial team handpicks their favorite posts from the. Currently trending on DEV.to with 5 developer upvotes and 0 technical comments.",
-        "url": "https://dev.to/devteam/top-7-featured-dev-posts-of-the-week-432g",
-        "discussion_url": "https://dev.to/devteam/top-7-featured-dev-posts-of-the-week-432g",
-        "author": "heyitsjem",
-        "score": 5,
-        "comments_count": 0,
-        "published_at": "2026-11-10T14:00:00Z"
-      },
-      {
-        "uid": "devto_5006950",
-        "source": "DEV.to",
-        "title": "When to Skip Your Gem Cooldown",
-        "category_tag": "[Security]",
-        "takeaway": "On November 4, Rails shipped fixes for 21 security advisories, and both apps I work on had a 14-day Bundler cooldown telling us to skip brand-new releases. Here's how we patched the same day, where the security bypass leaks, and why Dependabot never opened a Rails PR. Currently trending on DEV.to with 8 developer upvotes and 0 technical comments.",
-        "url": "https://dev.to/cseeman/when-to-skip-your-gem-cooldown-49ph",
-        "discussion_url": "https://dev.to/cseeman/when-to-skip-your-gem-cooldown-49ph",
-        "author": "cseeman",
-        "score": 8,
-        "comments_count": 0,
-        "published_at": "2026-11-09T21:29:51Z"
-      },
-      {
-        "uid": "devto_5004421",
-        "source": "DEV.to",
-        "title": "I Used gp-grid to Build a React Food Festival App with Advanced Data Grid Features",
-        "category_tag": "[Web Dev]",
-        "takeaway": "I had already explored gp-grid's features and capabilities, and I wrote gp-grid: A Free, Open-Source. Currently trending on DEV.to with 85 developer upvotes and 10 technical comments.",
-        "url": "https://dev.to/hadil/i-used-gp-grid-to-build-a-react-food-festival-app-with-advanced-data-grid-features-3l22",
-        "discussion_url": "https://dev.to/hadil/i-used-gp-grid-to-build-a-react-food-festival-app-with-advanced-data-grid-features-3l22",
-        "author": "hadil",
-        "score": 85,
-        "comments_count": 10,
-        "published_at": "2026-11-10T09:04:10Z"
-      }
-    ],
-    "telegram_delivery": {
-      "delivered": true,
-      "chunks_sent": 4,
-      "message_ids": [
-        112,
-        113,
-        114,
-        115
-      ],
-      "reason": null,
-      "recipients_count": 2,
-      "delivered_chat_ids": [
-        "7175508208",
-        "6921365227"
-      ]
-    },
-    "formatted_messages": [
-      "🌐 <b>Global Developer Pulse &amp; Tech Digest</b>\n<i>Language: English · 6h Automated Pulse</i>\n\n💡 Curated 6-hour pulse of 10 high-signal engineering stories across Hacker News and DEV.to.\n────────────────────────\n\n<b>1. [System Design] Claude Fable 5.2 and Mythos 5.2</b>\nHacker News discussion (719 points, 883 comments). Currently trending on Hacker News with 719 developer upvotes and 883 technical comments.\n<i>Hacker News · ▲ 719 · @lairv</i>\n🔗 <a href=\"https://www.anthropic.com/claude-fable-and-mythos-5-2\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50429068\">HN Discussion (883)</a>\n\n<b>2. [System Design] Amazon saves millions by replacing Sonnet 4.6 with Strands Decider</b>\nHacker News discussion (460 points, 170 comments). Currently trending on Hacker News with 460 developer upvotes and 170 technical comments.\n<i>Hacker News · ▲ 460 · @aloukissas</i>\n🔗 <a href=\"https://strandsagents.com/blog/amazon-saves-millions-replacing-sonnet-with-strands-decider/\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50436640\">HN Discussion (170)</a>\n\n<b>3. [System Design] AlphaProof Code</b>\nHacker News discussion (228 points, 90 comments). Currently trending on Hacker News with 228 developer upvotes and 90 technical comments.\n<i>Hacker News · ▲ 228 · @ilreb</i>\n🔗 <a href=\"https://deepmind.google/blog/introducing-alphaproof-code/\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50439193\">HN Discussion (90)</a>\n\n<b>4. [System Design] Your TV can see through walls</b>\nHacker News discussion (200 points, 83 comments). Currently trending on Hacker News with 200 developer upvotes and 83 technical comments.\n<i>Hacker News · ▲ 200 · @Curiositry</i>\n🔗 <a href=\"https://maurycyz.com/projects/fading/\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50436410\">HN Discussion (83)</a>\n\n<b>5. [System Design] Queens Public library under ransomware attack e-borrowing suspended</b>\nHacker News discussion (89 points, 66 comments). Currently trending on Hacker News with 89 developer upvotes and 66 technical comments.\n<i>Hacker News · ▲ 89 · @rustyhancock</i>\n🔗 <a href=\"https://connect.queenslibrary.org/\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50437790\">HN Discussion (66)</a>\n\n<b>6. [AI/ML] I Gave My Startup 6 AI Employees. They Talked More Than They Worked.</b>\n330 chat messages, 75 finished tasks, and one analyst who announced work she never did. Currently trending on DEV.to with 12 developer upvotes and 9 technical comments.\n<i>DEV.to · ▲ 12 · @elliot_brenya</i>\n🔗 <a href=\"https://dev.to/elliot_brenya/i-gave-my-startup-6-ai-employees-they-talked-more-than-they-worked-480p\">Read Source</a>\n\n<b>7. [Cloud/DevOps] Day 82: A Password Removed and a Copy That Stayed Put</b>\nDay 82 of DevOps, Day 32 of Azure. Both tasks today returned a cheerful single word that meant less. Currently trending on DEV.to with 15 developer upvotes and 2 technical comments.\n<i>DEV.to · ▲ 15 · @ndcodes</i>\n🔗 <a href=\"https://dev.to/ndcodes/day-82-a-password-removed-and-a-copy-that-stayed-put-35jd\">Read Source</a>\n\n<b>8. [System Design] Top 7 Featured DEV Posts of the Week</b>\nWelcome to this week&#x27;s Top 7, where the DEV editorial team handpicks their favorite posts from the. Currently trending on DEV.to with 5 developer upvotes and 0 technical comments.\n<i>DEV.to · ▲ 5 · @heyitsjem</i>\n🔗 <a href=\"https://dev.to/devteam/top-7-featured-dev-posts-of-the-week-432g\">Read Source</a>",
-      "🌐 <b>Global Developer Pulse (Part 2)</b>\n────────────────────────\n\n<b>9. [Security] When to Skip Your Gem Cooldown</b>\nOn November 4, Rails shipped fixes for 21 security advisories, and both apps I work on had a 14-day Bundler cooldown telling us to skip brand-new releases. Here&#x27;s how we patched the same day, where the security bypass leaks, and why Dependabot never opened a Rails PR. Currently trending on DEV.to with 8 developer upvotes and 0 technical comments.\n<i>DEV.to · ▲ 8 · @cseeman</i>\n🔗 <a href=\"https://dev.to/cseeman/when-to-skip-your-gem-cooldown-49ph\">Read Source</a>\n\n<b>10. [Web Dev] I Used gp-grid to Build a React Food Festival App with Advanced Data Grid Features</b>\nI had already explored gp-grid&#x27;s features and capabilities, and I wrote gp-grid: A Free, Open-Source. Currently trending on DEV.to with 85 developer upvotes and 10 technical comments.\n<i>DEV.to · ▲ 85 · @hadil</i>\n🔗 <a href=\"https://dev.to/hadil/i-used-gp-grid-to-build-a-react-food-festival-app-with-advanced-data-grid-features-3l22\">Read Source</a>"
     ]
   }
 ]
