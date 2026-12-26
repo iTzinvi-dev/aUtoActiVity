@@ -1,5 +1,166 @@
 [
   {
+    "generated_at": "2026-12-26T04:59:13.770750+00:00",
+    "output_language": "English",
+    "model_used": "llama-3.3-70b-versatile",
+    "editorial_headline": "Curated 6-hour pulse of 10 high-signal engineering stories across Hacker News and DEV.to.",
+    "items": [
+      {
+        "uid": "hn_51049398",
+        "source": "Hacker News",
+        "title": "The Grug Brained Developer (2022)",
+        "category_tag": "[System Design]",
+        "takeaway": "Hacker News discussion (609 points, 198 comments). Currently trending on Hacker News with 609 developer upvotes and 198 technical comments.",
+        "url": "https://grugbrain.dev/",
+        "discussion_url": "https://news.ycombinator.com/item?id=51049398",
+        "author": "tosh",
+        "score": 609,
+        "comments_count": 198,
+        "published_at": "2026-12-25T13:35:44+00:00"
+      },
+      {
+        "uid": "hn_51053147",
+        "source": "Hacker News",
+        "title": "Ask HN: What fiction books have you been reading in 2026?",
+        "category_tag": "[System Design]",
+        "takeaway": "Other book threads lean heavily, almost exclusively, towards non-fiction. However I&#x27;m interested in fiction novels hackers are reading. Whether they be ancient classics, 19th century authors, recently published novels, serious literary works or lighthearted fun summer readings. What have you re. Currently trending on Hacker News with 261 developer upvotes and 461 technical comments.",
+        "url": "https://news.ycombinator.com/item?id=51053147",
+        "discussion_url": "https://news.ycombinator.com/item?id=51053147",
+        "author": "floweronthehill",
+        "score": 261,
+        "comments_count": 461,
+        "published_at": "2026-12-25T19:53:20+00:00"
+      },
+      {
+        "uid": "hn_51053511",
+        "source": "Hacker News",
+        "title": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
+        "category_tag": "[Systems]",
+        "takeaway": "Hacker News discussion (145 points, 75 comments). Currently trending on Hacker News with 145 developer upvotes and 75 technical comments.",
+        "url": "https://github.com/daedlock/hyperbox",
+        "discussion_url": "https://news.ycombinator.com/item?id=51053511",
+        "author": "aiNohY6g",
+        "score": 145,
+        "comments_count": 75,
+        "published_at": "2026-12-25T20:26:59+00:00"
+      },
+      {
+        "uid": "hn_51053272",
+        "source": "Hacker News",
+        "title": "I Built a Ruby Compiler",
+        "category_tag": "[Systems]",
+        "takeaway": "Hacker News discussion (120 points, 72 comments). Currently trending on Hacker News with 120 developer upvotes and 72 technical comments.",
+        "url": "https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/",
+        "discussion_url": "https://news.ycombinator.com/item?id=51053272",
+        "author": "azhenley",
+        "score": 120,
+        "comments_count": 72,
+        "published_at": "2026-12-25T20:05:39+00:00"
+      },
+      {
+        "uid": "hn_51051998",
+        "source": "Hacker News",
+        "title": "World's largest telescope dome perform its first half-turn",
+        "category_tag": "[System Design]",
+        "takeaway": "Hacker News discussion (103 points, 38 comments). Currently trending on Hacker News with 103 developer upvotes and 38 technical comments.",
+        "url": "https://nautil.us/check-out-the-worlds-largest-telescope-dome-perform-its-first-ever-half-turn-1287912",
+        "discussion_url": "https://news.ycombinator.com/item?id=51051998",
+        "author": "Tomte",
+        "score": 103,
+        "comments_count": 38,
+        "published_at": "2026-12-25T17:57:49+00:00"
+      },
+      {
+        "uid": "devto_5370925",
+        "source": "DEV.to",
+        "title": "How Many Times Should an AI Agent Loop? Run Two Rounds and Stop",
+        "category_tag": "[AI/ML]",
+        "takeaway": "A research agent and a critic can go round all day. Counting facts over 60 courses with Gemma 4 E2B on a laptop CPU, the second round adds something and the third almost nothing. What to set, what it costs in time, and what to check in the result. Currently trending on DEV.to with 5 developer upvotes and 15 technical comments.",
+        "url": "https://dev.to/gde/how-many-times-should-an-ai-agent-loop-run-two-rounds-and-stop-5bb4",
+        "discussion_url": "https://dev.to/gde/how-many-times-should-an-ai-agent-loop-run-two-rounds-and-stop-5bb4",
+        "author": "xbill",
+        "score": 5,
+        "comments_count": 15,
+        "published_at": "2026-12-25T19:40:55Z"
+      },
+      {
+        "uid": "devto_5366765",
+        "source": "DEV.to",
+        "title": "Show DEV: readme-common-sense v1.4.0 — Claude.ai Web, OpenCode/jcode Installer & Community Upgrades",
+        "category_tag": "[AI/ML]",
+        "takeaway": "Shipped Claude.ai web plugin support (.plugin/.zip/.skill), a universal installer for OpenCode & jcode, MIT licensing, and real-world upgrades from community testing on is-kit and changelog-bot. Currently trending on DEV.to with 36 developer upvotes and 9 technical comments.",
+        "url": "https://dev.to/necoz/show-dev-readme-common-sense-v140-claudeai-web-opencodejcode-installer-community-upgrades-4ic2",
+        "discussion_url": "https://dev.to/necoz/show-dev-readme-common-sense-v140-claudeai-web-opencodejcode-installer-community-upgrades-4ic2",
+        "author": "quantumtechcoder",
+        "score": 36,
+        "comments_count": 9,
+        "published_at": "2026-12-25T09:53:21Z"
+      },
+      {
+        "uid": "devto_5366269",
+        "source": "DEV.to",
+        "title": "My coding agent doesn't decide when it's done. A 9-line script does, and it has two holes",
+        "category_tag": "[AI/ML]",
+        "takeaway": "Two headless Claude Code sessions hit a weekly limit the same night. One PR was already finished. Testing the completion check exposed two gaps. Currently trending on DEV.to with 12 developer upvotes and 17 technical comments.",
+        "url": "https://dev.to/dot_phil/my-coding-agent-doesnt-decide-when-its-done-a-9-line-script-does-and-it-has-two-holes-2og3",
+        "discussion_url": "https://dev.to/dot_phil/my-coding-agent-doesnt-decide-when-its-done-a-9-line-script-does-and-it-has-two-holes-2og3",
+        "author": "dot_phil",
+        "score": 12,
+        "comments_count": 17,
+        "published_at": "2026-12-25T08:41:42Z"
+      },
+      {
+        "uid": "devto_5302887",
+        "source": "DEV.to",
+        "title": "Connecting Women's Health Signals with Presage SmartSpectra",
+        "category_tag": "[AI/ML]",
+        "takeaway": "This is a submission for the Presage SmartSpectra SDK Challenge: Round Two What I Built A. Currently trending on DEV.to with 5 developer upvotes and 0 technical comments.",
+        "url": "https://dev.to/ujja/connecting-womens-health-signals-with-presage-smartspectra-333e",
+        "discussion_url": "https://dev.to/ujja/connecting-womens-health-signals-with-presage-smartspectra-333e",
+        "author": "ujja",
+        "score": 5,
+        "comments_count": 0,
+        "published_at": "2026-12-25T06:30:39Z"
+      },
+      {
+        "uid": "devto_5366296",
+        "source": "DEV.to",
+        "title": "The Payment Webhook Arrived Twice. Did You Credit the User Twice?",
+        "category_tag": "[Web Dev]",
+        "takeaway": "A customer sends 125 USDC. The webhook handler commits a $125 credit and crashes before sending 200. Currently trending on DEV.to with 15 developer upvotes and 7 technical comments.",
+        "url": "https://dev.to/azaleakuts/the-payment-webhook-arrived-twice-did-you-credit-the-user-twice-3p6f",
+        "discussion_url": "https://dev.to/azaleakuts/the-payment-webhook-arrived-twice-did-you-credit-the-user-twice-3p6f",
+        "author": "azaleakuts",
+        "score": 15,
+        "comments_count": 7,
+        "published_at": "2026-12-25T08:46:45Z"
+      }
+    ],
+    "telegram_delivery": {
+      "delivered": true,
+      "chunks_sent": 6,
+      "message_ids": [
+        676,
+        677,
+        678,
+        679,
+        680,
+        681
+      ],
+      "reason": null,
+      "recipients_count": 3,
+      "delivered_chat_ids": [
+        "7175508208",
+        "6921365227",
+        "7047992911"
+      ]
+    },
+    "formatted_messages": [
+      "🌐 <b>Global Developer Pulse &amp; Tech Digest</b>\n<i>Language: English · 6h Automated Pulse</i>\n\n💡 Curated 6-hour pulse of 10 high-signal engineering stories across Hacker News and DEV.to.\n────────────────────────\n\n<b>1. [System Design] The Grug Brained Developer (2022)</b>\nHacker News discussion (609 points, 198 comments). Currently trending on Hacker News with 609 developer upvotes and 198 technical comments.\n<i>Hacker News · ▲ 609 · @tosh</i>\n🔗 <a href=\"https://grugbrain.dev/\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=51049398\">HN Discussion (198)</a>\n\n<b>2. [System Design] Ask HN: What fiction books have you been reading in 2026?</b>\nOther book threads lean heavily, almost exclusively, towards non-fiction. However I&amp;#x27;m interested in fiction novels hackers are reading. Whether they be ancient classics, 19th century authors, recently published novels, serious literary works or lighthearted fun summer readings. What have you re. Currently trending on Hacker News with 261 developer upvotes and 461 technical comments.\n<i>Hacker News · ▲ 261 · @floweronthehill</i>\n🔗 <a href=\"https://news.ycombinator.com/item?id=51053147\">Read Source</a>\n\n<b>3. [Systems] Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows</b>\nHacker News discussion (145 points, 75 comments). Currently trending on Hacker News with 145 developer upvotes and 75 technical comments.\n<i>Hacker News · ▲ 145 · @aiNohY6g</i>\n🔗 <a href=\"https://github.com/daedlock/hyperbox\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=51053511\">HN Discussion (75)</a>\n\n<b>4. [Systems] I Built a Ruby Compiler</b>\nHacker News discussion (120 points, 72 comments). Currently trending on Hacker News with 120 developer upvotes and 72 technical comments.\n<i>Hacker News · ▲ 120 · @azhenley</i>\n🔗 <a href=\"https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=51053272\">HN Discussion (72)</a>\n\n<b>5. [System Design] World&#x27;s largest telescope dome perform its first half-turn</b>\nHacker News discussion (103 points, 38 comments). Currently trending on Hacker News with 103 developer upvotes and 38 technical comments.\n<i>Hacker News · ▲ 103 · @Tomte</i>\n🔗 <a href=\"https://nautil.us/check-out-the-worlds-largest-telescope-dome-perform-its-first-ever-half-turn-1287912\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=51051998\">HN Discussion (38)</a>\n\n<b>6. [AI/ML] How Many Times Should an AI Agent Loop? Run Two Rounds and Stop</b>\nA research agent and a critic can go round all day. Counting facts over 60 courses with Gemma 4 E2B on a laptop CPU, the second round adds something and the third almost nothing. What to set, what it costs in time, and what to check in the result. Currently trending on DEV.to with 5 developer upvotes and 15 technical comments.\n<i>DEV.to · ▲ 5 · @xbill</i>\n🔗 <a href=\"https://dev.to/gde/how-many-times-should-an-ai-agent-loop-run-two-rounds-and-stop-5bb4\">Read Source</a>\n\n<b>7. [AI/ML] Show DEV: readme-common-sense v1.4.0 — Claude.ai Web, OpenCode/jcode Installer &amp; Community Upgrades</b>\nShipped Claude.ai web plugin support (.plugin/.zip/.skill), a universal installer for OpenCode &amp; jcode, MIT licensing, and real-world upgrades from community testing on is-kit and changelog-bot. Currently trending on DEV.to with 36 developer upvotes and 9 technical comments.\n<i>DEV.to · ▲ 36 · @quantumtechcoder</i>\n🔗 <a href=\"https://dev.to/necoz/show-dev-readme-common-sense-v140-claudeai-web-opencodejcode-installer-community-upgrades-4ic2\">Read Source</a>",
+      "🌐 <b>Global Developer Pulse (Part 2)</b>\n────────────────────────\n\n<b>8. [AI/ML] My coding agent doesn&#x27;t decide when it&#x27;s done. A 9-line script does, and it has two holes</b>\nTwo headless Claude Code sessions hit a weekly limit the same night. One PR was already finished. Testing the completion check exposed two gaps. Currently trending on DEV.to with 12 developer upvotes and 17 technical comments.\n<i>DEV.to · ▲ 12 · @dot_phil</i>\n🔗 <a href=\"https://dev.to/dot_phil/my-coding-agent-doesnt-decide-when-its-done-a-9-line-script-does-and-it-has-two-holes-2og3\">Read Source</a>\n\n<b>9. [AI/ML] Connecting Women&#x27;s Health Signals with Presage SmartSpectra</b>\nThis is a submission for the Presage SmartSpectra SDK Challenge: Round Two What I Built A. Currently trending on DEV.to with 5 developer upvotes and 0 technical comments.\n<i>DEV.to · ▲ 5 · @ujja</i>\n🔗 <a href=\"https://dev.to/ujja/connecting-womens-health-signals-with-presage-smartspectra-333e\">Read Source</a>\n\n<b>10. [Web Dev] The Payment Webhook Arrived Twice. Did You Credit the User Twice?</b>\nA customer sends 125 USDC. The webhook handler commits a $125 credit and crashes before sending 200. Currently trending on DEV.to with 15 developer upvotes and 7 technical comments.\n<i>DEV.to · ▲ 15 · @azaleakuts</i>\n🔗 <a href=\"https://dev.to/azaleakuts/the-payment-webhook-arrived-twice-did-you-credit-the-user-twice-3p6f\">Read Source</a>"
+    ]
+  },
+  {
     "generated_at": "2026-12-25T22:34:13.900898+00:00",
     "output_language": "English",
     "model_used": "llama-3.3-70b-versatile",
@@ -15856,164 +16017,6 @@
     "formatted_messages": [
       "🌐 <b>Global Developer Pulse &amp; Tech Digest</b>\n<i>Language: English · 6h Automated Pulse</i>\n\n💡 Curated 6-hour pulse of 10 high-signal engineering stories across Hacker News and DEV.to.\n────────────────────────\n\n<b>1. [System Design] Claude Fable 5.2 and Mythos 5.2</b>\nHacker News discussion (719 points, 883 comments). Currently trending on Hacker News with 719 developer upvotes and 883 technical comments.\n<i>Hacker News · ▲ 719 · @lairv</i>\n🔗 <a href=\"https://www.anthropic.com/claude-fable-and-mythos-5-2\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50429068\">HN Discussion (883)</a>\n\n<b>2. [System Design] Amazon saves millions by replacing Sonnet 4.6 with Strands Decider</b>\nHacker News discussion (460 points, 170 comments). Currently trending on Hacker News with 460 developer upvotes and 170 technical comments.\n<i>Hacker News · ▲ 460 · @aloukissas</i>\n🔗 <a href=\"https://strandsagents.com/blog/amazon-saves-millions-replacing-sonnet-with-strands-decider/\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50436640\">HN Discussion (170)</a>\n\n<b>3. [System Design] AlphaProof Code</b>\nHacker News discussion (228 points, 90 comments). Currently trending on Hacker News with 228 developer upvotes and 90 technical comments.\n<i>Hacker News · ▲ 228 · @ilreb</i>\n🔗 <a href=\"https://deepmind.google/blog/introducing-alphaproof-code/\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50439193\">HN Discussion (90)</a>\n\n<b>4. [System Design] Your TV can see through walls</b>\nHacker News discussion (200 points, 83 comments). Currently trending on Hacker News with 200 developer upvotes and 83 technical comments.\n<i>Hacker News · ▲ 200 · @Curiositry</i>\n🔗 <a href=\"https://maurycyz.com/projects/fading/\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50436410\">HN Discussion (83)</a>\n\n<b>5. [System Design] Queens Public library under ransomware attack e-borrowing suspended</b>\nHacker News discussion (89 points, 66 comments). Currently trending on Hacker News with 89 developer upvotes and 66 technical comments.\n<i>Hacker News · ▲ 89 · @rustyhancock</i>\n🔗 <a href=\"https://connect.queenslibrary.org/\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50437790\">HN Discussion (66)</a>\n\n<b>6. [AI/ML] I Gave My Startup 6 AI Employees. They Talked More Than They Worked.</b>\n330 chat messages, 75 finished tasks, and one analyst who announced work she never did. Currently trending on DEV.to with 12 developer upvotes and 9 technical comments.\n<i>DEV.to · ▲ 12 · @elliot_brenya</i>\n🔗 <a href=\"https://dev.to/elliot_brenya/i-gave-my-startup-6-ai-employees-they-talked-more-than-they-worked-480p\">Read Source</a>\n\n<b>7. [Cloud/DevOps] Day 82: A Password Removed and a Copy That Stayed Put</b>\nDay 82 of DevOps, Day 32 of Azure. Both tasks today returned a cheerful single word that meant less. Currently trending on DEV.to with 15 developer upvotes and 2 technical comments.\n<i>DEV.to · ▲ 15 · @ndcodes</i>\n🔗 <a href=\"https://dev.to/ndcodes/day-82-a-password-removed-and-a-copy-that-stayed-put-35jd\">Read Source</a>\n\n<b>8. [System Design] Top 7 Featured DEV Posts of the Week</b>\nWelcome to this week&#x27;s Top 7, where the DEV editorial team handpicks their favorite posts from the. Currently trending on DEV.to with 5 developer upvotes and 0 technical comments.\n<i>DEV.to · ▲ 5 · @heyitsjem</i>\n🔗 <a href=\"https://dev.to/devteam/top-7-featured-dev-posts-of-the-week-432g\">Read Source</a>",
       "🌐 <b>Global Developer Pulse (Part 2)</b>\n────────────────────────\n\n<b>9. [Security] When to Skip Your Gem Cooldown</b>\nOn November 4, Rails shipped fixes for 21 security advisories, and both apps I work on had a 14-day Bundler cooldown telling us to skip brand-new releases. Here&#x27;s how we patched the same day, where the security bypass leaks, and why Dependabot never opened a Rails PR. Currently trending on DEV.to with 8 developer upvotes and 0 technical comments.\n<i>DEV.to · ▲ 8 · @cseeman</i>\n🔗 <a href=\"https://dev.to/cseeman/when-to-skip-your-gem-cooldown-49ph\">Read Source</a>\n\n<b>10. [Web Dev] I Used gp-grid to Build a React Food Festival App with Advanced Data Grid Features</b>\nI had already explored gp-grid&#x27;s features and capabilities, and I wrote gp-grid: A Free, Open-Source. Currently trending on DEV.to with 85 developer upvotes and 10 technical comments.\n<i>DEV.to · ▲ 85 · @hadil</i>\n🔗 <a href=\"https://dev.to/hadil/i-used-gp-grid-to-build-a-react-food-festival-app-with-advanced-data-grid-features-3l22\">Read Source</a>"
-    ]
-  },
-  {
-    "generated_at": "2026-11-10T01:16:42.340044+00:00",
-    "output_language": "English",
-    "model_used": "llama-3.3-70b-versatile",
-    "editorial_headline": "Curated 6-hour pulse of 10 high-signal engineering stories across Hacker News and DEV.to.",
-    "items": [
-      {
-        "uid": "hn_50429906",
-        "source": "Hacker News",
-        "title": "Claude Fable 5.2 and Mythos 5.2",
-        "category_tag": "[System Design]",
-        "takeaway": "Hacker News discussion (929 points, 556 comments). Currently trending on Hacker News with 929 developer upvotes and 556 technical comments.",
-        "url": "https://www.anthropic.com/claude-fable-and-mythos-5-2",
-        "discussion_url": "https://news.ycombinator.com/item?id=50429906",
-        "author": "meetpateltech",
-        "score": 929,
-        "comments_count": 556,
-        "published_at": "2026-11-09T18:56:29+00:00"
-      },
-      {
-        "uid": "hn_50427362",
-        "source": "Hacker News",
-        "title": "Payments Canada announces launch of Canada's Real-Time Rail (RTR) payment system",
-        "category_tag": "[System Design]",
-        "takeaway": "Hacker News discussion (454 points, 256 comments). Currently trending on Hacker News with 454 developer upvotes and 256 technical comments.",
-        "url": "https://www.payments.ca/canada-launches-real-time-rail-bringing-247-payment-infrastructure-national-economy",
-        "discussion_url": "https://news.ycombinator.com/item?id=50427362",
-        "author": "ocd",
-        "score": 454,
-        "comments_count": 256,
-        "published_at": "2026-11-09T16:00:45+00:00"
-      },
-      {
-        "uid": "hn_50431058",
-        "source": "Hacker News",
-        "title": "USPS now offers official ZIP Code boundary polygons",
-        "category_tag": "[System Design]",
-        "takeaway": "Hacker News discussion (448 points, 220 comments). Currently trending on Hacker News with 448 developer upvotes and 220 technical comments.",
-        "url": "https://postalpro.usps.com/zcb",
-        "discussion_url": "https://news.ycombinator.com/item?id=50431058",
-        "author": "munro",
-        "score": 448,
-        "comments_count": 220,
-        "published_at": "2026-11-09T19:58:59+00:00"
-      },
-      {
-        "uid": "hn_50429426",
-        "source": "Hacker News",
-        "title": "Google Gemini routes personal Drive files and emails to human annotators",
-        "category_tag": "[System Design]",
-        "takeaway": "Hacker News discussion (380 points, 98 comments). Currently trending on Hacker News with 380 developer upvotes and 98 technical comments.",
-        "url": "https://github.com/thisisme6598/gemini_files/",
-        "discussion_url": "https://news.ycombinator.com/item?id=50429426",
-        "author": "gf74918",
-        "score": 380,
-        "comments_count": 98,
-        "published_at": "2026-11-09T18:24:38+00:00"
-      },
-      {
-        "uid": "hn_50431144",
-        "source": "Hacker News",
-        "title": "Claude Fable 5.2 Scores 65 on Artificial Analysis, Highest So Far",
-        "category_tag": "[System Design]",
-        "takeaway": "Hacker News discussion (274 points, 195 comments). Currently trending on Hacker News with 274 developer upvotes and 195 technical comments.",
-        "url": "https://artificialanalysis.ai/models/claude-fable-5-2",
-        "discussion_url": "https://news.ycombinator.com/item?id=50431144",
-        "author": "theanonymousone",
-        "score": 274,
-        "comments_count": 195,
-        "published_at": "2026-11-09T20:04:55+00:00"
-      },
-      {
-        "uid": "devto_4977112",
-        "source": "DEV.to",
-        "title": "Our Looping Factory Cut DEV Page Load Time by 75% and Counting",
-        "category_tag": "[AI/ML]",
-        "takeaway": "A month ago, an average web request on DEV took about 70 milliseconds inside Rails, with P99 response. Currently trending on DEV.to with 71 developer upvotes and 11 technical comments.",
-        "url": "https://dev.to/dailycontext/our-looping-factory-cut-dev-page-load-time-by-75-and-counting-1hnf",
-        "discussion_url": "https://dev.to/dailycontext/our-looping-factory-cut-dev-page-load-time-by-75-and-counting-1hnf",
-        "author": "ben",
-        "score": 71,
-        "comments_count": 11,
-        "published_at": "2026-11-09T16:12:25Z"
-      },
-      {
-        "uid": "devto_4998424",
-        "source": "DEV.to",
-        "title": "The C Trilogy: How Dennis Ritchie, Bjarne Stroustrup, and Anders Hejlsberg Built the Modern World 🏛️",
-        "category_tag": "[System Design]",
-        "takeaway": "Almost every piece of software running on Earth today traces back to three people trying to solve the. Currently trending on DEV.to with 60 developer upvotes and 19 technical comments.",
-        "url": "https://dev.to/devengers/the-c-trilogy-how-dennis-ritchie-bjarne-stroustrup-and-anders-hejlsberg-built-the-modern-world-1onp",
-        "discussion_url": "https://dev.to/devengers/the-c-trilogy-how-dennis-ritchie-bjarne-stroustrup-and-anders-hejlsberg-built-the-modern-world-1onp",
-        "author": "dj29",
-        "score": 60,
-        "comments_count": 19,
-        "published_at": "2026-11-09T15:30:54Z"
-      },
-      {
-        "uid": "devto_5007200",
-        "source": "DEV.to",
-        "title": "How did you end up in tech, and are you staying?",
-        "category_tag": "[System Design]",
-        "takeaway": "Last week you showed me where you code. This week I want to know how you ended up there in the first. Currently trending on DEV.to with 30 developer upvotes and 10 technical comments.",
-        "url": "https://dev.to/maame-codes/how-did-you-end-up-in-tech-and-are-you-staying-4l9b",
-        "discussion_url": "https://dev.to/maame-codes/how-did-you-end-up-in-tech-and-are-you-staying-4l9b",
-        "author": "maame-codes",
-        "score": 30,
-        "comments_count": 10,
-        "published_at": "2026-11-09T23:02:37Z"
-      },
-      {
-        "uid": "devto_4858461",
-        "source": "DEV.to",
-        "title": "A Day In The Life of A Random Coder: A Save Button And a Forward Slash Almost Ruined It",
-        "category_tag": "[System Design]",
-        "takeaway": "After 3 months of work, today was the day to test a brand-new invoicing module for a hardware. Currently trending on DEV.to with 14 developer upvotes and 2 technical comments.",
-        "url": "https://dev.to/canro91/a-day-in-the-life-of-a-random-coder-a-save-button-and-a-forward-slash-almost-ruined-it-22oo",
-        "discussion_url": "https://dev.to/canro91/a-day-in-the-life-of-a-random-coder-a-save-button-and-a-forward-slash-almost-ruined-it-22oo",
-        "author": "canro91",
-        "score": 14,
-        "comments_count": 2,
-        "published_at": "2026-11-09T05:00:00Z"
-      },
-      {
-        "uid": "devto_5003116",
-        "source": "DEV.to",
-        "title": "Take Claude Code Above Average: Let Antigravity Review It",
-        "category_tag": "[AI/ML]",
-        "takeaway": "In November 2026, I spent a day building a small tool with Claude Code: a bridge that lets a second. Currently trending on DEV.to with 14 developer upvotes and 8 technical comments.",
-        "url": "https://dev.to/gde/take-claude-code-above-average-let-antigravity-review-it-1f3g",
-        "discussion_url": "https://dev.to/gde/take-claude-code-above-average-let-antigravity-review-it-1f3g",
-        "author": "kulaone",
-        "score": 14,
-        "comments_count": 8,
-        "published_at": "2026-11-09T08:18:56Z"
-      }
-    ],
-    "telegram_delivery": {
-      "delivered": true,
-      "chunks_sent": 4,
-      "message_ids": [
-        108,
-        109,
-        110,
-        111
-      ],
-      "reason": null,
-      "recipients_count": 2,
-      "delivered_chat_ids": [
-        "7175508208",
-        "6921365227"
-      ]
-    },
-    "formatted_messages": [
-      "🌐 <b>Global Developer Pulse &amp; Tech Digest</b>\n<i>Language: English · 6h Automated Pulse</i>\n\n💡 Curated 6-hour pulse of 10 high-signal engineering stories across Hacker News and DEV.to.\n────────────────────────\n\n<b>1. [System Design] Claude Fable 5.2 and Mythos 5.2</b>\nHacker News discussion (929 points, 556 comments). Currently trending on Hacker News with 929 developer upvotes and 556 technical comments.\n<i>Hacker News · ▲ 929 · @meetpateltech</i>\n🔗 <a href=\"https://www.anthropic.com/claude-fable-and-mythos-5-2\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50429906\">HN Discussion (556)</a>\n\n<b>2. [System Design] Payments Canada announces launch of Canada&#x27;s Real-Time Rail (RTR) payment system</b>\nHacker News discussion (454 points, 256 comments). Currently trending on Hacker News with 454 developer upvotes and 256 technical comments.\n<i>Hacker News · ▲ 454 · @ocd</i>\n🔗 <a href=\"https://www.payments.ca/canada-launches-real-time-rail-bringing-247-payment-infrastructure-national-economy\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50427362\">HN Discussion (256)</a>\n\n<b>3. [System Design] USPS now offers official ZIP Code boundary polygons</b>\nHacker News discussion (448 points, 220 comments). Currently trending on Hacker News with 448 developer upvotes and 220 technical comments.\n<i>Hacker News · ▲ 448 · @munro</i>\n🔗 <a href=\"https://postalpro.usps.com/zcb\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50431058\">HN Discussion (220)</a>\n\n<b>4. [System Design] Google Gemini routes personal Drive files and emails to human annotators</b>\nHacker News discussion (380 points, 98 comments). Currently trending on Hacker News with 380 developer upvotes and 98 technical comments.\n<i>Hacker News · ▲ 380 · @gf74918</i>\n🔗 <a href=\"https://github.com/thisisme6598/gemini_files/\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50429426\">HN Discussion (98)</a>\n\n<b>5. [System Design] Claude Fable 5.2 Scores 65 on Artificial Analysis, Highest So Far</b>\nHacker News discussion (274 points, 195 comments). Currently trending on Hacker News with 274 developer upvotes and 195 technical comments.\n<i>Hacker News · ▲ 274 · @theanonymousone</i>\n🔗 <a href=\"https://artificialanalysis.ai/models/claude-fable-5-2\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50431144\">HN Discussion (195)</a>\n\n<b>6. [AI/ML] Our Looping Factory Cut DEV Page Load Time by 75% and Counting</b>\nA month ago, an average web request on DEV took about 70 milliseconds inside Rails, with P99 response. Currently trending on DEV.to with 71 developer upvotes and 11 technical comments.\n<i>DEV.to · ▲ 71 · @ben</i>\n🔗 <a href=\"https://dev.to/dailycontext/our-looping-factory-cut-dev-page-load-time-by-75-and-counting-1hnf\">Read Source</a>\n\n<b>7. [System Design] The C Trilogy: How Dennis Ritchie, Bjarne Stroustrup, and Anders Hejlsberg Built the Modern World 🏛️</b>\nAlmost every piece of software running on Earth today traces back to three people trying to solve the. Currently trending on DEV.to with 60 developer upvotes and 19 technical comments.\n<i>DEV.to · ▲ 60 · @dj29</i>\n🔗 <a href=\"https://dev.to/devengers/the-c-trilogy-how-dennis-ritchie-bjarne-stroustrup-and-anders-hejlsberg-built-the-modern-world-1onp\">Read Source</a>\n\n<b>8. [System Design] How did you end up in tech, and are you staying?</b>\nLast week you showed me where you code. This week I want to know how you ended up there in the first. Currently trending on DEV.to with 30 developer upvotes and 10 technical comments.\n<i>DEV.to · ▲ 30 · @maame-codes</i>\n🔗 <a href=\"https://dev.to/maame-codes/how-did-you-end-up-in-tech-and-are-you-staying-4l9b\">Read Source</a>",
-      "🌐 <b>Global Developer Pulse (Part 2)</b>\n────────────────────────\n\n<b>9. [System Design] A Day In The Life of A Random Coder: A Save Button And a Forward Slash Almost Ruined It</b>\nAfter 3 months of work, today was the day to test a brand-new invoicing module for a hardware. Currently trending on DEV.to with 14 developer upvotes and 2 technical comments.\n<i>DEV.to · ▲ 14 · @canro91</i>\n🔗 <a href=\"https://dev.to/canro91/a-day-in-the-life-of-a-random-coder-a-save-button-and-a-forward-slash-almost-ruined-it-22oo\">Read Source</a>\n\n<b>10. [AI/ML] Take Claude Code Above Average: Let Antigravity Review It</b>\nIn November 2026, I spent a day building a small tool with Claude Code: a bridge that lets a second. Currently trending on DEV.to with 14 developer upvotes and 8 technical comments.\n<i>DEV.to · ▲ 14 · @kulaone</i>\n🔗 <a href=\"https://dev.to/gde/take-claude-code-above-average-let-antigravity-review-it-1f3g\">Read Source</a>"
     ]
   }
 ]
