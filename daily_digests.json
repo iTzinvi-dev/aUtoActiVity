@@ -1,5 +1,166 @@
 [
   {
+    "generated_at": "2026-12-27T12:49:16.202261+00:00",
+    "output_language": "English",
+    "model_used": "llama-3.3-70b-versatile",
+    "editorial_headline": "Curated 6-hour pulse of 10 high-signal engineering stories across Hacker News and DEV.to.",
+    "items": [
+      {
+        "uid": "hn_51071146",
+        "source": "Hacker News",
+        "title": "Dav1d 1.6.0 Concorde",
+        "category_tag": "[System Design]",
+        "takeaway": "Hacker News discussion (166 points, 36 comments). Currently trending on Hacker News with 166 developer upvotes and 36 technical comments.",
+        "url": "https://jbkempf.com/blog/2026/dav1d-1.6.0/",
+        "discussion_url": "https://news.ycombinator.com/item?id=51071146",
+        "author": "ksec",
+        "score": 166,
+        "comments_count": 36,
+        "published_at": "2026-12-27T06:48:48+00:00"
+      },
+      {
+        "uid": "hn_51072023",
+        "source": "Hacker News",
+        "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+        "category_tag": "[AI/ML]",
+        "takeaway": "Hacker News discussion (160 points, 108 comments). Currently trending on Hacker News with 160 developer upvotes and 108 technical comments.",
+        "url": "https://www.nippon.com/en/articles/-/58275",
+        "discussion_url": "https://news.ycombinator.com/item?id=51072023",
+        "author": "DeepLogin",
+        "score": 160,
+        "comments_count": 108,
+        "published_at": "2026-12-27T09:16:39+00:00"
+      },
+      {
+        "uid": "hn_51070087",
+        "source": "Hacker News",
+        "title": "Meta-review identifies what works and what doesn't, to reduce crime and violence",
+        "category_tag": "[System Design]",
+        "takeaway": "Hacker News discussion (119 points, 158 comments). Currently trending on Hacker News with 119 developer upvotes and 158 technical comments.",
+        "url": "https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and",
+        "discussion_url": "https://news.ycombinator.com/item?id=51070087",
+        "author": "gmays",
+        "score": 119,
+        "comments_count": 158,
+        "published_at": "2026-12-27T03:47:52+00:00"
+      },
+      {
+        "uid": "hn_51070142",
+        "source": "Hacker News",
+        "title": "Dither is a programming language for creative coding",
+        "category_tag": "[System Design]",
+        "takeaway": "Hacker News discussion (110 points, 24 comments). Currently trending on Hacker News with 110 developer upvotes and 24 technical comments.",
+        "url": "https://dither-lang.netlify.app/",
+        "discussion_url": "https://news.ycombinator.com/item?id=51070142",
+        "author": "droidjj",
+        "score": 110,
+        "comments_count": 24,
+        "published_at": "2026-12-27T03:57:34+00:00"
+      },
+      {
+        "uid": "hn_51072633",
+        "source": "Hacker News",
+        "title": "New Collision Attacks on SHA-512 (37- and 38-step practical collisions)",
+        "category_tag": "[System Design]",
+        "takeaway": "Hacker News discussion (101 points, 28 comments). Currently trending on Hacker News with 101 developer upvotes and 28 technical comments.",
+        "url": "https://eprint.iacr.org/2026/3595",
+        "discussion_url": "https://news.ycombinator.com/item?id=51072633",
+        "author": "quantumauditlab",
+        "score": 101,
+        "comments_count": 28,
+        "published_at": "2026-12-27T11:10:56+00:00"
+      },
+      {
+        "uid": "devto_5368333",
+        "source": "DEV.to",
+        "title": "🛡️ Meet the Armoured Adventurers",
+        "category_tag": "[Open Source]",
+        "takeaway": "First, Thank you so much! A big thank you to everyone who joined Armoured. Currently trending on DEV.to with 26 developer upvotes and 6 technical comments.",
+        "url": "https://dev.to/csm-armoured-adventures/meet-the-armoured-adventurers-5a4n",
+        "discussion_url": "https://dev.to/csm-armoured-adventures/meet-the-armoured-adventurers-5a4n",
+        "author": "csm18",
+        "score": 26,
+        "comments_count": 6,
+        "published_at": "2026-12-27T02:54:02Z"
+      },
+      {
+        "uid": "devto_5377151",
+        "source": "DEV.to",
+        "title": "Portfolio Museum Night 🌙🏛️",
+        "category_tag": "[Open Source]",
+        "takeaway": "Welcome, everyone!! 😻 A museum that only opens at night. But this isn't an ordinary museum. It's a. Currently trending on DEV.to with 32 developer upvotes and 1 technical comments.",
+        "url": "https://dev.to/necoz/portfolio-museum-night-4jhp",
+        "discussion_url": "https://dev.to/necoz/portfolio-museum-night-4jhp",
+        "author": "nyaomaru",
+        "score": 32,
+        "comments_count": 1,
+        "published_at": "2026-12-27T12:18:37Z"
+      },
+      {
+        "uid": "devto_5378971",
+        "source": "DEV.to",
+        "title": "Pixels Are Tokens: My AI Tutor Got Every Answer Right, and Sentry Showed It Wasting 67% of Its Tokens",
+        "category_tag": "[AI/ML]",
+        "takeaway": "This is a submission for the Sentry Agent Tracing Challenge A phone photo of one homework page costs. Currently trending on DEV.to with 45 developer upvotes and 28 technical comments.",
+        "url": "https://dev.to/pawan003/pixels-are-tokens-my-ai-tutor-got-every-answer-right-and-sentry-showed-it-wasting-67-of-its-g2",
+        "discussion_url": "https://dev.to/pawan003/pixels-are-tokens-my-ai-tutor-got-every-answer-right-and-sentry-showed-it-wasting-67-of-its-g2",
+        "author": "pawan003",
+        "score": 45,
+        "comments_count": 28,
+        "published_at": "2026-12-26T18:11:13Z"
+      },
+      {
+        "uid": "devto_5378096",
+        "source": "DEV.to",
+        "title": "My AI Wrote a Tutorial. I Trashed It and Started Over.",
+        "category_tag": "[AI/ML]",
+        "takeaway": "A while back, I made an embedded C tutorial with AI. It came together fast, and on a first skim it. Currently trending on DEV.to with 26 developer upvotes and 2 technical comments.",
+        "url": "https://dev.to/embedded/my-ai-wrote-a-tutorial-i-trashed-it-and-started-over-4i48",
+        "discussion_url": "https://dev.to/embedded/my-ai-wrote-a-tutorial-i-trashed-it-and-started-over-4i48",
+        "author": "effessdev",
+        "score": 26,
+        "comments_count": 2,
+        "published_at": "2026-12-27T12:20:18Z"
+      },
+      {
+        "uid": "devto_5384180",
+        "source": "DEV.to",
+        "title": "The Startup Café Weekly ☕ Edition 3, the holiday table",
+        "category_tag": "[Open Source]",
+        "takeaway": "🗓️ Week of 21 to 27 December 2026 · Edition №3 · The holiday table Hey friend, you made it. Take the. Currently trending on DEV.to with 45 developer upvotes and 5 technical comments.",
+        "url": "https://dev.to/startupcafe/the-startup-cafe-weekly-edition-3-the-holiday-table-31gp",
+        "discussion_url": "https://dev.to/startupcafe/the-startup-cafe-weekly-edition-3-the-holiday-table-31gp",
+        "author": "hanzla",
+        "score": 45,
+        "comments_count": 5,
+        "published_at": "2026-12-27T11:18:27Z"
+      }
+    ],
+    "telegram_delivery": {
+      "delivered": true,
+      "chunks_sent": 6,
+      "message_ids": [
+        700,
+        701,
+        702,
+        703,
+        704,
+        705
+      ],
+      "reason": null,
+      "recipients_count": 3,
+      "delivered_chat_ids": [
+        "7175508208",
+        "6921365227",
+        "7047992911"
+      ]
+    },
+    "formatted_messages": [
+      "🌐 <b>Global Developer Pulse &amp; Tech Digest</b>\n<i>Language: English · 6h Automated Pulse</i>\n\n💡 Curated 6-hour pulse of 10 high-signal engineering stories across Hacker News and DEV.to.\n────────────────────────\n\n<b>1. [System Design] Dav1d 1.6.0 Concorde</b>\nHacker News discussion (166 points, 36 comments). Currently trending on Hacker News with 166 developer upvotes and 36 technical comments.\n<i>Hacker News · ▲ 166 · @ksec</i>\n🔗 <a href=\"https://jbkempf.com/blog/2026/dav1d-1.6.0/\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=51071146\">HN Discussion (36)</a>\n\n<b>2. [AI/ML] Japan&#x27;s word of the year is &#x27;gyurareru&#x27;, a term for losing your job to AI</b>\nHacker News discussion (160 points, 108 comments). Currently trending on Hacker News with 160 developer upvotes and 108 technical comments.\n<i>Hacker News · ▲ 160 · @DeepLogin</i>\n🔗 <a href=\"https://www.nippon.com/en/articles/-/58275\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=51072023\">HN Discussion (108)</a>\n\n<b>3. [System Design] Meta-review identifies what works and what doesn&#x27;t, to reduce crime and violence</b>\nHacker News discussion (119 points, 158 comments). Currently trending on Hacker News with 119 developer upvotes and 158 technical comments.\n<i>Hacker News · ▲ 119 · @gmays</i>\n🔗 <a href=\"https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=51070087\">HN Discussion (158)</a>\n\n<b>4. [System Design] Dither is a programming language for creative coding</b>\nHacker News discussion (110 points, 24 comments). Currently trending on Hacker News with 110 developer upvotes and 24 technical comments.\n<i>Hacker News · ▲ 110 · @droidjj</i>\n🔗 <a href=\"https://dither-lang.netlify.app/\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=51070142\">HN Discussion (24)</a>\n\n<b>5. [System Design] New Collision Attacks on SHA-512 (37- and 38-step practical collisions)</b>\nHacker News discussion (101 points, 28 comments). Currently trending on Hacker News with 101 developer upvotes and 28 technical comments.\n<i>Hacker News · ▲ 101 · @quantumauditlab</i>\n🔗 <a href=\"https://eprint.iacr.org/2026/3595\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=51072633\">HN Discussion (28)</a>\n\n<b>6. [Open Source] 🛡️ Meet the Armoured Adventurers</b>\nFirst, Thank you so much! A big thank you to everyone who joined Armoured. Currently trending on DEV.to with 26 developer upvotes and 6 technical comments.\n<i>DEV.to · ▲ 26 · @csm18</i>\n🔗 <a href=\"https://dev.to/csm-armoured-adventures/meet-the-armoured-adventurers-5a4n\">Read Source</a>\n\n<b>7. [Open Source] Portfolio Museum Night 🌙🏛️</b>\nWelcome, everyone!! 😻 A museum that only opens at night. But this isn&#x27;t an ordinary museum. It&#x27;s a. Currently trending on DEV.to with 32 developer upvotes and 1 technical comments.\n<i>DEV.to · ▲ 32 · @nyaomaru</i>\n🔗 <a href=\"https://dev.to/necoz/portfolio-museum-night-4jhp\">Read Source</a>\n\n<b>8. [AI/ML] Pixels Are Tokens: My AI Tutor Got Every Answer Right, and Sentry Showed It Wasting 67% of Its Tokens</b>\nThis is a submission for the Sentry Agent Tracing Challenge A phone photo of one homework page costs. Currently trending on DEV.to with 45 developer upvotes and 28 technical comments.\n<i>DEV.to · ▲ 45 · @pawan003</i>\n🔗 <a href=\"https://dev.to/pawan003/pixels-are-tokens-my-ai-tutor-got-every-answer-right-and-sentry-showed-it-wasting-67-of-its-g2\">Read Source</a>\n\n<b>9. [AI/ML] My AI Wrote a Tutorial. I Trashed It and Started Over.</b>\nA while back, I made an embedded C tutorial with AI. It came together fast, and on a first skim it. Currently trending on DEV.to with 26 developer upvotes and 2 technical comments.\n<i>DEV.to · ▲ 26 · @effessdev</i>\n🔗 <a href=\"https://dev.to/embedded/my-ai-wrote-a-tutorial-i-trashed-it-and-started-over-4i48\">Read Source</a>",
+      "🌐 <b>Global Developer Pulse (Part 2)</b>\n────────────────────────\n\n<b>10. [Open Source] The Startup Café Weekly ☕ Edition 3, the holiday table</b>\n🗓️ Week of 21 to 27 December 2026 · Edition №3 · The holiday table Hey friend, you made it. Take the. Currently trending on DEV.to with 45 developer upvotes and 5 technical comments.\n<i>DEV.to · ▲ 45 · @hanzla</i>\n🔗 <a href=\"https://dev.to/startupcafe/the-startup-cafe-weekly-edition-3-the-holiday-table-31gp\">Read Source</a>"
+    ]
+  },
+  {
     "generated_at": "2026-12-27T04:48:25.149446+00:00",
     "output_language": "English",
     "model_used": "llama-3.3-70b-versatile",
@@ -15868,164 +16029,6 @@
     "formatted_messages": [
       "🌐 <b>Global Developer Pulse &amp; Tech Digest</b>\n<i>Language: English · 6h Automated Pulse</i>\n\n💡 Curated 6-hour pulse of 10 high-signal engineering stories across Hacker News and DEV.to.\n────────────────────────\n\n<b>1. [System Design] Tim Peters has died</b>\n&lt;a href=&quot;https:&amp;#x2F;&amp;#x2F;www.reddit.com&amp;#x2F;r&amp;#x2F;Python&amp;#x2F;s&amp;#x2F;2Cm5dBcvQw&quot; rel=&quot;nofollow&quot;&gt;https:&amp;#x2F;&amp;#x2F;www.reddit.com&amp;#x2F;r&amp;#x2F;Python&amp;#x2F;s&amp;#x2F;2Cm5dBcvQw&lt;/a&gt;. Currently trending on Hacker News with 801 developer upvotes and 83 technical comments.\n<i>Hacker News · ▲ 801 · @ayhanfuat</i>\n🔗 <a href=\"https://discuss.python.org/t/in-memoriam-tim-peters-1952-2026/110028\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50450488\">HN Discussion (83)</a>\n\n<b>2. [AI/ML] AWS emulator</b>\n&lt;a href=&quot;https:&amp;#x2F;&amp;#x2F;www.aboutamazon.com&amp;#x2F;news&amp;#x2F;aws&amp;#x2F;how-autonomous-ai-agents-built-aws-emulator&quot; rel=&quot;nofollow&quot;&gt;https:&amp;#x2F;&amp;#x2F;www.aboutamazon.com&amp;#x2F;news&amp;#x2F;aws&amp;#x2F;how-autonomous-ai-agent...&lt;/a&gt;&lt;p&gt;&lt;a href=&quot;https:&amp;#x2F;&amp;#x2F;www.allthingsdistributed.com&amp;#x2F;2026&amp;#x2F;11&amp;. Currently trending on Hacker News with 605 developer upvotes and 205 technical comments.\n<i>Hacker News · ▲ 605 · @super_linear</i>\n🔗 <a href=\"https://github.com/aws/aws-emulator\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50456631\">HN Discussion (205)</a>\n\n<b>3. [System Design] A false smoke alarm almost drowned Jane Street&#x27;s only NYC datacenter</b>\nHacker News discussion (389 points, 190 comments). Currently trending on Hacker News with 389 developer upvotes and 190 technical comments.\n<i>Hacker News · ▲ 389 · @mbac32768</i>\n🔗 <a href=\"https://michael.bacarella.com/2026/11/10/false-smoke-alarm-jane-street-datacenter/\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50455394\">HN Discussion (190)</a>\n\n<b>4. [AI/ML] United Airlines bans AI agents from booking flights on behalf of travelers</b>\nHacker News discussion (288 points, 268 comments). Currently trending on Hacker News with 288 developer upvotes and 268 technical comments.\n<i>Hacker News · ▲ 288 · @herpderperator</i>\n🔗 <a href=\"https://www.cbsnews.com/news/united-airlines-bans-ai-agents-booking-flights/\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50458900\">HN Discussion (268)</a>\n\n<b>5. [Web Dev] Gemini Decisions API</b>\nHacker News discussion (225 points, 74 comments). Currently trending on Hacker News with 225 developer upvotes and 74 technical comments.\n<i>Hacker News · ▲ 225 · @iamdelirium</i>\n🔗 <a href=\"https://blog.google/innovation-and-ai/technology/developers-tools/gemini-decisions-api/\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50456791\">HN Discussion (74)</a>\n\n<b>6. [Open Source] One Year on DEV.to, 109 Articles Later</b>\nOn November 11, 2025, I registered my DEV.to account. When I checked my dashboard this morning, I was. Currently trending on DEV.to with 43 developer upvotes and 31 technical comments.\n<i>DEV.to · ▲ 43 · @dannwaneri</i>\n🔗 <a href=\"https://dev.to/dannwaneri/one-year-on-devto-109-articles-later-p31\">Read Source</a>\n\n<b>7. [Systems] Meet type-tune! 🦀 Give Your TypeScript Types a Better Home! 😸</b>\nHoi hoi! 👋 I&#x27;m @nyaomaru, a frontend engineer who is actually allergic to crabs! 🙀🦀 Today, I have. Currently trending on DEV.to with 34 developer upvotes and 3 technical comments.\n<i>DEV.to · ▲ 34 · @nyaomaru</i>\n🔗 <a href=\"https://dev.to/necoz/meet-type-tune-give-your-typescript-types-a-better-home-1p6l\">Read Source</a>",
       "🌐 <b>Global Developer Pulse (Part 2)</b>\n────────────────────────\n\n<b>8. [AI/ML] Google AI Classroom Part 9: Gamified &quot;Bingo&quot; Active Presence Verification &amp; Zero-Trust Proctored Exam Mode on Google Cloud</b>\nInteractive Classroom Bingo comprehension checks and zero-trust proctored exam lockdown with forensic .docx dossiers on Google Cloud. Currently trending on DEV.to with 15 developer upvotes and 1 technical comments.\n<i>DEV.to · ▲ 15 · @cyruswong</i>\n🔗 <a href=\"https://dev.to/gde/google-ai-classroom-part-9-gamified-bingo-active-presence-verification-zero-trust-proctored-52dg\">Read Source</a>\n\n<b>9. [System Design] You&#x27;re Spawning Goroutines Wrong: The Visual Architecture Guide That Fixes Go Concurrency Forever</b>\nA visual, 10-minute deep dive into Go runtime architecture. Learn how the GMP scheduler coordinates work-stealing, how 2KB contiguous stacks grow and shrink, how the internal hchan ring buffer performs zero-copy channel transfers, and how to stop silent goroutine leaks in production. Currently trending on DEV.to with 12 developer upvotes and 0 technical comments.\n<i>DEV.to · ▲ 12 · @smtahosin</i>\n🔗 <a href=\"https://dev.to/smtahosin/youre-spawning-goroutines-wrong-the-visual-architecture-guide-that-fixes-go-concurrency-forever-1he0\">Read Source</a>\n\n<b>10. [AI/ML] The Fastest LLM Call Is The One You Never Make</b>\nAt Glean, we tested a model that does not write text. It only makes decisions. In our tests, it. Currently trending on DEV.to with 8 developer upvotes and 1 technical comments.\n<i>DEV.to · ▲ 8 · @chinmay_goyal_glean</i>\n🔗 <a href=\"https://dev.to/dailycontext/the-fastest-llm-call-is-the-one-you-never-make-34lo\">Read Source</a>"
-    ]
-  },
-  {
-    "generated_at": "2026-11-11T13:44:40.793750+00:00",
-    "output_language": "English",
-    "model_used": "llama-3.3-70b-versatile",
-    "editorial_headline": "Curated 6-hour pulse of 10 high-signal engineering stories across Hacker News and DEV.to.",
-    "items": [
-      {
-        "uid": "hn_50446520",
-        "source": "Hacker News",
-        "title": "Apple has new Mac app coming to make running local AI models easy",
-        "category_tag": "[AI/ML]",
-        "takeaway": "Hacker News discussion (350 points, 342 comments). Currently trending on Hacker News with 350 developer upvotes and 342 technical comments.",
-        "url": "https://9to5mac.com/2026/11/10/apple-has-new-mac-app-coming-to-make-running-local-ai-models-easy/",
-        "discussion_url": "https://news.ycombinator.com/item?id=50446520",
-        "author": "linolevan",
-        "score": 350,
-        "comments_count": 342,
-        "published_at": "2026-11-10T21:25:03+00:00"
-      },
-      {
-        "uid": "hn_50449748",
-        "source": "Hacker News",
-        "title": "Protecting SSH Keys with macOS Secure Enclave",
-        "category_tag": "[System Design]",
-        "takeaway": "Hacker News discussion (281 points, 102 comments). Currently trending on Hacker News with 281 developer upvotes and 102 technical comments.",
-        "url": "https://gatezh.com/posts/macos-secure-enclave-ssh-keys/",
-        "discussion_url": "https://news.ycombinator.com/item?id=50449748",
-        "author": "js2",
-        "score": 281,
-        "comments_count": 102,
-        "published_at": "2026-11-11T04:28:57+00:00"
-      },
-      {
-        "uid": "hn_50448921",
-        "source": "Hacker News",
-        "title": "A great old-timey game-programming hack (2013)",
-        "category_tag": "[Security]",
-        "takeaway": "Hacker News discussion (211 points, 43 comments). Currently trending on Hacker News with 211 developer upvotes and 43 technical comments.",
-        "url": "https://blog.moertel.com/posts/2013-12-14-great-old-timey-game-programming-hack.html",
-        "discussion_url": "https://news.ycombinator.com/item?id=50448921",
-        "author": "palsecam",
-        "score": 211,
-        "comments_count": 43,
-        "published_at": "2026-11-11T01:56:31+00:00"
-      },
-      {
-        "uid": "hn_50452455",
-        "source": "Hacker News",
-        "title": "Google SWE points 48 AI agents at NASA Lidar, finds unmapped Maya pyramid in 72h",
-        "category_tag": "[AI/ML]",
-        "takeaway": "Hacker News discussion (184 points, 73 comments). Currently trending on Hacker News with 184 developer upvotes and 73 technical comments.",
-        "url": "https://pietromiotti.com/latest/maya-site/?maya",
-        "discussion_url": "https://news.ycombinator.com/item?id=50452455",
-        "author": "eyvindn",
-        "score": 184,
-        "comments_count": 73,
-        "published_at": "2026-11-11T12:05:22+00:00"
-      },
-      {
-        "uid": "hn_50450007",
-        "source": "Hacker News",
-        "title": "Greg Kurtzer's Ginux is now a userspace kernel",
-        "category_tag": "[Systems]",
-        "takeaway": "Hacker News discussion (92 points, 50 comments). Currently trending on Hacker News with 92 developer upvotes and 50 technical comments.",
-        "url": "https://github.com/gmkurtzer/ginux",
-        "discussion_url": "https://news.ycombinator.com/item?id=50450007",
-        "author": "d3Xt3r",
-        "score": 92,
-        "comments_count": 50,
-        "published_at": "2026-11-11T05:25:54+00:00"
-      },
-      {
-        "uid": "devto_5015589",
-        "source": "DEV.to",
-        "title": "We Keep Hearing About AI Productivity. The QA Group Chat Told a Different Story.",
-        "category_tag": "[AI/ML]",
-        "takeaway": "An anonymous poll, a debate about multimodal testing, and some uncomfortable questions about who. Currently trending on DEV.to with 61 developer upvotes and 25 technical comments.",
-        "url": "https://dev.to/xulingfeng/we-keep-hearing-about-ai-productivity-the-qa-group-chat-told-a-different-story-2nma",
-        "discussion_url": "https://dev.to/xulingfeng/we-keep-hearing-about-ai-productivity-the-qa-group-chat-told-a-different-story-2nma",
-        "author": "xulingfeng",
-        "score": 61,
-        "comments_count": 25,
-        "published_at": "2026-11-11T08:35:15Z"
-      },
-      {
-        "uid": "devto_5016771",
-        "source": "DEV.to",
-        "title": "AI can write code, but the magic of a first project is unmatched! 🗽",
-        "category_tag": "[AI/ML]",
-        "takeaway": "Namaste dev community! 👋 Today, I’m sharing a very special project of mine. It's a web page. Currently trending on DEV.to with 47 developer upvotes and 7 technical comments.",
-        "url": "https://dev.to/necoz/ai-can-write-code-but-the-magic-of-a-first-project-is-unmatched-30c4",
-        "discussion_url": "https://dev.to/necoz/ai-can-write-code-but-the-magic-of-a-first-project-is-unmatched-30c4",
-        "author": "star123",
-        "score": 47,
-        "comments_count": 7,
-        "published_at": "2026-11-11T12:18:29Z"
-      },
-      {
-        "uid": "devto_5015013",
-        "source": "DEV.to",
-        "title": "Part 5: The Control That Protected an Empty Bucket",
-        "category_tag": "[AI/ML]",
-        "takeaway": "This is Part 5 of a series building an HL7 v2 to FHIR R4 interoperability service in public. The. Currently trending on DEV.to with 15 developer upvotes and 0 technical comments.",
-        "url": "https://dev.to/ndcodes/part-5-the-control-that-protected-an-empty-bucket-e1j",
-        "discussion_url": "https://dev.to/ndcodes/part-5-the-control-that-protected-an-empty-bucket-e1j",
-        "author": "ndcodes",
-        "score": 15,
-        "comments_count": 0,
-        "published_at": "2026-11-11T06:32:19Z"
-      },
-      {
-        "uid": "devto_5013885",
-        "source": "DEV.to",
-        "title": "A Small Laptop Is a Full Build Kit: Bootstrapping with a Chromebook, Claude, and GitHub",
-        "category_tag": "[AI/ML]",
-        "takeaway": "A small laptop is a full build kit. Here's how far mine went. TL;DR: A reader suggested I publish. Currently trending on DEV.to with 9 developer upvotes and 3 technical comments.",
-        "url": "https://dev.to/earlgreyhot1701d/a-small-laptop-is-a-full-build-kit-bootstrapping-with-a-chromebook-claude-and-github-4j16",
-        "discussion_url": "https://dev.to/earlgreyhot1701d/a-small-laptop-is-a-full-build-kit-bootstrapping-with-a-chromebook-claude-and-github-4j16",
-        "author": "earlgreyhot1701d",
-        "score": 9,
-        "comments_count": 3,
-        "published_at": "2026-11-11T02:41:57Z"
-      },
-      {
-        "uid": "devto_5011732",
-        "source": "DEV.to",
-        "title": "Blazor Native: HTML and CSS Without a Browser",
-        "category_tag": "[Web Dev]",
-        "takeaway": "Almost 14 years ago, I had an idea: what if you could build a cross-platform desktop UI with HTML and. Currently trending on DEV.to with 4 developer upvotes and 0 technical comments.",
-        "url": "https://dev.to/florianrappl/blazor-native-html-and-css-without-a-browser-340o",
-        "discussion_url": "https://dev.to/florianrappl/blazor-native-html-and-css-without-a-browser-340o",
-        "author": "florianrappl",
-        "score": 4,
-        "comments_count": 0,
-        "published_at": "2026-11-10T15:45:27Z"
-      }
-    ],
-    "telegram_delivery": {
-      "delivered": true,
-      "chunks_sent": 4,
-      "message_ids": [
-        124,
-        125,
-        126,
-        127
-      ],
-      "reason": null,
-      "recipients_count": 2,
-      "delivered_chat_ids": [
-        "7175508208",
-        "6921365227"
-      ]
-    },
-    "formatted_messages": [
-      "🌐 <b>Global Developer Pulse &amp; Tech Digest</b>\n<i>Language: English · 6h Automated Pulse</i>\n\n💡 Curated 6-hour pulse of 10 high-signal engineering stories across Hacker News and DEV.to.\n────────────────────────\n\n<b>1. [AI/ML] Apple has new Mac app coming to make running local AI models easy</b>\nHacker News discussion (350 points, 342 comments). Currently trending on Hacker News with 350 developer upvotes and 342 technical comments.\n<i>Hacker News · ▲ 350 · @linolevan</i>\n🔗 <a href=\"https://9to5mac.com/2026/11/10/apple-has-new-mac-app-coming-to-make-running-local-ai-models-easy/\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50446520\">HN Discussion (342)</a>\n\n<b>2. [System Design] Protecting SSH Keys with macOS Secure Enclave</b>\nHacker News discussion (281 points, 102 comments). Currently trending on Hacker News with 281 developer upvotes and 102 technical comments.\n<i>Hacker News · ▲ 281 · @js2</i>\n🔗 <a href=\"https://gatezh.com/posts/macos-secure-enclave-ssh-keys/\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50449748\">HN Discussion (102)</a>\n\n<b>3. [Security] A great old-timey game-programming hack (2013)</b>\nHacker News discussion (211 points, 43 comments). Currently trending on Hacker News with 211 developer upvotes and 43 technical comments.\n<i>Hacker News · ▲ 211 · @palsecam</i>\n🔗 <a href=\"https://blog.moertel.com/posts/2013-12-14-great-old-timey-game-programming-hack.html\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50448921\">HN Discussion (43)</a>\n\n<b>4. [AI/ML] Google SWE points 48 AI agents at NASA Lidar, finds unmapped Maya pyramid in 72h</b>\nHacker News discussion (184 points, 73 comments). Currently trending on Hacker News with 184 developer upvotes and 73 technical comments.\n<i>Hacker News · ▲ 184 · @eyvindn</i>\n🔗 <a href=\"https://pietromiotti.com/latest/maya-site/?maya\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50452455\">HN Discussion (73)</a>\n\n<b>5. [Systems] Greg Kurtzer&#x27;s Ginux is now a userspace kernel</b>\nHacker News discussion (92 points, 50 comments). Currently trending on Hacker News with 92 developer upvotes and 50 technical comments.\n<i>Hacker News · ▲ 92 · @d3Xt3r</i>\n🔗 <a href=\"https://github.com/gmkurtzer/ginux\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50450007\">HN Discussion (50)</a>\n\n<b>6. [AI/ML] We Keep Hearing About AI Productivity. The QA Group Chat Told a Different Story.</b>\nAn anonymous poll, a debate about multimodal testing, and some uncomfortable questions about who. Currently trending on DEV.to with 61 developer upvotes and 25 technical comments.\n<i>DEV.to · ▲ 61 · @xulingfeng</i>\n🔗 <a href=\"https://dev.to/xulingfeng/we-keep-hearing-about-ai-productivity-the-qa-group-chat-told-a-different-story-2nma\">Read Source</a>\n\n<b>7. [AI/ML] AI can write code, but the magic of a first project is unmatched! 🗽</b>\nNamaste dev community! 👋 Today, I’m sharing a very special project of mine. It&#x27;s a web page. Currently trending on DEV.to with 47 developer upvotes and 7 technical comments.\n<i>DEV.to · ▲ 47 · @star123</i>\n🔗 <a href=\"https://dev.to/necoz/ai-can-write-code-but-the-magic-of-a-first-project-is-unmatched-30c4\">Read Source</a>\n\n<b>8. [AI/ML] Part 5: The Control That Protected an Empty Bucket</b>\nThis is Part 5 of a series building an HL7 v2 to FHIR R4 interoperability service in public. The. Currently trending on DEV.to with 15 developer upvotes and 0 technical comments.\n<i>DEV.to · ▲ 15 · @ndcodes</i>\n🔗 <a href=\"https://dev.to/ndcodes/part-5-the-control-that-protected-an-empty-bucket-e1j\">Read Source</a>",
-      "🌐 <b>Global Developer Pulse (Part 2)</b>\n────────────────────────\n\n<b>9. [AI/ML] A Small Laptop Is a Full Build Kit: Bootstrapping with a Chromebook, Claude, and GitHub</b>\nA small laptop is a full build kit. Here&#x27;s how far mine went. TL;DR: A reader suggested I publish. Currently trending on DEV.to with 9 developer upvotes and 3 technical comments.\n<i>DEV.to · ▲ 9 · @earlgreyhot1701d</i>\n🔗 <a href=\"https://dev.to/earlgreyhot1701d/a-small-laptop-is-a-full-build-kit-bootstrapping-with-a-chromebook-claude-and-github-4j16\">Read Source</a>\n\n<b>10. [Web Dev] Blazor Native: HTML and CSS Without a Browser</b>\nAlmost 14 years ago, I had an idea: what if you could build a cross-platform desktop UI with HTML and. Currently trending on DEV.to with 4 developer upvotes and 0 technical comments.\n<i>DEV.to · ▲ 4 · @florianrappl</i>\n🔗 <a href=\"https://dev.to/florianrappl/blazor-native-html-and-css-without-a-browser-340o\">Read Source</a>"
     ]
   }
 ]
