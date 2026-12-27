@@ -1,5 +1,166 @@
 [
   {
+    "generated_at": "2026-12-27T04:48:25.149446+00:00",
+    "output_language": "English",
+    "model_used": "llama-3.3-70b-versatile",
+    "editorial_headline": "Curated 6-hour pulse of 10 high-signal engineering stories across Hacker News and DEV.to.",
+    "items": [
+      {
+        "uid": "hn_51066416",
+        "source": "Hacker News",
+        "title": "UK Pirate Radio – Archive of British pirate radio stations",
+        "category_tag": "[System Design]",
+        "takeaway": "Hacker News discussion (157 points, 42 comments). Currently trending on Hacker News with 157 developer upvotes and 42 technical comments.",
+        "url": "https://ukpirateradio.co.uk/",
+        "discussion_url": "https://news.ycombinator.com/item?id=51066416",
+        "author": "rdmuser",
+        "score": 157,
+        "comments_count": 42,
+        "published_at": "2026-12-26T20:44:20+00:00"
+      },
+      {
+        "uid": "hn_51066798",
+        "source": "Hacker News",
+        "title": "Is buffer overflow detection already clean in Qwen3-32B?",
+        "category_tag": "[System Design]",
+        "takeaway": "Hacker News discussion (140 points, 33 comments). Currently trending on Hacker News with 140 developer upvotes and 33 technical comments.",
+        "url": "https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b",
+        "discussion_url": "https://news.ycombinator.com/item?id=51066798",
+        "author": "dguard",
+        "score": 140,
+        "comments_count": 33,
+        "published_at": "2026-12-26T21:18:28+00:00"
+      },
+      {
+        "uid": "hn_51065904",
+        "source": "Hacker News",
+        "title": "Filling arbitrary shapes with non-overlapping procedural floral patterns",
+        "category_tag": "[System Design]",
+        "takeaway": "Hacker News discussion (94 points, 5 comments). Currently trending on Hacker News with 94 developer upvotes and 5 technical comments.",
+        "url": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
+        "discussion_url": "https://news.ycombinator.com/item?id=51065904",
+        "author": "ndr",
+        "score": 94,
+        "comments_count": 5,
+        "published_at": "2026-12-26T20:01:22+00:00"
+      },
+      {
+        "uid": "hn_51068052",
+        "source": "Hacker News",
+        "title": "The Art of the Holzhausen",
+        "category_tag": "[System Design]",
+        "takeaway": "Hacker News discussion (44 points, 10 comments). Currently trending on Hacker News with 44 developer upvotes and 10 technical comments.",
+        "url": "https://slate.com/life/2026/01/holzhausen-woodpile-stack-house-german-scandinavian.html",
+        "discussion_url": "https://news.ycombinator.com/item?id=51068052",
+        "author": "flannery",
+        "score": 44,
+        "comments_count": 10,
+        "published_at": "2026-12-26T23:19:56+00:00"
+      },
+      {
+        "uid": "hn_51069669",
+        "source": "Hacker News",
+        "title": "Ask HN: How Would AI Smell?",
+        "category_tag": "[AI/ML]",
+        "takeaway": "If we&#x27;re trying to achieve omnimodal ASI, how would it know what smells are in a room?<p>Would a future model have an &quot;e-nose&quot; device? Are there any people who are working on this type of technology?. Currently trending on Hacker News with 38 developer upvotes and 44 technical comments.",
+        "url": "https://news.ycombinator.com/item?id=51069669",
+        "discussion_url": "https://news.ycombinator.com/item?id=51069669",
+        "author": "alexgyurov",
+        "score": 38,
+        "comments_count": 44,
+        "published_at": "2026-12-27T02:48:26+00:00"
+      },
+      {
+        "uid": "devto_5380866",
+        "source": "DEV.to",
+        "title": "Build a Rust GPU Driver and Serve Gemma 4 on an RTX 3050, Step by Step",
+        "category_tag": "[AI/ML]",
+        "takeaway": "Build nvdriver, a clean-room Rust kernel driver for NVIDIA GPUs, load it on an 8 GB RTX 3050 beside NVIDIA's own 580 libraries, and serve Gemma 4 E2B on it with llama.cpp. Currently trending on DEV.to with 2 developer upvotes and 0 technical comments.",
+        "url": "https://dev.to/gde/build-a-rust-gpu-driver-and-serve-gemma-4-on-an-rtx-3050-step-by-step-3nbh",
+        "discussion_url": "https://dev.to/gde/build-a-rust-gpu-driver-and-serve-gemma-4-on-an-rtx-3050-step-by-step-3nbh",
+        "author": "xbill",
+        "score": 2,
+        "comments_count": 0,
+        "published_at": "2026-12-27T01:38:14Z"
+      },
+      {
+        "uid": "devto_5374064",
+        "source": "DEV.to",
+        "title": "If One API Request Takes 120ms, How Can a Server Handle 1,000 Requests per Second?",
+        "category_tag": "[System Design]",
+        "takeaway": "So these days, I'm going a bit deeper into backend engineering and system design. And while learning. Currently trending on DEV.to with 30 developer upvotes and 34 technical comments.",
+        "url": "https://dev.to/taqui/if-one-api-request-takes-120ms-how-can-a-server-handle-1000-requests-per-second-48gl",
+        "discussion_url": "https://dev.to/taqui/if-one-api-request-takes-120ms-how-can-a-server-handle-1000-requests-per-second-48gl",
+        "author": "taqui",
+        "score": 30,
+        "comments_count": 34,
+        "published_at": "2026-12-26T06:15:48Z"
+      },
+      {
+        "uid": "devto_5373655",
+        "source": "DEV.to",
+        "title": "One Sentry, Four Architectures: What Traces Revealed About Agents, Extensions, and Hidden Failures",
+        "category_tag": "[AI/ML]",
+        "takeaway": "This is a submission for the Sentry Agent Tracing Challenge. What I Built When I read the. Currently trending on DEV.to with 7 developer upvotes and 10 technical comments.",
+        "url": "https://dev.to/ujja/one-sentry-four-architectures-what-traces-revealed-about-agents-extensions-and-hidden-failures-10n0",
+        "discussion_url": "https://dev.to/ujja/one-sentry-four-architectures-what-traces-revealed-about-agents-extensions-and-hidden-failures-10n0",
+        "author": "ujja",
+        "score": 7,
+        "comments_count": 10,
+        "published_at": "2026-12-26T13:44:16Z"
+      },
+      {
+        "uid": "devto_5376311",
+        "source": "DEV.to",
+        "title": "Did Google Delete a Post Because Of My Comment? That's Kinda Lame, Tho!",
+        "category_tag": "[AI/ML]",
+        "takeaway": "Hey everyone 👋, Today's post is a little different, but it still falls into the category of my. Currently trending on DEV.to with 26 developer upvotes and 25 technical comments.",
+        "url": "https://dev.to/wiseai/did-google-delete-a-post-because-of-my-comment-thats-kinda-lame-tho-6nj",
+        "discussion_url": "https://dev.to/wiseai/did-google-delete-a-post-because-of-my-comment-thats-kinda-lame-tho-6nj",
+        "author": "wiseai",
+        "score": 26,
+        "comments_count": 25,
+        "published_at": "2026-12-26T11:58:20Z"
+      },
+      {
+        "uid": "devto_5379889",
+        "source": "DEV.to",
+        "title": "BreathCraft: A Cozy Bio-Responsive Ocean Cove Powered by Presage SmartSpectra SDK",
+        "category_tag": "[System Design]",
+        "takeaway": "This is a submission for the Presage SmartSpectra SDK Challenge: Round Two What I. Currently trending on DEV.to with 5 developer upvotes and 0 technical comments.",
+        "url": "https://dev.to/robinamirbahar/breathcraft-a-cozy-bio-responsive-ocean-cove-powered-by-presage-smartspectra-sdk-50mo",
+        "discussion_url": "https://dev.to/robinamirbahar/breathcraft-a-cozy-bio-responsive-ocean-cove-powered-by-presage-smartspectra-sdk-50mo",
+        "author": "robinamirbahar",
+        "score": 5,
+        "comments_count": 0,
+        "published_at": "2026-12-26T21:37:03Z"
+      }
+    ],
+    "telegram_delivery": {
+      "delivered": true,
+      "chunks_sent": 6,
+      "message_ids": [
+        694,
+        695,
+        696,
+        697,
+        698,
+        699
+      ],
+      "reason": null,
+      "recipients_count": 3,
+      "delivered_chat_ids": [
+        "7175508208",
+        "6921365227",
+        "7047992911"
+      ]
+    },
+    "formatted_messages": [
+      "🌐 <b>Global Developer Pulse &amp; Tech Digest</b>\n<i>Language: English · 6h Automated Pulse</i>\n\n💡 Curated 6-hour pulse of 10 high-signal engineering stories across Hacker News and DEV.to.\n────────────────────────\n\n<b>1. [System Design] UK Pirate Radio – Archive of British pirate radio stations</b>\nHacker News discussion (157 points, 42 comments). Currently trending on Hacker News with 157 developer upvotes and 42 technical comments.\n<i>Hacker News · ▲ 157 · @rdmuser</i>\n🔗 <a href=\"https://ukpirateradio.co.uk/\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=51066416\">HN Discussion (42)</a>\n\n<b>2. [System Design] Is buffer overflow detection already clean in Qwen3-32B?</b>\nHacker News discussion (140 points, 33 comments). Currently trending on Hacker News with 140 developer upvotes and 33 technical comments.\n<i>Hacker News · ▲ 140 · @dguard</i>\n🔗 <a href=\"https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=51066798\">HN Discussion (33)</a>\n\n<b>3. [System Design] Filling arbitrary shapes with non-overlapping procedural floral patterns</b>\nHacker News discussion (94 points, 5 comments). Currently trending on Hacker News with 94 developer upvotes and 5 technical comments.\n<i>Hacker News · ▲ 94 · @ndr</i>\n🔗 <a href=\"https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=51065904\">HN Discussion (5)</a>\n\n<b>4. [System Design] The Art of the Holzhausen</b>\nHacker News discussion (44 points, 10 comments). Currently trending on Hacker News with 44 developer upvotes and 10 technical comments.\n<i>Hacker News · ▲ 44 · @flannery</i>\n🔗 <a href=\"https://slate.com/life/2026/01/holzhausen-woodpile-stack-house-german-scandinavian.html\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=51068052\">HN Discussion (10)</a>\n\n<b>5. [AI/ML] Ask HN: How Would AI Smell?</b>\nIf we&amp;#x27;re trying to achieve omnimodal ASI, how would it know what smells are in a room?&lt;p&gt;Would a future model have an &amp;quot;e-nose&amp;quot; device? Are there any people who are working on this type of technology?. Currently trending on Hacker News with 38 developer upvotes and 44 technical comments.\n<i>Hacker News · ▲ 38 · @alexgyurov</i>\n🔗 <a href=\"https://news.ycombinator.com/item?id=51069669\">Read Source</a>\n\n<b>6. [AI/ML] Build a Rust GPU Driver and Serve Gemma 4 on an RTX 3050, Step by Step</b>\nBuild nvdriver, a clean-room Rust kernel driver for NVIDIA GPUs, load it on an 8 GB RTX 3050 beside NVIDIA&#x27;s own 580 libraries, and serve Gemma 4 E2B on it with llama.cpp. Currently trending on DEV.to with 2 developer upvotes and 0 technical comments.\n<i>DEV.to · ▲ 2 · @xbill</i>\n🔗 <a href=\"https://dev.to/gde/build-a-rust-gpu-driver-and-serve-gemma-4-on-an-rtx-3050-step-by-step-3nbh\">Read Source</a>\n\n<b>7. [System Design] If One API Request Takes 120ms, How Can a Server Handle 1,000 Requests per Second?</b>\nSo these days, I&#x27;m going a bit deeper into backend engineering and system design. And while learning. Currently trending on DEV.to with 30 developer upvotes and 34 technical comments.\n<i>DEV.to · ▲ 30 · @taqui</i>\n🔗 <a href=\"https://dev.to/taqui/if-one-api-request-takes-120ms-how-can-a-server-handle-1000-requests-per-second-48gl\">Read Source</a>\n\n<b>8. [AI/ML] One Sentry, Four Architectures: What Traces Revealed About Agents, Extensions, and Hidden Failures</b>\nThis is a submission for the Sentry Agent Tracing Challenge. What I Built When I read the. Currently trending on DEV.to with 7 developer upvotes and 10 technical comments.\n<i>DEV.to · ▲ 7 · @ujja</i>\n🔗 <a href=\"https://dev.to/ujja/one-sentry-four-architectures-what-traces-revealed-about-agents-extensions-and-hidden-failures-10n0\">Read Source</a>",
+      "🌐 <b>Global Developer Pulse (Part 2)</b>\n────────────────────────\n\n<b>9. [AI/ML] Did Google Delete a Post Because Of My Comment? That&#x27;s Kinda Lame, Tho!</b>\nHey everyone 👋, Today&#x27;s post is a little different, but it still falls into the category of my. Currently trending on DEV.to with 26 developer upvotes and 25 technical comments.\n<i>DEV.to · ▲ 26 · @wiseai</i>\n🔗 <a href=\"https://dev.to/wiseai/did-google-delete-a-post-because-of-my-comment-thats-kinda-lame-tho-6nj\">Read Source</a>\n\n<b>10. [System Design] BreathCraft: A Cozy Bio-Responsive Ocean Cove Powered by Presage SmartSpectra SDK</b>\nThis is a submission for the Presage SmartSpectra SDK Challenge: Round Two What I. Currently trending on DEV.to with 5 developer upvotes and 0 technical comments.\n<i>DEV.to · ▲ 5 · @robinamirbahar</i>\n🔗 <a href=\"https://dev.to/robinamirbahar/breathcraft-a-cozy-bio-responsive-ocean-cove-powered-by-presage-smartspectra-sdk-50mo\">Read Source</a>"
+    ]
+  },
+  {
     "generated_at": "2026-12-26T21:30:05.894910+00:00",
     "output_language": "English",
     "model_used": "llama-3.3-70b-versatile",
@@ -15865,164 +16026,6 @@
     "formatted_messages": [
       "🌐 <b>Global Developer Pulse &amp; Tech Digest</b>\n<i>Language: English · 6h Automated Pulse</i>\n\n💡 Curated 6-hour pulse of 10 high-signal engineering stories across Hacker News and DEV.to.\n────────────────────────\n\n<b>1. [AI/ML] Apple has new Mac app coming to make running local AI models easy</b>\nHacker News discussion (350 points, 342 comments). Currently trending on Hacker News with 350 developer upvotes and 342 technical comments.\n<i>Hacker News · ▲ 350 · @linolevan</i>\n🔗 <a href=\"https://9to5mac.com/2026/11/10/apple-has-new-mac-app-coming-to-make-running-local-ai-models-easy/\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50446520\">HN Discussion (342)</a>\n\n<b>2. [System Design] Protecting SSH Keys with macOS Secure Enclave</b>\nHacker News discussion (281 points, 102 comments). Currently trending on Hacker News with 281 developer upvotes and 102 technical comments.\n<i>Hacker News · ▲ 281 · @js2</i>\n🔗 <a href=\"https://gatezh.com/posts/macos-secure-enclave-ssh-keys/\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50449748\">HN Discussion (102)</a>\n\n<b>3. [Security] A great old-timey game-programming hack (2013)</b>\nHacker News discussion (211 points, 43 comments). Currently trending on Hacker News with 211 developer upvotes and 43 technical comments.\n<i>Hacker News · ▲ 211 · @palsecam</i>\n🔗 <a href=\"https://blog.moertel.com/posts/2013-12-14-great-old-timey-game-programming-hack.html\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50448921\">HN Discussion (43)</a>\n\n<b>4. [AI/ML] Google SWE points 48 AI agents at NASA Lidar, finds unmapped Maya pyramid in 72h</b>\nHacker News discussion (184 points, 73 comments). Currently trending on Hacker News with 184 developer upvotes and 73 technical comments.\n<i>Hacker News · ▲ 184 · @eyvindn</i>\n🔗 <a href=\"https://pietromiotti.com/latest/maya-site/?maya\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50452455\">HN Discussion (73)</a>\n\n<b>5. [Systems] Greg Kurtzer&#x27;s Ginux is now a userspace kernel</b>\nHacker News discussion (92 points, 50 comments). Currently trending on Hacker News with 92 developer upvotes and 50 technical comments.\n<i>Hacker News · ▲ 92 · @d3Xt3r</i>\n🔗 <a href=\"https://github.com/gmkurtzer/ginux\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50450007\">HN Discussion (50)</a>\n\n<b>6. [AI/ML] We Keep Hearing About AI Productivity. The QA Group Chat Told a Different Story.</b>\nAn anonymous poll, a debate about multimodal testing, and some uncomfortable questions about who. Currently trending on DEV.to with 61 developer upvotes and 25 technical comments.\n<i>DEV.to · ▲ 61 · @xulingfeng</i>\n🔗 <a href=\"https://dev.to/xulingfeng/we-keep-hearing-about-ai-productivity-the-qa-group-chat-told-a-different-story-2nma\">Read Source</a>\n\n<b>7. [AI/ML] AI can write code, but the magic of a first project is unmatched! 🗽</b>\nNamaste dev community! 👋 Today, I’m sharing a very special project of mine. It&#x27;s a web page. Currently trending on DEV.to with 47 developer upvotes and 7 technical comments.\n<i>DEV.to · ▲ 47 · @star123</i>\n🔗 <a href=\"https://dev.to/necoz/ai-can-write-code-but-the-magic-of-a-first-project-is-unmatched-30c4\">Read Source</a>\n\n<b>8. [AI/ML] Part 5: The Control That Protected an Empty Bucket</b>\nThis is Part 5 of a series building an HL7 v2 to FHIR R4 interoperability service in public. The. Currently trending on DEV.to with 15 developer upvotes and 0 technical comments.\n<i>DEV.to · ▲ 15 · @ndcodes</i>\n🔗 <a href=\"https://dev.to/ndcodes/part-5-the-control-that-protected-an-empty-bucket-e1j\">Read Source</a>",
       "🌐 <b>Global Developer Pulse (Part 2)</b>\n────────────────────────\n\n<b>9. [AI/ML] A Small Laptop Is a Full Build Kit: Bootstrapping with a Chromebook, Claude, and GitHub</b>\nA small laptop is a full build kit. Here&#x27;s how far mine went. TL;DR: A reader suggested I publish. Currently trending on DEV.to with 9 developer upvotes and 3 technical comments.\n<i>DEV.to · ▲ 9 · @earlgreyhot1701d</i>\n🔗 <a href=\"https://dev.to/earlgreyhot1701d/a-small-laptop-is-a-full-build-kit-bootstrapping-with-a-chromebook-claude-and-github-4j16\">Read Source</a>\n\n<b>10. [Web Dev] Blazor Native: HTML and CSS Without a Browser</b>\nAlmost 14 years ago, I had an idea: what if you could build a cross-platform desktop UI with HTML and. Currently trending on DEV.to with 4 developer upvotes and 0 technical comments.\n<i>DEV.to · ▲ 4 · @florianrappl</i>\n🔗 <a href=\"https://dev.to/florianrappl/blazor-native-html-and-css-without-a-browser-340o\">Read Source</a>"
-    ]
-  },
-  {
-    "generated_at": "2026-11-11T05:11:35.466159+00:00",
-    "output_language": "English",
-    "model_used": "llama-3.3-70b-versatile",
-    "editorial_headline": "Curated 6-hour pulse of 10 high-signal engineering stories across Hacker News and DEV.to.",
-    "items": [
-      {
-        "uid": "hn_50445401",
-        "source": "Hacker News",
-        "title": "Scion is back and is going to sell a kei truck in America",
-        "category_tag": "[System Design]",
-        "takeaway": "Hacker News discussion (399 points, 283 comments). Currently trending on Hacker News with 399 developer upvotes and 283 technical comments.",
-        "url": "https://www.theautopian.com/scion-is-back-and-its-going-to-sell-a-freaking-kei-truck-in-america/",
-        "discussion_url": "https://news.ycombinator.com/item?id=50445401",
-        "author": "NaOH",
-        "score": 399,
-        "comments_count": 283,
-        "published_at": "2026-11-10T19:50:46+00:00"
-      },
-      {
-        "uid": "hn_50447074",
-        "source": "Hacker News",
-        "title": "Tracking Anthropic-discovered vulnerabilities",
-        "category_tag": "[System Design]",
-        "takeaway": "Hacker News discussion (358 points, 164 comments). Currently trending on Hacker News with 358 developer upvotes and 164 technical comments.",
-        "url": "https://www.vulncheck.com/blog/anthropic-glasswing-november-update",
-        "discussion_url": "https://news.ycombinator.com/item?id=50447074",
-        "author": "panic",
-        "score": 358,
-        "comments_count": 164,
-        "published_at": "2026-11-10T22:17:56+00:00"
-      },
-      {
-        "uid": "hn_50444129",
-        "source": "Hacker News",
-        "title": "Starlink Mini 2",
-        "category_tag": "[System Design]",
-        "takeaway": "Hacker News discussion (336 points, 340 comments). Currently trending on Hacker News with 336 developer upvotes and 340 technical comments.",
-        "url": "https://starlink.com/mini-2",
-        "discussion_url": "https://news.ycombinator.com/item?id=50444129",
-        "author": "robertjfclarke",
-        "score": 336,
-        "comments_count": 340,
-        "published_at": "2026-11-10T18:22:32+00:00"
-      },
-      {
-        "uid": "hn_50446246",
-        "source": "Hacker News",
-        "title": "Six Math Essentials",
-        "category_tag": "[System Design]",
-        "takeaway": "Hacker News discussion (184 points, 32 comments). Currently trending on Hacker News with 184 developer upvotes and 32 technical comments.",
-        "url": "https://teorth.github.io/tao-web/six-math-essentials.html",
-        "discussion_url": "https://news.ycombinator.com/item?id=50446246",
-        "author": "digital55",
-        "score": 184,
-        "comments_count": 32,
-        "published_at": "2026-11-10T20:58:44+00:00"
-      },
-      {
-        "uid": "hn_50442225",
-        "source": "Hacker News",
-        "title": "Announcing .NET 11",
-        "category_tag": "[System Design]",
-        "takeaway": "<a href=\"https:&#x2F;&#x2F;learn.microsoft.com&#x2F;en-us&#x2F;dotnet&#x2F;core&#x2F;whats-new&#x2F;dotnet-11&#x2F;runtime\" rel=\"nofollow\">https:&#x2F;&#x2F;learn.microsoft.com&#x2F;en-us&#x2F;dotnet&#x2F;core&#x2F;whats-new&#x2F;dotn...</a>. Currently trending on Hacker News with 104 developer upvotes and 191 technical comments.",
-        "url": "https://devblogs.microsoft.com/dotnet/announcing-dotnet-11/",
-        "discussion_url": "https://news.ycombinator.com/item?id=50442225",
-        "author": "runesoerensen",
-        "score": 104,
-        "comments_count": 191,
-        "published_at": "2026-11-10T16:01:27+00:00"
-      },
-      {
-        "uid": "devto_5012963",
-        "source": "DEV.to",
-        "title": "Detecting Flaky Tests and Finding Their Root Causes with Strands Agents and Gemini",
-        "category_tag": "[AI/ML]",
-        "takeaway": "A few years ago (three years at most), one of the biggest challenges QA Engineers faced was: how do. Currently trending on DEV.to with 47 developer upvotes and 5 technical comments.",
-        "url": "https://dev.to/m4rri4nne/detecting-flaky-tests-and-finding-their-root-causes-with-strands-agents-and-gemini-4kan",
-        "discussion_url": "https://dev.to/m4rri4nne/detecting-flaky-tests-and-finding-their-root-causes-with-strands-agents-and-gemini-4kan",
-        "author": "m4rri4nne",
-        "score": 47,
-        "comments_count": 5,
-        "published_at": "2026-11-10T22:52:28Z"
-      },
-      {
-        "uid": "devto_4921327",
-        "source": "DEV.to",
-        "title": "Stop Trusting npm Scans: Run Untrusted Packages in an Isolated AWS Sandbox",
-        "category_tag": "[AI/ML]",
-        "takeaway": "Static scanners read npm packages without running them, so they miss the postinstall that only fires at install time. I gave my AI agent one tool that runs the install in a disposable AWS CodeBuild sandbox and catches the curl | bash from the real build log. Currently trending on DEV.to with 5 developer upvotes and 1 technical comments.",
-        "url": "https://dev.to/aws-builders/stop-trusting-npm-scans-run-untrusted-packages-in-an-isolated-aws-sandbox-cmm",
-        "discussion_url": "https://dev.to/aws-builders/stop-trusting-npm-scans-run-untrusted-packages-in-an-isolated-aws-sandbox-cmm",
-        "author": "sarvar_04",
-        "score": 5,
-        "comments_count": 1,
-        "published_at": "2026-11-10T18:45:54Z"
-      },
-      {
-        "uid": "devto_5009354",
-        "source": "DEV.to",
-        "title": "Google AI Classroom Part 4: Defeating Proxy Attendance & Lab Keyloggers with WebAuthn Passkeys, Rotating HMAC QRs & GCIP Blocking Functions",
-        "category_tag": "[AI/ML]",
-        "takeaway": "Verifiable classroom attendance and keylogger-proof proctored exam lab sign-in with FIDO2 WebAuthn Passkeys, 15s rotating HMAC QRs, and GCIP blocking hooks. Currently trending on DEV.to with 12 developer upvotes and 0 technical comments.",
-        "url": "https://dev.to/gde/google-ai-classroom-part-4-defeating-proxy-attendance-lab-keyloggers-with-webauthn-passkeys-2gc0",
-        "discussion_url": "https://dev.to/gde/google-ai-classroom-part-4-defeating-proxy-attendance-lab-keyloggers-with-webauthn-passkeys-2gc0",
-        "author": "cyruswong",
-        "score": 12,
-        "comments_count": 0,
-        "published_at": "2026-11-10T07:25:07Z"
-      },
-      {
-        "uid": "devto_5012357",
-        "source": "DEV.to",
-        "title": "From Attention to 3-Bit Caches: How LLMs Learned to Remember Less (MHA, GQA, MLA, MoE, Quantisation Explained)",
-        "category_tag": "[AI/ML]",
-        "takeaway": "In 2017, eight researchers published a paper with the cockiest title in computer science: Attention. Currently trending on DEV.to with 7 developer upvotes and 0 technical comments.",
-        "url": "https://dev.to/amananandrai/from-attention-to-3-bit-caches-how-llms-learned-to-remember-less-mha-gqa-mla-moe-quantisation-3obj",
-        "discussion_url": "https://dev.to/amananandrai/from-attention-to-3-bit-caches-how-llms-learned-to-remember-less-mha-gqa-mla-moe-quantisation-3obj",
-        "author": "amananandrai",
-        "score": 7,
-        "comments_count": 0,
-        "published_at": "2026-11-10T18:42:22Z"
-      },
-      {
-        "uid": "devto_4982713",
-        "source": "DEV.to",
-        "title": "Ask More of Your UI",
-        "category_tag": "[AI/ML]",
-        "takeaway": "In my last post, I wrote about moving Forem’s performance and maintenance work into autonomous loops. Currently trending on DEV.to with 10 developer upvotes and 0 technical comments.",
-        "url": "https://dev.to/dailycontext/ask-more-of-your-ui-2nf7",
-        "discussion_url": "https://dev.to/dailycontext/ask-more-of-your-ui-2nf7",
-        "author": "ben",
-        "score": 10,
-        "comments_count": 0,
-        "published_at": "2026-11-11T01:39:15Z"
-      }
-    ],
-    "telegram_delivery": {
-      "delivered": true,
-      "chunks_sent": 4,
-      "message_ids": [
-        120,
-        121,
-        122,
-        123
-      ],
-      "reason": null,
-      "recipients_count": 2,
-      "delivered_chat_ids": [
-        "7175508208",
-        "6921365227"
-      ]
-    },
-    "formatted_messages": [
-      "🌐 <b>Global Developer Pulse &amp; Tech Digest</b>\n<i>Language: English · 6h Automated Pulse</i>\n\n💡 Curated 6-hour pulse of 10 high-signal engineering stories across Hacker News and DEV.to.\n────────────────────────\n\n<b>1. [System Design] Scion is back and is going to sell a kei truck in America</b>\nHacker News discussion (399 points, 283 comments). Currently trending on Hacker News with 399 developer upvotes and 283 technical comments.\n<i>Hacker News · ▲ 399 · @NaOH</i>\n🔗 <a href=\"https://www.theautopian.com/scion-is-back-and-its-going-to-sell-a-freaking-kei-truck-in-america/\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50445401\">HN Discussion (283)</a>\n\n<b>2. [System Design] Tracking Anthropic-discovered vulnerabilities</b>\nHacker News discussion (358 points, 164 comments). Currently trending on Hacker News with 358 developer upvotes and 164 technical comments.\n<i>Hacker News · ▲ 358 · @panic</i>\n🔗 <a href=\"https://www.vulncheck.com/blog/anthropic-glasswing-november-update\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50447074\">HN Discussion (164)</a>\n\n<b>3. [System Design] Starlink Mini 2</b>\nHacker News discussion (336 points, 340 comments). Currently trending on Hacker News with 336 developer upvotes and 340 technical comments.\n<i>Hacker News · ▲ 336 · @robertjfclarke</i>\n🔗 <a href=\"https://starlink.com/mini-2\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50444129\">HN Discussion (340)</a>\n\n<b>4. [System Design] Six Math Essentials</b>\nHacker News discussion (184 points, 32 comments). Currently trending on Hacker News with 184 developer upvotes and 32 technical comments.\n<i>Hacker News · ▲ 184 · @digital55</i>\n🔗 <a href=\"https://teorth.github.io/tao-web/six-math-essentials.html\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50446246\">HN Discussion (32)</a>\n\n<b>5. [System Design] Announcing .NET 11</b>\n&lt;a href=&quot;https:&amp;#x2F;&amp;#x2F;learn.microsoft.com&amp;#x2F;en-us&amp;#x2F;dotnet&amp;#x2F;core&amp;#x2F;whats-new&amp;#x2F;dotnet-11&amp;#x2F;runtime&quot; rel=&quot;nofollow&quot;&gt;https:&amp;#x2F;&amp;#x2F;learn.microsoft.com&amp;#x2F;en-us&amp;#x2F;dotnet&amp;#x2F;core&amp;#x2F;whats-new&amp;#x2F;dotn...&lt;/a&gt;. Currently trending on Hacker News with 104 developer upvotes and 191 technical comments.\n<i>Hacker News · ▲ 104 · @runesoerensen</i>\n🔗 <a href=\"https://devblogs.microsoft.com/dotnet/announcing-dotnet-11/\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50442225\">HN Discussion (191)</a>\n\n<b>6. [AI/ML] Detecting Flaky Tests and Finding Their Root Causes with Strands Agents and Gemini</b>\nA few years ago (three years at most), one of the biggest challenges QA Engineers faced was: how do. Currently trending on DEV.to with 47 developer upvotes and 5 technical comments.\n<i>DEV.to · ▲ 47 · @m4rri4nne</i>\n🔗 <a href=\"https://dev.to/m4rri4nne/detecting-flaky-tests-and-finding-their-root-causes-with-strands-agents-and-gemini-4kan\">Read Source</a>\n\n<b>7. [AI/ML] Stop Trusting npm Scans: Run Untrusted Packages in an Isolated AWS Sandbox</b>\nStatic scanners read npm packages without running them, so they miss the postinstall that only fires at install time. I gave my AI agent one tool that runs the install in a disposable AWS CodeBuild sandbox and catches the curl | bash from the real build log. Currently trending on DEV.to with 5 developer upvotes and 1 technical comments.\n<i>DEV.to · ▲ 5 · @sarvar_04</i>\n🔗 <a href=\"https://dev.to/aws-builders/stop-trusting-npm-scans-run-untrusted-packages-in-an-isolated-aws-sandbox-cmm\">Read Source</a>",
-      "🌐 <b>Global Developer Pulse (Part 2)</b>\n────────────────────────\n\n<b>8. [AI/ML] Google AI Classroom Part 4: Defeating Proxy Attendance &amp; Lab Keyloggers with WebAuthn Passkeys, Rotating HMAC QRs &amp; GCIP Blocking Functions</b>\nVerifiable classroom attendance and keylogger-proof proctored exam lab sign-in with FIDO2 WebAuthn Passkeys, 15s rotating HMAC QRs, and GCIP blocking hooks. Currently trending on DEV.to with 12 developer upvotes and 0 technical comments.\n<i>DEV.to · ▲ 12 · @cyruswong</i>\n🔗 <a href=\"https://dev.to/gde/google-ai-classroom-part-4-defeating-proxy-attendance-lab-keyloggers-with-webauthn-passkeys-2gc0\">Read Source</a>\n\n<b>9. [AI/ML] From Attention to 3-Bit Caches: How LLMs Learned to Remember Less (MHA, GQA, MLA, MoE, Quantisation Explained)</b>\nIn 2017, eight researchers published a paper with the cockiest title in computer science: Attention. Currently trending on DEV.to with 7 developer upvotes and 0 technical comments.\n<i>DEV.to · ▲ 7 · @amananandrai</i>\n🔗 <a href=\"https://dev.to/amananandrai/from-attention-to-3-bit-caches-how-llms-learned-to-remember-less-mha-gqa-mla-moe-quantisation-3obj\">Read Source</a>\n\n<b>10. [AI/ML] Ask More of Your UI</b>\nIn my last post, I wrote about moving Forem’s performance and maintenance work into autonomous loops. Currently trending on DEV.to with 10 developer upvotes and 0 technical comments.\n<i>DEV.to · ▲ 10 · @ben</i>\n🔗 <a href=\"https://dev.to/dailycontext/ask-more-of-your-ui-2nf7\">Read Source</a>"
     ]
   }
 ]
