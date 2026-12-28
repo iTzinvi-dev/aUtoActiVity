@@ -1,5 +1,166 @@
 [
   {
+    "generated_at": "2026-12-28T15:49:10.561133+00:00",
+    "output_language": "English",
+    "model_used": "llama-3.3-70b-versatile",
+    "editorial_headline": "Curated 6-hour pulse of 10 high-signal engineering stories across Hacker News and DEV.to.",
+    "items": [
+      {
+        "uid": "hn_51083345",
+        "source": "Hacker News",
+        "title": "I'm Exhausted",
+        "category_tag": "[AI/ML]",
+        "takeaway": "I&#x27;ll most likely end this post by blaming everything on AI, but I know very well that isn&#x27;t the case. Yes, a huge change is happening. I&#x27;ve been working in software for 15 years, and some habits need to change. The way we do our work is quite literally changing fast. The scary part is. Currently trending on Hacker News with 1667 developer upvotes and 666 technical comments.",
+        "url": "https://news.ycombinator.com/item?id=51083345",
+        "discussion_url": "https://news.ycombinator.com/item?id=51083345",
+        "author": "eayurt",
+        "score": 1667,
+        "comments_count": 666,
+        "published_at": "2026-12-28T07:38:47+00:00"
+      },
+      {
+        "uid": "hn_51086611",
+        "source": "Hacker News",
+        "title": "Anthropic is stealing researchers' work worldwide–and banning their accounts",
+        "category_tag": "[System Design]",
+        "takeaway": "Hacker News discussion (473 points, 124 comments). Currently trending on Hacker News with 473 developer upvotes and 124 technical comments.",
+        "url": "https://twitter.com/centendwiz/status/2137249654743941211",
+        "discussion_url": "https://news.ycombinator.com/item?id=51086611",
+        "author": "helsinkiandrew",
+        "score": 473,
+        "comments_count": 124,
+        "published_at": "2026-12-28T12:36:17+00:00"
+      },
+      {
+        "uid": "hn_51087429",
+        "source": "Hacker News",
+        "title": "OpenSSH 10.7 Released",
+        "category_tag": "[System Design]",
+        "takeaway": "Hacker News discussion (209 points, 34 comments). Currently trending on Hacker News with 209 developer upvotes and 34 technical comments.",
+        "url": "https://www.openssh.org/releasenotes.html",
+        "discussion_url": "https://news.ycombinator.com/item?id=51087429",
+        "author": "hellcow",
+        "score": 209,
+        "comments_count": 34,
+        "published_at": "2026-12-28T13:41:43+00:00"
+      },
+      {
+        "uid": "hn_51086663",
+        "source": "Hacker News",
+        "title": "SomebodyGPT – Humans Replace AI",
+        "category_tag": "[AI/ML]",
+        "takeaway": "Hacker News discussion (205 points, 104 comments). Currently trending on Hacker News with 205 developer upvotes and 104 technical comments.",
+        "url": "https://somebodygpt.com/",
+        "discussion_url": "https://news.ycombinator.com/item?id=51086663",
+        "author": "djbonka",
+        "score": 205,
+        "comments_count": 104,
+        "published_at": "2026-12-28T12:39:41+00:00"
+      },
+      {
+        "uid": "hn_51084032",
+        "source": "Hacker News",
+        "title": "Joining Thinking Machines",
+        "category_tag": "[System Design]",
+        "takeaway": "Hacker News discussion (129 points, 48 comments). Currently trending on Hacker News with 129 developer upvotes and 48 technical comments.",
+        "url": "https://www.andyrdt.com/posts/joining-thinking-machines",
+        "discussion_url": "https://news.ycombinator.com/item?id=51084032",
+        "author": "gwgundersen",
+        "score": 129,
+        "comments_count": 48,
+        "published_at": "2026-12-28T08:42:48+00:00"
+      },
+      {
+        "uid": "devto_5392489",
+        "source": "DEV.to",
+        "title": "The Third Cup: Uneventful Days",
+        "category_tag": "[System Design]",
+        "takeaway": "Christmas was over. One of the paper snowflakes on the glass by the door had started to peel. I. Currently trending on DEV.to with 66 developer upvotes and 17 technical comments.",
+        "url": "https://dev.to/thethirdcup/the-third-cup-uneventful-days-4fac",
+        "discussion_url": "https://dev.to/thethirdcup/the-third-cup-uneventful-days-4fac",
+        "author": "xulingfeng",
+        "score": 66,
+        "comments_count": 17,
+        "published_at": "2026-12-28T09:14:04Z"
+      },
+      {
+        "uid": "devto_5388156",
+        "source": "DEV.to",
+        "title": "Over 400 comments fixed my AI audit record",
+        "category_tag": "[AI/ML]",
+        "takeaway": "Six months after an AI system makes a decision, someone will ask you to explain it. It might be a. Currently trending on DEV.to with 57 developer upvotes and 32 technical comments.",
+        "url": "https://dev.to/startupcafe/over-400-comments-fixed-my-ai-audit-record-2en7",
+        "discussion_url": "https://dev.to/startupcafe/over-400-comments-fixed-my-ai-audit-record-2en7",
+        "author": "ndcodes",
+        "score": 57,
+        "comments_count": 32,
+        "published_at": "2026-12-27T22:23:34Z"
+      },
+      {
+        "uid": "devto_5386115",
+        "source": "DEV.to",
+        "title": "Trying to Get Hired While AI Writes the Code?",
+        "category_tag": "[AI/ML]",
+        "takeaway": "Hi friends! 👋 If you're trying to land your first developer job right now, or you're wondering if. Currently trending on DEV.to with 5 developer upvotes and 4 technical comments.",
+        "url": "https://dev.to/codenewbie/trying-to-get-hired-while-ai-writes-the-code-2ad7",
+        "discussion_url": "https://dev.to/codenewbie/trying-to-get-hired-while-ai-writes-the-code-2ad7",
+        "author": "lolocoding",
+        "score": 5,
+        "comments_count": 4,
+        "published_at": "2026-12-28T10:07:35Z"
+      },
+      {
+        "uid": "devto_5315336",
+        "source": "DEV.to",
+        "title": "Beyond Simple Tutorials: Applying React to Real Engineering Problems - EV Charging Dashboard (Intro)",
+        "category_tag": "[Web Dev]",
+        "takeaway": "You already know the core React primitives: local state, memo(), and TanStack Query for server state. Currently trending on DEV.to with 21 developer upvotes and 4 technical comments.",
+        "url": "https://dev.to/cathylai/beyond-simple-tutorials-applying-react-to-real-engineering-problems-ev-charging-dashboard-intro-48j3",
+        "discussion_url": "https://dev.to/cathylai/beyond-simple-tutorials-applying-react-to-real-engineering-problems-ev-charging-dashboard-intro-48j3",
+        "author": "cathylai",
+        "score": 21,
+        "comments_count": 4,
+        "published_at": "2026-12-28T02:56:27Z"
+      },
+      {
+        "uid": "devto_5390977",
+        "source": "DEV.to",
+        "title": "What happens when you resize a running DigitalOcean Droplet",
+        "category_tag": "[Cloud/DevOps]",
+        "takeaway": "I resized a DigitalOcean Droplet while it was still switched on. DigitalOcean powered it off itself, resized it in under three minutes, and left it off, with no manual shutdown step needed. Currently trending on DEV.to with 6 developer upvotes and 0 technical comments.",
+        "url": "https://dev.to/alexgeorgiev17/what-happens-when-you-resize-a-running-digitalocean-droplet-1jon",
+        "discussion_url": "https://dev.to/alexgeorgiev17/what-happens-when-you-resize-a-running-digitalocean-droplet-1jon",
+        "author": "alexgeorgiev17",
+        "score": 6,
+        "comments_count": 0,
+        "published_at": "2026-12-28T09:51:22Z"
+      }
+    ],
+    "telegram_delivery": {
+      "delivered": true,
+      "chunks_sent": 6,
+      "message_ids": [
+        718,
+        719,
+        720,
+        721,
+        722,
+        723
+      ],
+      "reason": null,
+      "recipients_count": 3,
+      "delivered_chat_ids": [
+        "7175508208",
+        "6921365227",
+        "7047992911"
+      ]
+    },
+    "formatted_messages": [
+      "🌐 <b>Global Developer Pulse &amp; Tech Digest</b>\n<i>Language: English · 6h Automated Pulse</i>\n\n💡 Curated 6-hour pulse of 10 high-signal engineering stories across Hacker News and DEV.to.\n────────────────────────\n\n<b>1. [AI/ML] I&#x27;m Exhausted</b>\nI&amp;#x27;ll most likely end this post by blaming everything on AI, but I know very well that isn&amp;#x27;t the case. Yes, a huge change is happening. I&amp;#x27;ve been working in software for 15 years, and some habits need to change. The way we do our work is quite literally changing fast. The scary part is. Currently trending on Hacker News with 1667 developer upvotes and 666 technical comments.\n<i>Hacker News · ▲ 1667 · @eayurt</i>\n🔗 <a href=\"https://news.ycombinator.com/item?id=51083345\">Read Source</a>\n\n<b>2. [System Design] Anthropic is stealing researchers&#x27; work worldwide–and banning their accounts</b>\nHacker News discussion (473 points, 124 comments). Currently trending on Hacker News with 473 developer upvotes and 124 technical comments.\n<i>Hacker News · ▲ 473 · @helsinkiandrew</i>\n🔗 <a href=\"https://twitter.com/centendwiz/status/2137249654743941211\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=51086611\">HN Discussion (124)</a>\n\n<b>3. [System Design] OpenSSH 10.7 Released</b>\nHacker News discussion (209 points, 34 comments). Currently trending on Hacker News with 209 developer upvotes and 34 technical comments.\n<i>Hacker News · ▲ 209 · @hellcow</i>\n🔗 <a href=\"https://www.openssh.org/releasenotes.html\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=51087429\">HN Discussion (34)</a>\n\n<b>4. [AI/ML] SomebodyGPT – Humans Replace AI</b>\nHacker News discussion (205 points, 104 comments). Currently trending on Hacker News with 205 developer upvotes and 104 technical comments.\n<i>Hacker News · ▲ 205 · @djbonka</i>\n🔗 <a href=\"https://somebodygpt.com/\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=51086663\">HN Discussion (104)</a>\n\n<b>5. [System Design] Joining Thinking Machines</b>\nHacker News discussion (129 points, 48 comments). Currently trending on Hacker News with 129 developer upvotes and 48 technical comments.\n<i>Hacker News · ▲ 129 · @gwgundersen</i>\n🔗 <a href=\"https://www.andyrdt.com/posts/joining-thinking-machines\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=51084032\">HN Discussion (48)</a>\n\n<b>6. [System Design] The Third Cup: Uneventful Days</b>\nChristmas was over. One of the paper snowflakes on the glass by the door had started to peel. I. Currently trending on DEV.to with 66 developer upvotes and 17 technical comments.\n<i>DEV.to · ▲ 66 · @xulingfeng</i>\n🔗 <a href=\"https://dev.to/thethirdcup/the-third-cup-uneventful-days-4fac\">Read Source</a>\n\n<b>7. [AI/ML] Over 400 comments fixed my AI audit record</b>\nSix months after an AI system makes a decision, someone will ask you to explain it. It might be a. Currently trending on DEV.to with 57 developer upvotes and 32 technical comments.\n<i>DEV.to · ▲ 57 · @ndcodes</i>\n🔗 <a href=\"https://dev.to/startupcafe/over-400-comments-fixed-my-ai-audit-record-2en7\">Read Source</a>\n\n<b>8. [AI/ML] Trying to Get Hired While AI Writes the Code?</b>\nHi friends! 👋 If you&#x27;re trying to land your first developer job right now, or you&#x27;re wondering if. Currently trending on DEV.to with 5 developer upvotes and 4 technical comments.\n<i>DEV.to · ▲ 5 · @lolocoding</i>\n🔗 <a href=\"https://dev.to/codenewbie/trying-to-get-hired-while-ai-writes-the-code-2ad7\">Read Source</a>\n\n<b>9. [Web Dev] Beyond Simple Tutorials: Applying React to Real Engineering Problems - EV Charging Dashboard (Intro)</b>\nYou already know the core React primitives: local state, memo(), and TanStack Query for server state. Currently trending on DEV.to with 21 developer upvotes and 4 technical comments.\n<i>DEV.to · ▲ 21 · @cathylai</i>\n🔗 <a href=\"https://dev.to/cathylai/beyond-simple-tutorials-applying-react-to-real-engineering-problems-ev-charging-dashboard-intro-48j3\">Read Source</a>",
+      "🌐 <b>Global Developer Pulse (Part 2)</b>\n────────────────────────\n\n<b>10. [Cloud/DevOps] What happens when you resize a running DigitalOcean Droplet</b>\nI resized a DigitalOcean Droplet while it was still switched on. DigitalOcean powered it off itself, resized it in under three minutes, and left it off, with no manual shutdown step needed. Currently trending on DEV.to with 6 developer upvotes and 0 technical comments.\n<i>DEV.to · ▲ 6 · @alexgeorgiev17</i>\n🔗 <a href=\"https://dev.to/alexgeorgiev17/what-happens-when-you-resize-a-running-digitalocean-droplet-1jon\">Read Source</a>"
+    ]
+  },
+  {
     "generated_at": "2026-12-28T05:14:17.840029+00:00",
     "output_language": "English",
     "model_used": "llama-3.3-70b-versatile",
@@ -15877,164 +16038,6 @@
     "formatted_messages": [
       "🌐 <b>Global Developer Pulse &amp; Tech Digest</b>\n<i>Language: English · 6h Automated Pulse</i>\n\n💡 Curated 6-hour pulse of 10 high-signal engineering stories across Hacker News and DEV.to.\n────────────────────────\n\n<b>1. [System Design] Gemini 4 Hydrogen and Orchestrator</b>\nHacker News discussion (357 points, 96 comments). Currently trending on Hacker News with 357 developer upvotes and 96 technical comments.\n<i>Hacker News · ▲ 357 · @jonbaer</i>\n🔗 <a href=\"https://antigravity.google/blog/gemini-4-hydrogen-in-google-antigravity/\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50472260\">HN Discussion (96)</a>\n\n<b>2. [System Design] Nvidia employees petition to bring back Jensen Huang</b>\nHacker News discussion (298 points, 226 comments). Currently trending on Hacker News with 298 developer upvotes and 226 technical comments.\n<i>Hacker News · ▲ 298 · @lavendermon</i>\n🔗 <a href=\"https://www.wired.com/story/nvidia-employees-petition-for-jensen-huangs-return/\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50477231\">HN Discussion (226)</a>\n\n<b>3. [System Design] Dwarf planet candidate appears which takes roughly 280 years to orbit our sun</b>\nHacker News discussion (244 points, 109 comments). Currently trending on Hacker News with 244 developer upvotes and 109 technical comments.\n<i>Hacker News · ▲ 244 · @cybermango</i>\n🔗 <a href=\"https://www.smithsonianmag.com/smart-news/astronomers-found-a-mysterious-object-orbiting-far-beyond-pluto-it-could-be-a-new-dwarf-planet-hidden-in-our-solar-system-180989857/\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50472490\">HN Discussion (109)</a>\n\n<b>4. [System Design] Former Nvidia CEO Huang had a relationship with a second employee, sources say</b>\n&lt;a href=&quot;https:&amp;#x2F;&amp;#x2F;www.forbes.com&amp;#x2F;sites&amp;#x2F;alisondurkee&amp;#x2F;2026&amp;#x2F;11&amp;#x2F;12&amp;#x2F;jensen-huang-had-a-third-affair-with-another-nvidia-employee-report-says&amp;#x2F;&quot; rel=&quot;nofollow&quot;&gt;https:&amp;#x2F;&amp;#x2F;www.forbes.com&amp;#x2F;sites&amp;#x2F;alisondurkee&amp;#x2F;2026&amp;#x2F;11&amp;#x2F;12&amp;#x2F;jensen-. Currently trending on Hacker News with 184 developer upvotes and 216 technical comments.\n<i>Hacker News · ▲ 184 · @jbredeche</i>\n🔗 <a href=\"https://www.reuters.com/technology/former-nvidia-ceo-huang-had-relationship-with-second-employee-sources-say-2026-11-12/\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50473190\">HN Discussion (216)</a>\n\n<b>5. [System Design] Foundation Models framework</b>\nHacker News discussion (172 points, 25 comments). Currently trending on Hacker News with 172 developer upvotes and 25 technical comments.\n<i>Hacker News · ▲ 172 · @kermatt</i>\n🔗 <a href=\"https://developer.apple.com/foundation-models-framework/\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50474361\">HN Discussion (25)</a>\n\n<b>6. [Cloud/DevOps] ClickHouse 26.10&#x27;s string filter during scan cuts a selective LIKE query&#x27;s memory 25-fold</b>\nI benchmarked ClickHouse 26.10&#x27;s new apply_string_filters_during_scan setting against 26.9: a selective LIKE query&#x27;s peak memory dropped from 37.6MB to 1.5MB, but a plain WHERE equality got none of it until I rewrote it as PREWHERE. Currently trending on DEV.to with 13 developer upvotes and 1 technical comments.\n<i>DEV.to · ▲ 13 · @alexgeorgiev17</i>\n🔗 <a href=\"https://dev.to/alexgeorgiev17/clickhouse-2610s-string-filter-during-scan-cuts-a-selective-like-querys-memory-25-fold-228j\">Read Source</a>",
       "🌐 <b>Global Developer Pulse (Part 2)</b>\n────────────────────────\n\n<b>7. [AI/ML] What Changes With the A2UI 1.0 Release</b>\nThe same currency agent built on A2UI 0.9 and on A2UI 1.0: what changed in the protocol, how an answer reaches the screen now, and why the model writes 21 tokens for a rate card that took 223 on 0.9. Currently trending on DEV.to with 14 developer upvotes and 2 technical comments.\n<i>DEV.to · ▲ 14 · @xbill</i>\n🔗 <a href=\"https://dev.to/gde/what-changes-with-the-a2ui-10-release-31eo\">Read Source</a>\n\n<b>8. [Cloud/DevOps] AWS Extended Support: what it costs and how to find everything you&#x27;re about to pay for</b>\nDisclosure: I build Expiry Radar, a tool that tracks dates like these. Nothing below needs it: the. Currently trending on DEV.to with 4 developer upvotes and 0 technical comments.\n<i>DEV.to · ▲ 4 · @alexandr_kalashnikov</i>\n🔗 <a href=\"https://dev.to/alexandr_kalashnikov/aws-extended-support-what-it-costs-and-how-to-find-everything-youre-about-to-pay-for-6i\">Read Source</a>\n\n<b>9. [Security] Enterprise SSO for B2B SaaS: How to Prepare Before Your First Big Customer Asks</b>\nEnterprise SSO for B2B SaaS often becomes a requirement as your product attracts larger customers. A. Currently trending on DEV.to with 33 developer upvotes and 2 technical comments.\n<i>DEV.to · ▲ 33 · @hadil</i>\n🔗 <a href=\"https://dev.to/hadil/enterprise-sso-for-b2b-saas-how-to-prepare-before-your-first-big-customer-asks-50p6\">Read Source</a>\n\n<b>10. [AI/ML] A VS Code extension to turn ANY free chatbot website into an AI agent (kind of)</b>\nSo, why should I bring this up again? Because Qoder (Alibaba’s AI IDE) free promo has officially. Currently trending on DEV.to with 37 developer upvotes and 56 technical comments.\n<i>DEV.to · ▲ 37 · @effessdev</i>\n🔗 <a href=\"https://dev.to/effessdev/a-vs-code-extension-to-turn-any-free-chatbot-website-into-an-ai-agent-kind-of-1jfb\">Read Source</a>"
-    ]
-  },
-  {
-    "generated_at": "2026-11-12T23:18:41.243483+00:00",
-    "output_language": "English",
-    "model_used": "llama-3.3-70b-versatile",
-    "editorial_headline": "Curated 6-hour pulse of 10 high-signal engineering stories across Hacker News and DEV.to.",
-    "items": [
-      {
-        "uid": "hn_50471731",
-        "source": "Hacker News",
-        "title": "Service degradation on Microsoft 365",
-        "category_tag": "[System Design]",
-        "takeaway": "<a href=\"https:&#x2F;&#x2F;www.abc.net.au&#x2F;news&#x2F;2026-11-13&#x2F;microsoft-outage-affects-users-worldwide&#x2F;107381050\" rel=\"nofollow\">https:&#x2F;&#x2F;www.abc.net.au&#x2F;news&#x2F;2026-11-13&#x2F;microsoft-outage-affe...</a><p><a href=\"https:&#x2F;&#x2F;www.reddit.com&#x2F;r&#x2F;sysadm. Currently trending on Hacker News with 387 developer upvotes and 374 technical comments.",
-        "url": "https://status.cloud.microsoft/",
-        "discussion_url": "https://news.ycombinator.com/item?id=50471731",
-        "author": "dkpk",
-        "score": 387,
-        "comments_count": 374,
-        "published_at": "2026-11-12T18:20:48+00:00"
-      },
-      {
-        "uid": "hn_50472038",
-        "source": "Hacker News",
-        "title": "Rust 1.100",
-        "category_tag": "[Systems]",
-        "takeaway": "Hacker News discussion (282 points, 134 comments). Currently trending on Hacker News with 282 developer upvotes and 134 technical comments.",
-        "url": "https://blog.rust-lang.org/2026/11/12/Rust-1.100.0/",
-        "discussion_url": "https://news.ycombinator.com/item?id=50472038",
-        "author": "mbStavola",
-        "score": 282,
-        "comments_count": 134,
-        "published_at": "2026-11-12T18:39:05+00:00"
-      },
-      {
-        "uid": "hn_50468888",
-        "source": "Hacker News",
-        "title": "I'm making LLMs work on small and old devices",
-        "category_tag": "[System Design]",
-        "takeaway": "Hacker News discussion (257 points, 86 comments). Currently trending on Hacker News with 257 developer upvotes and 86 technical comments.",
-        "url": "https://github.com/hyperionaidev/smolmaxxing/",
-        "discussion_url": "https://news.ycombinator.com/item?id=50468888",
-        "author": "mrashad74",
-        "score": 257,
-        "comments_count": 86,
-        "published_at": "2026-11-12T15:23:10+00:00"
-      },
-      {
-        "uid": "hn_50470488",
-        "source": "Hacker News",
-        "title": "Show HN: My $300 embroidery machine needed a subscription, so I built my own app",
-        "category_tag": "[System Design]",
-        "takeaway": "Hacker News discussion (255 points, 105 comments). Currently trending on Hacker News with 255 developer upvotes and 105 technical comments.",
-        "url": "https://github.com/simpsoka/zigzag",
-        "discussion_url": "https://news.ycombinator.com/item?id=50470488",
-        "author": "simpsoka",
-        "score": 255,
-        "comments_count": 105,
-        "published_at": "2026-11-12T17:02:42+00:00"
-      },
-      {
-        "uid": "hn_50467618",
-        "source": "Hacker News",
-        "title": "Abandoned Quake 4 expansion finished by modders and now playable",
-        "category_tag": "[System Design]",
-        "takeaway": "Hacker News discussion (230 points, 78 comments). Currently trending on Hacker News with 230 developer upvotes and 78 technical comments.",
-        "url": "https://www.moddb.com/mods/openq4/downloads/openq4-0141-windows-x64",
-        "discussion_url": "https://news.ycombinator.com/item?id=50467618",
-        "author": "klaussilveira",
-        "score": 230,
-        "comments_count": 78,
-        "published_at": "2026-11-12T14:18:49+00:00"
-      },
-      {
-        "uid": "devto_5024286",
-        "source": "DEV.to",
-        "title": "Long Live Rails",
-        "category_tag": "[AI/ML]",
-        "takeaway": "When DHH took the stage at Rails World 2026 and talked openly about going \"pencils down\" on. Currently trending on DEV.to with 82 developer upvotes and 11 technical comments.",
-        "url": "https://dev.to/ben/long-live-rails-3p21",
-        "discussion_url": "https://dev.to/ben/long-live-rails-3p21",
-        "author": "ben",
-        "score": 82,
-        "comments_count": 11,
-        "published_at": "2026-11-12T15:30:50Z"
-      },
-      {
-        "uid": "devto_5019341",
-        "source": "DEV.to",
-        "title": "Can you merge at agent speed?",
-        "category_tag": "[AI/ML]",
-        "takeaway": "Major League Hacking and Entire are teaming up for a year of hackathons, DEV Challenges, and a new. Currently trending on DEV.to with 27 developer upvotes and 1 technical comments.",
-        "url": "https://blog.mlh.com/can-you-merge-at-agent-speed-4m67",
-        "discussion_url": "https://blog.mlh.com/can-you-merge-at-agent-speed-4m67",
-        "author": "mlhacks",
-        "score": 27,
-        "comments_count": 1,
-        "published_at": "2026-11-12T17:40:59Z"
-      },
-      {
-        "uid": "devto_5020733",
-        "source": "DEV.to",
-        "title": "Ultimate AI Roast! 😂😹",
-        "category_tag": "[AI/ML]",
-        "takeaway": "I asked my favorite AI to Roast me. Thanks @trickell for this idea. You need to try this with your. Currently trending on DEV.to with 46 developer upvotes and 12 technical comments.",
-        "url": "https://dev.to/annavi11arrea1/ultimate-ai-roast-168b",
-        "discussion_url": "https://dev.to/annavi11arrea1/ultimate-ai-roast-168b",
-        "author": "annavi11arrea1",
-        "score": 46,
-        "comments_count": 12,
-        "published_at": "2026-11-12T04:55:27Z"
-      },
-      {
-        "uid": "devto_5017672",
-        "source": "DEV.to",
-        "title": "Your MCP Servers Are Silently Draining Your Context Window: The Hidden Cost of Tool-Heavy AI Agents",
-        "category_tag": "[AI/ML]",
-        "takeaway": "Why attaching dozens of Model Context Protocol (MCP) tools degrades LLM reasoning, inflates API bills, and how small, focused TypeScript micro-tools fix the problem. Currently trending on DEV.to with 32 developer upvotes and 9 technical comments.",
-        "url": "https://dev.to/necoz/your-mcp-servers-are-silently-draining-your-context-window-the-hidden-cost-of-tool-heavy-ai-agents-fkl",
-        "discussion_url": "https://dev.to/necoz/your-mcp-servers-are-silently-draining-your-context-window-the-hidden-cost-of-tool-heavy-ai-agents-fkl",
-        "author": "johnnylemonny",
-        "score": 32,
-        "comments_count": 9,
-        "published_at": "2026-11-12T16:30:00Z"
-      },
-      {
-        "uid": "devto_4911275",
-        "source": "DEV.to",
-        "title": "AI is getting better. Here is my plan to stay ahead.",
-        "category_tag": "[AI/ML]",
-        "takeaway": "AI is getting better every day. As a software engineer, this is a topic that is often top of mind,. Currently trending on DEV.to with 23 developer upvotes and 7 technical comments.",
-        "url": "https://dev.to/javz/ai-is-getting-better-here-is-my-plan-to-stay-ahead-2822",
-        "discussion_url": "https://dev.to/javz/ai-is-getting-better-here-is-my-plan-to-stay-ahead-2822",
-        "author": "javz",
-        "score": 23,
-        "comments_count": 7,
-        "published_at": "2026-11-12T15:35:00Z"
-      }
-    ],
-    "telegram_delivery": {
-      "delivered": true,
-      "chunks_sent": 4,
-      "message_ids": [
-        136,
-        137,
-        138,
-        139
-      ],
-      "reason": null,
-      "recipients_count": 2,
-      "delivered_chat_ids": [
-        "7175508208",
-        "6921365227"
-      ]
-    },
-    "formatted_messages": [
-      "🌐 <b>Global Developer Pulse &amp; Tech Digest</b>\n<i>Language: English · 6h Automated Pulse</i>\n\n💡 Curated 6-hour pulse of 10 high-signal engineering stories across Hacker News and DEV.to.\n────────────────────────\n\n<b>1. [System Design] Service degradation on Microsoft 365</b>\n&lt;a href=&quot;https:&amp;#x2F;&amp;#x2F;www.abc.net.au&amp;#x2F;news&amp;#x2F;2026-11-13&amp;#x2F;microsoft-outage-affects-users-worldwide&amp;#x2F;107381050&quot; rel=&quot;nofollow&quot;&gt;https:&amp;#x2F;&amp;#x2F;www.abc.net.au&amp;#x2F;news&amp;#x2F;2026-11-13&amp;#x2F;microsoft-outage-affe...&lt;/a&gt;&lt;p&gt;&lt;a href=&quot;https:&amp;#x2F;&amp;#x2F;www.reddit.com&amp;#x2F;r&amp;#x2F;sysadm. Currently trending on Hacker News with 387 developer upvotes and 374 technical comments.\n<i>Hacker News · ▲ 387 · @dkpk</i>\n🔗 <a href=\"https://status.cloud.microsoft/\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50471731\">HN Discussion (374)</a>\n\n<b>2. [Systems] Rust 1.100</b>\nHacker News discussion (282 points, 134 comments). Currently trending on Hacker News with 282 developer upvotes and 134 technical comments.\n<i>Hacker News · ▲ 282 · @mbStavola</i>\n🔗 <a href=\"https://blog.rust-lang.org/2026/11/12/Rust-1.100.0/\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50472038\">HN Discussion (134)</a>\n\n<b>3. [System Design] I&#x27;m making LLMs work on small and old devices</b>\nHacker News discussion (257 points, 86 comments). Currently trending on Hacker News with 257 developer upvotes and 86 technical comments.\n<i>Hacker News · ▲ 257 · @mrashad74</i>\n🔗 <a href=\"https://github.com/hyperionaidev/smolmaxxing/\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50468888\">HN Discussion (86)</a>\n\n<b>4. [System Design] Show HN: My $300 embroidery machine needed a subscription, so I built my own app</b>\nHacker News discussion (255 points, 105 comments). Currently trending on Hacker News with 255 developer upvotes and 105 technical comments.\n<i>Hacker News · ▲ 255 · @simpsoka</i>\n🔗 <a href=\"https://github.com/simpsoka/zigzag\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50470488\">HN Discussion (105)</a>\n\n<b>5. [System Design] Abandoned Quake 4 expansion finished by modders and now playable</b>\nHacker News discussion (230 points, 78 comments). Currently trending on Hacker News with 230 developer upvotes and 78 technical comments.\n<i>Hacker News · ▲ 230 · @klaussilveira</i>\n🔗 <a href=\"https://www.moddb.com/mods/openq4/downloads/openq4-0141-windows-x64\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50467618\">HN Discussion (78)</a>\n\n<b>6. [AI/ML] Long Live Rails</b>\nWhen DHH took the stage at Rails World 2026 and talked openly about going &quot;pencils down&quot; on. Currently trending on DEV.to with 82 developer upvotes and 11 technical comments.\n<i>DEV.to · ▲ 82 · @ben</i>\n🔗 <a href=\"https://dev.to/ben/long-live-rails-3p21\">Read Source</a>\n\n<b>7. [AI/ML] Can you merge at agent speed?</b>\nMajor League Hacking and Entire are teaming up for a year of hackathons, DEV Challenges, and a new. Currently trending on DEV.to with 27 developer upvotes and 1 technical comments.\n<i>DEV.to · ▲ 27 · @mlhacks</i>\n🔗 <a href=\"https://blog.mlh.com/can-you-merge-at-agent-speed-4m67\">Read Source</a>\n\n<b>8. [AI/ML] Ultimate AI Roast! 😂😹</b>\nI asked my favorite AI to Roast me. Thanks @trickell for this idea. You need to try this with your. Currently trending on DEV.to with 46 developer upvotes and 12 technical comments.\n<i>DEV.to · ▲ 46 · @annavi11arrea1</i>\n🔗 <a href=\"https://dev.to/annavi11arrea1/ultimate-ai-roast-168b\">Read Source</a>",
-      "🌐 <b>Global Developer Pulse (Part 2)</b>\n────────────────────────\n\n<b>9. [AI/ML] Your MCP Servers Are Silently Draining Your Context Window: The Hidden Cost of Tool-Heavy AI Agents</b>\nWhy attaching dozens of Model Context Protocol (MCP) tools degrades LLM reasoning, inflates API bills, and how small, focused TypeScript micro-tools fix the problem. Currently trending on DEV.to with 32 developer upvotes and 9 technical comments.\n<i>DEV.to · ▲ 32 · @johnnylemonny</i>\n🔗 <a href=\"https://dev.to/necoz/your-mcp-servers-are-silently-draining-your-context-window-the-hidden-cost-of-tool-heavy-ai-agents-fkl\">Read Source</a>\n\n<b>10. [AI/ML] AI is getting better. Here is my plan to stay ahead.</b>\nAI is getting better every day. As a software engineer, this is a topic that is often top of mind,. Currently trending on DEV.to with 23 developer upvotes and 7 technical comments.\n<i>DEV.to · ▲ 23 · @javz</i>\n🔗 <a href=\"https://dev.to/javz/ai-is-getting-better-here-is-my-plan-to-stay-ahead-2822\">Read Source</a>"
     ]
   }
 ]
