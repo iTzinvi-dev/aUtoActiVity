@@ -1,5 +1,166 @@
 [
   {
+    "generated_at": "2026-12-29T14:41:55.291427+00:00",
+    "output_language": "English",
+    "model_used": "llama-3.3-70b-versatile",
+    "editorial_headline": "Curated 6-hour pulse of 10 high-signal engineering stories across Hacker News and DEV.to.",
+    "items": [
+      {
+        "uid": "hn_51097445",
+        "source": "Hacker News",
+        "title": "Removing a fraud prevention test from Claude",
+        "category_tag": "[System Design]",
+        "takeaway": "Hacker News discussion (910 points, 649 comments). Currently trending on Hacker News with 910 developer upvotes and 649 technical comments.",
+        "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+        "discussion_url": "https://news.ycombinator.com/item?id=51097445",
+        "author": "matthieu_bl",
+        "score": 910,
+        "comments_count": 649,
+        "published_at": "2026-12-29T01:18:53+00:00"
+      },
+      {
+        "uid": "hn_51093131",
+        "source": "Hacker News",
+        "title": "The Mind of a DeepSeek Engineer",
+        "category_tag": "[System Design]",
+        "takeaway": "Hacker News discussion (773 points, 359 comments). Currently trending on Hacker News with 773 developer upvotes and 359 technical comments.",
+        "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
+        "discussion_url": "https://news.ycombinator.com/item?id=51093131",
+        "author": "airhangerf15",
+        "score": 773,
+        "comments_count": 359,
+        "published_at": "2026-12-28T19:51:59+00:00"
+      },
+      {
+        "uid": "hn_51097527",
+        "source": "Hacker News",
+        "title": "OpenRouter for Uncensored Models",
+        "category_tag": "[System Design]",
+        "takeaway": "Hacker News discussion (520 points, 176 comments). Currently trending on Hacker News with 520 developer upvotes and 176 technical comments.",
+        "url": "https://openuncensored.com",
+        "discussion_url": "https://news.ycombinator.com/item?id=51097527",
+        "author": "mmh0000",
+        "score": 520,
+        "comments_count": 176,
+        "published_at": "2026-12-29T01:30:04+00:00"
+      },
+      {
+        "uid": "hn_51102198",
+        "source": "Hacker News",
+        "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
+        "category_tag": "[AI/ML]",
+        "takeaway": "Hacker News discussion (337 points, 196 comments). Currently trending on Hacker News with 337 developer upvotes and 196 technical comments.",
+        "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
+        "discussion_url": "https://news.ycombinator.com/item?id=51102198",
+        "author": "g0xA52A2A",
+        "score": 337,
+        "comments_count": 196,
+        "published_at": "2026-12-29T11:37:46+00:00"
+      },
+      {
+        "uid": "hn_51101985",
+        "source": "Hacker News",
+        "title": "Anthropic removes Claude feature that silently scanned your devices",
+        "category_tag": "[System Design]",
+        "takeaway": "Hacker News discussion (260 points, 97 comments). Currently trending on Hacker News with 260 developer upvotes and 97 technical comments.",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+        "discussion_url": "https://news.ycombinator.com/item?id=51101985",
+        "author": "frabjoused",
+        "score": 260,
+        "comments_count": 97,
+        "published_at": "2026-12-29T11:12:53+00:00"
+      },
+      {
+        "uid": "devto_5400892",
+        "source": "DEV.to",
+        "title": "DEV Gave Me a One Year Badge. I Made Some for You.",
+        "category_tag": "[AI/ML]",
+        "takeaway": "A thank you to the people in my comments, and to DEV for creating this space. Also, one bot. TL;DR:. Currently trending on DEV.to with 59 developer upvotes and 13 technical comments.",
+        "url": "https://dev.to/earlgreyhot1701d/dev-gave-me-a-one-year-badge-i-made-some-for-you-ce7",
+        "discussion_url": "https://dev.to/earlgreyhot1701d/dev-gave-me-a-one-year-badge-i-made-some-for-you-ce7",
+        "author": "earlgreyhot1701d",
+        "score": 59,
+        "comments_count": 13,
+        "published_at": "2026-12-29T04:30:25Z"
+      },
+      {
+        "uid": "devto_5397249",
+        "source": "DEV.to",
+        "title": "Top 7 Featured DEV Posts of the Week",
+        "category_tag": "[System Design]",
+        "takeaway": "Welcome to this week's Top 7, where the DEV editorial team handpicks their favorite posts from the. Currently trending on DEV.to with 24 developer upvotes and 5 technical comments.",
+        "url": "https://dev.to/devteam/top-7-featured-dev-posts-of-the-week-2h45",
+        "discussion_url": "https://dev.to/devteam/top-7-featured-dev-posts-of-the-week-2h45",
+        "author": "heyitsjem",
+        "score": 24,
+        "comments_count": 5,
+        "published_at": "2026-12-29T14:00:00Z"
+      },
+      {
+        "uid": "devto_5393345",
+        "source": "DEV.to",
+        "title": "Pip and the Two Truths: What an AI Agent Should Do When Its Memories Disagree",
+        "category_tag": "[AI/ML]",
+        "takeaway": "This is a sequel to Pip the Robot Who Forgot Everything, a storybook guide to agent memory. You can. Currently trending on DEV.to with 24 developer upvotes and 16 technical comments.",
+        "url": "https://dev.to/amananandrai/pip-and-the-two-truths-what-an-ai-agent-should-do-when-its-memories-disagree-2c8g",
+        "discussion_url": "https://dev.to/amananandrai/pip-and-the-two-truths-what-an-ai-agent-should-do-when-its-memories-disagree-2c8g",
+        "author": "amananandrai",
+        "score": 24,
+        "comments_count": 16,
+        "published_at": "2026-12-29T02:15:00Z"
+      },
+      {
+        "uid": "devto_5400018",
+        "source": "DEV.to",
+        "title": "I Evolved Prompts on Google Cloud, and a Single Reflection Did Just as Well",
+        "category_tag": "[AI/ML]",
+        "takeaway": "I spent about $60 testing evolutionary algorithms on Gemini prompts (in both English and Portuguese). Currently trending on DEV.to with 16 developer upvotes and 11 technical comments.",
+        "url": "https://dev.to/gde/i-evolved-prompts-on-google-cloud-and-a-single-reflection-did-just-as-well-3mb5",
+        "discussion_url": "https://dev.to/gde/i-evolved-prompts-on-google-cloud-and-a-single-reflection-did-just-as-well-3mb5",
+        "author": "marcelinoicaro",
+        "score": 16,
+        "comments_count": 11,
+        "published_at": "2026-12-29T02:07:31Z"
+      },
+      {
+        "uid": "devto_5399223",
+        "source": "DEV.to",
+        "title": "Stop Letting LLMs Generate HTML: Declarative GenUI with A2UI, ADK, and React",
+        "category_tag": "[AI/ML]",
+        "takeaway": "Hey folks, How would you show the health of four services in a React application? Probably with a. Currently trending on DEV.to with 12 developer upvotes and 9 technical comments.",
+        "url": "https://dev.to/playfulprogramming/stop-letting-llms-generate-html-declarative-genui-with-a2ui-adk-and-react-5f1l",
+        "discussion_url": "https://dev.to/playfulprogramming/stop-letting-llms-generate-html-declarative-genui-with-a2ui-adk-and-react-5f1l",
+        "author": "puppo",
+        "score": 12,
+        "comments_count": 9,
+        "published_at": "2026-12-29T06:13:54Z"
+      }
+    ],
+    "telegram_delivery": {
+      "delivered": true,
+      "chunks_sent": 6,
+      "message_ids": [
+        730,
+        731,
+        732,
+        733,
+        734,
+        735
+      ],
+      "reason": null,
+      "recipients_count": 3,
+      "delivered_chat_ids": [
+        "7175508208",
+        "6921365227",
+        "7047992911"
+      ]
+    },
+    "formatted_messages": [
+      "🌐 <b>Global Developer Pulse &amp; Tech Digest</b>\n<i>Language: English · 6h Automated Pulse</i>\n\n💡 Curated 6-hour pulse of 10 high-signal engineering stories across Hacker News and DEV.to.\n────────────────────────\n\n<b>1. [System Design] Removing a fraud prevention test from Claude</b>\nHacker News discussion (910 points, 649 comments). Currently trending on Hacker News with 910 developer upvotes and 649 technical comments.\n<i>Hacker News · ▲ 910 · @matthieu_bl</i>\n🔗 <a href=\"https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=51097445\">HN Discussion (649)</a>\n\n<b>2. [System Design] The Mind of a DeepSeek Engineer</b>\nHacker News discussion (773 points, 359 comments). Currently trending on Hacker News with 773 developer upvotes and 359 technical comments.\n<i>Hacker News · ▲ 773 · @airhangerf15</i>\n🔗 <a href=\"https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=51093131\">HN Discussion (359)</a>\n\n<b>3. [System Design] OpenRouter for Uncensored Models</b>\nHacker News discussion (520 points, 176 comments). Currently trending on Hacker News with 520 developer upvotes and 176 technical comments.\n<i>Hacker News · ▲ 520 · @mmh0000</i>\n🔗 <a href=\"https://openuncensored.com\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=51097527\">HN Discussion (176)</a>\n\n<b>4. [AI/ML] Sony updates PlayStation privacy policy with AI rules users can&#x27;t opt out of</b>\nHacker News discussion (337 points, 196 comments). Currently trending on Hacker News with 337 developer upvotes and 196 technical comments.\n<i>Hacker News · ▲ 337 · @g0xA52A2A</i>\n🔗 <a href=\"https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=51102198\">HN Discussion (196)</a>\n\n<b>5. [System Design] Anthropic removes Claude feature that silently scanned your devices</b>\nHacker News discussion (260 points, 97 comments). Currently trending on Hacker News with 260 developer upvotes and 97 technical comments.\n<i>Hacker News · ▲ 260 · @frabjoused</i>\n🔗 <a href=\"https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=51101985\">HN Discussion (97)</a>\n\n<b>6. [AI/ML] DEV Gave Me a One Year Badge. I Made Some for You.</b>\nA thank you to the people in my comments, and to DEV for creating this space. Also, one bot. TL;DR:. Currently trending on DEV.to with 59 developer upvotes and 13 technical comments.\n<i>DEV.to · ▲ 59 · @earlgreyhot1701d</i>\n🔗 <a href=\"https://dev.to/earlgreyhot1701d/dev-gave-me-a-one-year-badge-i-made-some-for-you-ce7\">Read Source</a>\n\n<b>7. [System Design] Top 7 Featured DEV Posts of the Week</b>\nWelcome to this week&#x27;s Top 7, where the DEV editorial team handpicks their favorite posts from the. Currently trending on DEV.to with 24 developer upvotes and 5 technical comments.\n<i>DEV.to · ▲ 24 · @heyitsjem</i>\n🔗 <a href=\"https://dev.to/devteam/top-7-featured-dev-posts-of-the-week-2h45\">Read Source</a>\n\n<b>8. [AI/ML] Pip and the Two Truths: What an AI Agent Should Do When Its Memories Disagree</b>\nThis is a sequel to Pip the Robot Who Forgot Everything, a storybook guide to agent memory. You can. Currently trending on DEV.to with 24 developer upvotes and 16 technical comments.\n<i>DEV.to · ▲ 24 · @amananandrai</i>\n🔗 <a href=\"https://dev.to/amananandrai/pip-and-the-two-truths-what-an-ai-agent-should-do-when-its-memories-disagree-2c8g\">Read Source</a>",
+      "🌐 <b>Global Developer Pulse (Part 2)</b>\n────────────────────────\n\n<b>9. [AI/ML] I Evolved Prompts on Google Cloud, and a Single Reflection Did Just as Well</b>\nI spent about $60 testing evolutionary algorithms on Gemini prompts (in both English and Portuguese). Currently trending on DEV.to with 16 developer upvotes and 11 technical comments.\n<i>DEV.to · ▲ 16 · @marcelinoicaro</i>\n🔗 <a href=\"https://dev.to/gde/i-evolved-prompts-on-google-cloud-and-a-single-reflection-did-just-as-well-3mb5\">Read Source</a>\n\n<b>10. [AI/ML] Stop Letting LLMs Generate HTML: Declarative GenUI with A2UI, ADK, and React</b>\nHey folks, How would you show the health of four services in a React application? Probably with a. Currently trending on DEV.to with 12 developer upvotes and 9 technical comments.\n<i>DEV.to · ▲ 12 · @puppo</i>\n🔗 <a href=\"https://dev.to/playfulprogramming/stop-letting-llms-generate-html-declarative-genui-with-a2ui-adk-and-react-5f1l\">Read Source</a>"
+    ]
+  },
+  {
     "generated_at": "2026-12-29T01:33:32.623037+00:00",
     "output_language": "English",
     "model_used": "llama-3.3-70b-versatile",
@@ -15883,164 +16044,6 @@
     "formatted_messages": [
       "🌐 <b>Global Developer Pulse &amp; Tech Digest</b>\n<i>Language: English · 6h Automated Pulse</i>\n\n💡 Curated 6-hour pulse of 10 high-signal engineering stories across Hacker News and DEV.to.\n────────────────────────\n\n<b>1. [System Design] FAA Issues National Ground Stop</b>\nHacker News discussion (965 points, 571 comments). Currently trending on Hacker News with 965 developer upvotes and 571 technical comments.\n<i>Hacker News · ▲ 965 · @zulln</i>\n🔗 <a href=\"https://www.fly.faa.gov/adv/adv_otherdis?adv_date=11132026&amp;advn=111\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50489641\">HN Discussion (571)</a>\n\n<b>2. [Cloud/DevOps] Reverse engineering my Coway air purifier to ditch the cloud</b>\nHacker News discussion (643 points, 190 comments). Currently trending on Hacker News with 643 developer upvotes and 190 technical comments.\n<i>Hacker News · ▲ 643 · @scottjg</i>\n🔗 <a href=\"https://scottjg.com/posts/2026-11-11-reverse-engineering-my-coway-air-purifier-to-ditch-the-cloud/\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50474959\">HN Discussion (190)</a>\n\n<b>3. [System Design] $11.4M in Nvidia hardware vanishes during shipment from CA to TX</b>\nHacker News discussion (257 points, 136 comments). Currently trending on Hacker News with 257 developer upvotes and 136 technical comments.\n<i>Hacker News · ▲ 257 · @crescit_eundo</i>\n🔗 <a href=\"https://www.freightwaves.com/news/11-4-million-in-nvidia-hardware-vanishes-during-shipment-from-california-to-texas\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50487864\">HN Discussion (136)</a>\n\n<b>4. [System Design] After 600 experiments, here&#x27;s what I discovered about JEPA world models</b>\nHacker News discussion (194 points, 32 comments). Currently trending on Hacker News with 194 developer upvotes and 32 technical comments.\n<i>Hacker News · ▲ 194 · @halcdev</i>\n🔗 <a href=\"https://haddyalchaer.com/jepa\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50487185\">HN Discussion (32)</a>\n\n<b>5. [System Design] FM-1 Workbench</b>\nHacker News discussion (148 points, 90 comments). Currently trending on Hacker News with 148 developer upvotes and 90 technical comments.\n<i>Hacker News · ▲ 148 · @simonebrunozzi</i>\n🔗 <a href=\"https://open.m-vave.com/fm1-workbench\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50488325\">HN Discussion (90)</a>\n\n<b>6. [AI/ML] Congrats to the Hacktoberfest Open-Source AI Challenge Week 4: Ghost in the Machine Winners!</b>\nThe results are in for the final week of our Hacktoberfest DEV Challenges! For Ghost in the Machine,. Currently trending on DEV.to with 59 developer upvotes and 27 technical comments.\n<i>DEV.to · ▲ 59 · @heyitsjem</i>\n🔗 <a href=\"https://dev.to/devteam/congrats-to-the-hacktoberfest-open-source-ai-challenge-week-4-ghost-in-the-machine-winners-nok\">Read Source</a>\n\n<b>7. [AI/ML] Dev Opportunity Radar #25: $120K+ Atlassian Hackathon, MLH Fellowship, and INSEAD AI Founder Sprint</b>\nTL;DR Welcome back to Dev Opportunity Radar! 💙 This is a weekly series where I share. Currently trending on DEV.to with 47 developer upvotes and 3 technical comments.\n<i>DEV.to · ▲ 47 · @hemapriya_kanagala</i>\n🔗 <a href=\"https://dev.to/devengers/dev-opportunity-radar-25-120k-atlassian-hackathon-mlh-fellowship-and-insead-ai-founder-sprint-m96\">Read Source</a>",
       "🌐 <b>Global Developer Pulse (Part 2)</b>\n────────────────────────\n\n<b>8. [System Design] Six Serving Engines on Four Accelerators: Gemma 4 E2B on an RTX 3050, a T4, an L4 and a TPU v5e</b>\nThe same Gemma 4 E2B, prompts, load sweep and GSM8K and BFCL questions through the same serving engines on an 8 GB RTX 3050, a Tesla T4, an NVIDIA L4 and one TPU v5e chip. Answers hold on every chip; vLLM with its drafter leads on all three GPUs, and SGLang-JAX leads on the TPU. Currently trending on DEV.to with 14 developer upvotes and 1 technical comments.\n<i>DEV.to · ▲ 14 · @xbill</i>\n🔗 <a href=\"https://dev.to/gde/six-serving-engines-on-four-accelerators-gemma-4-e2b-on-an-rtx-3050-a-t4-an-l4-and-a-tpu-v5e-1a0e\">Read Source</a>\n\n<b>9. [AI/ML] remove.bg Is Shutting Down — Here&#x27;s a Free, No-Upload Alternative</b>\nOn December 1, 2026 at 9:00 AM CET, remove.bg — the site that turned &quot;one-click background removal&quot;. Currently trending on DEV.to with 40 developer upvotes and 33 technical comments.\n<i>DEV.to · ▲ 40 · @akhourianmolkumar</i>\n🔗 <a href=\"https://dev.to/akhourianmolkumar/removebg-is-shutting-down-heres-a-free-no-upload-alternative-4ebo\">Read Source</a>\n\n<b>10. [Cloud/DevOps] Git 2.56&#x27;s history drop command replays commits 40 to 77 times faster than rebase</b>\nI measured git history drop against the classic worktree-and-rebase way of removing a commit: 1.4s vs 0.03s at 20 descendants, 26.5s vs 0.36s at 400. Currently trending on DEV.to with 13 developer upvotes and 0 technical comments.\n<i>DEV.to · ▲ 13 · @alexgeorgiev17</i>\n🔗 <a href=\"https://dev.to/alexgeorgiev17/git-256s-history-drop-command-replays-commits-40-to-77-times-faster-than-rebase-45jm\">Read Source</a>"
-    ]
-  },
-  {
-    "generated_at": "2026-11-13T14:07:47.927512+00:00",
-    "output_language": "English",
-    "model_used": "llama-3.3-70b-versatile",
-    "editorial_headline": "Curated 6-hour pulse of 10 high-signal engineering stories across Hacker News and DEV.to.",
-    "items": [
-      {
-        "uid": "hn_50481187",
-        "source": "Hacker News",
-        "title": "Elevated errors on claude.ai, Claude Code, and platform.claude.com",
-        "category_tag": "[AI/ML]",
-        "takeaway": "Hacker News discussion (324 points, 281 comments). Currently trending on Hacker News with 324 developer upvotes and 281 technical comments.",
-        "url": "https://status.claude.com/incidents/nn11wk485zfn",
-        "discussion_url": "https://news.ycombinator.com/item?id=50481187",
-        "author": "__vivek",
-        "score": 324,
-        "comments_count": 281,
-        "published_at": "2026-11-13T10:18:13+00:00"
-      },
-      {
-        "uid": "hn_50475713",
-        "source": "Hacker News",
-        "title": "Edge0-145B: Frontier AI Capabilities on Your Own Computer",
-        "category_tag": "[AI/ML]",
-        "takeaway": "Hacker News discussion (290 points, 85 comments). Currently trending on Hacker News with 290 developer upvotes and 85 technical comments.",
-        "url": "https://edge0.ai/blog/introducing-edge0-145b-frontier-ai-capabilities-on-your-own-computer",
-        "discussion_url": "https://news.ycombinator.com/item?id=50475713",
-        "author": "sroussey",
-        "score": 290,
-        "comments_count": 85,
-        "published_at": "2026-11-12T23:06:17+00:00"
-      },
-      {
-        "uid": "hn_50478515",
-        "source": "Hacker News",
-        "title": "IceWM",
-        "category_tag": "[System Design]",
-        "takeaway": "Hacker News discussion (265 points, 133 comments). Currently trending on Hacker News with 265 developer upvotes and 133 technical comments.",
-        "url": "https://ice-wm.org/",
-        "discussion_url": "https://news.ycombinator.com/item?id=50478515",
-        "author": "inatreecrown2",
-        "score": 265,
-        "comments_count": 133,
-        "published_at": "2026-11-13T04:54:53+00:00"
-      },
-      {
-        "uid": "hn_50477649",
-        "source": "Hacker News",
-        "title": "Brave Search API now accepts agentic payments via the x402 protocol",
-        "category_tag": "[Web Dev]",
-        "takeaway": "Hacker News discussion (172 points, 100 comments). Currently trending on Hacker News with 172 developer upvotes and 100 technical comments.",
-        "url": "https://brave.com/blog/search-api-agentic-payments/",
-        "discussion_url": "https://news.ycombinator.com/item?id=50477649",
-        "author": "sjdh76",
-        "score": 172,
-        "comments_count": 100,
-        "published_at": "2026-11-13T03:08:08+00:00"
-      },
-      {
-        "uid": "hn_50482379",
-        "source": "Hacker News",
-        "title": "Doomsday: Friday, 13 November, A.D. 2026 (1960)",
-        "category_tag": "[System Design]",
-        "takeaway": "Hacker News discussion (166 points, 105 comments). Currently trending on Hacker News with 166 developer upvotes and 105 technical comments.",
-        "url": "https://www.science.org/doi/10.1126/science.132.3436.1291",
-        "discussion_url": "https://news.ycombinator.com/item?id=50482379",
-        "author": "voxleone",
-        "score": 166,
-        "comments_count": 105,
-        "published_at": "2026-11-13T12:10:24+00:00"
-      },
-      {
-        "uid": "devto_4943100",
-        "source": "DEV.to",
-        "title": "What was your win this week??",
-        "category_tag": "[System Design]",
-        "takeaway": "👋👋👋👋 Looking back on your week -- what was something you're proud of? All wins count -- big or small. Currently trending on DEV.to with 12 developer upvotes and 1 technical comments.",
-        "url": "https://dev.to/devteam/what-was-your-win-this-week-4j49",
-        "discussion_url": "https://dev.to/devteam/what-was-your-win-this-week-4j49",
-        "author": "jess",
-        "score": 12,
-        "comments_count": 1,
-        "published_at": "2026-11-13T14:00:00Z"
-      },
-      {
-        "uid": "devto_5025136",
-        "source": "DEV.to",
-        "title": "I turned my GitHub profile into a Doctor Doom vs Avengers fight",
-        "category_tag": "[Open Source]",
-        "takeaway": "My GitHub profile used to look like every other profile on the internet. My name in giant bold. Currently trending on DEV.to with 11 developer upvotes and 2 technical comments.",
-        "url": "https://dev.to/amananandrai/i-turned-my-github-profile-into-a-doctor-doom-vs-avengers-fight-2b10",
-        "discussion_url": "https://dev.to/amananandrai/i-turned-my-github-profile-into-a-doctor-doom-vs-avengers-fight-2b10",
-        "author": "amananandrai",
-        "score": 11,
-        "comments_count": 2,
-        "published_at": "2026-11-12T19:12:11Z"
-      },
-      {
-        "uid": "devto_5029900",
-        "source": "DEV.to",
-        "title": "🛸 Necoz: The UFO Kingdom Python Loops 🐱",
-        "category_tag": "[System Design]",
-        "takeaway": "Chapter 1: A Mysterious UFO Appears It was an ordinary evening. I was sitting peacefully,. Currently trending on DEV.to with 37 developer upvotes and 7 technical comments.",
-        "url": "https://dev.to/necoz/necoz-the-ufo-kingdom-python-loops-hd1",
-        "discussion_url": "https://dev.to/necoz/necoz-the-ufo-kingdom-python-loops-hd1",
-        "author": "star123",
-        "score": 37,
-        "comments_count": 7,
-        "published_at": "2026-11-13T12:55:05Z"
-      },
-      {
-        "uid": "devto_5026042",
-        "source": "DEV.to",
-        "title": "Four Applications and One Ask. Guess Which One Scared Me.",
-        "category_tag": "[AI/ML]",
-        "takeaway": "Waitlisted once. Applied again anyway. TL;DR: In one day I sent four applications: three AI. Currently trending on DEV.to with 22 developer upvotes and 10 technical comments.",
-        "url": "https://dev.to/earlgreyhot1701d/four-applications-and-one-ask-guess-which-one-scared-me-2ia3",
-        "discussion_url": "https://dev.to/earlgreyhot1701d/four-applications-and-one-ask-guess-which-one-scared-me-2ia3",
-        "author": "earlgreyhot1701d",
-        "score": 22,
-        "comments_count": 10,
-        "published_at": "2026-11-12T23:13:28Z"
-      },
-      {
-        "uid": "devto_5029079",
-        "source": "DEV.to",
-        "title": "How Open-Source LLMs Differ: Comparing 130+ Model Architectures",
-        "category_tag": "[AI/ML]",
-        "takeaway": "A few weeks ago I wrote about LLM Explained, a free, open-source course of 43 interactive pages that. Currently trending on DEV.to with 5 developer upvotes and 0 technical comments.",
-        "url": "https://dev.to/amananandrai/how-open-source-llms-differ-comparing-130-model-architectures-3b9d",
-        "discussion_url": "https://dev.to/amananandrai/how-open-source-llms-differ-comparing-130-model-architectures-3b9d",
-        "author": "amananandrai",
-        "score": 5,
-        "comments_count": 0,
-        "published_at": "2026-11-13T10:38:47Z"
-      }
-    ],
-    "telegram_delivery": {
-      "delivered": true,
-      "chunks_sent": 4,
-      "message_ids": [
-        144,
-        145,
-        146,
-        147
-      ],
-      "reason": null,
-      "recipients_count": 2,
-      "delivered_chat_ids": [
-        "7175508208",
-        "6921365227"
-      ]
-    },
-    "formatted_messages": [
-      "🌐 <b>Global Developer Pulse &amp; Tech Digest</b>\n<i>Language: English · 6h Automated Pulse</i>\n\n💡 Curated 6-hour pulse of 10 high-signal engineering stories across Hacker News and DEV.to.\n────────────────────────\n\n<b>1. [AI/ML] Elevated errors on claude.ai, Claude Code, and platform.claude.com</b>\nHacker News discussion (324 points, 281 comments). Currently trending on Hacker News with 324 developer upvotes and 281 technical comments.\n<i>Hacker News · ▲ 324 · @__vivek</i>\n🔗 <a href=\"https://status.claude.com/incidents/nn11wk485zfn\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50481187\">HN Discussion (281)</a>\n\n<b>2. [AI/ML] Edge0-145B: Frontier AI Capabilities on Your Own Computer</b>\nHacker News discussion (290 points, 85 comments). Currently trending on Hacker News with 290 developer upvotes and 85 technical comments.\n<i>Hacker News · ▲ 290 · @sroussey</i>\n🔗 <a href=\"https://edge0.ai/blog/introducing-edge0-145b-frontier-ai-capabilities-on-your-own-computer\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50475713\">HN Discussion (85)</a>\n\n<b>3. [System Design] IceWM</b>\nHacker News discussion (265 points, 133 comments). Currently trending on Hacker News with 265 developer upvotes and 133 technical comments.\n<i>Hacker News · ▲ 265 · @inatreecrown2</i>\n🔗 <a href=\"https://ice-wm.org/\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50478515\">HN Discussion (133)</a>\n\n<b>4. [Web Dev] Brave Search API now accepts agentic payments via the x402 protocol</b>\nHacker News discussion (172 points, 100 comments). Currently trending on Hacker News with 172 developer upvotes and 100 technical comments.\n<i>Hacker News · ▲ 172 · @sjdh76</i>\n🔗 <a href=\"https://brave.com/blog/search-api-agentic-payments/\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50477649\">HN Discussion (100)</a>\n\n<b>5. [System Design] Doomsday: Friday, 13 November, A.D. 2026 (1960)</b>\nHacker News discussion (166 points, 105 comments). Currently trending on Hacker News with 166 developer upvotes and 105 technical comments.\n<i>Hacker News · ▲ 166 · @voxleone</i>\n🔗 <a href=\"https://www.science.org/doi/10.1126/science.132.3436.1291\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50482379\">HN Discussion (105)</a>\n\n<b>6. [System Design] What was your win this week??</b>\n👋👋👋👋 Looking back on your week -- what was something you&#x27;re proud of? All wins count -- big or small. Currently trending on DEV.to with 12 developer upvotes and 1 technical comments.\n<i>DEV.to · ▲ 12 · @jess</i>\n🔗 <a href=\"https://dev.to/devteam/what-was-your-win-this-week-4j49\">Read Source</a>\n\n<b>7. [Open Source] I turned my GitHub profile into a Doctor Doom vs Avengers fight</b>\nMy GitHub profile used to look like every other profile on the internet. My name in giant bold. Currently trending on DEV.to with 11 developer upvotes and 2 technical comments.\n<i>DEV.to · ▲ 11 · @amananandrai</i>\n🔗 <a href=\"https://dev.to/amananandrai/i-turned-my-github-profile-into-a-doctor-doom-vs-avengers-fight-2b10\">Read Source</a>\n\n<b>8. [System Design] 🛸 Necoz: The UFO Kingdom Python Loops 🐱</b>\nChapter 1: A Mysterious UFO Appears It was an ordinary evening. I was sitting peacefully,. Currently trending on DEV.to with 37 developer upvotes and 7 technical comments.\n<i>DEV.to · ▲ 37 · @star123</i>\n🔗 <a href=\"https://dev.to/necoz/necoz-the-ufo-kingdom-python-loops-hd1\">Read Source</a>\n\n<b>9. [AI/ML] Four Applications and One Ask. Guess Which One Scared Me.</b>\nWaitlisted once. Applied again anyway. TL;DR: In one day I sent four applications: three AI. Currently trending on DEV.to with 22 developer upvotes and 10 technical comments.\n<i>DEV.to · ▲ 22 · @earlgreyhot1701d</i>\n🔗 <a href=\"https://dev.to/earlgreyhot1701d/four-applications-and-one-ask-guess-which-one-scared-me-2ia3\">Read Source</a>",
-      "🌐 <b>Global Developer Pulse (Part 2)</b>\n────────────────────────\n\n<b>10. [AI/ML] How Open-Source LLMs Differ: Comparing 130+ Model Architectures</b>\nA few weeks ago I wrote about LLM Explained, a free, open-source course of 43 interactive pages that. Currently trending on DEV.to with 5 developer upvotes and 0 technical comments.\n<i>DEV.to · ▲ 5 · @amananandrai</i>\n🔗 <a href=\"https://dev.to/amananandrai/how-open-source-llms-differ-comparing-130-model-architectures-3b9d\">Read Source</a>"
     ]
   }
 ]
