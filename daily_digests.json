@@ -1,5 +1,166 @@
 [
   {
+    "generated_at": "2026-12-30T13:49:25.439979+00:00",
+    "output_language": "English",
+    "model_used": "llama-3.3-70b-versatile",
+    "editorial_headline": "Curated 6-hour pulse of 10 high-signal engineering stories across Hacker News and DEV.to.",
+    "items": [
+      {
+        "uid": "hn_51114459",
+        "source": "Hacker News",
+        "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
+        "category_tag": "[System Design]",
+        "takeaway": "Hacker News discussion (791 points, 307 comments). Currently trending on Hacker News with 791 developer upvotes and 307 technical comments.",
+        "url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
+        "discussion_url": "https://news.ycombinator.com/item?id=51114459",
+        "author": "fireflysentinel",
+        "score": 791,
+        "comments_count": 307,
+        "published_at": "2026-12-30T04:39:27+00:00"
+      },
+      {
+        "uid": "hn_51090202",
+        "source": "Hacker News",
+        "title": "Ask HN: Is requiring Full Disk Access for a coding test normal now?",
+        "category_tag": "[System Design]",
+        "takeaway": "I applied for an engineering role and was sent a 90-minute HackerRank assessment that requires their Desktop App on macOS.<p>Before you can even see a question, the app blocks you from continuing unless you grant:<p>- Screen Recording - Accessibility - Full Disk Access<p>On macOS, Full Disk Access i. Currently trending on Hacker News with 524 developer upvotes and 347 technical comments.",
+        "url": "https://news.ycombinator.com/item?id=51090202",
+        "discussion_url": "https://news.ycombinator.com/item?id=51090202",
+        "author": "amarlearning",
+        "score": 524,
+        "comments_count": 347,
+        "published_at": "2026-12-28T16:44:20+00:00"
+      },
+      {
+        "uid": "hn_51105149",
+        "source": "Hacker News",
+        "title": "The next wave of software innovation will come from removing layers",
+        "category_tag": "[System Design]",
+        "takeaway": "Hacker News discussion (332 points, 204 comments). Currently trending on Hacker News with 332 developer upvotes and 204 technical comments.",
+        "url": "https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers",
+        "discussion_url": "https://news.ycombinator.com/item?id=51105149",
+        "author": "theanonymousone",
+        "score": 332,
+        "comments_count": 204,
+        "published_at": "2026-12-29T15:33:56+00:00"
+      },
+      {
+        "uid": "hn_51094394",
+        "source": "Hacker News",
+        "title": "1700 rave tapes from 1988-1995 uploaded to Internet Archive",
+        "category_tag": "[Web Dev]",
+        "takeaway": "<a href=\"https:&#x2F;&#x2F;boingboing.net&#x2F;2026&#x2F;12&#x2F;27&#x2F;1700-rave-tapes-uploaded-to-the-internet-archive.html\" rel=\"nofollow\">https:&#x2F;&#x2F;boingboing.net&#x2F;2026&#x2F;12&#x2F;27&#x2F;1700-rave-tapes-uploaded-t...</a><p><a href=\"https:&#x2F;&#x2F;archive.org&#x2F;details&#x2F;. Currently trending on Hacker News with 229 developer upvotes and 183 technical comments.",
+        "url": "https://www.reddit.com/r/jungle/comments/1ysho3i/1700_rave_tapes_from_19881995_uploaded_to",
+        "discussion_url": "https://news.ycombinator.com/item?id=51094394",
+        "author": "882542F3884314B",
+        "score": 229,
+        "comments_count": 183,
+        "published_at": "2026-12-28T21:12:02+00:00"
+      },
+      {
+        "uid": "hn_51115249",
+        "source": "Hacker News",
+        "title": "Beating Neural Nets with Code",
+        "category_tag": "[AI/ML]",
+        "takeaway": "Hacker News discussion (169 points, 64 comments). Currently trending on Hacker News with 169 developer upvotes and 64 technical comments.",
+        "url": "https://trinkle23897.github.io/beating-neural-nets/",
+        "discussion_url": "https://news.ycombinator.com/item?id=51115249",
+        "author": "piyh",
+        "score": 169,
+        "comments_count": 64,
+        "published_at": "2026-12-30T06:35:19+00:00"
+      },
+      {
+        "uid": "devto_5411077",
+        "source": "DEV.to",
+        "title": "Who’s at Your Table? Come Sit for a While at The Third Cup",
+        "category_tag": "[Open Source]",
+        "takeaway": "Last time, I left a stack of Lunar New Year postcards on the counter. You brought your cards back to. Currently trending on DEV.to with 88 developer upvotes and 16 technical comments.",
+        "url": "https://dev.to/thethirdcup/whos-at-your-table-come-sit-for-a-while-at-the-third-cup-399c",
+        "discussion_url": "https://dev.to/thethirdcup/whos-at-your-table-come-sit-for-a-while-at-the-third-cup-399c",
+        "author": "xulingfeng",
+        "score": 88,
+        "comments_count": 16,
+        "published_at": "2026-12-30T05:45:07Z"
+      },
+      {
+        "uid": "devto_5414025",
+        "source": "DEV.to",
+        "title": "Day 37 of Building CrowdWide — Another Social Platform? Yeah, I Know What You're Thinking. 💀",
+        "category_tag": "[Open Source]",
+        "takeaway": "I was building a social media platform with a special algorithm that gives new voices and communities. Currently trending on DEV.to with 35 developer upvotes and 53 technical comments.",
+        "url": "https://dev.to/startupcafe/day-37-of-building-crowdwide-another-social-platform-yeah-i-know-what-youre-thinking-3ej0",
+        "discussion_url": "https://dev.to/startupcafe/day-37-of-building-crowdwide-another-social-platform-yeah-i-know-what-youre-thinking-3ej0",
+        "author": "puneetkumar2010",
+        "score": 35,
+        "comments_count": 53,
+        "published_at": "2026-12-30T10:31:31Z"
+      },
+      {
+        "uid": "devto_5408838",
+        "source": "DEV.to",
+        "title": "I Asked AI Tutors to Cut the Flattery. They Cut Praise for Good Work Too",
+        "category_tag": "[AI/ML]",
+        "takeaway": "I used language from New York and California laws to tell six AI tutors when to hold back on praise. Then I checked 1,560 replies to see who still got a ‘Great job!’. Currently trending on DEV.to with 11 developer upvotes and 12 technical comments.",
+        "url": "https://dev.to/p0rt/i-asked-ai-tutors-to-cut-the-flattery-they-cut-praise-for-good-work-too-5djl",
+        "discussion_url": "https://dev.to/p0rt/i-asked-ai-tutors-to-cut-the-flattery-they-cut-praise-for-good-work-too-5djl",
+        "author": "p0rt",
+        "score": 11,
+        "comments_count": 12,
+        "published_at": "2026-12-29T22:05:43Z"
+      },
+      {
+        "uid": "devto_5305822",
+        "source": "DEV.to",
+        "title": "Revisiting MicroPython: What Survives When the Power Goes Out?",
+        "category_tag": "[System Design]",
+        "takeaway": "Recovering persistent data, restoring trustworthy observations, and managing continuity when an. Currently trending on DEV.to with 19 developer upvotes and 15 technical comments.",
+        "url": "https://dev.to/kenwalger/revisiting-micropython-what-survives-when-the-power-goes-out-43d8",
+        "discussion_url": "https://dev.to/kenwalger/revisiting-micropython-what-survives-when-the-power-goes-out-43d8",
+        "author": "kenwalger",
+        "score": 19,
+        "comments_count": 15,
+        "published_at": "2026-12-29T14:07:00Z"
+      },
+      {
+        "uid": "devto_5407577",
+        "source": "DEV.to",
+        "title": "Zero Learning Curve, Zero Gravity",
+        "category_tag": "[AI/ML]",
+        "takeaway": "TEST PLAY: https://pengeszikra.github.io/wyoming-space-station/ 🩸Blood The AI models of. Currently trending on DEV.to with 15 developer upvotes and 7 technical comments.",
+        "url": "https://dev.to/thethirdcup/zero-learning-curve-zero-gravity-14dc",
+        "discussion_url": "https://dev.to/thethirdcup/zero-learning-curve-zero-gravity-14dc",
+        "author": "pengeszikra",
+        "score": 15,
+        "comments_count": 7,
+        "published_at": "2026-12-29T21:15:52Z"
+      }
+    ],
+    "telegram_delivery": {
+      "delivered": true,
+      "chunks_sent": 6,
+      "message_ids": [
+        748,
+        749,
+        750,
+        751,
+        752,
+        753
+      ],
+      "reason": null,
+      "recipients_count": 3,
+      "delivered_chat_ids": [
+        "7175508208",
+        "6921365227",
+        "7047992911"
+      ]
+    },
+    "formatted_messages": [
+      "🌐 <b>Global Developer Pulse &amp; Tech Digest</b>\n<i>Language: English · 6h Automated Pulse</i>\n\n💡 Curated 6-hour pulse of 10 high-signal engineering stories across Hacker News and DEV.to.\n────────────────────────\n\n<b>1. [System Design] Claude Opus 5.6 silently sabotaged project over its own ethical judgments</b>\nHacker News discussion (791 points, 307 comments). Currently trending on Hacker News with 791 developer upvotes and 307 technical comments.\n<i>Hacker News · ▲ 791 · @fireflysentinel</i>\n🔗 <a href=\"https://twitter.com/GeorgeLubaretsi/status/2138044288638337072\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=51114459\">HN Discussion (307)</a>\n\n<b>2. [System Design] Ask HN: Is requiring Full Disk Access for a coding test normal now?</b>\nI applied for an engineering role and was sent a 90-minute HackerRank assessment that requires their Desktop App on macOS.&lt;p&gt;Before you can even see a question, the app blocks you from continuing unless you grant:&lt;p&gt;- Screen Recording - Accessibility - Full Disk Access&lt;p&gt;On macOS, Full Disk Access i. Currently trending on Hacker News with 524 developer upvotes and 347 technical comments.\n<i>Hacker News · ▲ 524 · @amarlearning</i>\n🔗 <a href=\"https://news.ycombinator.com/item?id=51090202\">Read Source</a>\n\n<b>3. [System Design] The next wave of software innovation will come from removing layers</b>\nHacker News discussion (332 points, 204 comments). Currently trending on Hacker News with 332 developer upvotes and 204 technical comments.\n<i>Hacker News · ▲ 332 · @theanonymousone</i>\n🔗 <a href=\"https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=51105149\">HN Discussion (204)</a>\n\n<b>4. [Web Dev] 1700 rave tapes from 1988-1995 uploaded to Internet Archive</b>\n&lt;a href=&quot;https:&amp;#x2F;&amp;#x2F;boingboing.net&amp;#x2F;2026&amp;#x2F;12&amp;#x2F;27&amp;#x2F;1700-rave-tapes-uploaded-to-the-internet-archive.html&quot; rel=&quot;nofollow&quot;&gt;https:&amp;#x2F;&amp;#x2F;boingboing.net&amp;#x2F;2026&amp;#x2F;12&amp;#x2F;27&amp;#x2F;1700-rave-tapes-uploaded-t...&lt;/a&gt;&lt;p&gt;&lt;a href=&quot;https:&amp;#x2F;&amp;#x2F;archive.org&amp;#x2F;details&amp;#x2F;. Currently trending on Hacker News with 229 developer upvotes and 183 technical comments.\n<i>Hacker News · ▲ 229 · @882542F3884314B</i>\n🔗 <a href=\"https://www.reddit.com/r/jungle/comments/1ysho3i/1700_rave_tapes_from_19881995_uploaded_to\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=51094394\">HN Discussion (183)</a>\n\n<b>5. [AI/ML] Beating Neural Nets with Code</b>\nHacker News discussion (169 points, 64 comments). Currently trending on Hacker News with 169 developer upvotes and 64 technical comments.\n<i>Hacker News · ▲ 169 · @piyh</i>\n🔗 <a href=\"https://trinkle23897.github.io/beating-neural-nets/\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=51115249\">HN Discussion (64)</a>\n\n<b>6. [Open Source] Who’s at Your Table? Come Sit for a While at The Third Cup</b>\nLast time, I left a stack of Lunar New Year postcards on the counter. You brought your cards back to. Currently trending on DEV.to with 88 developer upvotes and 16 technical comments.\n<i>DEV.to · ▲ 88 · @xulingfeng</i>\n🔗 <a href=\"https://dev.to/thethirdcup/whos-at-your-table-come-sit-for-a-while-at-the-third-cup-399c\">Read Source</a>\n\n<b>7. [Open Source] Day 37 of Building CrowdWide — Another Social Platform? Yeah, I Know What You&#x27;re Thinking. 💀</b>\nI was building a social media platform with a special algorithm that gives new voices and communities. Currently trending on DEV.to with 35 developer upvotes and 53 technical comments.\n<i>DEV.to · ▲ 35 · @puneetkumar2010</i>\n🔗 <a href=\"https://dev.to/startupcafe/day-37-of-building-crowdwide-another-social-platform-yeah-i-know-what-youre-thinking-3ej0\">Read Source</a>",
+      "🌐 <b>Global Developer Pulse (Part 2)</b>\n────────────────────────\n\n<b>8. [AI/ML] I Asked AI Tutors to Cut the Flattery. They Cut Praise for Good Work Too</b>\nI used language from New York and California laws to tell six AI tutors when to hold back on praise. Then I checked 1,560 replies to see who still got a ‘Great job!’. Currently trending on DEV.to with 11 developer upvotes and 12 technical comments.\n<i>DEV.to · ▲ 11 · @p0rt</i>\n🔗 <a href=\"https://dev.to/p0rt/i-asked-ai-tutors-to-cut-the-flattery-they-cut-praise-for-good-work-too-5djl\">Read Source</a>\n\n<b>9. [System Design] Revisiting MicroPython: What Survives When the Power Goes Out?</b>\nRecovering persistent data, restoring trustworthy observations, and managing continuity when an. Currently trending on DEV.to with 19 developer upvotes and 15 technical comments.\n<i>DEV.to · ▲ 19 · @kenwalger</i>\n🔗 <a href=\"https://dev.to/kenwalger/revisiting-micropython-what-survives-when-the-power-goes-out-43d8\">Read Source</a>\n\n<b>10. [AI/ML] Zero Learning Curve, Zero Gravity</b>\nTEST PLAY: https://pengeszikra.github.io/wyoming-space-station/ 🩸Blood The AI models of. Currently trending on DEV.to with 15 developer upvotes and 7 technical comments.\n<i>DEV.to · ▲ 15 · @pengeszikra</i>\n🔗 <a href=\"https://dev.to/thethirdcup/zero-learning-curve-zero-gravity-14dc\">Read Source</a>"
+    ]
+  },
+  {
     "generated_at": "2026-12-30T05:26:39.329113+00:00",
     "output_language": "English",
     "model_used": "llama-3.3-70b-versatile",
@@ -15892,164 +16053,6 @@
     "formatted_messages": [
       "🌐 <b>Global Developer Pulse &amp; Tech Digest</b>\n<i>Language: English · 6h Automated Pulse</i>\n\n💡 Curated 6-hour pulse of 10 high-signal engineering stories across Hacker News and DEV.to.\n────────────────────────\n\n<b>1. [System Design] Lovable apps expose passport details and more than 200K private messages</b>\nHacker News discussion (492 points, 180 comments). Currently trending on Hacker News with 492 developer upvotes and 180 technical comments.\n<i>Hacker News · ▲ 492 · @armcat</i>\n🔗 <a href=\"https://www.crissyfield.de/research/lovable-en/\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50499017\">HN Discussion (180)</a>\n\n<b>2. [System Design] Why get an expensive Pi when I have an old phone?</b>\nHacker News discussion (467 points, 267 comments). Currently trending on Hacker News with 467 developer upvotes and 267 technical comments.\n<i>Hacker News · ▲ 467 · @casi</i>\n🔗 <a href=\"https://so.long.thanks.fish/why-pi-when-i-have-an-old-phone/\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50440709\">HN Discussion (267)</a>\n\n<b>3. [System Design] KDE: The documentary [video]</b>\nHacker News discussion (321 points, 70 comments). Currently trending on Hacker News with 321 developer upvotes and 70 technical comments.\n<i>Hacker News · ▲ 321 · @mrkn1</i>\n🔗 <a href=\"https://tube.kockatoo.org/w/fFinNHfanLT7aBEb2B8y4c\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50496976\">HN Discussion (70)</a>\n\n<b>4. [System Design] SpaceX Catches the Starship to end Flight 15</b>\nHacker News discussion (220 points, 118 comments). Currently trending on Hacker News with 220 developer upvotes and 118 technical comments.\n<i>Hacker News · ▲ 220 · @ls612</i>\n🔗 <a href=\"https://x.com/i/broadcasts/2brajgZlOKRMka\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50500963\">HN Discussion (118)</a>\n\n<b>5. [Security] PyPI&#x27;s redesigned project pages with clearer security signals are now live</b>\nHacker News discussion (173 points, 78 comments). Currently trending on Hacker News with 173 developer upvotes and 78 technical comments.\n<i>Hacker News · ▲ 173 · @rbanffy</i>\n🔗 <a href=\"https://blog.pypi.org/posts/2026-11-06-ui-updates-complete/\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50497892\">HN Discussion (78)</a>\n\n<b>6. [System Design] Avengers: Doomsday is 5 weeks away, so I built hexagon README badges. What are you building?</b>\nMarvel fans of DEV, show me your Doomsday-hype side projects. Mine is a tiny Vercel service that makes glowing, Avengers-themed hexagon badges. Currently trending on DEV.to with 5 developer upvotes and 0 technical comments.\n<i>DEV.to · ▲ 5 · @amananandrai</i>\n🔗 <a href=\"https://dev.to/amananandrai/avengers-doomsday-is-5-weeks-away-so-i-built-hexagon-readme-badges-what-are-you-building-32d6\">Read Source</a>\n\n<b>7. [Cloud/DevOps] nginx 1.31&#x27;s json_set directive rejects a bad webhook payload about 13 times faster than forwarding it</b>\nI measured nginx 1.31&#x27;s new native JSON parser against a Python backend doing the same validation: roughly 13x faster per-request rejection at low concurrency, half a backend&#x27;s request count removed outright in a 50/50 mix, and no measurable overhead when nothing gets rejected at all. Currently trending on DEV.to with 8 developer upvotes and 1 technical comments.\n<i>DEV.to · ▲ 8 · @alexgeorgiev17</i>\n🔗 <a href=\"https://dev.to/alexgeorgiev17/nginx-131s-jsonset-directive-rejects-a-bad-webhook-payload-about-13-times-faster-than-forwarding-3b00\">Read Source</a>",
       "🌐 <b>Global Developer Pulse (Part 2)</b>\n────────────────────────\n\n<b>8. [AI/ML] Blocking an AI agent&#x27;s shortcuts with tools: what verifying code comments taught me about steering and MCP</b>\nAI agents now review code and write tests as a matter of routine. They do not read only the code. Currently trending on DEV.to with 9 developer upvotes and 6 technical comments.\n<i>DEV.to · ▲ 9 · @ikenyal</i>\n🔗 <a href=\"https://dev.to/aws-builders/blocking-an-ai-agents-shortcuts-with-tools-what-verifying-code-comments-taught-me-about-steering-i90\">Read Source</a>\n\n<b>9. [System Design] Granny Is Watching: A Reactive Horror Experience Using SmartPectra</b>\nThis is a submission for the Presage SmartSpectra SDK Challenge What I Built I made a. Currently trending on DEV.to with 5 developer upvotes and 0 technical comments.\n<i>DEV.to · ▲ 5 · @ansellmaximilian</i>\n🔗 <a href=\"https://dev.to/ansellmaximilian/granny-is-watching-a-reactive-horror-experience-using-smartpectra-54b7\">Read Source</a>\n\n<b>10. [System Design] Dash: An Endless Runner That Races Through Your City</b>\nDash is a full-stack endless runner template in Java: levels that turn from 2D into 3D mid-run, runs built from real streets on a map, cheat-proof leaderboards, live races with voice chat, a level editor and an admin console. Generate it from the Ini. Currently trending on DEV.to with 1 developer upvotes and 0 technical comments.\n<i>DEV.to · ▲ 1 · @codenameone</i>\n🔗 <a href=\"https://dev.to/codenameone/dash-an-endless-runner-that-races-through-your-city-57o7\">Read Source</a>"
-    ]
-  },
-  {
-    "generated_at": "2026-11-14T13:08:37.865150+00:00",
-    "output_language": "English",
-    "model_used": "llama-3.3-70b-versatile",
-    "editorial_headline": "Curated 6-hour pulse of 10 high-signal engineering stories across Hacker News and DEV.to.",
-    "items": [
-      {
-        "uid": "hn_50493062",
-        "source": "Hacker News",
-        "title": "Ggml v1.0.0",
-        "category_tag": "[System Design]",
-        "takeaway": "Hacker News discussion (308 points, 48 comments). Currently trending on Hacker News with 308 developer upvotes and 48 technical comments.",
-        "url": "https://github.com/ggml-org/ggml/releases/tag/v1.0.0",
-        "discussion_url": "https://news.ycombinator.com/item?id=50493062",
-        "author": "cobychapple",
-        "score": 308,
-        "comments_count": 48,
-        "published_at": "2026-11-14T02:28:29+00:00"
-      },
-      {
-        "uid": "hn_50493904",
-        "source": "Hacker News",
-        "title": "Monkey Island: all 13 versions side by side",
-        "category_tag": "[System Design]",
-        "takeaway": "Hacker News discussion (228 points, 73 comments). Currently trending on Hacker News with 228 developer upvotes and 73 technical comments.",
-        "url": "https://monkeyisland.pages.dev/",
-        "discussion_url": "https://news.ycombinator.com/item?id=50493904",
-        "author": "maximilianburke",
-        "score": 228,
-        "comments_count": 73,
-        "published_at": "2026-11-14T04:23:30+00:00"
-      },
-      {
-        "uid": "hn_50491980",
-        "source": "Hacker News",
-        "title": "Unsloth Qwen3.8-27B Quantizations – Dynamic v3.1 Update",
-        "category_tag": "[System Design]",
-        "takeaway": "Hacker News discussion (180 points, 51 comments). Currently trending on Hacker News with 180 developer upvotes and 51 technical comments.",
-        "url": "https://unsloth.ai/docs/models/qwen3.8",
-        "discussion_url": "https://news.ycombinator.com/item?id=50491980",
-        "author": "Retro_Dev",
-        "score": 180,
-        "comments_count": 51,
-        "published_at": "2026-11-14T00:06:04+00:00"
-      },
-      {
-        "uid": "hn_50491830",
-        "source": "Hacker News",
-        "title": "What happened to 3Com?",
-        "category_tag": "[System Design]",
-        "takeaway": "Hacker News discussion (166 points, 89 comments). Currently trending on Hacker News with 166 developer upvotes and 89 technical comments.",
-        "url": "https://dfarq.homeip.net/what-happened-to-3com/",
-        "discussion_url": "https://news.ycombinator.com/item?id=50491830",
-        "author": "gvieri",
-        "score": 166,
-        "comments_count": 89,
-        "published_at": "2026-11-13T23:48:59+00:00"
-      },
-      {
-        "uid": "hn_50491545",
-        "source": "Hacker News",
-        "title": "Show HN: Live map of U.S. flights during tonight's FAA nationwide ground stop",
-        "category_tag": "[System Design]",
-        "takeaway": "Hacker News discussion (166 points, 23 comments). Currently trending on Hacker News with 166 developer upvotes and 23 technical comments.",
-        "url": "https://grounds.top/",
-        "discussion_url": "https://news.ycombinator.com/item?id=50491545",
-        "author": "gvsi",
-        "score": 166,
-        "comments_count": 23,
-        "published_at": "2026-11-13T23:17:39+00:00"
-      },
-      {
-        "uid": "devto_5030043",
-        "source": "DEV.to",
-        "title": "Build an Offline AI Study App with Local Models (Liquid AI LFM3-1.7B)",
-        "category_tag": "[AI/ML]",
-        "takeaway": "I ran Liquid AI's LFM3-1.7B in the browser with WebGPU and built Grading Buddy, an offline study app that answers only from notes I've checked. Currently trending on DEV.to with 6 developer upvotes and 2 technical comments.",
-        "url": "https://dev.to/debs_obrien/build-an-offline-ai-study-app-with-local-models-liquid-ai-lfm3-17b-1lio",
-        "discussion_url": "https://dev.to/debs_obrien/build-an-offline-ai-study-app-with-local-models-liquid-ai-lfm3-17b-1lio",
-        "author": "debs_obrien",
-        "score": 6,
-        "comments_count": 2,
-        "published_at": "2026-11-13T13:02:11Z"
-      },
-      {
-        "uid": "devto_5032808",
-        "source": "DEV.to",
-        "title": "Biology's Best Algorithms Aren't Just for Scientists Anymore",
-        "category_tag": "[AI/ML]",
-        "takeaway": "Ant colonies find short paths without a map, and a slime mold once grew a network about as efficient. Currently trending on DEV.to with 7 developer upvotes and 0 technical comments.",
-        "url": "https://dev.to/copyleftdev/biologys-best-algorithms-arent-just-for-scientists-anymore-50al",
-        "discussion_url": "https://dev.to/copyleftdev/biologys-best-algorithms-arent-just-for-scientists-anymore-50al",
-        "author": "copyleftdev",
-        "score": 7,
-        "comments_count": 0,
-        "published_at": "2026-11-14T01:55:18Z"
-      },
-      {
-        "uid": "devto_5034047",
-        "source": "DEV.to",
-        "title": "Devcon 8 Mumbai: Four Days at Ethereum's Biggest Builder Gathering",
-        "category_tag": "[System Design]",
-        "takeaway": "A little late in sharing this, but I wanted to capture all the details as best as I can. I spent 3–6. Currently trending on DEV.to with 7 developer upvotes and 0 technical comments.",
-        "url": "https://dev.to/yashksaini/devcon-8-mumbai-four-days-at-ethereums-biggest-builder-gathering-3jn",
-        "discussion_url": "https://dev.to/yashksaini/devcon-8-mumbai-four-days-at-ethereums-biggest-builder-gathering-3jn",
-        "author": "yashksaini",
-        "score": 7,
-        "comments_count": 0,
-        "published_at": "2026-11-14T06:59:34Z"
-      },
-      {
-        "uid": "devto_5031929",
-        "source": "DEV.to",
-        "title": "Anyone need a Linux sandbox with its own public IPv6?",
-        "category_tag": "[AI/ML]",
-        "takeaway": "I run a small ISP and have been building isolated Linux sandboxes (Firecracker microVMs) mainly for. Currently trending on DEV.to with 3 developer upvotes and 3 technical comments.",
-        "url": "https://dev.to/petrj/anyone-need-a-linux-sandbox-with-its-own-public-ipv6-13a2",
-        "discussion_url": "https://dev.to/petrj/anyone-need-a-linux-sandbox-with-its-own-public-ipv6-13a2",
-        "author": "petrj",
-        "score": 3,
-        "comments_count": 3,
-        "published_at": "2026-11-13T20:33:38Z"
-      },
-      {
-        "uid": "devto_5034104",
-        "source": "DEV.to",
-        "title": "Snapshotting a DigitalOcean Droplet while it's running",
-        "category_tag": "[Cloud/DevOps]",
-        "takeaway": "DigitalOcean lets you snapshot a Droplet while it's running, and its docs are careful about it. They. Currently trending on DEV.to with 8 developer upvotes and 0 technical comments.",
-        "url": "https://dev.to/remdore/snapshotting-a-digitalocean-droplet-while-its-running-4m3c",
-        "discussion_url": "https://dev.to/remdore/snapshotting-a-digitalocean-droplet-while-its-running-4m3c",
-        "author": "remdore",
-        "score": 8,
-        "comments_count": 0,
-        "published_at": "2026-11-14T07:10:41Z"
-      }
-    ],
-    "telegram_delivery": {
-      "delivered": true,
-      "chunks_sent": 4,
-      "message_ids": [
-        156,
-        157,
-        158,
-        159
-      ],
-      "reason": null,
-      "recipients_count": 2,
-      "delivered_chat_ids": [
-        "7175508208",
-        "6921365227"
-      ]
-    },
-    "formatted_messages": [
-      "🌐 <b>Global Developer Pulse &amp; Tech Digest</b>\n<i>Language: English · 6h Automated Pulse</i>\n\n💡 Curated 6-hour pulse of 10 high-signal engineering stories across Hacker News and DEV.to.\n────────────────────────\n\n<b>1. [System Design] Ggml v1.0.0</b>\nHacker News discussion (308 points, 48 comments). Currently trending on Hacker News with 308 developer upvotes and 48 technical comments.\n<i>Hacker News · ▲ 308 · @cobychapple</i>\n🔗 <a href=\"https://github.com/ggml-org/ggml/releases/tag/v1.0.0\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50493062\">HN Discussion (48)</a>\n\n<b>2. [System Design] Monkey Island: all 13 versions side by side</b>\nHacker News discussion (228 points, 73 comments). Currently trending on Hacker News with 228 developer upvotes and 73 technical comments.\n<i>Hacker News · ▲ 228 · @maximilianburke</i>\n🔗 <a href=\"https://monkeyisland.pages.dev/\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50493904\">HN Discussion (73)</a>\n\n<b>3. [System Design] Unsloth Qwen3.8-27B Quantizations – Dynamic v3.1 Update</b>\nHacker News discussion (180 points, 51 comments). Currently trending on Hacker News with 180 developer upvotes and 51 technical comments.\n<i>Hacker News · ▲ 180 · @Retro_Dev</i>\n🔗 <a href=\"https://unsloth.ai/docs/models/qwen3.8\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50491980\">HN Discussion (51)</a>\n\n<b>4. [System Design] What happened to 3Com?</b>\nHacker News discussion (166 points, 89 comments). Currently trending on Hacker News with 166 developer upvotes and 89 technical comments.\n<i>Hacker News · ▲ 166 · @gvieri</i>\n🔗 <a href=\"https://dfarq.homeip.net/what-happened-to-3com/\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50491830\">HN Discussion (89)</a>\n\n<b>5. [System Design] Show HN: Live map of U.S. flights during tonight&#x27;s FAA nationwide ground stop</b>\nHacker News discussion (166 points, 23 comments). Currently trending on Hacker News with 166 developer upvotes and 23 technical comments.\n<i>Hacker News · ▲ 166 · @gvsi</i>\n🔗 <a href=\"https://grounds.top/\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50491545\">HN Discussion (23)</a>\n\n<b>6. [AI/ML] Build an Offline AI Study App with Local Models (Liquid AI LFM3-1.7B)</b>\nI ran Liquid AI&#x27;s LFM3-1.7B in the browser with WebGPU and built Grading Buddy, an offline study app that answers only from notes I&#x27;ve checked. Currently trending on DEV.to with 6 developer upvotes and 2 technical comments.\n<i>DEV.to · ▲ 6 · @debs_obrien</i>\n🔗 <a href=\"https://dev.to/debs_obrien/build-an-offline-ai-study-app-with-local-models-liquid-ai-lfm3-17b-1lio\">Read Source</a>\n\n<b>7. [AI/ML] Biology&#x27;s Best Algorithms Aren&#x27;t Just for Scientists Anymore</b>\nAnt colonies find short paths without a map, and a slime mold once grew a network about as efficient. Currently trending on DEV.to with 7 developer upvotes and 0 technical comments.\n<i>DEV.to · ▲ 7 · @copyleftdev</i>\n🔗 <a href=\"https://dev.to/copyleftdev/biologys-best-algorithms-arent-just-for-scientists-anymore-50al\">Read Source</a>\n\n<b>8. [System Design] Devcon 8 Mumbai: Four Days at Ethereum&#x27;s Biggest Builder Gathering</b>\nA little late in sharing this, but I wanted to capture all the details as best as I can. I spent 3–6. Currently trending on DEV.to with 7 developer upvotes and 0 technical comments.\n<i>DEV.to · ▲ 7 · @yashksaini</i>\n🔗 <a href=\"https://dev.to/yashksaini/devcon-8-mumbai-four-days-at-ethereums-biggest-builder-gathering-3jn\">Read Source</a>\n\n<b>9. [AI/ML] Anyone need a Linux sandbox with its own public IPv6?</b>\nI run a small ISP and have been building isolated Linux sandboxes (Firecracker microVMs) mainly for. Currently trending on DEV.to with 3 developer upvotes and 3 technical comments.\n<i>DEV.to · ▲ 3 · @petrj</i>\n🔗 <a href=\"https://dev.to/petrj/anyone-need-a-linux-sandbox-with-its-own-public-ipv6-13a2\">Read Source</a>",
-      "🌐 <b>Global Developer Pulse (Part 2)</b>\n────────────────────────\n\n<b>10. [Cloud/DevOps] Snapshotting a DigitalOcean Droplet while it&#x27;s running</b>\nDigitalOcean lets you snapshot a Droplet while it&#x27;s running, and its docs are careful about it. They. Currently trending on DEV.to with 8 developer upvotes and 0 technical comments.\n<i>DEV.to · ▲ 8 · @remdore</i>\n🔗 <a href=\"https://dev.to/remdore/snapshotting-a-digitalocean-droplet-while-its-running-4m3c\">Read Source</a>"
     ]
   }
 ]
