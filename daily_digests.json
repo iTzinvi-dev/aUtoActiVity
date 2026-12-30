@@ -1,5 +1,166 @@
 [
   {
+    "generated_at": "2026-12-30T05:26:39.329113+00:00",
+    "output_language": "English",
+    "model_used": "llama-3.3-70b-versatile",
+    "editorial_headline": "Curated 6-hour pulse of 10 high-signal engineering stories across Hacker News and DEV.to.",
+    "items": [
+      {
+        "uid": "hn_51104263",
+        "source": "Hacker News",
+        "title": "1700 rave tapes uploaded to the Internet Archive",
+        "category_tag": "[System Design]",
+        "takeaway": "Hacker News discussion (433 points, 135 comments). Currently trending on Hacker News with 433 developer upvotes and 135 technical comments.",
+        "url": "https://boingboing.net/2026/12/27/1700-rave-tapes-uploaded-to-the-internet-archive.html",
+        "discussion_url": "https://news.ycombinator.com/item?id=51104263",
+        "author": "cainxinth",
+        "score": 433,
+        "comments_count": 135,
+        "published_at": "2026-12-29T14:34:50+00:00"
+      },
+      {
+        "uid": "hn_51110905",
+        "source": "Hacker News",
+        "title": "Why is everyone making the same game?",
+        "category_tag": "[System Design]",
+        "takeaway": "Hacker News discussion (425 points, 290 comments). Currently trending on Hacker News with 425 developer upvotes and 290 technical comments.",
+        "url": "https://hkattelu.com/blog/why-is-everyone-making-the-same-game/",
+        "discussion_url": "https://news.ycombinator.com/item?id=51110905",
+        "author": "chungusman",
+        "score": 425,
+        "comments_count": 290,
+        "published_at": "2026-12-29T22:09:08+00:00"
+      },
+      {
+        "uid": "hn_51106581",
+        "source": "Hacker News",
+        "title": "Japan engineer behind QR code drew inspiration from Go board games with father",
+        "category_tag": "[System Design]",
+        "takeaway": "Hacker News discussion (242 points, 30 comments). Currently trending on Hacker News with 242 developer upvotes and 30 technical comments.",
+        "url": "https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c",
+        "discussion_url": "https://news.ycombinator.com/item?id=51106581",
+        "author": "giuliomagnifico",
+        "score": 242,
+        "comments_count": 30,
+        "published_at": "2026-12-29T17:06:32+00:00"
+      },
+      {
+        "uid": "hn_51111927",
+        "source": "Hacker News",
+        "title": "Happy 17th Birthday to Krebsonsecurity.com",
+        "category_tag": "[System Design]",
+        "takeaway": "Hacker News discussion (210 points, 17 comments). Currently trending on Hacker News with 210 developer upvotes and 17 technical comments.",
+        "url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
+        "discussion_url": "https://news.ycombinator.com/item?id=51111927",
+        "author": "notfried",
+        "score": 210,
+        "comments_count": 17,
+        "published_at": "2026-12-29T23:33:38+00:00"
+      },
+      {
+        "uid": "hn_51109304",
+        "source": "Hacker News",
+        "title": "ConfusedTCP: Linux remote kernel memory corruption on default configuration",
+        "category_tag": "[Systems]",
+        "takeaway": "Hacker News discussion (198 points, 32 comments). Currently trending on Hacker News with 198 developer upvotes and 32 technical comments.",
+        "url": "https://www.openwall.com/lists/oss-security/2026/12/29/9",
+        "discussion_url": "https://news.ycombinator.com/item?id=51109304",
+        "author": "agusnicco",
+        "score": 198,
+        "comments_count": 32,
+        "published_at": "2026-12-29T20:17:47+00:00"
+      },
+      {
+        "uid": "devto_5393354",
+        "source": "DEV.to",
+        "title": "Pip Gets a Toolbelt: A Storybook Guide to AI Agent Tools, MCP and Permissions",
+        "category_tag": "[AI/ML]",
+        "takeaway": "This is part of the Pip the Robot series. It began with Pip the Robot Who Forgot Everything, a. Currently trending on DEV.to with 8 developer upvotes and 1 technical comments.",
+        "url": "https://dev.to/amananandrai/pip-gets-a-toolbelt-a-storybook-guide-to-ai-agent-tools-mcp-and-permissions-16jl",
+        "discussion_url": "https://dev.to/amananandrai/pip-gets-a-toolbelt-a-storybook-guide-to-ai-agent-tools-mcp-and-permissions-16jl",
+        "author": "amananandrai",
+        "score": 8,
+        "comments_count": 1,
+        "published_at": "2026-12-30T02:15:00Z"
+      },
+      {
+        "uid": "devto_5404054",
+        "source": "DEV.to",
+        "title": "mouse click test",
+        "category_tag": "[System Design]",
+        "takeaway": "Let's do something fun as always! This time, let's do a mouse click test. Well, you might have a. Currently trending on DEV.to with 55 developer upvotes and 18 technical comments.",
+        "url": "https://dev.to/thethirdcup/mouse-click-test-3kig",
+        "discussion_url": "https://dev.to/thethirdcup/mouse-click-test-3kig",
+        "author": "star123",
+        "score": 55,
+        "comments_count": 18,
+        "published_at": "2026-12-29T11:16:43Z"
+      },
+      {
+        "uid": "devto_5403479",
+        "source": "DEV.to",
+        "title": "try/catch Not Catching Async Errors? You Hung Up Too Soon",
+        "category_tag": "[Web Dev]",
+        "takeaway": "Your try/catch is right there, looking very responsible. The async error walks straight past it, the. Currently trending on DEV.to with 38 developer upvotes and 18 technical comments.",
+        "url": "https://dev.to/shubhradev/trycatch-not-catching-async-errors-you-hung-up-too-soon-2e0d",
+        "discussion_url": "https://dev.to/shubhradev/trycatch-not-catching-async-errors-you-hung-up-too-soon-2e0d",
+        "author": "shubhradev",
+        "score": 38,
+        "comments_count": 18,
+        "published_at": "2026-12-29T14:34:14Z"
+      },
+      {
+        "uid": "devto_5409740",
+        "source": "DEV.to",
+        "title": "My agent team costs 3.3x one chat. Here is what it bought.",
+        "category_tag": "[AI/ML]",
+        "takeaway": "Same ticket, 3 runs each. One Sonnet chat averaged $0.25 and 30 seconds. My agent team averaged $0.81 and 2.5 minutes. Both passed every hidden test. Only the…. Currently trending on DEV.to with 6 developer upvotes and 4 technical comments.",
+        "url": "https://dev.to/shubham399/my-agent-team-costs-33x-one-chat-here-is-what-it-bought-41n4",
+        "discussion_url": "https://dev.to/shubham399/my-agent-team-costs-33x-one-chat-here-is-what-it-bought-41n4",
+        "author": "shubham399",
+        "score": 6,
+        "comments_count": 4,
+        "published_at": "2026-12-30T00:47:42Z"
+      },
+      {
+        "uid": "devto_5278121",
+        "source": "DEV.to",
+        "title": "Why Does MLflow Return Empty Spans? A TypeScript Reproduction",
+        "category_tag": "[Web Dev]",
+        "takeaway": "Five traces came back from MLflow. Every one had a request ID. Every one also had an empty data.spans. Currently trending on DEV.to with 13 developer upvotes and 2 technical comments.",
+        "url": "https://dev.to/gde/why-does-mlflow-return-empty-spans-a-typescript-reproduction-32mj",
+        "discussion_url": "https://dev.to/gde/why-does-mlflow-return-empty-spans-a-typescript-reproduction-32mj",
+        "author": "raju_dandigam",
+        "score": 13,
+        "comments_count": 2,
+        "published_at": "2026-12-29T14:32:00Z"
+      }
+    ],
+    "telegram_delivery": {
+      "delivered": true,
+      "chunks_sent": 6,
+      "message_ids": [
+        742,
+        743,
+        744,
+        745,
+        746,
+        747
+      ],
+      "reason": null,
+      "recipients_count": 3,
+      "delivered_chat_ids": [
+        "7175508208",
+        "6921365227",
+        "7047992911"
+      ]
+    },
+    "formatted_messages": [
+      "🌐 <b>Global Developer Pulse &amp; Tech Digest</b>\n<i>Language: English · 6h Automated Pulse</i>\n\n💡 Curated 6-hour pulse of 10 high-signal engineering stories across Hacker News and DEV.to.\n────────────────────────\n\n<b>1. [System Design] 1700 rave tapes uploaded to the Internet Archive</b>\nHacker News discussion (433 points, 135 comments). Currently trending on Hacker News with 433 developer upvotes and 135 technical comments.\n<i>Hacker News · ▲ 433 · @cainxinth</i>\n🔗 <a href=\"https://boingboing.net/2026/12/27/1700-rave-tapes-uploaded-to-the-internet-archive.html\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=51104263\">HN Discussion (135)</a>\n\n<b>2. [System Design] Why is everyone making the same game?</b>\nHacker News discussion (425 points, 290 comments). Currently trending on Hacker News with 425 developer upvotes and 290 technical comments.\n<i>Hacker News · ▲ 425 · @chungusman</i>\n🔗 <a href=\"https://hkattelu.com/blog/why-is-everyone-making-the-same-game/\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=51110905\">HN Discussion (290)</a>\n\n<b>3. [System Design] Japan engineer behind QR code drew inspiration from Go board games with father</b>\nHacker News discussion (242 points, 30 comments). Currently trending on Hacker News with 242 developer upvotes and 30 technical comments.\n<i>Hacker News · ▲ 242 · @giuliomagnifico</i>\n🔗 <a href=\"https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=51106581\">HN Discussion (30)</a>\n\n<b>4. [System Design] Happy 17th Birthday to Krebsonsecurity.com</b>\nHacker News discussion (210 points, 17 comments). Currently trending on Hacker News with 210 developer upvotes and 17 technical comments.\n<i>Hacker News · ▲ 210 · @notfried</i>\n🔗 <a href=\"https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=51111927\">HN Discussion (17)</a>\n\n<b>5. [Systems] ConfusedTCP: Linux remote kernel memory corruption on default configuration</b>\nHacker News discussion (198 points, 32 comments). Currently trending on Hacker News with 198 developer upvotes and 32 technical comments.\n<i>Hacker News · ▲ 198 · @agusnicco</i>\n🔗 <a href=\"https://www.openwall.com/lists/oss-security/2026/12/29/9\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=51109304\">HN Discussion (32)</a>\n\n<b>6. [AI/ML] Pip Gets a Toolbelt: A Storybook Guide to AI Agent Tools, MCP and Permissions</b>\nThis is part of the Pip the Robot series. It began with Pip the Robot Who Forgot Everything, a. Currently trending on DEV.to with 8 developer upvotes and 1 technical comments.\n<i>DEV.to · ▲ 8 · @amananandrai</i>\n🔗 <a href=\"https://dev.to/amananandrai/pip-gets-a-toolbelt-a-storybook-guide-to-ai-agent-tools-mcp-and-permissions-16jl\">Read Source</a>\n\n<b>7. [System Design] mouse click test</b>\nLet&#x27;s do something fun as always! This time, let&#x27;s do a mouse click test. Well, you might have a. Currently trending on DEV.to with 55 developer upvotes and 18 technical comments.\n<i>DEV.to · ▲ 55 · @star123</i>\n🔗 <a href=\"https://dev.to/thethirdcup/mouse-click-test-3kig\">Read Source</a>\n\n<b>8. [Web Dev] try/catch Not Catching Async Errors? You Hung Up Too Soon</b>\nYour try/catch is right there, looking very responsible. The async error walks straight past it, the. Currently trending on DEV.to with 38 developer upvotes and 18 technical comments.\n<i>DEV.to · ▲ 38 · @shubhradev</i>\n🔗 <a href=\"https://dev.to/shubhradev/trycatch-not-catching-async-errors-you-hung-up-too-soon-2e0d\">Read Source</a>",
+      "🌐 <b>Global Developer Pulse (Part 2)</b>\n────────────────────────\n\n<b>9. [AI/ML] My agent team costs 3.3x one chat. Here is what it bought.</b>\nSame ticket, 3 runs each. One Sonnet chat averaged $0.25 and 30 seconds. My agent team averaged $0.81 and 2.5 minutes. Both passed every hidden test. Only the…. Currently trending on DEV.to with 6 developer upvotes and 4 technical comments.\n<i>DEV.to · ▲ 6 · @shubham399</i>\n🔗 <a href=\"https://dev.to/shubham399/my-agent-team-costs-33x-one-chat-here-is-what-it-bought-41n4\">Read Source</a>\n\n<b>10. [Web Dev] Why Does MLflow Return Empty Spans? A TypeScript Reproduction</b>\nFive traces came back from MLflow. Every one had a request ID. Every one also had an empty data.spans. Currently trending on DEV.to with 13 developer upvotes and 2 technical comments.\n<i>DEV.to · ▲ 13 · @raju_dandigam</i>\n🔗 <a href=\"https://dev.to/gde/why-does-mlflow-return-empty-spans-a-typescript-reproduction-32mj\">Read Source</a>"
+    ]
+  },
+  {
     "generated_at": "2026-12-29T23:12:56.821920+00:00",
     "output_language": "English",
     "model_used": "llama-3.3-70b-versatile",
@@ -15889,164 +16050,6 @@
     "formatted_messages": [
       "🌐 <b>Global Developer Pulse &amp; Tech Digest</b>\n<i>Language: English · 6h Automated Pulse</i>\n\n💡 Curated 6-hour pulse of 10 high-signal engineering stories across Hacker News and DEV.to.\n────────────────────────\n\n<b>1. [System Design] Ggml v1.0.0</b>\nHacker News discussion (308 points, 48 comments). Currently trending on Hacker News with 308 developer upvotes and 48 technical comments.\n<i>Hacker News · ▲ 308 · @cobychapple</i>\n🔗 <a href=\"https://github.com/ggml-org/ggml/releases/tag/v1.0.0\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50493062\">HN Discussion (48)</a>\n\n<b>2. [System Design] Monkey Island: all 13 versions side by side</b>\nHacker News discussion (228 points, 73 comments). Currently trending on Hacker News with 228 developer upvotes and 73 technical comments.\n<i>Hacker News · ▲ 228 · @maximilianburke</i>\n🔗 <a href=\"https://monkeyisland.pages.dev/\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50493904\">HN Discussion (73)</a>\n\n<b>3. [System Design] Unsloth Qwen3.8-27B Quantizations – Dynamic v3.1 Update</b>\nHacker News discussion (180 points, 51 comments). Currently trending on Hacker News with 180 developer upvotes and 51 technical comments.\n<i>Hacker News · ▲ 180 · @Retro_Dev</i>\n🔗 <a href=\"https://unsloth.ai/docs/models/qwen3.8\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50491980\">HN Discussion (51)</a>\n\n<b>4. [System Design] What happened to 3Com?</b>\nHacker News discussion (166 points, 89 comments). Currently trending on Hacker News with 166 developer upvotes and 89 technical comments.\n<i>Hacker News · ▲ 166 · @gvieri</i>\n🔗 <a href=\"https://dfarq.homeip.net/what-happened-to-3com/\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50491830\">HN Discussion (89)</a>\n\n<b>5. [System Design] Show HN: Live map of U.S. flights during tonight&#x27;s FAA nationwide ground stop</b>\nHacker News discussion (166 points, 23 comments). Currently trending on Hacker News with 166 developer upvotes and 23 technical comments.\n<i>Hacker News · ▲ 166 · @gvsi</i>\n🔗 <a href=\"https://grounds.top/\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50491545\">HN Discussion (23)</a>\n\n<b>6. [AI/ML] Build an Offline AI Study App with Local Models (Liquid AI LFM3-1.7B)</b>\nI ran Liquid AI&#x27;s LFM3-1.7B in the browser with WebGPU and built Grading Buddy, an offline study app that answers only from notes I&#x27;ve checked. Currently trending on DEV.to with 6 developer upvotes and 2 technical comments.\n<i>DEV.to · ▲ 6 · @debs_obrien</i>\n🔗 <a href=\"https://dev.to/debs_obrien/build-an-offline-ai-study-app-with-local-models-liquid-ai-lfm3-17b-1lio\">Read Source</a>\n\n<b>7. [AI/ML] Biology&#x27;s Best Algorithms Aren&#x27;t Just for Scientists Anymore</b>\nAnt colonies find short paths without a map, and a slime mold once grew a network about as efficient. Currently trending on DEV.to with 7 developer upvotes and 0 technical comments.\n<i>DEV.to · ▲ 7 · @copyleftdev</i>\n🔗 <a href=\"https://dev.to/copyleftdev/biologys-best-algorithms-arent-just-for-scientists-anymore-50al\">Read Source</a>\n\n<b>8. [System Design] Devcon 8 Mumbai: Four Days at Ethereum&#x27;s Biggest Builder Gathering</b>\nA little late in sharing this, but I wanted to capture all the details as best as I can. I spent 3–6. Currently trending on DEV.to with 7 developer upvotes and 0 technical comments.\n<i>DEV.to · ▲ 7 · @yashksaini</i>\n🔗 <a href=\"https://dev.to/yashksaini/devcon-8-mumbai-four-days-at-ethereums-biggest-builder-gathering-3jn\">Read Source</a>\n\n<b>9. [AI/ML] Anyone need a Linux sandbox with its own public IPv6?</b>\nI run a small ISP and have been building isolated Linux sandboxes (Firecracker microVMs) mainly for. Currently trending on DEV.to with 3 developer upvotes and 3 technical comments.\n<i>DEV.to · ▲ 3 · @petrj</i>\n🔗 <a href=\"https://dev.to/petrj/anyone-need-a-linux-sandbox-with-its-own-public-ipv6-13a2\">Read Source</a>",
       "🌐 <b>Global Developer Pulse (Part 2)</b>\n────────────────────────\n\n<b>10. [Cloud/DevOps] Snapshotting a DigitalOcean Droplet while it&#x27;s running</b>\nDigitalOcean lets you snapshot a Droplet while it&#x27;s running, and its docs are careful about it. They. Currently trending on DEV.to with 8 developer upvotes and 0 technical comments.\n<i>DEV.to · ▲ 8 · @remdore</i>\n🔗 <a href=\"https://dev.to/remdore/snapshotting-a-digitalocean-droplet-while-its-running-4m3c\">Read Source</a>"
-    ]
-  },
-  {
-    "generated_at": "2026-11-14T05:27:06.653432+00:00",
-    "output_language": "English",
-    "model_used": "llama-3.3-70b-versatile",
-    "editorial_headline": "Curated 6-hour pulse of 10 high-signal engineering stories across Hacker News and DEV.to.",
-    "items": [
-      {
-        "uid": "hn_50490593",
-        "source": "Hacker News",
-        "title": "Live airband on all frequencies from KORS. Victoria, CA also ground stopped",
-        "category_tag": "[System Design]",
-        "takeaway": "Hacker News discussion (242 points, 55 comments). Currently trending on Hacker News with 242 developer upvotes and 55 technical comments.",
-        "url": "https://orcasairband.com/",
-        "discussion_url": "https://news.ycombinator.com/item?id=50490593",
-        "author": "mmaunder",
-        "score": 242,
-        "comments_count": 55,
-        "published_at": "2026-11-13T22:04:24+00:00"
-      },
-      {
-        "uid": "hn_50484658",
-        "source": "Hacker News",
-        "title": "Jonathan Blow – If AI solved coding, why is my software still the same? [video]",
-        "category_tag": "[AI/ML]",
-        "takeaway": "Hacker News discussion (185 points, 182 comments). Currently trending on Hacker News with 185 developer upvotes and 182 technical comments.",
-        "url": "https://www.youtube.com/watch?v=IRK8h67ol7Q",
-        "discussion_url": "https://news.ycombinator.com/item?id=50484658",
-        "author": "helloplanets",
-        "score": 185,
-        "comments_count": 182,
-        "published_at": "2026-11-13T15:08:44+00:00"
-      },
-      {
-        "uid": "hn_50493251",
-        "source": "Hacker News",
-        "title": "Nvidia Allegedly Engineered Scarcity by Funding AI Startups to Buy Its GPUs",
-        "category_tag": "[AI/ML]",
-        "takeaway": "Hacker News discussion (175 points, 102 comments). Currently trending on Hacker News with 175 developer upvotes and 102 technical comments.",
-        "url": "https://www.techpowerup.com/354814/nvidia-allegedly-engineered-scarcity-by-funding-ai-startups-to-buy-its-gpus",
-        "discussion_url": "https://news.ycombinator.com/item?id=50493251",
-        "author": "speckx",
-        "score": 175,
-        "comments_count": 102,
-        "published_at": "2026-11-14T02:52:59+00:00"
-      },
-      {
-        "uid": "hn_50488470",
-        "source": "Hacker News",
-        "title": "Found: A protein that drives ageing without unleashing inflammation",
-        "category_tag": "[System Design]",
-        "takeaway": "Hacker News discussion (164 points, 24 comments). Currently trending on Hacker News with 164 developer upvotes and 24 technical comments.",
-        "url": "https://www.nature.com/articles/d41586-026-03638-3",
-        "discussion_url": "https://news.ycombinator.com/item?id=50488470",
-        "author": "gumby",
-        "score": 164,
-        "comments_count": 24,
-        "published_at": "2026-11-13T19:25:21+00:00"
-      },
-      {
-        "uid": "hn_50491423",
-        "source": "Hacker News",
-        "title": "Terminal borders that don't cost a cell",
-        "category_tag": "[System Design]",
-        "takeaway": "Hacker News discussion (163 points, 77 comments). Currently trending on Hacker News with 163 developer upvotes and 77 technical comments.",
-        "url": "https://www.joshka.net/cell-borders/",
-        "discussion_url": "https://news.ycombinator.com/item?id=50491423",
-        "author": "vinhnx",
-        "score": 163,
-        "comments_count": 77,
-        "published_at": "2026-11-13T23:06:40+00:00"
-      },
-      {
-        "uid": "devto_5031100",
-        "source": "DEV.to",
-        "title": "Scope WebMCP Tools to the Open React Workflow",
-        "category_tag": "[Web Dev]",
-        "takeaway": "On the Events list, the browser discovered zero WebMCP tools. Opening an event draft exposed four. Currently trending on DEV.to with 18 developer upvotes and 3 technical comments.",
-        "url": "https://dev.to/gde/scope-webmcp-tools-to-the-open-react-workflow-262o",
-        "discussion_url": "https://dev.to/gde/scope-webmcp-tools-to-the-open-react-workflow-262o",
-        "author": "raju_dandigam",
-        "score": 18,
-        "comments_count": 3,
-        "published_at": "2026-11-13T17:15:20Z"
-      },
-      {
-        "uid": "devto_5031066",
-        "source": "DEV.to",
-        "title": "Can't Beat Free: Gemma 4 31B on AMD Token Lab, with a Local Chat Page and an ADK Agent",
-        "category_tag": "[AI/ML]",
-        "takeaway": "AMD Token Lab is a free OpenAI-compatible API on AMD GPUs that comes with the AMD AI Developer Program. How to sign up, a local chat page that keeps the key off the browser, a terminal client, and a small ADK agent that calls Gemma 4 31B through it. Currently trending on DEV.to with 19 developer upvotes and 12 technical comments.",
-        "url": "https://dev.to/gde/cant-beat-free-gemma-4-31b-on-amd-token-lab-with-a-local-chat-page-and-an-adk-agent-c5b",
-        "discussion_url": "https://dev.to/gde/cant-beat-free-gemma-4-31b-on-amd-token-lab-with-a-local-chat-page-and-an-adk-agent-c5b",
-        "author": "xbill",
-        "score": 19,
-        "comments_count": 12,
-        "published_at": "2026-11-13T16:49:06Z"
-      },
-      {
-        "uid": "devto_5032399",
-        "source": "DEV.to",
-        "title": "Benchmarking the Gemini Decisions API",
-        "category_tag": "[AI/ML]",
-        "takeaway": "The Gemini Decisions API scores a fixed set of answers in one pass and returns probabilities. An ADK triage agent built on it, a 48-ticket benchmark against Gemini 3.8 Flash, Gemini 4 Hydrogen, Gemini 3.5 Flash-Lite and Gemma 4 E2B, and a test of 1 to 100 questions in one request. Currently trending on DEV.to with 5 developer upvotes and 3 technical comments.",
-        "url": "https://dev.to/gde/benchmarking-the-gemini-decisions-api-l31",
-        "discussion_url": "https://dev.to/gde/benchmarking-the-gemini-decisions-api-l31",
-        "author": "xbill",
-        "score": 5,
-        "comments_count": 3,
-        "published_at": "2026-11-13T23:45:04Z"
-      },
-      {
-        "uid": "devto_5029352",
-        "source": "DEV.to",
-        "title": "iPhone + Linux = pain. So I built Rollcopy 🦀📸",
-        "category_tag": "[Cloud/DevOps]",
-        "takeaway": "A free, open-source Linux app that copies iPhone photos and videos over USB, converting HEIC to JPG and MOV to MP4. No iTunes, no cloud, no account. Currently trending on DEV.to with 6 developer upvotes and 1 technical comments.",
-        "url": "https://dev.to/ankurk91/iphone-linux-pain-so-i-built-rollcopy-56nl",
-        "discussion_url": "https://dev.to/ankurk91/iphone-linux-pain-so-i-built-rollcopy-56nl",
-        "author": "ankurk91",
-        "score": 6,
-        "comments_count": 1,
-        "published_at": "2026-11-13T11:26:35Z"
-      },
-      {
-        "uid": "devto_5031327",
-        "source": "DEV.to",
-        "title": "One Month After the Hackathon: Why My 4-Service App Stopped Working (and What @mansio Caught in the Verifiers)",
-        "category_tag": "[AI/ML]",
-        "takeaway": "What breaks a month after a hackathon, and what a fellow DEV writer caught in the verifiers. TL;DR:. Currently trending on DEV.to with 23 developer upvotes and 11 technical comments.",
-        "url": "https://dev.to/earlgreyhot1701d/one-month-after-the-hackathon-why-my-4-service-app-stopped-working-and-what-mansio-caught-in-the-3i8h",
-        "discussion_url": "https://dev.to/earlgreyhot1701d/one-month-after-the-hackathon-why-my-4-service-app-stopped-working-and-what-mansio-caught-in-the-3i8h",
-        "author": "earlgreyhot1701d",
-        "score": 23,
-        "comments_count": 11,
-        "published_at": "2026-11-13T17:48:25Z"
-      }
-    ],
-    "telegram_delivery": {
-      "delivered": true,
-      "chunks_sent": 4,
-      "message_ids": [
-        152,
-        153,
-        154,
-        155
-      ],
-      "reason": null,
-      "recipients_count": 2,
-      "delivered_chat_ids": [
-        "7175508208",
-        "6921365227"
-      ]
-    },
-    "formatted_messages": [
-      "🌐 <b>Global Developer Pulse &amp; Tech Digest</b>\n<i>Language: English · 6h Automated Pulse</i>\n\n💡 Curated 6-hour pulse of 10 high-signal engineering stories across Hacker News and DEV.to.\n────────────────────────\n\n<b>1. [System Design] Live airband on all frequencies from KORS. Victoria, CA also ground stopped</b>\nHacker News discussion (242 points, 55 comments). Currently trending on Hacker News with 242 developer upvotes and 55 technical comments.\n<i>Hacker News · ▲ 242 · @mmaunder</i>\n🔗 <a href=\"https://orcasairband.com/\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50490593\">HN Discussion (55)</a>\n\n<b>2. [AI/ML] Jonathan Blow – If AI solved coding, why is my software still the same? [video]</b>\nHacker News discussion (185 points, 182 comments). Currently trending on Hacker News with 185 developer upvotes and 182 technical comments.\n<i>Hacker News · ▲ 185 · @helloplanets</i>\n🔗 <a href=\"https://www.youtube.com/watch?v=IRK8h67ol7Q\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50484658\">HN Discussion (182)</a>\n\n<b>3. [AI/ML] Nvidia Allegedly Engineered Scarcity by Funding AI Startups to Buy Its GPUs</b>\nHacker News discussion (175 points, 102 comments). Currently trending on Hacker News with 175 developer upvotes and 102 technical comments.\n<i>Hacker News · ▲ 175 · @speckx</i>\n🔗 <a href=\"https://www.techpowerup.com/354814/nvidia-allegedly-engineered-scarcity-by-funding-ai-startups-to-buy-its-gpus\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50493251\">HN Discussion (102)</a>\n\n<b>4. [System Design] Found: A protein that drives ageing without unleashing inflammation</b>\nHacker News discussion (164 points, 24 comments). Currently trending on Hacker News with 164 developer upvotes and 24 technical comments.\n<i>Hacker News · ▲ 164 · @gumby</i>\n🔗 <a href=\"https://www.nature.com/articles/d41586-026-03638-3\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50488470\">HN Discussion (24)</a>\n\n<b>5. [System Design] Terminal borders that don&#x27;t cost a cell</b>\nHacker News discussion (163 points, 77 comments). Currently trending on Hacker News with 163 developer upvotes and 77 technical comments.\n<i>Hacker News · ▲ 163 · @vinhnx</i>\n🔗 <a href=\"https://www.joshka.net/cell-borders/\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50491423\">HN Discussion (77)</a>\n\n<b>6. [Web Dev] Scope WebMCP Tools to the Open React Workflow</b>\nOn the Events list, the browser discovered zero WebMCP tools. Opening an event draft exposed four. Currently trending on DEV.to with 18 developer upvotes and 3 technical comments.\n<i>DEV.to · ▲ 18 · @raju_dandigam</i>\n🔗 <a href=\"https://dev.to/gde/scope-webmcp-tools-to-the-open-react-workflow-262o\">Read Source</a>\n\n<b>7. [AI/ML] Can&#x27;t Beat Free: Gemma 4 31B on AMD Token Lab, with a Local Chat Page and an ADK Agent</b>\nAMD Token Lab is a free OpenAI-compatible API on AMD GPUs that comes with the AMD AI Developer Program. How to sign up, a local chat page that keeps the key off the browser, a terminal client, and a small ADK agent that calls Gemma 4 31B through it. Currently trending on DEV.to with 19 developer upvotes and 12 technical comments.\n<i>DEV.to · ▲ 19 · @xbill</i>\n🔗 <a href=\"https://dev.to/gde/cant-beat-free-gemma-4-31b-on-amd-token-lab-with-a-local-chat-page-and-an-adk-agent-c5b\">Read Source</a>\n\n<b>8. [AI/ML] Benchmarking the Gemini Decisions API</b>\nThe Gemini Decisions API scores a fixed set of answers in one pass and returns probabilities. An ADK triage agent built on it, a 48-ticket benchmark against Gemini 3.8 Flash, Gemini 4 Hydrogen, Gemini 3.5 Flash-Lite and Gemma 4 E2B, and a test of 1 to 100 questions in one request. Currently trending on DEV.to with 5 developer upvotes and 3 technical comments.\n<i>DEV.to · ▲ 5 · @xbill</i>\n🔗 <a href=\"https://dev.to/gde/benchmarking-the-gemini-decisions-api-l31\">Read Source</a>",
-      "🌐 <b>Global Developer Pulse (Part 2)</b>\n────────────────────────\n\n<b>9. [Cloud/DevOps] iPhone + Linux = pain. So I built Rollcopy 🦀📸</b>\nA free, open-source Linux app that copies iPhone photos and videos over USB, converting HEIC to JPG and MOV to MP4. No iTunes, no cloud, no account. Currently trending on DEV.to with 6 developer upvotes and 1 technical comments.\n<i>DEV.to · ▲ 6 · @ankurk91</i>\n🔗 <a href=\"https://dev.to/ankurk91/iphone-linux-pain-so-i-built-rollcopy-56nl\">Read Source</a>\n\n<b>10. [AI/ML] One Month After the Hackathon: Why My 4-Service App Stopped Working (and What @mansio Caught in the Verifiers)</b>\nWhat breaks a month after a hackathon, and what a fellow DEV writer caught in the verifiers. TL;DR:. Currently trending on DEV.to with 23 developer upvotes and 11 technical comments.\n<i>DEV.to · ▲ 23 · @earlgreyhot1701d</i>\n🔗 <a href=\"https://dev.to/earlgreyhot1701d/one-month-after-the-hackathon-why-my-4-service-app-stopped-working-and-what-mansio-caught-in-the-3i8h\">Read Source</a>"
     ]
   }
 ]
