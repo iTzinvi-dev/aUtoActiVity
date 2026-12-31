@@ -1,5 +1,166 @@
 [
   {
+    "generated_at": "2026-12-31T23:15:00.886952+00:00",
+    "output_language": "English",
+    "model_used": "llama-3.3-70b-versatile",
+    "editorial_headline": "Curated 6-hour pulse of 10 high-signal engineering stories across Hacker News and DEV.to.",
+    "items": [
+      {
+        "uid": "hn_51133672",
+        "source": "Hacker News",
+        "title": "ChatGPT Desktop uploads local code with training and analytics off",
+        "category_tag": "[Open Source]",
+        "takeaway": "<a href=\"https:&#x2F;&#x2F;github.com&#x2F;openai&#x2F;codex&#x2F;issues&#x2F;71902\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;openai&#x2F;codex&#x2F;issues&#x2F;71902</a><p><a href=\"https:&#x2F;&#x2F;x.com&#x2F;thsottiaux&#x2F;status&#x2F;2138705110570336332\" rel=\"nofollow\">https:&#x2F;&#x2F. Currently trending on Hacker News with 1239 developer upvotes and 440 technical comments.",
+        "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+        "discussion_url": "https://news.ycombinator.com/item?id=51133672",
+        "author": "ff00rr",
+        "score": 1239,
+        "comments_count": 440,
+        "published_at": "2026-12-31T15:01:25+00:00"
+      },
+      {
+        "uid": "hn_51134890",
+        "source": "Hacker News",
+        "title": "Claude Sift Beacon Evidence",
+        "category_tag": "[System Design]",
+        "takeaway": "<a href=\"https:&#x2F;&#x2F;x.com&#x2F;DavidRBellamy&#x2F;status&#x2F;2138458339247833340\" rel=\"nofollow\">https:&#x2F;&#x2F;x.com&#x2F;DavidRBellamy&#x2F;status&#x2F;2138458339247833340</a><p><i>Claude Desktop sent plaintext chat titles to third-party tracker Sift through a cloaked subdomain</i>:<p><. Currently trending on Hacker News with 544 developer upvotes and 520 technical comments.",
+        "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+        "discussion_url": "https://news.ycombinator.com/item?id=51134890",
+        "author": "saaaaaam",
+        "score": 544,
+        "comments_count": 520,
+        "published_at": "2026-12-31T16:22:24+00:00"
+      },
+      {
+        "uid": "hn_51138528",
+        "source": "Hacker News",
+        "title": "Grok 5",
+        "category_tag": "[System Design]",
+        "takeaway": "Hacker News discussion (484 points, 341 comments). Currently trending on Hacker News with 484 developer upvotes and 341 technical comments.",
+        "url": "https://spacexsi.com/news/grok-5",
+        "discussion_url": "https://news.ycombinator.com/item?id=51138528",
+        "author": "jdoliner",
+        "score": 484,
+        "comments_count": 341,
+        "published_at": "2026-12-31T20:43:39+00:00"
+      },
+      {
+        "uid": "hn_51136885",
+        "source": "Hacker News",
+        "title": "River-1-Base: 2.66T-parameter open-weight model",
+        "category_tag": "[AI/ML]",
+        "takeaway": "Hacker News discussion (414 points, 87 comments). Currently trending on Hacker News with 414 developer upvotes and 87 technical comments.",
+        "url": "https://river.ai/river-1-base",
+        "discussion_url": "https://news.ycombinator.com/item?id=51136885",
+        "author": "jasondavies",
+        "score": 414,
+        "comments_count": 87,
+        "published_at": "2026-12-31T18:35:42+00:00"
+      },
+      {
+        "uid": "hn_51138850",
+        "source": "Hacker News",
+        "title": "Opus 5.6 refuses to engage in jokes about Anthropic or Dario",
+        "category_tag": "[System Design]",
+        "takeaway": "Hacker News discussion (215 points, 90 comments). Currently trending on Hacker News with 215 developer upvotes and 90 technical comments.",
+        "url": "https://twitter.com/thdxr/status/2138493207973376212",
+        "discussion_url": "https://news.ycombinator.com/item?id=51138850",
+        "author": "babelfish",
+        "score": 215,
+        "comments_count": 90,
+        "published_at": "2026-12-31T21:12:35+00:00"
+      },
+      {
+        "uid": "devto_5350250",
+        "source": "DEV.to",
+        "title": "Our 10th Year, and a New Home: DEV's 2026 in Review 🎉",
+        "category_tag": "[Open Source]",
+        "takeaway": "2026 marked DEV's 10th anniversary. The first posts went up on this site in January 2016, and over a. Currently trending on DEV.to with 78 developer upvotes and 13 technical comments.",
+        "url": "https://dev.to/devteam/our-10th-year-and-a-new-home-devs-2026-in-review-2lhb",
+        "discussion_url": "https://dev.to/devteam/our-10th-year-and-a-new-home-devs-2026-in-review-2lhb",
+        "author": "jess",
+        "score": 78,
+        "comments_count": 13,
+        "published_at": "2026-12-31T17:03:44Z"
+      },
+      {
+        "uid": "devto_5425819",
+        "source": "DEV.to",
+        "title": "Open source got me 0 contributors. Going private got me 130 users",
+        "category_tag": "[Open Source]",
+        "takeaway": "In November I made my repo public and asked for help in the most obvious place I could think of. Currently trending on DEV.to with 78 developer upvotes and 44 technical comments.",
+        "url": "https://dev.to/startupcafe/open-source-got-me-0-contributors-going-private-got-me-130-users-3297",
+        "discussion_url": "https://dev.to/startupcafe/open-source-got-me-0-contributors-going-private-got-me-130-users-3297",
+        "author": "maame-codes",
+        "score": 78,
+        "comments_count": 44,
+        "published_at": "2026-12-31T16:05:40Z"
+      },
+      {
+        "uid": "devto_5426541",
+        "source": "DEV.to",
+        "title": "Monthly Dev Report: GRAND FINALE",
+        "category_tag": "[Open Source]",
+        "takeaway": "Hey everyone! I bring you my development journey on what I have discovered, accomplishments for this. Currently trending on DEV.to with 37 developer upvotes and 6 technical comments.",
+        "url": "https://dev.to/francistrdev/monthly-dev-report-grand-finale-343a",
+        "discussion_url": "https://dev.to/francistrdev/monthly-dev-report-grand-finale-343a",
+        "author": "francistrdev",
+        "score": 37,
+        "comments_count": 6,
+        "published_at": "2026-12-31T18:52:32Z"
+      },
+      {
+        "uid": "devto_5278123",
+        "source": "DEV.to",
+        "title": "When Should a Local Agent Test Write MLflow Feedback?",
+        "category_tag": "[AI/ML]",
+        "takeaway": "A “preview only” button should prepare a message without sending it. Suppose your test records each. Currently trending on DEV.to with 11 developer upvotes and 3 technical comments.",
+        "url": "https://dev.to/gde/when-should-a-local-agent-test-write-mlflow-feedback-18kc",
+        "discussion_url": "https://dev.to/gde/when-should-a-local-agent-test-write-mlflow-feedback-18kc",
+        "author": "raju_dandigam",
+        "score": 11,
+        "comments_count": 3,
+        "published_at": "2026-12-31T15:14:00Z"
+      },
+      {
+        "uid": "devto_5423626",
+        "source": "DEV.to",
+        "title": "2026: We Built, We Failed, We Learned, and We're Still Building.",
+        "category_tag": "[System Design]",
+        "takeaway": "A year of experiments, unexpected love, difficult decisions, big milestones, and the journey of. Currently trending on DEV.to with 40 developer upvotes and 12 technical comments.",
+        "url": "https://dev.to/thethirdcup/2026-we-built-we-failed-we-learned-and-were-still-building-4gb4",
+        "discussion_url": "https://dev.to/thethirdcup/2026-we-built-we-failed-we-learned-and-were-still-building-4gb4",
+        "author": "pratyush_ranjan_roul",
+        "score": 40,
+        "comments_count": 12,
+        "published_at": "2026-12-31T11:08:16Z"
+      }
+    ],
+    "telegram_delivery": {
+      "delivered": true,
+      "chunks_sent": 6,
+      "message_ids": [
+        772,
+        773,
+        774,
+        775,
+        776,
+        777
+      ],
+      "reason": null,
+      "recipients_count": 3,
+      "delivered_chat_ids": [
+        "7175508208",
+        "6921365227",
+        "7047992911"
+      ]
+    },
+    "formatted_messages": [
+      "🌐 <b>Global Developer Pulse &amp; Tech Digest</b>\n<i>Language: English · 6h Automated Pulse</i>\n\n💡 Curated 6-hour pulse of 10 high-signal engineering stories across Hacker News and DEV.to.\n────────────────────────\n\n<b>1. [Open Source] ChatGPT Desktop uploads local code with training and analytics off</b>\n&lt;a href=&quot;https:&amp;#x2F;&amp;#x2F;github.com&amp;#x2F;openai&amp;#x2F;codex&amp;#x2F;issues&amp;#x2F;71902&quot; rel=&quot;nofollow&quot;&gt;https:&amp;#x2F;&amp;#x2F;github.com&amp;#x2F;openai&amp;#x2F;codex&amp;#x2F;issues&amp;#x2F;71902&lt;/a&gt;&lt;p&gt;&lt;a href=&quot;https:&amp;#x2F;&amp;#x2F;x.com&amp;#x2F;thsottiaux&amp;#x2F;status&amp;#x2F;2138705110570336332&quot; rel=&quot;nofollow&quot;&gt;https:&amp;#x2F;&amp;#x2F. Currently trending on Hacker News with 1239 developer upvotes and 440 technical comments.\n<i>Hacker News · ▲ 1239 · @ff00rr</i>\n🔗 <a href=\"https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=51133672\">HN Discussion (440)</a>\n\n<b>2. [System Design] Claude Sift Beacon Evidence</b>\n&lt;a href=&quot;https:&amp;#x2F;&amp;#x2F;x.com&amp;#x2F;DavidRBellamy&amp;#x2F;status&amp;#x2F;2138458339247833340&quot; rel=&quot;nofollow&quot;&gt;https:&amp;#x2F;&amp;#x2F;x.com&amp;#x2F;DavidRBellamy&amp;#x2F;status&amp;#x2F;2138458339247833340&lt;/a&gt;&lt;p&gt;&lt;i&gt;Claude Desktop sent plaintext chat titles to third-party tracker Sift through a cloaked subdomain&lt;/i&gt;:&lt;p&gt;&lt;. Currently trending on Hacker News with 544 developer upvotes and 520 technical comments.\n<i>Hacker News · ▲ 544 · @saaaaaam</i>\n🔗 <a href=\"https://github.com/DavidBellamy/claude-sift-beacon-evidence\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=51134890\">HN Discussion (520)</a>\n\n<b>3. [System Design] Grok 5</b>\nHacker News discussion (484 points, 341 comments). Currently trending on Hacker News with 484 developer upvotes and 341 technical comments.\n<i>Hacker News · ▲ 484 · @jdoliner</i>\n🔗 <a href=\"https://spacexsi.com/news/grok-5\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=51138528\">HN Discussion (341)</a>\n\n<b>4. [AI/ML] River-1-Base: 2.66T-parameter open-weight model</b>\nHacker News discussion (414 points, 87 comments). Currently trending on Hacker News with 414 developer upvotes and 87 technical comments.\n<i>Hacker News · ▲ 414 · @jasondavies</i>\n🔗 <a href=\"https://river.ai/river-1-base\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=51136885\">HN Discussion (87)</a>\n\n<b>5. [System Design] Opus 5.6 refuses to engage in jokes about Anthropic or Dario</b>\nHacker News discussion (215 points, 90 comments). Currently trending on Hacker News with 215 developer upvotes and 90 technical comments.\n<i>Hacker News · ▲ 215 · @babelfish</i>\n🔗 <a href=\"https://twitter.com/thdxr/status/2138493207973376212\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=51138850\">HN Discussion (90)</a>\n\n<b>6. [Open Source] Our 10th Year, and a New Home: DEV&#x27;s 2026 in Review 🎉</b>\n2026 marked DEV&#x27;s 10th anniversary. The first posts went up on this site in January 2016, and over a. Currently trending on DEV.to with 78 developer upvotes and 13 technical comments.\n<i>DEV.to · ▲ 78 · @jess</i>\n🔗 <a href=\"https://dev.to/devteam/our-10th-year-and-a-new-home-devs-2026-in-review-2lhb\">Read Source</a>\n\n<b>7. [Open Source] Open source got me 0 contributors. Going private got me 130 users</b>\nIn November I made my repo public and asked for help in the most obvious place I could think of. Currently trending on DEV.to with 78 developer upvotes and 44 technical comments.\n<i>DEV.to · ▲ 78 · @maame-codes</i>\n🔗 <a href=\"https://dev.to/startupcafe/open-source-got-me-0-contributors-going-private-got-me-130-users-3297\">Read Source</a>",
+      "🌐 <b>Global Developer Pulse (Part 2)</b>\n────────────────────────\n\n<b>8. [Open Source] Monthly Dev Report: GRAND FINALE</b>\nHey everyone! I bring you my development journey on what I have discovered, accomplishments for this. Currently trending on DEV.to with 37 developer upvotes and 6 technical comments.\n<i>DEV.to · ▲ 37 · @francistrdev</i>\n🔗 <a href=\"https://dev.to/francistrdev/monthly-dev-report-grand-finale-343a\">Read Source</a>\n\n<b>9. [AI/ML] When Should a Local Agent Test Write MLflow Feedback?</b>\nA “preview only” button should prepare a message without sending it. Suppose your test records each. Currently trending on DEV.to with 11 developer upvotes and 3 technical comments.\n<i>DEV.to · ▲ 11 · @raju_dandigam</i>\n🔗 <a href=\"https://dev.to/gde/when-should-a-local-agent-test-write-mlflow-feedback-18kc\">Read Source</a>\n\n<b>10. [System Design] 2026: We Built, We Failed, We Learned, and We&#x27;re Still Building.</b>\nA year of experiments, unexpected love, difficult decisions, big milestones, and the journey of. Currently trending on DEV.to with 40 developer upvotes and 12 technical comments.\n<i>DEV.to · ▲ 40 · @pratyush_ranjan_roul</i>\n🔗 <a href=\"https://dev.to/thethirdcup/2026-we-built-we-failed-we-learned-and-were-still-building-4gb4\">Read Source</a>"
+    ]
+  },
+  {
     "generated_at": "2026-12-31T14:00:28.721820+00:00",
     "output_language": "English",
     "model_used": "llama-3.3-70b-versatile",
@@ -15904,164 +16065,6 @@
     "formatted_messages": [
       "🌐 <b>Global Developer Pulse &amp; Tech Digest</b>\n<i>Language: English · 6h Automated Pulse</i>\n\n💡 Curated 6-hour pulse of 10 high-signal engineering stories across Hacker News and DEV.to.\n────────────────────────\n\n<b>1. [System Design] Qwen4-Max</b>\nHacker News discussion (257 points, 87 comments). Currently trending on Hacker News with 257 developer upvotes and 87 technical comments.\n<i>Hacker News · ▲ 257 · @ilreb</i>\n🔗 <a href=\"https://qwen.ai/blog?id=qwen4-max\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50513215\">HN Discussion (87)</a>\n\n<b>2. [System Design] Old Bitly links are being hijacked</b>\nHacker News discussion (226 points, 125 comments). Currently trending on Hacker News with 226 developer upvotes and 125 technical comments.\n<i>Hacker News · ▲ 226 · @hspeiser</i>\n🔗 <a href=\"https://ransomnews.com/burger-king-tweet-bitly-link-hijack-2026/\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50511395\">HN Discussion (125)</a>\n\n<b>3. [System Design] Handwriting, as a Font</b>\nHacker News discussion (191 points, 44 comments). Currently trending on Hacker News with 191 developer upvotes and 44 technical comments.\n<i>Hacker News · ▲ 191 · @coinfused</i>\n🔗 <a href=\"https://ductus.sorenblank.com\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50509972\">HN Discussion (44)</a>\n\n<b>4. [System Design] Universal XSS in uBlock Origin from website-driven element picker</b>\nHacker News discussion (189 points, 49 comments). Currently trending on Hacker News with 189 developer upvotes and 49 technical comments.\n<i>Hacker News · ▲ 189 · @zaik</i>\n🔗 <a href=\"https://iter.ca/post/ubo-uxss/\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50513160\">HN Discussion (49)</a>\n\n<b>5. [System Design] What&#x27;s Next for Nvidia?</b>\nHacker News discussion (157 points, 195 comments). Currently trending on Hacker News with 157 developer upvotes and 195 technical comments.\n<i>Hacker News · ▲ 157 · @zdw</i>\n🔗 <a href=\"https://steveblank.com/2026/11/15/whats-next-for-nvidia/\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50512235\">HN Discussion (195)</a>\n\n<b>6. [AI/ML] Antigravity Research Kit: 8 Scientific Skills, Stdio MCP Server &amp; Pure-SVG Comic Studio</b>\nReading, auditing, and explaining dense machine learning or engineering papers shouldn&#x27;t stop at a. Currently trending on DEV.to with 0 developer upvotes and 0 technical comments.\n<i>DEV.to · ▲ 0 · @robinamirbahar</i>\n🔗 <a href=\"https://dev.to/gde/how-i-built-an-8-skill-research-engineering-plugin-stdio-mcp-server-vector-comic-studio-for-lfb\">Read Source</a>\n\n<b>7. [AI/ML] The Vibe Coding Kernel-pocalypse Is Here, and It Is a Good Thing</b>\nA step by step guide to mainline Linux kernel development with a coding agent in a closed loop: the kernel&#x27;s own AGENTS.md, a few markdown runbooks, a build and install script, and the boot and system logs fed back to the agent after every change. The same loop runs on an Intel laptop, two Windows-on-ARM laptops and a Pixel 3a. Currently trending on DEV.to with 9 developer upvotes and 8 technical comments.\n<i>DEV.to · ▲ 9 · @xbill</i>\n🔗 <a href=\"https://dev.to/xbill/the-vibe-coding-kernel-pocalypse-is-here-and-it-is-a-good-thing-3d83\">Read Source</a>\n\n<b>8. [Security] Correcting &quot;897 Fake Followers&quot;: What My Own Follower Data Actually Shows</b>\nTL;DR Three central claims in my May 2026 post &quot;Found 897 Fake Followers on DEV.to&quot; do not. Currently trending on DEV.to with 4 developer upvotes and 3 technical comments.\n<i>DEV.to · ▲ 4 · @gnomeman4201</i>\n🔗 <a href=\"https://dev.to/gnomeman4201/correcting-897-fake-followers-what-my-own-follower-data-actually-shows-f1p\">Read Source</a>",
       "🌐 <b>Global Developer Pulse (Part 2)</b>\n────────────────────────\n\n<b>9. [Web Dev] Are You a CSS Developer or a CSS Expert? 9 Tests I Failed Styling a 12,400-Line Photo Editor</b>\nMost developers can make a button blue, centre a div and copy a flexbox cheat sheet. CSS experts. Currently trending on DEV.to with 39 developer upvotes and 75 technical comments.\n<i>DEV.to · ▲ 39 · @akhourianmolkumar</i>\n🔗 <a href=\"https://dev.to/akhourianmolkumar/are-you-a-css-developer-or-a-css-expert-9-tests-i-failed-styling-a-12400-line-photo-editor-161p\">Read Source</a>\n\n<b>10. [System Design] Recover a WebMCP Update After Its Response Disappears</b>\nThe browser showed JFK. The database already contained BOS. That was the state of a synthetic trip. Currently trending on DEV.to with 6 developer upvotes and 7 technical comments.\n<i>DEV.to · ▲ 6 · @raju_dandigam</i>\n🔗 <a href=\"https://dev.to/gde/recover-a-webmcp-update-after-its-response-disappears-2hp\">Read Source</a>"
-    ]
-  },
-  {
-    "generated_at": "2026-11-15T22:35:28.621513+00:00",
-    "output_language": "English",
-    "model_used": "llama-3.3-70b-versatile",
-    "editorial_headline": "Curated 6-hour pulse of 10 high-signal engineering stories across Hacker News and DEV.to.",
-    "items": [
-      {
-        "uid": "hn_50506719",
-        "source": "Hacker News",
-        "title": "The MacBook Pro's OLED PWM problem",
-        "category_tag": "[System Design]",
-        "takeaway": "Hacker News discussion (372 points, 200 comments). Currently trending on Hacker News with 372 developer upvotes and 200 technical comments.",
-        "url": "https://macanorak.com/the-macbook-pros-oled-pwm-problem-when-a-better-display-becomes-worse-to-use/",
-        "discussion_url": "https://news.ycombinator.com/item?id=50506719",
-        "author": "MacAnorak",
-        "score": 372,
-        "comments_count": 200,
-        "published_at": "2026-11-15T13:15:22+00:00"
-      },
-      {
-        "uid": "hn_50463399",
-        "source": "Hacker News",
-        "title": "Claude Code and Codex reverse engineered my 1994 Jeep's ECU over a $3 Arduino [video]",
-        "category_tag": "[System Design]",
-        "takeaway": "Hacker News discussion (272 points, 140 comments). Currently trending on Hacker News with 272 developer upvotes and 140 technical comments.",
-        "url": "https://www.youtube.com/watch?v=WPj3aQ-xxpI",
-        "discussion_url": "https://news.ycombinator.com/item?id=50463399",
-        "author": "envoked",
-        "score": 272,
-        "comments_count": 140,
-        "published_at": "2026-11-12T05:29:24+00:00"
-      },
-      {
-        "uid": "hn_50509308",
-        "source": "Hacker News",
-        "title": "A short explainer on how El Niño works [video]",
-        "category_tag": "[System Design]",
-        "takeaway": "Hacker News discussion (123 points, 38 comments). Currently trending on Hacker News with 123 developer upvotes and 38 technical comments.",
-        "url": "https://www.youtube.com/watch?v=7_JF3etiAv8",
-        "discussion_url": "https://news.ycombinator.com/item?id=50509308",
-        "author": "nharada",
-        "score": 123,
-        "comments_count": 38,
-        "published_at": "2026-11-15T18:23:21+00:00"
-      },
-      {
-        "uid": "hn_50509023",
-        "source": "Hacker News",
-        "title": "'Birdbrain' Is a Misnomer. Crows Make Decisions Faster Than We Can",
-        "category_tag": "[System Design]",
-        "takeaway": "Hacker News discussion (111 points, 85 comments). Currently trending on Hacker News with 111 developer upvotes and 85 technical comments.",
-        "url": "https://www.nytimes.com/2026/11/15/science/birdbrain-crows-birds-research-decision.html",
-        "discussion_url": "https://news.ycombinator.com/item?id=50509023",
-        "author": "gumby",
-        "score": 111,
-        "comments_count": 85,
-        "published_at": "2026-11-15T17:53:31+00:00"
-      },
-      {
-        "uid": "hn_50509837",
-        "source": "Hacker News",
-        "title": "Protomaps: Self-hosting map tiles has gotten cheap and easy",
-        "category_tag": "[System Design]",
-        "takeaway": "Hacker News discussion (59 points, 12 comments). Currently trending on Hacker News with 59 developer upvotes and 12 technical comments.",
-        "url": "https://bruceroettgers.eu/blog/protomaps/",
-        "discussion_url": "https://news.ycombinator.com/item?id=50509837",
-        "author": "bcye",
-        "score": 59,
-        "comments_count": 12,
-        "published_at": "2026-11-15T19:26:22+00:00"
-      },
-      {
-        "uid": "devto_5042083",
-        "source": "DEV.to",
-        "title": "🐱 The Great Cat Party on necoz Planet! 🚀Python variable",
-        "category_tag": "[System Design]",
-        "takeaway": "Far away in the galaxy, there was a beautiful planet called necoz. 🌌 One day, the King of necoz. Currently trending on DEV.to with 49 developer upvotes and 9 technical comments.",
-        "url": "https://dev.to/necoz/the-great-cat-party-on-necoz-planet-python-variable-1cgf",
-        "discussion_url": "https://dev.to/necoz/the-great-cat-party-on-necoz-planet-python-variable-1cgf",
-        "author": "star123",
-        "score": 49,
-        "comments_count": 9,
-        "published_at": "2026-11-15T14:49:57Z"
-      },
-      {
-        "uid": "devto_5042582",
-        "source": "DEV.to",
-        "title": "🐾 DEV Pet Corner #6: Show Us Your Pets!",
-        "category_tag": "[Open Source]",
-        "takeaway": "TL;DR DEV Pet Corner is back for another Sunday! It's a weekly series where we take a little break. Currently trending on DEV.to with 33 developer upvotes and 8 technical comments.",
-        "url": "https://dev.to/hemapriya_kanagala/dev-pet-corner-6-show-us-your-pets-2gd3",
-        "discussion_url": "https://dev.to/hemapriya_kanagala/dev-pet-corner-6-show-us-your-pets-2gd3",
-        "author": "hemapriya_kanagala",
-        "score": 33,
-        "comments_count": 8,
-        "published_at": "2026-11-15T16:29:10Z"
-      },
-      {
-        "uid": "devto_5041802",
-        "source": "DEV.to",
-        "title": "Day 83: Two Files and Four Parts",
-        "category_tag": "[Cloud/DevOps]",
-        "takeaway": "Day 83 of DevOps, Day 33 of Azure. Both tasks today were made of parts that are each correct on their. Currently trending on DEV.to with 14 developer upvotes and 0 technical comments.",
-        "url": "https://dev.to/ndcodes/day-83-two-files-and-four-parts-40hc",
-        "discussion_url": "https://dev.to/ndcodes/day-83-two-files-and-four-parts-40hc",
-        "author": "ndcodes",
-        "score": 14,
-        "comments_count": 0,
-        "published_at": "2026-11-15T13:47:01Z"
-      },
-      {
-        "uid": "devto_5042275",
-        "source": "DEV.to",
-        "title": ".NET 11 Unpacked: Why I'm Recommending STS This Time",
-        "category_tag": "[Systems]",
-        "takeaway": "Table of Contents What to Expect From This Article A Short History of LTS and STS Why. Currently trending on DEV.to with 13 developer upvotes and 0 technical comments.",
-        "url": "https://dev.to/georgekobaidze/net-11-unpacked-why-im-recommending-sts-this-time-lnj",
-        "discussion_url": "https://dev.to/georgekobaidze/net-11-unpacked-why-im-recommending-sts-this-time-lnj",
-        "author": "georgekobaidze",
-        "score": 13,
-        "comments_count": 0,
-        "published_at": "2026-11-15T16:16:45Z"
-      },
-      {
-        "uid": "devto_5042896",
-        "source": "DEV.to",
-        "title": "Zombie Sweep: A Daily Serverless Hunt for Unused AWS Resources",
-        "category_tag": "[Cloud/DevOps]",
-        "takeaway": "A Step Functions sweep of every enabled region that runs zombiescan's checks beside Compute Optimizer's idle recommendations, stores findings in DynamoDB and publishes a priced report to S3 and CloudFront. Currently trending on DEV.to with 2 developer upvotes and 0 technical comments.",
-        "url": "https://dev.to/aws-builders/zombie-sweep-a-daily-serverless-hunt-for-unused-aws-resources-1ph1",
-        "discussion_url": "https://dev.to/aws-builders/zombie-sweep-a-daily-serverless-hunt-for-unused-aws-resources-1ph1",
-        "author": "xbill",
-        "score": 2,
-        "comments_count": 0,
-        "published_at": "2026-11-15T18:07:56Z"
-      }
-    ],
-    "telegram_delivery": {
-      "delivered": true,
-      "chunks_sent": 4,
-      "message_ids": [
-        172,
-        173,
-        174,
-        175
-      ],
-      "reason": null,
-      "recipients_count": 2,
-      "delivered_chat_ids": [
-        "7175508208",
-        "6921365227"
-      ]
-    },
-    "formatted_messages": [
-      "🌐 <b>Global Developer Pulse &amp; Tech Digest</b>\n<i>Language: English · 6h Automated Pulse</i>\n\n💡 Curated 6-hour pulse of 10 high-signal engineering stories across Hacker News and DEV.to.\n────────────────────────\n\n<b>1. [System Design] The MacBook Pro&#x27;s OLED PWM problem</b>\nHacker News discussion (372 points, 200 comments). Currently trending on Hacker News with 372 developer upvotes and 200 technical comments.\n<i>Hacker News · ▲ 372 · @MacAnorak</i>\n🔗 <a href=\"https://macanorak.com/the-macbook-pros-oled-pwm-problem-when-a-better-display-becomes-worse-to-use/\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50506719\">HN Discussion (200)</a>\n\n<b>2. [System Design] Claude Code and Codex reverse engineered my 1994 Jeep&#x27;s ECU over a $3 Arduino [video]</b>\nHacker News discussion (272 points, 140 comments). Currently trending on Hacker News with 272 developer upvotes and 140 technical comments.\n<i>Hacker News · ▲ 272 · @envoked</i>\n🔗 <a href=\"https://www.youtube.com/watch?v=WPj3aQ-xxpI\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50463399\">HN Discussion (140)</a>\n\n<b>3. [System Design] A short explainer on how El Niño works [video]</b>\nHacker News discussion (123 points, 38 comments). Currently trending on Hacker News with 123 developer upvotes and 38 technical comments.\n<i>Hacker News · ▲ 123 · @nharada</i>\n🔗 <a href=\"https://www.youtube.com/watch?v=7_JF3etiAv8\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50509308\">HN Discussion (38)</a>\n\n<b>4. [System Design] &#x27;Birdbrain&#x27; Is a Misnomer. Crows Make Decisions Faster Than We Can</b>\nHacker News discussion (111 points, 85 comments). Currently trending on Hacker News with 111 developer upvotes and 85 technical comments.\n<i>Hacker News · ▲ 111 · @gumby</i>\n🔗 <a href=\"https://www.nytimes.com/2026/11/15/science/birdbrain-crows-birds-research-decision.html\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50509023\">HN Discussion (85)</a>\n\n<b>5. [System Design] Protomaps: Self-hosting map tiles has gotten cheap and easy</b>\nHacker News discussion (59 points, 12 comments). Currently trending on Hacker News with 59 developer upvotes and 12 technical comments.\n<i>Hacker News · ▲ 59 · @bcye</i>\n🔗 <a href=\"https://bruceroettgers.eu/blog/protomaps/\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50509837\">HN Discussion (12)</a>\n\n<b>6. [System Design] 🐱 The Great Cat Party on necoz Planet! 🚀Python variable</b>\nFar away in the galaxy, there was a beautiful planet called necoz. 🌌 One day, the King of necoz. Currently trending on DEV.to with 49 developer upvotes and 9 technical comments.\n<i>DEV.to · ▲ 49 · @star123</i>\n🔗 <a href=\"https://dev.to/necoz/the-great-cat-party-on-necoz-planet-python-variable-1cgf\">Read Source</a>\n\n<b>7. [Open Source] 🐾 DEV Pet Corner #6: Show Us Your Pets!</b>\nTL;DR DEV Pet Corner is back for another Sunday! It&#x27;s a weekly series where we take a little break. Currently trending on DEV.to with 33 developer upvotes and 8 technical comments.\n<i>DEV.to · ▲ 33 · @hemapriya_kanagala</i>\n🔗 <a href=\"https://dev.to/hemapriya_kanagala/dev-pet-corner-6-show-us-your-pets-2gd3\">Read Source</a>\n\n<b>8. [Cloud/DevOps] Day 83: Two Files and Four Parts</b>\nDay 83 of DevOps, Day 33 of Azure. Both tasks today were made of parts that are each correct on their. Currently trending on DEV.to with 14 developer upvotes and 0 technical comments.\n<i>DEV.to · ▲ 14 · @ndcodes</i>\n🔗 <a href=\"https://dev.to/ndcodes/day-83-two-files-and-four-parts-40hc\">Read Source</a>\n\n<b>9. [Systems] .NET 11 Unpacked: Why I&#x27;m Recommending STS This Time</b>\nTable of Contents What to Expect From This Article A Short History of LTS and STS Why. Currently trending on DEV.to with 13 developer upvotes and 0 technical comments.\n<i>DEV.to · ▲ 13 · @georgekobaidze</i>\n🔗 <a href=\"https://dev.to/georgekobaidze/net-11-unpacked-why-im-recommending-sts-this-time-lnj\">Read Source</a>",
-      "🌐 <b>Global Developer Pulse (Part 2)</b>\n────────────────────────\n\n<b>10. [Cloud/DevOps] Zombie Sweep: A Daily Serverless Hunt for Unused AWS Resources</b>\nA Step Functions sweep of every enabled region that runs zombiescan&#x27;s checks beside Compute Optimizer&#x27;s idle recommendations, stores findings in DynamoDB and publishes a priced report to S3 and CloudFront. Currently trending on DEV.to with 2 developer upvotes and 0 technical comments.\n<i>DEV.to · ▲ 2 · @xbill</i>\n🔗 <a href=\"https://dev.to/aws-builders/zombie-sweep-a-daily-serverless-hunt-for-unused-aws-resources-1ph1\">Read Source</a>"
     ]
   }
 ]
