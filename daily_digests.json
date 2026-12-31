@@ -1,5 +1,166 @@
 [
   {
+    "generated_at": "2026-12-31T14:00:28.721820+00:00",
+    "output_language": "English",
+    "model_used": "llama-3.3-70b-versatile",
+    "editorial_headline": "Curated 6-hour pulse of 10 high-signal engineering stories across Hacker News and DEV.to.",
+    "items": [
+      {
+        "uid": "hn_51130170",
+        "source": "Hacker News",
+        "title": "Claude Sift Beacon Evidence",
+        "category_tag": "[System Design]",
+        "takeaway": "Hacker News discussion (693 points, 266 comments). Currently trending on Hacker News with 693 developer upvotes and 266 technical comments.",
+        "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+        "discussion_url": "https://news.ycombinator.com/item?id=51130170",
+        "author": "jacquesm",
+        "score": 693,
+        "comments_count": 266,
+        "published_at": "2026-12-31T08:50:46+00:00"
+      },
+      {
+        "uid": "hn_51130327",
+        "source": "Hacker News",
+        "title": "Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate",
+        "category_tag": "[AI/ML]",
+        "takeaway": "Hacker News discussion (301 points, 306 comments). Currently trending on Hacker News with 301 developer upvotes and 306 technical comments.",
+        "url": "https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite",
+        "discussion_url": "https://news.ycombinator.com/item?id=51130327",
+        "author": "vrganj",
+        "score": 301,
+        "comments_count": 306,
+        "published_at": "2026-12-31T09:16:33+00:00"
+      },
+      {
+        "uid": "hn_51130763",
+        "source": "Hacker News",
+        "title": "Tell HN: Happy New Year",
+        "category_tag": "[System Design]",
+        "takeaway": "from sympy import nextprime<p>print(nextprime(2017)). Currently trending on Hacker News with 296 developer upvotes and 104 technical comments.",
+        "url": "https://news.ycombinator.com/item?id=51130763",
+        "discussion_url": "https://news.ycombinator.com/item?id=51130763",
+        "author": "pranshuchittora",
+        "score": 296,
+        "comments_count": 104,
+        "published_at": "2026-12-31T10:11:24+00:00"
+      },
+      {
+        "uid": "hn_51129807",
+        "source": "Hacker News",
+        "title": "Chromium, The open-source web browser Google Chrome is built from, is in F-Droid",
+        "category_tag": "[Web Dev]",
+        "takeaway": "Hacker News discussion (123 points, 34 comments). Currently trending on Hacker News with 123 developer upvotes and 34 technical comments.",
+        "url": "https://f-droid.org/packages/org.chromium.chrome.fdroid/",
+        "discussion_url": "https://news.ycombinator.com/item?id=51129807",
+        "author": "_ZeD_",
+        "score": 123,
+        "comments_count": 34,
+        "published_at": "2026-12-31T07:49:12+00:00"
+      },
+      {
+        "uid": "hn_51131263",
+        "source": "Hacker News",
+        "title": "I just stole $960 from the lemmy.1095.me spambots",
+        "category_tag": "[System Design]",
+        "takeaway": "Hacker News discussion (114 points, 14 comments). Currently trending on Hacker News with 114 developer upvotes and 14 technical comments.",
+        "url": "https://fedia.io/m/fediverse@lemmy.world/t/4716636",
+        "discussion_url": "https://news.ycombinator.com/item?id=51131263",
+        "author": "jeena",
+        "score": 114,
+        "comments_count": 14,
+        "published_at": "2026-12-31T11:11:00+00:00"
+      },
+      {
+        "uid": "devto_5421849",
+        "source": "DEV.to",
+        "title": "In 2027, I Want to Ask “What Happened Next?” More Often",
+        "category_tag": "[System Design]",
+        "takeaway": "This is a submission for the DEV New Year Challenge: Write About Your Goals for 2027 I joined DEV in. Currently trending on DEV.to with 81 developer upvotes and 26 technical comments.",
+        "url": "https://dev.to/xulingfeng/in-2027-i-want-to-ask-what-happened-next-more-often-mnc",
+        "discussion_url": "https://dev.to/xulingfeng/in-2027-i-want-to-ask-what-happened-next-more-often-mnc",
+        "author": "xulingfeng",
+        "score": 81,
+        "comments_count": 26,
+        "published_at": "2026-12-31T07:04:42Z"
+      },
+      {
+        "uid": "devto_5423627",
+        "source": "DEV.to",
+        "title": "I rebuilt India's monuments in three.js with Claude Opus 5.6, and now they have weather",
+        "category_tag": "[AI/ML]",
+        "takeaway": "Claude Opus 5.6 dropped, and my feed filled up with 3D scenes. Realistic-looking ones, made with. Currently trending on DEV.to with 24 developer upvotes and 7 technical comments.",
+        "url": "https://dev.to/amananandrai/i-rebuilt-indias-monuments-in-threejs-with-claude-opus-56-and-now-they-have-weather-enp",
+        "discussion_url": "https://dev.to/amananandrai/i-rebuilt-indias-monuments-in-threejs-with-claude-opus-56-and-now-they-have-weather-enp",
+        "author": "amananandrai",
+        "score": 24,
+        "comments_count": 7,
+        "published_at": "2026-12-31T11:12:50Z"
+      },
+      {
+        "uid": "devto_5422108",
+        "source": "DEV.to",
+        "title": "Coffee, Code, and a Few Thoughts Before 2027 ☕",
+        "category_tag": "[Open Source]",
+        "takeaway": "I'm sitting in a café, drinking my coffee and thinking about the past twelve months. 2026 went by. Currently trending on DEV.to with 28 developer upvotes and 8 technical comments.",
+        "url": "https://dev.to/thethirdcup/coffee-code-and-a-few-thoughts-before-2027-bia",
+        "discussion_url": "https://dev.to/thethirdcup/coffee-code-and-a-few-thoughts-before-2027-bia",
+        "author": "weichen31490",
+        "score": 28,
+        "comments_count": 8,
+        "published_at": "2026-12-31T07:37:59Z"
+      },
+      {
+        "uid": "devto_5421481",
+        "source": "DEV.to",
+        "title": "The newest Claude is on AWS. If your data stays in the UK, you want the older one",
+        "category_tag": "[AI/ML]",
+        "takeaway": "Claude Opus 5.6 and Sonnet 5.6 are now on Amazon Bedrock, the AWS service for calling AI models. If. Currently trending on DEV.to with 41 developer upvotes and 3 technical comments.",
+        "url": "https://dev.to/ndcodes/the-newest-claude-is-on-aws-if-your-data-stays-in-the-uk-you-want-the-older-one-4cgc",
+        "discussion_url": "https://dev.to/ndcodes/the-newest-claude-is-on-aws-if-your-data-stays-in-the-uk-you-want-the-older-one-4cgc",
+        "author": "ndcodes",
+        "score": 41,
+        "comments_count": 3,
+        "published_at": "2026-12-31T06:17:41Z"
+      },
+      {
+        "uid": "devto_5416011",
+        "source": "DEV.to",
+        "title": "Building an N-Dimensional Autograd Engine in Pure Python (Zero NumPy, Zero PyTorch)",
+        "category_tag": "[System Design]",
+        "takeaway": "Most \"build autograd from scratch\" tutorials stop at scalar Value objects. While scalar graphs are. Currently trending on DEV.to with 3 developer upvotes and 2 technical comments.",
+        "url": "https://dev.to/yashrajmiyatra/building-an-n-dimensional-autograd-engine-in-pure-python-zero-numpy-zero-pytorch-4dop",
+        "discussion_url": "https://dev.to/yashrajmiyatra/building-an-n-dimensional-autograd-engine-in-pure-python-zero-numpy-zero-pytorch-4dop",
+        "author": "yashrajmiyatra",
+        "score": 3,
+        "comments_count": 2,
+        "published_at": "2026-12-30T14:46:08Z"
+      }
+    ],
+    "telegram_delivery": {
+      "delivered": true,
+      "chunks_sent": 6,
+      "message_ids": [
+        766,
+        767,
+        768,
+        769,
+        770,
+        771
+      ],
+      "reason": null,
+      "recipients_count": 3,
+      "delivered_chat_ids": [
+        "7175508208",
+        "6921365227",
+        "7047992911"
+      ]
+    },
+    "formatted_messages": [
+      "🌐 <b>Global Developer Pulse &amp; Tech Digest</b>\n<i>Language: English · 6h Automated Pulse</i>\n\n💡 Curated 6-hour pulse of 10 high-signal engineering stories across Hacker News and DEV.to.\n────────────────────────\n\n<b>1. [System Design] Claude Sift Beacon Evidence</b>\nHacker News discussion (693 points, 266 comments). Currently trending on Hacker News with 693 developer upvotes and 266 technical comments.\n<i>Hacker News · ▲ 693 · @jacquesm</i>\n🔗 <a href=\"https://github.com/DavidBellamy/claude-sift-beacon-evidence\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=51130170\">HN Discussion (266)</a>\n\n<b>2. [AI/ML] Sri Lankan &#x27;academy&#x27; trains hundreds to flood Britain with AI-generated hate</b>\nHacker News discussion (301 points, 306 comments). Currently trending on Hacker News with 301 developer upvotes and 306 technical comments.\n<i>Hacker News · ▲ 301 · @vrganj</i>\n🔗 <a href=\"https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=51130327\">HN Discussion (306)</a>\n\n<b>3. [System Design] Tell HN: Happy New Year</b>\nfrom sympy import nextprime&lt;p&gt;print(nextprime(2017)). Currently trending on Hacker News with 296 developer upvotes and 104 technical comments.\n<i>Hacker News · ▲ 296 · @pranshuchittora</i>\n🔗 <a href=\"https://news.ycombinator.com/item?id=51130763\">Read Source</a>\n\n<b>4. [Web Dev] Chromium, The open-source web browser Google Chrome is built from, is in F-Droid</b>\nHacker News discussion (123 points, 34 comments). Currently trending on Hacker News with 123 developer upvotes and 34 technical comments.\n<i>Hacker News · ▲ 123 · @_ZeD_</i>\n🔗 <a href=\"https://f-droid.org/packages/org.chromium.chrome.fdroid/\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=51129807\">HN Discussion (34)</a>\n\n<b>5. [System Design] I just stole $960 from the lemmy.1095.me spambots</b>\nHacker News discussion (114 points, 14 comments). Currently trending on Hacker News with 114 developer upvotes and 14 technical comments.\n<i>Hacker News · ▲ 114 · @jeena</i>\n🔗 <a href=\"https://fedia.io/m/fediverse@lemmy.world/t/4716636\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=51131263\">HN Discussion (14)</a>\n\n<b>6. [System Design] In 2027, I Want to Ask “What Happened Next?” More Often</b>\nThis is a submission for the DEV New Year Challenge: Write About Your Goals for 2027 I joined DEV in. Currently trending on DEV.to with 81 developer upvotes and 26 technical comments.\n<i>DEV.to · ▲ 81 · @xulingfeng</i>\n🔗 <a href=\"https://dev.to/xulingfeng/in-2027-i-want-to-ask-what-happened-next-more-often-mnc\">Read Source</a>\n\n<b>7. [AI/ML] I rebuilt India&#x27;s monuments in three.js with Claude Opus 5.6, and now they have weather</b>\nClaude Opus 5.6 dropped, and my feed filled up with 3D scenes. Realistic-looking ones, made with. Currently trending on DEV.to with 24 developer upvotes and 7 technical comments.\n<i>DEV.to · ▲ 24 · @amananandrai</i>\n🔗 <a href=\"https://dev.to/amananandrai/i-rebuilt-indias-monuments-in-threejs-with-claude-opus-56-and-now-they-have-weather-enp\">Read Source</a>\n\n<b>8. [Open Source] Coffee, Code, and a Few Thoughts Before 2027 ☕</b>\nI&#x27;m sitting in a café, drinking my coffee and thinking about the past twelve months. 2026 went by. Currently trending on DEV.to with 28 developer upvotes and 8 technical comments.\n<i>DEV.to · ▲ 28 · @weichen31490</i>\n🔗 <a href=\"https://dev.to/thethirdcup/coffee-code-and-a-few-thoughts-before-2027-bia\">Read Source</a>",
+      "🌐 <b>Global Developer Pulse (Part 2)</b>\n────────────────────────\n\n<b>9. [AI/ML] The newest Claude is on AWS. If your data stays in the UK, you want the older one</b>\nClaude Opus 5.6 and Sonnet 5.6 are now on Amazon Bedrock, the AWS service for calling AI models. If. Currently trending on DEV.to with 41 developer upvotes and 3 technical comments.\n<i>DEV.to · ▲ 41 · @ndcodes</i>\n🔗 <a href=\"https://dev.to/ndcodes/the-newest-claude-is-on-aws-if-your-data-stays-in-the-uk-you-want-the-older-one-4cgc\">Read Source</a>\n\n<b>10. [System Design] Building an N-Dimensional Autograd Engine in Pure Python (Zero NumPy, Zero PyTorch)</b>\nMost &quot;build autograd from scratch&quot; tutorials stop at scalar Value objects. While scalar graphs are. Currently trending on DEV.to with 3 developer upvotes and 2 technical comments.\n<i>DEV.to · ▲ 3 · @yashrajmiyatra</i>\n🔗 <a href=\"https://dev.to/yashrajmiyatra/building-an-n-dimensional-autograd-engine-in-pure-python-zero-numpy-zero-pytorch-4dop\">Read Source</a>"
+    ]
+  },
+  {
     "generated_at": "2026-12-31T05:28:29.052567+00:00",
     "output_language": "English",
     "model_used": "llama-3.3-70b-versatile",
@@ -15901,164 +16062,6 @@
     "formatted_messages": [
       "🌐 <b>Global Developer Pulse &amp; Tech Digest</b>\n<i>Language: English · 6h Automated Pulse</i>\n\n💡 Curated 6-hour pulse of 10 high-signal engineering stories across Hacker News and DEV.to.\n────────────────────────\n\n<b>1. [System Design] The MacBook Pro&#x27;s OLED PWM problem</b>\nHacker News discussion (372 points, 200 comments). Currently trending on Hacker News with 372 developer upvotes and 200 technical comments.\n<i>Hacker News · ▲ 372 · @MacAnorak</i>\n🔗 <a href=\"https://macanorak.com/the-macbook-pros-oled-pwm-problem-when-a-better-display-becomes-worse-to-use/\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50506719\">HN Discussion (200)</a>\n\n<b>2. [System Design] Claude Code and Codex reverse engineered my 1994 Jeep&#x27;s ECU over a $3 Arduino [video]</b>\nHacker News discussion (272 points, 140 comments). Currently trending on Hacker News with 272 developer upvotes and 140 technical comments.\n<i>Hacker News · ▲ 272 · @envoked</i>\n🔗 <a href=\"https://www.youtube.com/watch?v=WPj3aQ-xxpI\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50463399\">HN Discussion (140)</a>\n\n<b>3. [System Design] A short explainer on how El Niño works [video]</b>\nHacker News discussion (123 points, 38 comments). Currently trending on Hacker News with 123 developer upvotes and 38 technical comments.\n<i>Hacker News · ▲ 123 · @nharada</i>\n🔗 <a href=\"https://www.youtube.com/watch?v=7_JF3etiAv8\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50509308\">HN Discussion (38)</a>\n\n<b>4. [System Design] &#x27;Birdbrain&#x27; Is a Misnomer. Crows Make Decisions Faster Than We Can</b>\nHacker News discussion (111 points, 85 comments). Currently trending on Hacker News with 111 developer upvotes and 85 technical comments.\n<i>Hacker News · ▲ 111 · @gumby</i>\n🔗 <a href=\"https://www.nytimes.com/2026/11/15/science/birdbrain-crows-birds-research-decision.html\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50509023\">HN Discussion (85)</a>\n\n<b>5. [System Design] Protomaps: Self-hosting map tiles has gotten cheap and easy</b>\nHacker News discussion (59 points, 12 comments). Currently trending on Hacker News with 59 developer upvotes and 12 technical comments.\n<i>Hacker News · ▲ 59 · @bcye</i>\n🔗 <a href=\"https://bruceroettgers.eu/blog/protomaps/\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50509837\">HN Discussion (12)</a>\n\n<b>6. [System Design] 🐱 The Great Cat Party on necoz Planet! 🚀Python variable</b>\nFar away in the galaxy, there was a beautiful planet called necoz. 🌌 One day, the King of necoz. Currently trending on DEV.to with 49 developer upvotes and 9 technical comments.\n<i>DEV.to · ▲ 49 · @star123</i>\n🔗 <a href=\"https://dev.to/necoz/the-great-cat-party-on-necoz-planet-python-variable-1cgf\">Read Source</a>\n\n<b>7. [Open Source] 🐾 DEV Pet Corner #6: Show Us Your Pets!</b>\nTL;DR DEV Pet Corner is back for another Sunday! It&#x27;s a weekly series where we take a little break. Currently trending on DEV.to with 33 developer upvotes and 8 technical comments.\n<i>DEV.to · ▲ 33 · @hemapriya_kanagala</i>\n🔗 <a href=\"https://dev.to/hemapriya_kanagala/dev-pet-corner-6-show-us-your-pets-2gd3\">Read Source</a>\n\n<b>8. [Cloud/DevOps] Day 83: Two Files and Four Parts</b>\nDay 83 of DevOps, Day 33 of Azure. Both tasks today were made of parts that are each correct on their. Currently trending on DEV.to with 14 developer upvotes and 0 technical comments.\n<i>DEV.to · ▲ 14 · @ndcodes</i>\n🔗 <a href=\"https://dev.to/ndcodes/day-83-two-files-and-four-parts-40hc\">Read Source</a>\n\n<b>9. [Systems] .NET 11 Unpacked: Why I&#x27;m Recommending STS This Time</b>\nTable of Contents What to Expect From This Article A Short History of LTS and STS Why. Currently trending on DEV.to with 13 developer upvotes and 0 technical comments.\n<i>DEV.to · ▲ 13 · @georgekobaidze</i>\n🔗 <a href=\"https://dev.to/georgekobaidze/net-11-unpacked-why-im-recommending-sts-this-time-lnj\">Read Source</a>",
       "🌐 <b>Global Developer Pulse (Part 2)</b>\n────────────────────────\n\n<b>10. [Cloud/DevOps] Zombie Sweep: A Daily Serverless Hunt for Unused AWS Resources</b>\nA Step Functions sweep of every enabled region that runs zombiescan&#x27;s checks beside Compute Optimizer&#x27;s idle recommendations, stores findings in DynamoDB and publishes a priced report to S3 and CloudFront. Currently trending on DEV.to with 2 developer upvotes and 0 technical comments.\n<i>DEV.to · ▲ 2 · @xbill</i>\n🔗 <a href=\"https://dev.to/aws-builders/zombie-sweep-a-daily-serverless-hunt-for-unused-aws-resources-1ph1\">Read Source</a>"
-    ]
-  },
-  {
-    "generated_at": "2026-11-15T13:38:04.107304+00:00",
-    "output_language": "English",
-    "model_used": "llama-3.3-70b-versatile",
-    "editorial_headline": "Curated 6-hour pulse of 10 high-signal engineering stories across Hacker News and DEV.to.",
-    "items": [
-      {
-        "uid": "hn_50502988",
-        "source": "Hacker News",
-        "title": "Court denies motion to dismiss DRAM price fixing case",
-        "category_tag": "[System Design]",
-        "takeaway": "Hacker News discussion (274 points, 102 comments). Currently trending on Hacker News with 274 developer upvotes and 102 technical comments.",
-        "url": "https://litnews.ai/articles/garciaguirre-samsung-sk-hynix-micron-dram-conspiracy-suit-survives-dismissal",
-        "discussion_url": "https://news.ycombinator.com/item?id=50502988",
-        "author": "ybathaee",
-        "score": 274,
-        "comments_count": 102,
-        "published_at": "2026-11-15T01:18:36+00:00"
-      },
-      {
-        "uid": "hn_50503465",
-        "source": "Hacker News",
-        "title": "My favourite modern NES games",
-        "category_tag": "[System Design]",
-        "takeaway": "Hacker News discussion (130 points, 12 comments). Currently trending on Hacker News with 130 developer upvotes and 12 technical comments.",
-        "url": "https://jordi.inversethought.com/blog/25-of-my-favourite-modern-nes-games/",
-        "discussion_url": "https://news.ycombinator.com/item?id=50503465",
-        "author": "jordigh",
-        "score": 130,
-        "comments_count": 12,
-        "published_at": "2026-11-15T02:41:25+00:00"
-      },
-      {
-        "uid": "hn_50505271",
-        "source": "Hacker News",
-        "title": "Why did some Apollo missions carry a grenade launcher?",
-        "category_tag": "[System Design]",
-        "takeaway": "Hacker News discussion (87 points, 54 comments). Currently trending on Hacker News with 87 developer upvotes and 54 technical comments.",
-        "url": "https://space.stackexchange.com/questions/37775",
-        "discussion_url": "https://news.ycombinator.com/item?id=50505271",
-        "author": "Skyfall106",
-        "score": 87,
-        "comments_count": 54,
-        "published_at": "2026-11-15T09:06:43+00:00"
-      },
-      {
-        "uid": "hn_50504277",
-        "source": "Hacker News",
-        "title": "Disk encryption on NetBSD – achieving secrecy",
-        "category_tag": "[Security]",
-        "takeaway": "Hacker News discussion (58 points, 11 comments). Currently trending on Hacker News with 58 developer upvotes and 11 technical comments.",
-        "url": "https://netbsd.org/~nia/disk-encrypt/",
-        "discussion_url": "https://news.ycombinator.com/item?id=50504277",
-        "author": "jaypatelani",
-        "score": 58,
-        "comments_count": 11,
-        "published_at": "2026-11-15T05:29:54+00:00"
-      },
-      {
-        "uid": "hn_50504718",
-        "source": "Hacker News",
-        "title": "Book list for streetfighting computer scientists",
-        "category_tag": "[System Design]",
-        "takeaway": "Hacker News discussion (53 points, 18 comments). Currently trending on Hacker News with 53 developer upvotes and 18 technical comments.",
-        "url": "https://nick-black.com/dankwiki/index.php?title=Book_list_for_streetfighting_computer_scientists",
-        "discussion_url": "https://news.ycombinator.com/item?id=50504718",
-        "author": "num42",
-        "score": 53,
-        "comments_count": 18,
-        "published_at": "2026-11-15T07:08:50+00:00"
-      },
-      {
-        "uid": "devto_5036386",
-        "source": "DEV.to",
-        "title": "Cat Mutilation Successful!! 🛸 Welcome New Members!! 🐈🎉",
-        "category_tag": "[Open Source]",
-        "takeaway": "Hoi hoi! 👋 Last week, we launched the Necoz organization here on DEV! . Currently trending on DEV.to with 37 developer upvotes and 11 technical comments.",
-        "url": "https://dev.to/necoz/cat-mutilation-successful-welcome-new-members-4bj4",
-        "discussion_url": "https://dev.to/necoz/cat-mutilation-successful-welcome-new-members-4bj4",
-        "author": "nyaomaru",
-        "score": 37,
-        "comments_count": 11,
-        "published_at": "2026-11-15T10:01:42Z"
-      },
-      {
-        "uid": "devto_5039348",
-        "source": "DEV.to",
-        "title": "Jira said Done. It wasn't, and the bug showed up later. So I made Jira check first.",
-        "category_tag": "[AI/ML]",
-        "takeaway": "Picture this. The ticket moved to Done on Friday. The pull request was merged, CI was green, everyone. Currently trending on DEV.to with 35 developer upvotes and 3 technical comments.",
-        "url": "https://dev.to/wst2002rk/jira-said-done-it-wasnt-and-the-bug-showed-up-later-so-i-made-jira-check-first-9ed",
-        "discussion_url": "https://dev.to/wst2002rk/jira-said-done-it-wasnt-and-the-bug-showed-up-later-so-i-made-jira-check-first-9ed",
-        "author": "wst2002rk",
-        "score": 35,
-        "comments_count": 3,
-        "published_at": "2026-11-15T05:05:40Z"
-      },
-      {
-        "uid": "devto_5039663",
-        "source": "DEV.to",
-        "title": "SHENRON's durability numbers didn't survive review. Here's what did.",
-        "category_tag": "[Security]",
-        "takeaway": "SHENRON used to rank my Sigma rules and six attack scenarios by how brittle they were. Two. Currently trending on DEV.to with 5 developer upvotes and 1 technical comments.",
-        "url": "https://dev.to/gnomeman4201/shenrons-durability-numbers-didnt-survive-review-heres-what-did-3p3c",
-        "discussion_url": "https://dev.to/gnomeman4201/shenrons-durability-numbers-didnt-survive-review-heres-what-did-3p3c",
-        "author": "gnomeman4201",
-        "score": 5,
-        "comments_count": 1,
-        "published_at": "2026-11-15T05:39:58Z"
-      },
-      {
-        "uid": "devto_5038118",
-        "source": "DEV.to",
-        "title": "Your AI Coding Agent Wrote a 600-Word Summary. What It Skipped Is in the Fine Print.",
-        "category_tag": "[AI/ML]",
-        "takeaway": "Your AI Coding Agent Wrote a 600-Word Summary. What It Skipped Is in the Fine Print. You. Currently trending on DEV.to with 18 developer upvotes and 6 technical comments.",
-        "url": "https://dev.to/debashish_ghosal/your-ai-coding-agent-wrote-a-600-word-summary-what-it-skipped-is-in-the-fine-print-1h7d",
-        "discussion_url": "https://dev.to/debashish_ghosal/your-ai-coding-agent-wrote-a-600-word-summary-what-it-skipped-is-in-the-fine-print-1h7d",
-        "author": "debashish_ghosal",
-        "score": 18,
-        "comments_count": 6,
-        "published_at": "2026-11-14T21:56:31Z"
-      },
-      {
-        "uid": "devto_5037081",
-        "source": "DEV.to",
-        "title": "I posted 20+ short data videos rendered from code: every video over 25 seconds died, and half the viewers leave by second 3",
-        "category_tag": "[System Design]",
-        "takeaway": "Real TikTok, YouTube Shorts and Instagram numbers from a brand-new account posting short data visualisations: retention curves, the 25-second wall, and how TikTok stops distributing after about 10 hours. With a 20-line script to plot your own curves. Currently trending on DEV.to with 7 developer upvotes and 2 technical comments.",
-        "url": "https://dev.to/fast_data_asap/i-posted-20-short-data-videos-rendered-from-code-every-video-over-25-seconds-died-and-half-the-4f84",
-        "discussion_url": "https://dev.to/fast_data_asap/i-posted-20-short-data-videos-rendered-from-code-every-video-over-25-seconds-died-and-half-the-4f84",
-        "author": "fast_data_asap",
-        "score": 7,
-        "comments_count": 2,
-        "published_at": "2026-11-14T17:46:12Z"
-      }
-    ],
-    "telegram_delivery": {
-      "delivered": true,
-      "chunks_sent": 4,
-      "message_ids": [
-        168,
-        169,
-        170,
-        171
-      ],
-      "reason": null,
-      "recipients_count": 2,
-      "delivered_chat_ids": [
-        "7175508208",
-        "6921365227"
-      ]
-    },
-    "formatted_messages": [
-      "🌐 <b>Global Developer Pulse &amp; Tech Digest</b>\n<i>Language: English · 6h Automated Pulse</i>\n\n💡 Curated 6-hour pulse of 10 high-signal engineering stories across Hacker News and DEV.to.\n────────────────────────\n\n<b>1. [System Design] Court denies motion to dismiss DRAM price fixing case</b>\nHacker News discussion (274 points, 102 comments). Currently trending on Hacker News with 274 developer upvotes and 102 technical comments.\n<i>Hacker News · ▲ 274 · @ybathaee</i>\n🔗 <a href=\"https://litnews.ai/articles/garciaguirre-samsung-sk-hynix-micron-dram-conspiracy-suit-survives-dismissal\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50502988\">HN Discussion (102)</a>\n\n<b>2. [System Design] My favourite modern NES games</b>\nHacker News discussion (130 points, 12 comments). Currently trending on Hacker News with 130 developer upvotes and 12 technical comments.\n<i>Hacker News · ▲ 130 · @jordigh</i>\n🔗 <a href=\"https://jordi.inversethought.com/blog/25-of-my-favourite-modern-nes-games/\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50503465\">HN Discussion (12)</a>\n\n<b>3. [System Design] Why did some Apollo missions carry a grenade launcher?</b>\nHacker News discussion (87 points, 54 comments). Currently trending on Hacker News with 87 developer upvotes and 54 technical comments.\n<i>Hacker News · ▲ 87 · @Skyfall106</i>\n🔗 <a href=\"https://space.stackexchange.com/questions/37775\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50505271\">HN Discussion (54)</a>\n\n<b>4. [Security] Disk encryption on NetBSD – achieving secrecy</b>\nHacker News discussion (58 points, 11 comments). Currently trending on Hacker News with 58 developer upvotes and 11 technical comments.\n<i>Hacker News · ▲ 58 · @jaypatelani</i>\n🔗 <a href=\"https://netbsd.org/~nia/disk-encrypt/\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50504277\">HN Discussion (11)</a>\n\n<b>5. [System Design] Book list for streetfighting computer scientists</b>\nHacker News discussion (53 points, 18 comments). Currently trending on Hacker News with 53 developer upvotes and 18 technical comments.\n<i>Hacker News · ▲ 53 · @num42</i>\n🔗 <a href=\"https://nick-black.com/dankwiki/index.php?title=Book_list_for_streetfighting_computer_scientists\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50504718\">HN Discussion (18)</a>\n\n<b>6. [Open Source] Cat Mutilation Successful!! 🛸 Welcome New Members!! 🐈🎉</b>\nHoi hoi! 👋 Last week, we launched the Necoz organization here on DEV! . Currently trending on DEV.to with 37 developer upvotes and 11 technical comments.\n<i>DEV.to · ▲ 37 · @nyaomaru</i>\n🔗 <a href=\"https://dev.to/necoz/cat-mutilation-successful-welcome-new-members-4bj4\">Read Source</a>\n\n<b>7. [AI/ML] Jira said Done. It wasn&#x27;t, and the bug showed up later. So I made Jira check first.</b>\nPicture this. The ticket moved to Done on Friday. The pull request was merged, CI was green, everyone. Currently trending on DEV.to with 35 developer upvotes and 3 technical comments.\n<i>DEV.to · ▲ 35 · @wst2002rk</i>\n🔗 <a href=\"https://dev.to/wst2002rk/jira-said-done-it-wasnt-and-the-bug-showed-up-later-so-i-made-jira-check-first-9ed\">Read Source</a>\n\n<b>8. [Security] SHENRON&#x27;s durability numbers didn&#x27;t survive review. Here&#x27;s what did.</b>\nSHENRON used to rank my Sigma rules and six attack scenarios by how brittle they were. Two. Currently trending on DEV.to with 5 developer upvotes and 1 technical comments.\n<i>DEV.to · ▲ 5 · @gnomeman4201</i>\n🔗 <a href=\"https://dev.to/gnomeman4201/shenrons-durability-numbers-didnt-survive-review-heres-what-did-3p3c\">Read Source</a>",
-      "🌐 <b>Global Developer Pulse (Part 2)</b>\n────────────────────────\n\n<b>9. [AI/ML] Your AI Coding Agent Wrote a 600-Word Summary. What It Skipped Is in the Fine Print.</b>\nYour AI Coding Agent Wrote a 600-Word Summary. What It Skipped Is in the Fine Print. You. Currently trending on DEV.to with 18 developer upvotes and 6 technical comments.\n<i>DEV.to · ▲ 18 · @debashish_ghosal</i>\n🔗 <a href=\"https://dev.to/debashish_ghosal/your-ai-coding-agent-wrote-a-600-word-summary-what-it-skipped-is-in-the-fine-print-1h7d\">Read Source</a>\n\n<b>10. [System Design] I posted 20+ short data videos rendered from code: every video over 25 seconds died, and half the viewers leave by second 3</b>\nReal TikTok, YouTube Shorts and Instagram numbers from a brand-new account posting short data visualisations: retention curves, the 25-second wall, and how TikTok stops distributing after about 10 hours. With a 20-line script to plot your own curves. Currently trending on DEV.to with 7 developer upvotes and 2 technical comments.\n<i>DEV.to · ▲ 7 · @fast_data_asap</i>\n🔗 <a href=\"https://dev.to/fast_data_asap/i-posted-20-short-data-videos-rendered-from-code-every-video-over-25-seconds-died-and-half-the-4f84\">Read Source</a>"
     ]
   }
 ]
