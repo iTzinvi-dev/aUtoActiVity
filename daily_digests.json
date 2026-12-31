@@ -1,5 +1,166 @@
 [
   {
+    "generated_at": "2026-12-31T05:28:29.052567+00:00",
+    "output_language": "English",
+    "model_used": "llama-3.3-70b-versatile",
+    "editorial_headline": "Curated 6-hour pulse of 10 high-signal engineering stories across Hacker News and DEV.to.",
+    "items": [
+      {
+        "uid": "hn_51125724",
+        "source": "Hacker News",
+        "title": "NIST – Cryptographic Algorithm Transitions",
+        "category_tag": "[System Design]",
+        "takeaway": "Hacker News discussion (454 points, 296 comments). Currently trending on Hacker News with 454 developer upvotes and 296 technical comments.",
+        "url": "https://csrc.nist.gov/projects/crypto-transitions",
+        "discussion_url": "https://news.ycombinator.com/item?id=51125724",
+        "author": "jacobedawson",
+        "score": 454,
+        "comments_count": 296,
+        "published_at": "2026-12-30T22:47:32+00:00"
+      },
+      {
+        "uid": "hn_51127182",
+        "source": "Hacker News",
+        "title": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
+        "category_tag": "[System Design]",
+        "takeaway": "Hacker News discussion (304 points, 82 comments). Currently trending on Hacker News with 304 developer upvotes and 82 technical comments.",
+        "url": "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/",
+        "discussion_url": "https://news.ycombinator.com/item?id=51127182",
+        "author": "devy",
+        "score": 304,
+        "comments_count": 82,
+        "published_at": "2026-12-31T01:14:32+00:00"
+      },
+      {
+        "uid": "hn_51120890",
+        "source": "Hacker News",
+        "title": "Vegetables are now half as nutritious than 60 years ago",
+        "category_tag": "[System Design]",
+        "takeaway": "Hacker News discussion (286 points, 127 comments). Currently trending on Hacker News with 286 developer upvotes and 127 technical comments.",
+        "url": "https://www.independent.co.uk/news/uk/home-news/vegetables-nutrition-carrots-soil-quality-decline-b3110058.html",
+        "discussion_url": "https://news.ycombinator.com/item?id=51120890",
+        "author": "Tomte",
+        "score": 286,
+        "comments_count": 127,
+        "published_at": "2026-12-30T16:38:42+00:00"
+      },
+      {
+        "uid": "hn_51125212",
+        "source": "Hacker News",
+        "title": "BBB(3, 3) > 10 ↑↑↑ 3",
+        "category_tag": "[System Design]",
+        "takeaway": "Hacker News discussion (141 points, 44 comments). Currently trending on Hacker News with 141 developer upvotes and 44 technical comments.",
+        "url": "https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html",
+        "discussion_url": "https://news.ycombinator.com/item?id=51125212",
+        "author": "nickdrozd",
+        "score": 141,
+        "comments_count": 44,
+        "published_at": "2026-12-30T22:09:49+00:00"
+      },
+      {
+        "uid": "hn_51127216",
+        "source": "Hacker News",
+        "title": "Computer, Please",
+        "category_tag": "[System Design]",
+        "takeaway": "Hacker News discussion (106 points, 38 comments). Currently trending on Hacker News with 106 developer upvotes and 38 technical comments.",
+        "url": "https://computerplease.dev/",
+        "discussion_url": "https://news.ycombinator.com/item?id=51127216",
+        "author": "handfuloflight",
+        "score": 106,
+        "comments_count": 38,
+        "published_at": "2026-12-31T01:19:32+00:00"
+      },
+      {
+        "uid": "devto_5417431",
+        "source": "DEV.to",
+        "title": "I Optimized My Database. Then PostgreSQL Made Me Ask Better Questions.",
+        "category_tag": "[System Design]",
+        "takeaway": "A few days ago, I wrote about how I reduced recorded SQL executions from approximately 2.7 million to. Currently trending on DEV.to with 11 developer upvotes and 6 technical comments.",
+        "url": "https://dev.to/sneha_kumari/i-optimized-my-database-then-postgresql-made-me-ask-better-questions-10pd",
+        "discussion_url": "https://dev.to/sneha_kumari/i-optimized-my-database-then-postgresql-made-me-ask-better-questions-10pd",
+        "author": "sneha_kumari",
+        "score": 11,
+        "comments_count": 6,
+        "published_at": "2026-12-30T18:06:59Z"
+      },
+      {
+        "uid": "devto_5411560",
+        "source": "DEV.to",
+        "title": "Two of my Postgres Docker tags still had last week's glibc bug",
+        "category_tag": "[Security]",
+        "takeaway": "Two of six official postgres Docker tags were still unpatched 11 days after this month's glibc fix, and patching glibc in a running container left the Postgres process on the old library until I restarted it. Currently trending on DEV.to with 8 developer upvotes and 3 technical comments.",
+        "url": "https://dev.to/alexgeorgiev17/two-of-my-postgres-docker-tags-still-had-last-weeks-glibc-bug-2mcl",
+        "discussion_url": "https://dev.to/alexgeorgiev17/two-of-my-postgres-docker-tags-still-had-last-weeks-glibc-bug-2mcl",
+        "author": "alexgeorgiev17",
+        "score": 8,
+        "comments_count": 3,
+        "published_at": "2026-12-30T11:00:00Z"
+      },
+      {
+        "uid": "devto_5410545",
+        "source": "DEV.to",
+        "title": "I tracked down what happened to the studio behind Sony's 2009 Indian PS2 game",
+        "category_tag": "[System Design]",
+        "takeaway": "When you finish Hanuman: Boy Warrior — the ₹499 PlayStation 2 game Sony published exclusively for. Currently trending on DEV.to with 26 developer upvotes and 3 technical comments.",
+        "url": "https://dev.to/kakeroth/i-tracked-down-what-happened-to-the-studio-behind-sonys-2009-indian-ps2-game-2b6n",
+        "discussion_url": "https://dev.to/kakeroth/i-tracked-down-what-happened-to-the-studio-behind-sonys-2009-indian-ps2-game-2b6n",
+        "author": "kakeroth",
+        "score": 26,
+        "comments_count": 3,
+        "published_at": "2026-12-30T14:02:52Z"
+      },
+      {
+        "uid": "devto_5416852",
+        "source": "DEV.to",
+        "title": "2026: The Year I Found My Identity. The Year That Changed Everything. ❤️",
+        "category_tag": "[System Design]",
+        "takeaway": "December 31, 2026. And just like that, another year is coming to an end. Wait... WHAT? Didn't we. Currently trending on DEV.to with 36 developer upvotes and 33 technical comments.",
+        "url": "https://dev.to/akhourianmolkumar/2026-the-year-i-found-my-identity-the-year-that-changed-everything-3ee9",
+        "discussion_url": "https://dev.to/akhourianmolkumar/2026-the-year-i-found-my-identity-the-year-that-changed-everything-3ee9",
+        "author": "akhourianmolkumar",
+        "score": 36,
+        "comments_count": 33,
+        "published_at": "2026-12-31T04:41:58Z"
+      },
+      {
+        "uid": "devto_5413155",
+        "source": "DEV.to",
+        "title": "When should each of us leave to be there at 19:00?",
+        "category_tag": "[System Design]",
+        "takeaway": "You agree to meet at a mall at 19:00. The app gives each of you a time to leave and a list of steps. Currently trending on DEV.to with 7 developer upvotes and 1 technical comments.",
+        "url": "https://dev.to/remdore/when-should-each-of-us-leave-to-be-there-at-1900-49fp",
+        "discussion_url": "https://dev.to/remdore/when-should-each-of-us-leave-to-be-there-at-1900-49fp",
+        "author": "remdore",
+        "score": 7,
+        "comments_count": 1,
+        "published_at": "2026-12-30T08:52:34Z"
+      }
+    ],
+    "telegram_delivery": {
+      "delivered": true,
+      "chunks_sent": 6,
+      "message_ids": [
+        760,
+        761,
+        762,
+        763,
+        764,
+        765
+      ],
+      "reason": null,
+      "recipients_count": 3,
+      "delivered_chat_ids": [
+        "7175508208",
+        "6921365227",
+        "7047992911"
+      ]
+    },
+    "formatted_messages": [
+      "🌐 <b>Global Developer Pulse &amp; Tech Digest</b>\n<i>Language: English · 6h Automated Pulse</i>\n\n💡 Curated 6-hour pulse of 10 high-signal engineering stories across Hacker News and DEV.to.\n────────────────────────\n\n<b>1. [System Design] NIST – Cryptographic Algorithm Transitions</b>\nHacker News discussion (454 points, 296 comments). Currently trending on Hacker News with 454 developer upvotes and 296 technical comments.\n<i>Hacker News · ▲ 454 · @jacobedawson</i>\n🔗 <a href=\"https://csrc.nist.gov/projects/crypto-transitions\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=51125724\">HN Discussion (296)</a>\n\n<b>2. [System Design] Anthropic replaced the spyware Umber Finch with another: Glistening Summit</b>\nHacker News discussion (304 points, 82 comments). Currently trending on Hacker News with 304 developer upvotes and 82 technical comments.\n<i>Hacker News · ▲ 304 · @devy</i>\n🔗 <a href=\"https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=51127182\">HN Discussion (82)</a>\n\n<b>3. [System Design] Vegetables are now half as nutritious than 60 years ago</b>\nHacker News discussion (286 points, 127 comments). Currently trending on Hacker News with 286 developer upvotes and 127 technical comments.\n<i>Hacker News · ▲ 286 · @Tomte</i>\n🔗 <a href=\"https://www.independent.co.uk/news/uk/home-news/vegetables-nutrition-carrots-soil-quality-decline-b3110058.html\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=51120890\">HN Discussion (127)</a>\n\n<b>4. [System Design] BBB(3, 3) &gt; 10 ↑↑↑ 3</b>\nHacker News discussion (141 points, 44 comments). Currently trending on Hacker News with 141 developer upvotes and 44 technical comments.\n<i>Hacker News · ▲ 141 · @nickdrozd</i>\n🔗 <a href=\"https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=51125212\">HN Discussion (44)</a>\n\n<b>5. [System Design] Computer, Please</b>\nHacker News discussion (106 points, 38 comments). Currently trending on Hacker News with 106 developer upvotes and 38 technical comments.\n<i>Hacker News · ▲ 106 · @handfuloflight</i>\n🔗 <a href=\"https://computerplease.dev/\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=51127216\">HN Discussion (38)</a>\n\n<b>6. [System Design] I Optimized My Database. Then PostgreSQL Made Me Ask Better Questions.</b>\nA few days ago, I wrote about how I reduced recorded SQL executions from approximately 2.7 million to. Currently trending on DEV.to with 11 developer upvotes and 6 technical comments.\n<i>DEV.to · ▲ 11 · @sneha_kumari</i>\n🔗 <a href=\"https://dev.to/sneha_kumari/i-optimized-my-database-then-postgresql-made-me-ask-better-questions-10pd\">Read Source</a>\n\n<b>7. [Security] Two of my Postgres Docker tags still had last week&#x27;s glibc bug</b>\nTwo of six official postgres Docker tags were still unpatched 11 days after this month&#x27;s glibc fix, and patching glibc in a running container left the Postgres process on the old library until I restarted it. Currently trending on DEV.to with 8 developer upvotes and 3 technical comments.\n<i>DEV.to · ▲ 8 · @alexgeorgiev17</i>\n🔗 <a href=\"https://dev.to/alexgeorgiev17/two-of-my-postgres-docker-tags-still-had-last-weeks-glibc-bug-2mcl\">Read Source</a>\n\n<b>8. [System Design] I tracked down what happened to the studio behind Sony&#x27;s 2009 Indian PS2 game</b>\nWhen you finish Hanuman: Boy Warrior — the ₹499 PlayStation 2 game Sony published exclusively for. Currently trending on DEV.to with 26 developer upvotes and 3 technical comments.\n<i>DEV.to · ▲ 26 · @kakeroth</i>\n🔗 <a href=\"https://dev.to/kakeroth/i-tracked-down-what-happened-to-the-studio-behind-sonys-2009-indian-ps2-game-2b6n\">Read Source</a>",
+      "🌐 <b>Global Developer Pulse (Part 2)</b>\n────────────────────────\n\n<b>9. [System Design] 2026: The Year I Found My Identity. The Year That Changed Everything. ❤️</b>\nDecember 31, 2026. And just like that, another year is coming to an end. Wait... WHAT? Didn&#x27;t we. Currently trending on DEV.to with 36 developer upvotes and 33 technical comments.\n<i>DEV.to · ▲ 36 · @akhourianmolkumar</i>\n🔗 <a href=\"https://dev.to/akhourianmolkumar/2026-the-year-i-found-my-identity-the-year-that-changed-everything-3ee9\">Read Source</a>\n\n<b>10. [System Design] When should each of us leave to be there at 19:00?</b>\nYou agree to meet at a mall at 19:00. The app gives each of you a time to leave and a list of steps. Currently trending on DEV.to with 7 developer upvotes and 1 technical comments.\n<i>DEV.to · ▲ 7 · @remdore</i>\n🔗 <a href=\"https://dev.to/remdore/when-should-each-of-us-leave-to-be-there-at-1900-49fp\">Read Source</a>"
+    ]
+  },
+  {
     "generated_at": "2026-12-30T23:49:47.845492+00:00",
     "output_language": "English",
     "model_used": "llama-3.3-70b-versatile",
@@ -15898,164 +16059,6 @@
     "formatted_messages": [
       "🌐 <b>Global Developer Pulse &amp; Tech Digest</b>\n<i>Language: English · 6h Automated Pulse</i>\n\n💡 Curated 6-hour pulse of 10 high-signal engineering stories across Hacker News and DEV.to.\n────────────────────────\n\n<b>1. [System Design] Court denies motion to dismiss DRAM price fixing case</b>\nHacker News discussion (274 points, 102 comments). Currently trending on Hacker News with 274 developer upvotes and 102 technical comments.\n<i>Hacker News · ▲ 274 · @ybathaee</i>\n🔗 <a href=\"https://litnews.ai/articles/garciaguirre-samsung-sk-hynix-micron-dram-conspiracy-suit-survives-dismissal\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50502988\">HN Discussion (102)</a>\n\n<b>2. [System Design] My favourite modern NES games</b>\nHacker News discussion (130 points, 12 comments). Currently trending on Hacker News with 130 developer upvotes and 12 technical comments.\n<i>Hacker News · ▲ 130 · @jordigh</i>\n🔗 <a href=\"https://jordi.inversethought.com/blog/25-of-my-favourite-modern-nes-games/\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50503465\">HN Discussion (12)</a>\n\n<b>3. [System Design] Why did some Apollo missions carry a grenade launcher?</b>\nHacker News discussion (87 points, 54 comments). Currently trending on Hacker News with 87 developer upvotes and 54 technical comments.\n<i>Hacker News · ▲ 87 · @Skyfall106</i>\n🔗 <a href=\"https://space.stackexchange.com/questions/37775\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50505271\">HN Discussion (54)</a>\n\n<b>4. [Security] Disk encryption on NetBSD – achieving secrecy</b>\nHacker News discussion (58 points, 11 comments). Currently trending on Hacker News with 58 developer upvotes and 11 technical comments.\n<i>Hacker News · ▲ 58 · @jaypatelani</i>\n🔗 <a href=\"https://netbsd.org/~nia/disk-encrypt/\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50504277\">HN Discussion (11)</a>\n\n<b>5. [System Design] Book list for streetfighting computer scientists</b>\nHacker News discussion (53 points, 18 comments). Currently trending on Hacker News with 53 developer upvotes and 18 technical comments.\n<i>Hacker News · ▲ 53 · @num42</i>\n🔗 <a href=\"https://nick-black.com/dankwiki/index.php?title=Book_list_for_streetfighting_computer_scientists\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50504718\">HN Discussion (18)</a>\n\n<b>6. [Open Source] Cat Mutilation Successful!! 🛸 Welcome New Members!! 🐈🎉</b>\nHoi hoi! 👋 Last week, we launched the Necoz organization here on DEV! . Currently trending on DEV.to with 37 developer upvotes and 11 technical comments.\n<i>DEV.to · ▲ 37 · @nyaomaru</i>\n🔗 <a href=\"https://dev.to/necoz/cat-mutilation-successful-welcome-new-members-4bj4\">Read Source</a>\n\n<b>7. [AI/ML] Jira said Done. It wasn&#x27;t, and the bug showed up later. So I made Jira check first.</b>\nPicture this. The ticket moved to Done on Friday. The pull request was merged, CI was green, everyone. Currently trending on DEV.to with 35 developer upvotes and 3 technical comments.\n<i>DEV.to · ▲ 35 · @wst2002rk</i>\n🔗 <a href=\"https://dev.to/wst2002rk/jira-said-done-it-wasnt-and-the-bug-showed-up-later-so-i-made-jira-check-first-9ed\">Read Source</a>\n\n<b>8. [Security] SHENRON&#x27;s durability numbers didn&#x27;t survive review. Here&#x27;s what did.</b>\nSHENRON used to rank my Sigma rules and six attack scenarios by how brittle they were. Two. Currently trending on DEV.to with 5 developer upvotes and 1 technical comments.\n<i>DEV.to · ▲ 5 · @gnomeman4201</i>\n🔗 <a href=\"https://dev.to/gnomeman4201/shenrons-durability-numbers-didnt-survive-review-heres-what-did-3p3c\">Read Source</a>",
       "🌐 <b>Global Developer Pulse (Part 2)</b>\n────────────────────────\n\n<b>9. [AI/ML] Your AI Coding Agent Wrote a 600-Word Summary. What It Skipped Is in the Fine Print.</b>\nYour AI Coding Agent Wrote a 600-Word Summary. What It Skipped Is in the Fine Print. You. Currently trending on DEV.to with 18 developer upvotes and 6 technical comments.\n<i>DEV.to · ▲ 18 · @debashish_ghosal</i>\n🔗 <a href=\"https://dev.to/debashish_ghosal/your-ai-coding-agent-wrote-a-600-word-summary-what-it-skipped-is-in-the-fine-print-1h7d\">Read Source</a>\n\n<b>10. [System Design] I posted 20+ short data videos rendered from code: every video over 25 seconds died, and half the viewers leave by second 3</b>\nReal TikTok, YouTube Shorts and Instagram numbers from a brand-new account posting short data visualisations: retention curves, the 25-second wall, and how TikTok stops distributing after about 10 hours. With a 20-line script to plot your own curves. Currently trending on DEV.to with 7 developer upvotes and 2 technical comments.\n<i>DEV.to · ▲ 7 · @fast_data_asap</i>\n🔗 <a href=\"https://dev.to/fast_data_asap/i-posted-20-short-data-videos-rendered-from-code-every-video-over-25-seconds-died-and-half-the-4f84\">Read Source</a>"
-    ]
-  },
-  {
-    "generated_at": "2026-11-15T05:24:58.617360+00:00",
-    "output_language": "English",
-    "model_used": "llama-3.3-70b-versatile",
-    "editorial_headline": "Curated 6-hour pulse of 10 high-signal engineering stories across Hacker News and DEV.to.",
-    "items": [
-      {
-        "uid": "hn_50501631",
-        "source": "Hacker News",
-        "title": "Nvidia deliberately kept GPU prices high through circular financing deals",
-        "category_tag": "[System Design]",
-        "takeaway": "Hacker News discussion (364 points, 187 comments). Currently trending on Hacker News with 364 developer upvotes and 187 technical comments.",
-        "url": "https://www.techspot.com/news/114558-nvidia-deliberately-kept-gpu-prices-high-through-circular.html",
-        "discussion_url": "https://news.ycombinator.com/item?id=50501631",
-        "author": "madihaa",
-        "score": 364,
-        "comments_count": 187,
-        "published_at": "2026-11-14T22:26:30+00:00"
-      },
-      {
-        "uid": "hn_50499038",
-        "source": "Hacker News",
-        "title": "A family tree of software job titles",
-        "category_tag": "[System Design]",
-        "takeaway": "Hacker News discussion (256 points, 125 comments). Currently trending on Hacker News with 256 developer upvotes and 125 technical comments.",
-        "url": "https://zwischenzugs.com/2026/11/03/a-family-tree-of-software-job-titles/",
-        "discussion_url": "https://news.ycombinator.com/item?id=50499038",
-        "author": "umerf",
-        "score": 256,
-        "comments_count": 125,
-        "published_at": "2026-11-14T17:45:19+00:00"
-      },
-      {
-        "uid": "hn_50501594",
-        "source": "Hacker News",
-        "title": "How did Woz write the Apple 1 BASIC before building the computer?",
-        "category_tag": "[System Design]",
-        "takeaway": "Hacker News discussion (156 points, 62 comments). Currently trending on Hacker News with 156 developer upvotes and 62 technical comments.",
-        "url": "https://retrocomputing.stackexchange.com/questions/17957",
-        "discussion_url": "https://news.ycombinator.com/item?id=50501594",
-        "author": "Skyfall106",
-        "score": 156,
-        "comments_count": 62,
-        "published_at": "2026-11-14T22:22:49+00:00"
-      },
-      {
-        "uid": "hn_50503255",
-        "source": "Hacker News",
-        "title": "We're Asking an Appeals Court to Require a Warrant for ALPR Searches",
-        "category_tag": "[System Design]",
-        "takeaway": "Hacker News discussion (144 points, 30 comments). Currently trending on Hacker News with 144 developer upvotes and 30 technical comments.",
-        "url": "https://www.eff.org/deeplinks/2026/11/were-asking-appeals-court-require-warrant-alpr-searches",
-        "discussion_url": "https://news.ycombinator.com/item?id=50503255",
-        "author": "nobody9999",
-        "score": 144,
-        "comments_count": 30,
-        "published_at": "2026-11-15T02:00:54+00:00"
-      },
-      {
-        "uid": "hn_50483431",
-        "source": "Hacker News",
-        "title": "500 Lines or Less A 3D Modeller",
-        "category_tag": "[System Design]",
-        "takeaway": "Hacker News discussion (32 points, 3 comments). Currently trending on Hacker News with 32 developer upvotes and 3 technical comments.",
-        "url": "https://aosabook.org/en/500L/a-3d-modeller.html",
-        "discussion_url": "https://news.ycombinator.com/item?id=50483431",
-        "author": "myth_drannon",
-        "score": 32,
-        "comments_count": 3,
-        "published_at": "2026-11-13T13:47:42+00:00"
-      },
-      {
-        "uid": "devto_5036392",
-        "source": "DEV.to",
-        "title": "Swizzle Runtime v0.1.0: How We Reached 209 tok/s and 43ms TTFT on a 4GB Laptop GPU in Pure Rust",
-        "category_tag": "[AI/ML]",
-        "takeaway": "Autonomous coding agents, local developer tools, and edge robotics are bottlenecked by the. Currently trending on DEV.to with 9 developer upvotes and 3 technical comments.",
-        "url": "https://dev.to/paramveer_singh_53163a04c/swizzle-runtime-v010-how-we-reached-209-toks-and-43ms-ttft-on-a-4gb-laptop-gpu-in-pure-rust-4l7l",
-        "discussion_url": "https://dev.to/paramveer_singh_53163a04c/swizzle-runtime-v010-how-we-reached-209-toks-and-43ms-ttft-on-a-4gb-laptop-gpu-in-pure-rust-4l7l",
-        "author": "paramveer_singh_53163a04c",
-        "score": 9,
-        "comments_count": 3,
-        "published_at": "2026-11-14T14:55:59Z"
-      },
-      {
-        "uid": "devto_5038062",
-        "source": "DEV.to",
-        "title": "One Tool Call Instead of Four Pages: Adding WebMCP to My Site",
-        "category_tag": "[AI/ML]",
-        "takeaway": "AI agents that open debbie.codes in a browser can now use tools on the page to find my videos, posts, podcasts and courses, instead of reading whole pages and guessing. Currently trending on DEV.to with 3 developer upvotes and 1 technical comments.",
-        "url": "https://dev.to/debs_obrien/one-tool-call-instead-of-four-pages-adding-webmcp-to-my-site-29g7",
-        "discussion_url": "https://dev.to/debs_obrien/one-tool-call-instead-of-four-pages-adding-webmcp-to-my-site-29g7",
-        "author": "debs_obrien",
-        "score": 3,
-        "comments_count": 1,
-        "published_at": "2026-11-14T21:44:09Z"
-      },
-      {
-        "uid": "devto_5039203",
-        "source": "DEV.to",
-        "title": "Ghost Rovers: I Called 12 Machines NASA Left Behind. One Picked Up.",
-        "category_tag": "[AI/ML]",
-        "takeaway": "A 1969 Mission Control console for kids. Built in one day for NASA Space Apps 2026. TL;DR: For NASA. Currently trending on DEV.to with 3 developer upvotes and 0 technical comments.",
-        "url": "https://dev.to/earlgreyhot1701d/ghost-rovers-i-called-12-machines-nasa-left-behind-one-picked-up-2575",
-        "discussion_url": "https://dev.to/earlgreyhot1701d/ghost-rovers-i-called-12-machines-nasa-left-behind-one-picked-up-2575",
-        "author": "earlgreyhot1701d",
-        "score": 3,
-        "comments_count": 0,
-        "published_at": "2026-11-15T04:00:28Z"
-      },
-      {
-        "uid": "devto_5038913",
-        "source": "DEV.to",
-        "title": "Zombies, a Gunship and a Judgment Model: What Could Go Wrong?",
-        "category_tag": "[AI/ML]",
-        "takeaway": "That's Jev, a judgment model, commanding an AC-130-style gunship over a zombie-infested downtown Los. Currently trending on DEV.to with 2 developer upvotes and 0 technical comments.",
-        "url": "https://dev.to/copyleftdev/zombies-a-gunship-and-a-judgment-model-what-could-go-wrong-2k95",
-        "discussion_url": "https://dev.to/copyleftdev/zombies-a-gunship-and-a-judgment-model-what-could-go-wrong-2k95",
-        "author": "copyleftdev",
-        "score": 2,
-        "comments_count": 0,
-        "published_at": "2026-11-15T02:17:57Z"
-      },
-      {
-        "uid": "devto_5035745",
-        "source": "DEV.to",
-        "title": "I Replaced $3,000 Eye-Trackers with a Laptop Webcam: Building a Hands-Free Spatial Communicator with SmartSpectra",
-        "category_tag": "[System Design]",
-        "takeaway": "This is a submission for the Presage SmartSpectra SDK Challenge What I Built Traditional. Currently trending on DEV.to with 11 developer upvotes and 9 technical comments.",
-        "url": "https://dev.to/akul_9512534b6f460d338911/i-replaced-3000-eye-trackers-with-a-laptop-webcam-building-a-hands-free-spatial-communicator-522l",
-        "discussion_url": "https://dev.to/akul_9512534b6f460d338911/i-replaced-3000-eye-trackers-with-a-laptop-webcam-building-a-hands-free-spatial-communicator-522l",
-        "author": "akul_9512534b6f460d338911",
-        "score": 11,
-        "comments_count": 9,
-        "published_at": "2026-11-14T12:38:31Z"
-      }
-    ],
-    "telegram_delivery": {
-      "delivered": true,
-      "chunks_sent": 4,
-      "message_ids": [
-        164,
-        165,
-        166,
-        167
-      ],
-      "reason": null,
-      "recipients_count": 2,
-      "delivered_chat_ids": [
-        "7175508208",
-        "6921365227"
-      ]
-    },
-    "formatted_messages": [
-      "🌐 <b>Global Developer Pulse &amp; Tech Digest</b>\n<i>Language: English · 6h Automated Pulse</i>\n\n💡 Curated 6-hour pulse of 10 high-signal engineering stories across Hacker News and DEV.to.\n────────────────────────\n\n<b>1. [System Design] Nvidia deliberately kept GPU prices high through circular financing deals</b>\nHacker News discussion (364 points, 187 comments). Currently trending on Hacker News with 364 developer upvotes and 187 technical comments.\n<i>Hacker News · ▲ 364 · @madihaa</i>\n🔗 <a href=\"https://www.techspot.com/news/114558-nvidia-deliberately-kept-gpu-prices-high-through-circular.html\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50501631\">HN Discussion (187)</a>\n\n<b>2. [System Design] A family tree of software job titles</b>\nHacker News discussion (256 points, 125 comments). Currently trending on Hacker News with 256 developer upvotes and 125 technical comments.\n<i>Hacker News · ▲ 256 · @umerf</i>\n🔗 <a href=\"https://zwischenzugs.com/2026/11/03/a-family-tree-of-software-job-titles/\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50499038\">HN Discussion (125)</a>\n\n<b>3. [System Design] How did Woz write the Apple 1 BASIC before building the computer?</b>\nHacker News discussion (156 points, 62 comments). Currently trending on Hacker News with 156 developer upvotes and 62 technical comments.\n<i>Hacker News · ▲ 156 · @Skyfall106</i>\n🔗 <a href=\"https://retrocomputing.stackexchange.com/questions/17957\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50501594\">HN Discussion (62)</a>\n\n<b>4. [System Design] We&#x27;re Asking an Appeals Court to Require a Warrant for ALPR Searches</b>\nHacker News discussion (144 points, 30 comments). Currently trending on Hacker News with 144 developer upvotes and 30 technical comments.\n<i>Hacker News · ▲ 144 · @nobody9999</i>\n🔗 <a href=\"https://www.eff.org/deeplinks/2026/11/were-asking-appeals-court-require-warrant-alpr-searches\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50503255\">HN Discussion (30)</a>\n\n<b>5. [System Design] 500 Lines or Less A 3D Modeller</b>\nHacker News discussion (32 points, 3 comments). Currently trending on Hacker News with 32 developer upvotes and 3 technical comments.\n<i>Hacker News · ▲ 32 · @myth_drannon</i>\n🔗 <a href=\"https://aosabook.org/en/500L/a-3d-modeller.html\">Read Source</a> · <a href=\"https://news.ycombinator.com/item?id=50483431\">HN Discussion (3)</a>\n\n<b>6. [AI/ML] Swizzle Runtime v0.1.0: How We Reached 209 tok/s and 43ms TTFT on a 4GB Laptop GPU in Pure Rust</b>\nAutonomous coding agents, local developer tools, and edge robotics are bottlenecked by the. Currently trending on DEV.to with 9 developer upvotes and 3 technical comments.\n<i>DEV.to · ▲ 9 · @paramveer_singh_53163a04c</i>\n🔗 <a href=\"https://dev.to/paramveer_singh_53163a04c/swizzle-runtime-v010-how-we-reached-209-toks-and-43ms-ttft-on-a-4gb-laptop-gpu-in-pure-rust-4l7l\">Read Source</a>\n\n<b>7. [AI/ML] One Tool Call Instead of Four Pages: Adding WebMCP to My Site</b>\nAI agents that open debbie.codes in a browser can now use tools on the page to find my videos, posts, podcasts and courses, instead of reading whole pages and guessing. Currently trending on DEV.to with 3 developer upvotes and 1 technical comments.\n<i>DEV.to · ▲ 3 · @debs_obrien</i>\n🔗 <a href=\"https://dev.to/debs_obrien/one-tool-call-instead-of-four-pages-adding-webmcp-to-my-site-29g7\">Read Source</a>\n\n<b>8. [AI/ML] Ghost Rovers: I Called 12 Machines NASA Left Behind. One Picked Up.</b>\nA 1969 Mission Control console for kids. Built in one day for NASA Space Apps 2026. TL;DR: For NASA. Currently trending on DEV.to with 3 developer upvotes and 0 technical comments.\n<i>DEV.to · ▲ 3 · @earlgreyhot1701d</i>\n🔗 <a href=\"https://dev.to/earlgreyhot1701d/ghost-rovers-i-called-12-machines-nasa-left-behind-one-picked-up-2575\">Read Source</a>",
-      "🌐 <b>Global Developer Pulse (Part 2)</b>\n────────────────────────\n\n<b>9. [AI/ML] Zombies, a Gunship and a Judgment Model: What Could Go Wrong?</b>\nThat&#x27;s Jev, a judgment model, commanding an AC-130-style gunship over a zombie-infested downtown Los. Currently trending on DEV.to with 2 developer upvotes and 0 technical comments.\n<i>DEV.to · ▲ 2 · @copyleftdev</i>\n🔗 <a href=\"https://dev.to/copyleftdev/zombies-a-gunship-and-a-judgment-model-what-could-go-wrong-2k95\">Read Source</a>\n\n<b>10. [System Design] I Replaced $3,000 Eye-Trackers with a Laptop Webcam: Building a Hands-Free Spatial Communicator with SmartSpectra</b>\nThis is a submission for the Presage SmartSpectra SDK Challenge What I Built Traditional. Currently trending on DEV.to with 11 developer upvotes and 9 technical comments.\n<i>DEV.to · ▲ 11 · @akul_9512534b6f460d338911</i>\n🔗 <a href=\"https://dev.to/akul_9512534b6f460d338911/i-replaced-3000-eye-trackers-with-a-laptop-webcam-building-a-hands-free-spatial-communicator-522l\">Read Source</a>"
     ]
   }
 ]
